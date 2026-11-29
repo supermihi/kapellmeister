@@ -1,0 +1,112 @@
+{
+  "mbid": "4b81c3ce-7c5e-3dbd-a0a5-d3744b867d2d",
+  "name": "Piano Concerto in G major, M. 83: I. Allegramente",
+  "languages": [
+    "zxx"
+  ],
+  "attributes": [
+    {
+      "type": "Key",
+      "value": "G major"
+    }
+  ],
+  "iswcs": [],
+  "aliases": [
+    {
+      "name": "Concerto en Sol majeur pour piano et orchestre, M. 83: I. Allegramente",
+      "sort_name": "Concerto en Sol majeur pour piano et orchestre, M. 83: I. Allegramente",
+      "primary": false,
+      "type": "Work name",
+      "ended": false
+    },
+    {
+      "name": "Concerto en Sol majeur: I. Allegramente",
+      "sort_name": "Concerto en Sol majeur: I. Allegramente",
+      "primary": false,
+      "type": "Work name",
+      "ended": false
+    },
+    {
+      "name": "Concerto en sol majeur pour piano et orchestre : I. Allegramente",
+      "sort_name": "Concerto en sol majeur pour piano et orchestre : I. Allegramente",
+      "primary": false,
+      "type": "Work name",
+      "ended": false
+    },
+    {
+      "name": "Concerto en sol pour piano et orchestre: Allegramente",
+      "sort_name": "Concerto en sol pour piano et orchestre: Allegramente",
+      "primary": false,
+      "type": "Work name",
+      "ended": false
+    },
+    {
+      "name": "Concerto for Piano and Orchestra in G Major: I. Allegramente - Andante - Tempo I",
+      "sort_name": "Concerto for Piano and Orchestra in G Major: I. Allegramente - Andante - Tempo I",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Concerto for Piano and Orchestra in G major: Allegramente",
+      "sort_name": "Concerto for Piano and Orchestra in G major: Allegramente",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Concerto for Piano and Orchestra in G major: I. Allegramente",
+      "sort_name": "Concerto for Piano and Orchestra in G major: I. Allegramente",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Concerto pour piano en sol (Allegramente)",
+      "sort_name": "Concerto pour piano en sol (Allegramente)",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Concerto pour piano et orchestre en sol majeur: I. Allegramente",
+      "sort_name": "Concerto pour piano et orchestre en sol majeur: I. Allegramente",
+      "primary": false,
+      "type": "Work name",
+      "ended": false
+    },
+    {
+      "name": "Klavierkonzert in G-Dur: Allegramente",
+      "sort_name": "Klavierkonzert in G-Dur: Allegramente",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Piano Concerto in G major: I. Allegremente",
+      "sort_name": "Piano Concerto in G major: I. Allegremente",
+      "primary": false,
+      "ended": false
+    }
+  ],
+  "relationships": [
+    {
+      "type": "composer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "6fdd3b3e-1ea6-4da9-8d6f-8f8de01c133a",
+      "attributes": [],
+      "begin": "1929",
+      "end": "1931",
+      "ended": true
+    },
+    {
+      "type": "parts",
+      "direction": "backward",
+      "target_type": "work",
+      "target": "191c0821-e4da-4333-afa5-e5ebe2497308",
+      "attributes": [
+        {
+          "name": "movement"
+        }
+      ],
+      "ended": false,
+      "link_order": 1
+    }
+  ]
+}

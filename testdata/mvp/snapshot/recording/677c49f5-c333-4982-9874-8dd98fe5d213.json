@@ -1,0 +1,40 @@
+{
+  "mbid": "677c49f5-c333-4982-9874-8dd98fe5d213",
+  "name": "Pictures at an Exhibition: VII. Bydlo",
+  "length_ms": 160000,
+  "video": false,
+  "artist_credit": [
+    {
+      "artist": "81269a28-c616-4e87-8942-a6f8e59b68e4",
+      "name": "Vladimir Horowitz",
+      "join_phrase": ""
+    }
+  ],
+  "relationships": [
+    {
+      "type": "instrument",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "81269a28-c616-4e87-8942-a6f8e59b68e4",
+      "target_credit": "Vladimir Horowitz",
+      "attributes": [
+        {
+          "name": "piano"
+        }
+      ],
+      "begin": "1947-11-07",
+      "end": "1947-12-22",
+      "ended": true
+    },
+    {
+      "type": "performance",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "571aaa7c-c738-4d6d-8d08-1698f9d5cd93",
+      "attributes": [],
+      "begin": "1947-11-07",
+      "end": "1947-12-22",
+      "ended": true
+    }
+  ]
+}

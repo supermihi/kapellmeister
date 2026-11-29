@@ -1,0 +1,239 @@
+{
+  "mbid": "09ff1fe8-d61c-4b98-bb82-18487c74d7b7",
+  "name": "Fryderyk Chopin",
+  "sort_name": "Chopin, Fryderyk",
+  "comment": "composer",
+  "type": "Person",
+  "gender": "Male",
+  "area": "Poland",
+  "begin": "1810-02-22",
+  "end": "1849-10-17",
+  "ended": true,
+  "aliases": [
+    {
+      "name": "Frédéric Chopin",
+      "sort_name": "Chopin, Frédéric",
+      "locale": "de",
+      "primary": true,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "Frédéric Chopin",
+      "sort_name": "Chopin, Frédéric",
+      "locale": "en",
+      "primary": true,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "Frédéric Chopin",
+      "sort_name": "Chopin, Frédéric",
+      "locale": "fr",
+      "primary": true,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "Frédéric François Chopin",
+      "sort_name": "Chopin, Frédéric François",
+      "locale": "fr",
+      "primary": false,
+      "type": "Legal name",
+      "ended": false
+    },
+    {
+      "name": "フレデリック ショパン",
+      "sort_name": "Chopin, Frederic",
+      "locale": "ja",
+      "primary": true,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "쇼팽",
+      "sort_name": "Chopin",
+      "locale": "ko",
+      "primary": false,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "프레데리크 쇼팽",
+      "sort_name": "프레데리크 쇼팽",
+      "locale": "ko",
+      "primary": true,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "Frederiks Šopēns",
+      "sort_name": "Šopēns, Frederiks",
+      "locale": "lv",
+      "primary": true,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "Fryderyk Chopin",
+      "sort_name": "Chopin, Fryderyk",
+      "locale": "pl",
+      "primary": true,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "Fryderyk Franciszek Chopin",
+      "sort_name": "Chopin, Fryderyk Franciszek",
+      "locale": "pl",
+      "primary": false,
+      "type": "Legal name",
+      "ended": false
+    },
+    {
+      "name": "Fryderyk Szopen",
+      "sort_name": "Szopen, Fryderyk",
+      "locale": "pl",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Фредерик Шопен",
+      "sort_name": "Chopin, Frederic",
+      "locale": "ru",
+      "primary": true,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "Шопен",
+      "sort_name": "Chopin",
+      "locale": "ru",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Ф. Шопен",
+      "sort_name": "Chopin, F.",
+      "locale": "uk",
+      "primary": false,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "Фридерик Франсуа Шопен",
+      "sort_name": "Chopin, Fryderyk Franciszek",
+      "locale": "uk",
+      "primary": false,
+      "type": "Legal name",
+      "ended": false
+    },
+    {
+      "name": "Фридерик Шопен",
+      "sort_name": "Chopin, Fryderyk",
+      "locale": "uk",
+      "primary": true,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "Шопен",
+      "sort_name": "Chopin",
+      "locale": "uk",
+      "primary": false,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "Chopin",
+      "sort_name": "Chopin",
+      "primary": false,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "Chopin, Frederic",
+      "sort_name": "Chopin, Frederic",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "F. Chopain",
+      "sort_name": "Chopain, F.",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "F. Chopin",
+      "sort_name": "Chopin, F.",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Fr d ric Chopin",
+      "sort_name": "Chopin, Fr d ric",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Frederic Chopin",
+      "sort_name": "Chopin, Frederic",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Frederic Chopion",
+      "sort_name": "Chopion, Frederic",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Frederic Franciszek Chopin",
+      "sort_name": "Chopin, Frederic Franciszek",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Frederick Chopin",
+      "sort_name": "Chopin, Frederick",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Frederik Chopin",
+      "sort_name": "Chopin, Frederik",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Frederyk Chopin",
+      "sort_name": "Chopin, Frederyk",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Fredric Chopin",
+      "sort_name": "Chopin, Fredric",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Fredrik Chopin",
+      "sort_name": "Chopin, Fredrik",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Frèdèric Chopin",
+      "sort_name": "Chopin, Frèdèric",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Frédéric Chopin (1810-1849)",
+      "sort_name": "Frédéric Chopin (1810-1849)",
+      "primary": false,
+      "ended": false
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "mbid": "5845f2f0-589c-40e2-9b5d-71792e03f1cb",
+  "name": "In the Country",
+  "length_ms": 161000,
+  "video": false,
+  "artist_credit": [
+    {
+      "artist": "b5c2fdfc-d037-45b8-84f9-09ebb7ff8aa1",
+      "name": "Cliff Richard",
+      "join_phrase": " & "
+    },
+    {
+      "artist": "c7cf4584-bfb1-4cf5-be41-aef384310bbb",
+      "name": "The Shadows",
+      "join_phrase": ""
+    }
+  ],
+  "relationships": [
+    {
+      "type": "performance",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "9ff371fc-de62-3c56-bfd5-3eda7a3aa0f9",
+      "attributes": [],
+      "ended": false
+    }
+  ]
+}

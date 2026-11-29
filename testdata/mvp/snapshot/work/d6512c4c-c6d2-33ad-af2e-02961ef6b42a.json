@@ -1,0 +1,66 @@
+{
+  "mbid": "d6512c4c-c6d2-33ad-af2e-02961ef6b42a",
+  "name": "Lied ohne Worte As-Dur, op. 38 Nr. 6",
+  "type": "Song",
+  "languages": [
+    "zxx"
+  ],
+  "attributes": [],
+  "iswcs": [],
+  "aliases": [
+    {
+      "name": "Sechs Lieder ohne Worte (3. Heft), op. 38: VI: Andante con moto As-Dur (Duetto)",
+      "sort_name": "Sechs Lieder ohne Worte (3. Heft), op. 38: VI: Andante con moto As-Dur (Duetto)",
+      "locale": "de",
+      "primary": true,
+      "type": "Work name",
+      "ended": false
+    },
+    {
+      "name": "Song Without Words in A-flat major, Op. 38 No. 6",
+      "sort_name": "Song Without Words in A-flat major, Op. 38 No. 6",
+      "locale": "en",
+      "primary": true,
+      "ended": false
+    },
+    {
+      "name": "Lieder ohne Worte, Op. 38 No. 6 in A-flat major \"Duetto\": Andante con moto",
+      "sort_name": "Lieder ohne Worte, Op. 38 No. 6 in A-flat major \"Duetto\": Andante con moto",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Song Without Words Book Three, op. 38: No. 6 in A-flat major (Duetto) - Andante con moto",
+      "sort_name": "Song Without Words Book Three, op. 38: No. 6 in A-flat major (Duetto) - Andante con moto",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "op. 38/6 \"Duetto\". Andante con moto",
+      "sort_name": "op. 38/6 \"Duetto\". Andante con moto",
+      "primary": false,
+      "ended": false
+    }
+  ],
+  "relationships": [
+    {
+      "type": "composer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "0e85eb79-1c05-44ba-827c-7b259a3d941a",
+      "attributes": [],
+      "begin": "1836",
+      "end": "1837",
+      "ended": true
+    },
+    {
+      "type": "parts",
+      "direction": "backward",
+      "target_type": "work",
+      "target": "04254138-1984-4cee-a085-7440a527aab2",
+      "attributes": [],
+      "ended": false,
+      "link_order": 6
+    }
+  ]
+}

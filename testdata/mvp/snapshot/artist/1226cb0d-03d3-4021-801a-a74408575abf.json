@@ -1,0 +1,40 @@
+{
+  "mbid": "1226cb0d-03d3-4021-801a-a74408575abf",
+  "name": "Mort Shuman",
+  "sort_name": "Shuman, Mort",
+  "comment": "US singer, pianist & songwriter",
+  "type": "Person",
+  "gender": "Male",
+  "area": "United States",
+  "begin": "1938-11-12",
+  "end": "1991-11-02",
+  "ended": true,
+  "aliases": [
+    {
+      "name": "M. Shuman",
+      "sort_name": "Shuman, M.",
+      "locale": "en",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Mort Schuman",
+      "sort_name": "Mort Schuman",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Mortimer Shuman",
+      "sort_name": "Shuman, Mortimer",
+      "primary": false,
+      "type": "Legal name",
+      "ended": false
+    },
+    {
+      "name": "Morty Shuman",
+      "sort_name": "Shuman, Morty",
+      "primary": false,
+      "ended": false
+    }
+  ]
+}

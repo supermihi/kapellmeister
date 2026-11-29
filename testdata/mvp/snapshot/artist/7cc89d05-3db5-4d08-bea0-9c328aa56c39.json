@@ -1,0 +1,41 @@
+{
+  "mbid": "7cc89d05-3db5-4d08-bea0-9c328aa56c39",
+  "name": "Arthur Rubinstein",
+  "sort_name": "Rubinstein, Arthur",
+  "comment": "pianist",
+  "type": "Person",
+  "gender": "Male",
+  "area": "Poland",
+  "begin": "1887-01-28",
+  "end": "1982-12-20",
+  "ended": true,
+  "aliases": [
+    {
+      "name": "Arthur Rubenstein",
+      "sort_name": "Arthur Rubenstein",
+      "primary": false,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "Arthur Rubinsteing",
+      "sort_name": "Arthur Rubinsteing",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Artur Rubenstein",
+      "sort_name": "Artur Rubenstein",
+      "primary": false,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "Artur Rubinstein",
+      "sort_name": "Artur Rubinstein",
+      "primary": false,
+      "type": "Artist name",
+      "ended": false
+    }
+  ]
+}

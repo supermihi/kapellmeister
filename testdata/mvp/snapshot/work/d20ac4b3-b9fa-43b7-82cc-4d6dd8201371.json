@@ -1,0 +1,21 @@
+{
+  "mbid": "d20ac4b3-b9fa-43b7-82cc-4d6dd8201371",
+  "name": "The Python",
+  "type": "Prose",
+  "languages": [
+    "eng"
+  ],
+  "attributes": [],
+  "iswcs": [],
+  "aliases": [],
+  "relationships": [
+    {
+      "type": "writer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "a2175670-3804-43e8-8506-d79eea325f15",
+      "attributes": [],
+      "ended": false
+    }
+  ]
+}

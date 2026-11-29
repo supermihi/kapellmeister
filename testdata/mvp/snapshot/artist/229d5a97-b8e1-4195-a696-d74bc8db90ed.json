@@ -1,0 +1,24 @@
+{
+  "mbid": "229d5a97-b8e1-4195-a696-d74bc8db90ed",
+  "name": "NBC Symphony Orchestra",
+  "sort_name": "NBC Symphony Orchestra",
+  "type": "Orchestra",
+  "area": "United States",
+  "begin": "1937",
+  "end": "1954",
+  "ended": true,
+  "aliases": [
+    {
+      "name": "NBC Orchestra",
+      "sort_name": "NBC Orchestra",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "NBC Symphony",
+      "sort_name": "NBC Symphony",
+      "primary": false,
+      "ended": false
+    }
+  ]
+}

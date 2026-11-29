@@ -1,0 +1,55 @@
+{
+  "mbid": "67188dd5-3be8-4619-85b7-612db6e4212f",
+  "name": "33 Variationen über einen Walzer von Diabelli op. 120: Var. 10 Presto",
+  "length_ms": 37360,
+  "video": false,
+  "artist_credit": [
+    {
+      "artist": "afdfd1f3-e3c2-47e7-b861-465678a3dbc2",
+      "name": "Maurizio Pollini",
+      "join_phrase": ""
+    }
+  ],
+  "relationships": [
+    {
+      "type": "instrument",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "afdfd1f3-e3c2-47e7-b861-465678a3dbc2",
+      "attributes": [
+        {
+          "name": "piano"
+        }
+      ],
+      "begin": "1998-09",
+      "end": "1998-09",
+      "ended": true
+    },
+    {
+      "type": "performance",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "0cad48e1-2abe-3077-9934-4a6d886d593d",
+      "attributes": [],
+      "begin": "1998",
+      "end": "1998",
+      "ended": true
+    },
+    {
+      "type": "producer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "693835f8-4237-4323-875e-6faa72cda0c0",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "recording",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "7e5e0c74-4259-4608-8398-161aa9da78b1",
+      "attributes": [],
+      "ended": false
+    }
+  ]
+}

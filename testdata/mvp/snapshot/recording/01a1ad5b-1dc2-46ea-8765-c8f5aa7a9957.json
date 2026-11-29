@@ -1,0 +1,77 @@
+{
+  "mbid": "01a1ad5b-1dc2-46ea-8765-c8f5aa7a9957",
+  "name": "Lieder ohne Worte, op. 67: No. 2 in F-sharp minor: Allegro leggiero",
+  "length_ms": 128000,
+  "video": false,
+  "artist_credit": [
+    {
+      "artist": "fac566b2-7a0e-4977-ad92-533f43420975",
+      "name": "Daniel Barenboim",
+      "join_phrase": ""
+    }
+  ],
+  "relationships": [
+    {
+      "type": "balance",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "88a5c251-3e44-44a9-a7c6-d216869d5eaf",
+      "attributes": [],
+      "begin": "1973-12",
+      "end": "1973-12",
+      "ended": true
+    },
+    {
+      "type": "instrument",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "fac566b2-7a0e-4977-ad92-533f43420975",
+      "attributes": [
+        {
+          "name": "piano"
+        }
+      ],
+      "begin": "1973-12",
+      "end": "1973-12",
+      "ended": true
+    },
+    {
+      "type": "performance",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "a646ba8a-01a3-306b-a4bf-411d8328e848",
+      "attributes": [],
+      "begin": "1973-12",
+      "end": "1973-12",
+      "ended": true
+    },
+    {
+      "type": "producer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "4597dded-bc51-4d06-92b7-a61d6ddc09e3",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "producer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "5c6b2546-8220-40ca-890d-efe5fd615242",
+      "attributes": [
+        {
+          "name": "executive"
+        }
+      ],
+      "ended": false
+    },
+    {
+      "type": "recording",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "96238b8d-642b-4472-b82c-18a910f5c890",
+      "attributes": [],
+      "ended": false
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "mbid": "27af60e1-5d70-45ba-ac12-97fa18dad918",
+  "name": "Konzert für Klavier und Orchester, op. 42: II. Molto allegro",
+  "length_ms": 151000,
+  "video": false,
+  "artist_credit": [
+    {
+      "artist": "afdfd1f3-e3c2-47e7-b861-465678a3dbc2",
+      "name": "Maurizio Pollini",
+      "join_phrase": ", "
+    },
+    {
+      "artist": "dea28aa9-1086-4ffa-8739-0ccc759de1ce",
+      "name": "Berliner Philharmoniker",
+      "join_phrase": ", "
+    },
+    {
+      "artist": "39e84597-3e0f-4ccc-89d2-6ee1dd6fb050",
+      "name": "Claudio Abbado",
+      "join_phrase": ""
+    }
+  ],
+  "relationships": [
+    {
+      "type": "conductor",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "39e84597-3e0f-4ccc-89d2-6ee1dd6fb050",
+      "attributes": [],
+      "begin": "1988",
+      "end": "1988",
+      "ended": true
+    },
+    {
+      "type": "instrument",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "afdfd1f3-e3c2-47e7-b861-465678a3dbc2",
+      "attributes": [
+        {
+          "name": "piano"
+        }
+      ],
+      "begin": "1988",
+      "end": "1988",
+      "ended": true
+    },
+    {
+      "type": "performance",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "f8a19e08-d580-38cd-91cb-69b3a44ea067",
+      "attributes": [],
+      "begin": "1988",
+      "end": "1988",
+      "ended": true
+    },
+    {
+      "type": "performing orchestra",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "dea28aa9-1086-4ffa-8739-0ccc759de1ce",
+      "attributes": [],
+      "begin": "1988",
+      "end": "1988",
+      "ended": true
+    }
+  ]
+}

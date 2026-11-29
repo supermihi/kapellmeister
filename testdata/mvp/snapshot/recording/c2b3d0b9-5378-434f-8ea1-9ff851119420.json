@@ -1,0 +1,40 @@
+{
+  "mbid": "c2b3d0b9-5378-434f-8ea1-9ff851119420",
+  "name": "Prelude in D major, op. 23 no. 4: Andante cantabile",
+  "length_ms": 267000,
+  "video": false,
+  "artist_credit": [
+    {
+      "artist": "2014bfbb-c65d-45dc-9973-35bead3833fa",
+      "name": "Sviatoslav Richter",
+      "join_phrase": ""
+    }
+  ],
+  "relationships": [
+    {
+      "type": "instrument",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "2014bfbb-c65d-45dc-9973-35bead3833fa",
+      "target_credit": "Sviatoslav Richter",
+      "attributes": [
+        {
+          "name": "piano"
+        }
+      ],
+      "begin": "1959-04-28",
+      "end": "1959-05-02",
+      "ended": true
+    },
+    {
+      "type": "performance",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "5db89d7b-d1d1-3a25-ad6c-2c01551e8519",
+      "attributes": [],
+      "begin": "1959-04-28",
+      "end": "1959-05-02",
+      "ended": true
+    }
+  ]
+}

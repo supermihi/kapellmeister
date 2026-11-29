@@ -1,0 +1,35 @@
+{
+  "mbid": "e5d9e93e-22b5-4d46-84d4-a5ae9c1a1c61",
+  "name": "Can't Get Used to Losing You",
+  "length_ms": 185000,
+  "video": false,
+  "artist_credit": [
+    {
+      "artist": "9727e632-c228-47f8-a7ae-398df94f00c7",
+      "name": "The Beat",
+      "join_phrase": ""
+    }
+  ],
+  "relationships": [
+    {
+      "type": "performance",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "56586759-62eb-31f5-93a1-431e5de31cbd",
+      "attributes": [
+        {
+          "name": "cover"
+        }
+      ],
+      "ended": false
+    },
+    {
+      "type": "producer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "c5bf7c90-04da-463d-98e4-b6b12c47b8d9",
+      "attributes": [],
+      "ended": false
+    }
+  ]
+}

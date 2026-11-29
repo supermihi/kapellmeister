@@ -1,0 +1,26 @@
+{
+  "mbid": "061bbf81-f05b-3536-b961-26a98011b944",
+  "name": "I’m a Tiger",
+  "languages": [],
+  "attributes": [],
+  "iswcs": [],
+  "aliases": [],
+  "relationships": [
+    {
+      "type": "writer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "0e377882-8e67-4611-bc7a-93d158656285",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "writer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "ffbd09fd-30ca-4941-8e83-968c31076891",
+      "attributes": [],
+      "ended": false
+    }
+  ]
+}

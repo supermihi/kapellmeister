@@ -1,0 +1,54 @@
+{
+  "mbid": "561d854a-6a28-4aa7-8c99-323e6ce46c2a",
+  "name": "Miles Davis",
+  "sort_name": "Davis, Miles",
+  "comment": "jazz trumpeter, bandleader, songwriter",
+  "type": "Person",
+  "gender": "Male",
+  "area": "United States",
+  "begin": "1926-05-26",
+  "end": "1991-09-28",
+  "ended": true,
+  "aliases": [
+    {
+      "name": "Майлз Дейвис",
+      "sort_name": "Дейвис, Майлз",
+      "locale": "bg",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Davis",
+      "sort_name": "Davis",
+      "locale": "en",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Miles Davis",
+      "sort_name": "Davis, Miles",
+      "locale": "en",
+      "primary": true,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "Miles Davies",
+      "sort_name": "Miles Davies",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Miles Dewey Davis III",
+      "sort_name": "Miles Dewey Davis III",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Miles Favis",
+      "sort_name": "Favis, Miles",
+      "primary": false,
+      "ended": false
+    }
+  ]
+}

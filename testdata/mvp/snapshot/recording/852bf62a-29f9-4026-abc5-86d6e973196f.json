@@ -1,0 +1,110 @@
+{
+  "mbid": "852bf62a-29f9-4026-abc5-86d6e973196f",
+  "name": "Freddie Freeloader",
+  "comment": "stereo",
+  "length_ms": 575800,
+  "video": false,
+  "artist_credit": [
+    {
+      "artist": "fe7245e7-d734-4ca1-8e26-691883f58201",
+      "name": "Miles Davis Quintet",
+      "join_phrase": ""
+    }
+  ],
+  "relationships": [
+    {
+      "type": "instrument",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "561d854a-6a28-4aa7-8c99-323e6ce46c2a",
+      "attributes": [
+        {
+          "name": "trumpet"
+        }
+      ],
+      "begin": "1959-03-02",
+      "end": "1959-03-02",
+      "ended": true
+    },
+    {
+      "type": "instrument",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "a4c73ebe-b2c7-4f13-b99d-2fe1f9f27da8",
+      "attributes": [
+        {
+          "name": "alto saxophone"
+        }
+      ],
+      "begin": "1959-03-02",
+      "end": "1959-03-02",
+      "ended": true
+    },
+    {
+      "type": "instrument",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "b625448e-bf4a-41c3-a421-72ad46cdb831",
+      "attributes": [
+        {
+          "name": "tenor saxophone"
+        }
+      ],
+      "begin": "1959-03-02",
+      "end": "1959-03-02",
+      "ended": true
+    },
+    {
+      "type": "instrument",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "b6ff4fd0-03ae-41a6-942e-7de13124b970",
+      "attributes": [
+        {
+          "name": "double bass"
+        }
+      ],
+      "begin": "1959-03-02",
+      "end": "1959-03-02",
+      "ended": true
+    },
+    {
+      "type": "instrument",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "d0cbf65a-541b-476a-996c-fe2cd264bbd0",
+      "attributes": [
+        {
+          "name": "drums (drum set)"
+        }
+      ],
+      "begin": "1959-03-02",
+      "end": "1959-03-02",
+      "ended": true
+    },
+    {
+      "type": "instrument",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "d3f9352c-18e2-47a0-802c-13d821490e42",
+      "attributes": [
+        {
+          "name": "piano"
+        }
+      ],
+      "begin": "1959-03-02",
+      "end": "1959-03-02",
+      "ended": true
+    },
+    {
+      "type": "performance",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "500ecdf1-a82e-3afc-9268-382bacca0923",
+      "attributes": [],
+      "begin": "1959-03-02",
+      "end": "1959-03-02",
+      "ended": true
+    }
+  ]
+}

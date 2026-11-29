@@ -1,0 +1,164 @@
+{
+  "mbid": "9626f219-5937-393e-a28f-3a7c7a121527",
+  "name": "Sun King",
+  "type": "Song",
+  "languages": [
+    "eng"
+  ],
+  "attributes": [
+    {
+      "type": "ACAM ID",
+      "value": "4047232"
+    },
+    {
+      "type": "AGADU ID",
+      "value": "6066892"
+    },
+    {
+      "type": "AKM ID",
+      "value": "17763101"
+    },
+    {
+      "type": "APA ID",
+      "value": "5243809"
+    },
+    {
+      "type": "APDAYC ID",
+      "value": "9348608"
+    },
+    {
+      "type": "APRA ID",
+      "value": "GW00024428"
+    },
+    {
+      "type": "ASCAP ID",
+      "value": "490274361"
+    },
+    {
+      "type": "BMI ID",
+      "value": "1429313"
+    },
+    {
+      "type": "BUMA/STEMRA ID",
+      "value": "W-000126057"
+    },
+    {
+      "type": "COMPASS ID",
+      "value": "10253070"
+    },
+    {
+      "type": "COMPASS ID",
+      "value": "6965958"
+    },
+    {
+      "type": "ECAD ID",
+      "value": "155764"
+    },
+    {
+      "type": "GEMA ID",
+      "value": "635719-001"
+    },
+    {
+      "type": "JASRAC ID",
+      "value": "0S3-6000-4"
+    },
+    {
+      "type": "PRS tune code",
+      "value": "36442R"
+    },
+    {
+      "type": "SABAM ID",
+      "value": "001720500"
+    },
+    {
+      "type": "SACEM ID",
+      "value": "68 722 290 11"
+    },
+    {
+      "type": "SACM ID",
+      "value": "017165204"
+    },
+    {
+      "type": "SACVEN ID",
+      "value": "3966183"
+    },
+    {
+      "type": "SADAIC ID",
+      "value": "220358"
+    },
+    {
+      "type": "SAYCE ID",
+      "value": "1358052"
+    },
+    {
+      "type": "SAYCO ID",
+      "value": "1358052"
+    },
+    {
+      "type": "SGAE ID",
+      "value": "58.272"
+    },
+    {
+      "type": "SIAE ID",
+      "value": "75100358900"
+    },
+    {
+      "type": "SOCAN ID",
+      "value": "12455280"
+    },
+    {
+      "type": "SPA ID",
+      "value": "11227"
+    },
+    {
+      "type": "SUISA ID",
+      "value": "000015 266 32"
+    }
+  ],
+  "iswcs": [
+    "T-010.436.495-5"
+  ],
+  "aliases": [],
+  "relationships": [
+    {
+      "type": "composer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "4d5447d7-c61c-4120-ba1b-d7f471d385b9",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "composer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "ba550d0e-adac-4864-b88b-407cab5e76af",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "lyricist",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "4d5447d7-c61c-4120-ba1b-d7f471d385b9",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "lyricist",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "ba550d0e-adac-4864-b88b-407cab5e76af",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "other version",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "86556154-05d6-4cd3-a481-cebc5a6ab84f",
+      "attributes": [],
+      "ended": false
+    }
+  ]
+}

@@ -1,0 +1,156 @@
+{
+  "mbid": "df940e5e-7926-4f60-90c7-b3094f0bfe2b",
+  "name": "Marley Purt Drive",
+  "type": "Song",
+  "languages": [
+    "eng"
+  ],
+  "attributes": [
+    {
+      "type": "ACAM ID",
+      "value": "4875826"
+    },
+    {
+      "type": "AGADU ID",
+      "value": "6290284"
+    },
+    {
+      "type": "AKM ID",
+      "value": "17852901"
+    },
+    {
+      "type": "APDAYC ID",
+      "value": "9118952"
+    },
+    {
+      "type": "APRA ID",
+      "value": "GW02212475"
+    },
+    {
+      "type": "ASCAP ID",
+      "value": "430191876"
+    },
+    {
+      "type": "BMI ID",
+      "value": "961042"
+    },
+    {
+      "type": "BUMA/STEMRA ID",
+      "value": "W-000075716"
+    },
+    {
+      "type": "CASH ID",
+      "value": "C-1234352586"
+    },
+    {
+      "type": "COMPASS ID",
+      "value": "11189473"
+    },
+    {
+      "type": "COMPASS ID",
+      "value": "315681"
+    },
+    {
+      "type": "ECAD ID",
+      "value": "17959094"
+    },
+    {
+      "type": "ECAD ID",
+      "value": "913361"
+    },
+    {
+      "type": "GEMA ID",
+      "value": "490519-001"
+    },
+    {
+      "type": "JASRAC ID",
+      "value": "0M0-0842-1"
+    },
+    {
+      "type": "PRS tune code",
+      "value": "6668416X"
+    },
+    {
+      "type": "SABAM ID",
+      "value": "001233800"
+    },
+    {
+      "type": "SACEM ID",
+      "value": "65 622 200 11"
+    },
+    {
+      "type": "SACM ID",
+      "value": "063277867"
+    },
+    {
+      "type": "SACVEN ID",
+      "value": "3444336"
+    },
+    {
+      "type": "SADAIC ID",
+      "value": "1528108"
+    },
+    {
+      "type": "SAYCE ID",
+      "value": "702919"
+    },
+    {
+      "type": "SAYCO ID",
+      "value": "702919"
+    },
+    {
+      "type": "SGAE ID",
+      "value": "57.550"
+    },
+    {
+      "type": "SIAE ID",
+      "value": "79103622200"
+    },
+    {
+      "type": "SOCAN ID",
+      "value": "12307317"
+    },
+    {
+      "type": "SOCAN ID",
+      "value": "80547664"
+    },
+    {
+      "type": "SPA ID",
+      "value": "22478"
+    },
+    {
+      "type": "SUISA ID",
+      "value": "000510 115 43"
+    }
+  ],
+  "iswcs": [
+    "T-011.363.814-4"
+  ],
+  "aliases": [],
+  "relationships": [
+    {
+      "type": "writer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "00ef990b-098d-4bf6-897b-708e35638854",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "writer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "71bcb5be-394c-4c04-bb38-35982e8a94d3",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "writer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "b02e4ca5-312a-4d2e-b087-30db9d5ec579",
+      "attributes": [],
+      "ended": false
+    }
+  ]
+}

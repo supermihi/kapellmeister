@@ -1,0 +1,168 @@
+{
+  "mbid": "4d5447d7-c61c-4120-ba1b-d7f471d385b9",
+  "name": "John Lennon",
+  "sort_name": "Lennon, John",
+  "comment": "The Beatles",
+  "type": "Person",
+  "gender": "Male",
+  "area": "United Kingdom",
+  "begin": "1940-10-09",
+  "end": "1980-12-08",
+  "ended": true,
+  "aliases": [
+    {
+      "name": "John Lennon",
+      "sort_name": "Lennon, John",
+      "locale": "en",
+      "primary": true,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "ジョン・レノン",
+      "sort_name": "ジョン・レノン",
+      "locale": "ja",
+      "primary": true,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "Dž.Lenons",
+      "sort_name": "Lenons, Dž.",
+      "locale": "lv",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Джон",
+      "sort_name": "Джон",
+      "locale": "ru",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Джон Леннон",
+      "sort_name": "Леннон, Джон",
+      "locale": "ru",
+      "primary": true,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "Booker Table and The Maitre D's",
+      "sort_name": "Booker Table and The Maitre D's",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Dad",
+      "sort_name": "Dad",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Dr. Dream",
+      "sort_name": "Dr. Dream",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Dr. Winston O'Boogie",
+      "sort_name": "Dr. Winston O'Boogie",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Dwarf McDougal",
+      "sort_name": "Dwarf McDougal",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Hon. John St. John Johnson",
+      "sort_name": "Hon. John St. John Johnson",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "J. Lennon",
+      "sort_name": "J. Lennon",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Joel Nohnn",
+      "sort_name": "Joel Nohnn",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "John O'Cean",
+      "sort_name": "John O'Cean",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "John Winston Lennon",
+      "sort_name": "Lennon, John Winston",
+      "primary": false,
+      "type": "Legal name",
+      "begin": "1940-09-09",
+      "end": "1969-04-22",
+      "ended": true
+    },
+    {
+      "name": "John Winston Ono Lennon",
+      "sort_name": "Ono Lennon, John Winston",
+      "primary": false,
+      "type": "Legal name",
+      "begin": "1969-04-22",
+      "ended": false
+    },
+    {
+      "name": "Kaptain Kundalini",
+      "sort_name": "Kaptain Kundalini",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Lennon",
+      "sort_name": "Lennon",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Lhennj Ono",
+      "sort_name": "Lhennj Ono",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Mel Torment",
+      "sort_name": "Torment, Mel",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Musketeer Gripweed & The Third Troop",
+      "sort_name": "Musketeer Gripweed & The Third Troop",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Rev. Fred Ghurkin",
+      "sort_name": "Ghurkin, Rev. Fred",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Winston Leg-Thigh",
+      "sort_name": "Leg-Thigh, Winston",
+      "primary": false,
+      "type": "Artist name",
+      "begin": "1968-12-11",
+      "end": "1968-12-11",
+      "ended": true
+    }
+  ]
+}

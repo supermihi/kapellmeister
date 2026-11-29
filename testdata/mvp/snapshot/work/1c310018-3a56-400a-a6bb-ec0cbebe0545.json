@@ -1,0 +1,77 @@
+{
+  "mbid": "1c310018-3a56-400a-a6bb-ec0cbebe0545",
+  "name": "Sonata for Piano no. 31 in A-flat major, op. 110",
+  "type": "Sonata",
+  "languages": [
+    "zxx"
+  ],
+  "attributes": [
+    {
+      "type": "Key",
+      "value": "A-flat major"
+    }
+  ],
+  "iswcs": [
+    "T-314.943.995-8"
+  ],
+  "aliases": [],
+  "relationships": [
+    {
+      "type": "based on",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "16b9ba88-802c-4c10-89b8-f0aa7d77b95f",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "composer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "1f9df192-a621-4f54-8850-2c5373b7eac9",
+      "attributes": [],
+      "begin": "1821",
+      "end": "1821",
+      "ended": true
+    },
+    {
+      "type": "parts",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "5102b059-2457-30a8-8013-d45acf9ed266",
+      "attributes": [
+        {
+          "name": "movement"
+        }
+      ],
+      "ended": false,
+      "link_order": 1
+    },
+    {
+      "type": "parts",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "989195d3-99b5-35f2-b296-9cc3979f14e0",
+      "attributes": [
+        {
+          "name": "movement"
+        }
+      ],
+      "ended": false,
+      "link_order": 3
+    },
+    {
+      "type": "parts",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "e83b7804-7b03-37f9-bfed-f8ab96a49e85",
+      "attributes": [
+        {
+          "name": "movement"
+        }
+      ],
+      "ended": false,
+      "link_order": 2
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "mbid": "af3fc537-5b29-47ae-b1a6-d4e4ce195857",
+  "name": "Sonata no. 31 in A-flat major, op. 110: II. Allegro molto. Coda: Poco più mosso",
+  "length_ms": 117000,
+  "video": false,
+  "artist_credit": [
+    {
+      "artist": "06b6282e-812f-48b6-b14e-4a75de493fc9",
+      "name": "Solomon",
+      "join_phrase": ""
+    }
+  ],
+  "relationships": [
+    {
+      "type": "instrument",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "06b6282e-812f-48b6-b14e-4a75de493fc9",
+      "attributes": [
+        {
+          "name": "piano"
+        }
+      ],
+      "begin": "1956-08-23",
+      "end": "1956-08-23",
+      "ended": true
+    },
+    {
+      "type": "instrument",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "06b6282e-812f-48b6-b14e-4a75de493fc9",
+      "attributes": [
+        {
+          "name": "piano"
+        }
+      ],
+      "begin": "1956-08-20",
+      "end": "1956-08-21",
+      "ended": true
+    },
+    {
+      "type": "performance",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "e83b7804-7b03-37f9-bfed-f8ab96a49e85",
+      "attributes": [],
+      "begin": "1956-08-12",
+      "end": "1956-08-12",
+      "ended": true
+    }
+  ]
+}

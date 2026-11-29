@@ -1,0 +1,39 @@
+{
+  "mbid": "969f2803-cebf-4e38-8aca-113c0d278478",
+  "name": "Sonate für Klavier No. 50 in D-dur, Hob. XVI:37: II. Largo e sostenuto",
+  "length_ms": 150760,
+  "video": false,
+  "artist_credit": [
+    {
+      "artist": "4a37c64f-4151-4c4b-ab69-a58450f9967e",
+      "name": "Alfred Brendel",
+      "join_phrase": ""
+    }
+  ],
+  "relationships": [
+    {
+      "type": "instrument",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "4a37c64f-4151-4c4b-ab69-a58450f9967e",
+      "attributes": [
+        {
+          "name": "piano"
+        }
+      ],
+      "begin": "1985-07",
+      "end": "1985-07",
+      "ended": true
+    },
+    {
+      "type": "performance",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "05d3cd18-2eb7-332a-b8fa-a5006be270fd",
+      "attributes": [],
+      "begin": "1985-07",
+      "end": "1985-07",
+      "ended": true
+    }
+  ]
+}

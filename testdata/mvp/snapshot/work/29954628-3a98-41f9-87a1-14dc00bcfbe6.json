@@ -1,0 +1,80 @@
+{
+  "mbid": "29954628-3a98-41f9-87a1-14dc00bcfbe6",
+  "name": "Années de pèlerinage",
+  "languages": [
+    "zxx"
+  ],
+  "attributes": [],
+  "iswcs": [],
+  "aliases": [],
+  "relationships": [
+    {
+      "type": "composer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "2cd475bb-1abd-40c4-9904-6d4b691c752c",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "parts",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "3a47f337-9e3b-44d0-b36d-2d59293b633f",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "parts",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "4dd9bc61-4d9f-40eb-8d50-84c52447aa0f",
+      "attributes": [],
+      "ended": false,
+      "link_order": 3
+    },
+    {
+      "type": "parts",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "5fb12d62-1eac-4b5c-adf2-209fb072a516",
+      "attributes": [],
+      "ended": false,
+      "link_order": 4
+    },
+    {
+      "type": "parts",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "67bb0266-41c3-4a0a-86ff-9735b608bfa2",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "parts",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "6ed7e1b0-d7ff-35ed-be6c-561041de97b5",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "parts",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "727049da-e7fe-4213-844f-780be027a2c9",
+      "attributes": [],
+      "ended": false,
+      "link_order": 2
+    },
+    {
+      "type": "parts",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "d5800420-373c-46b3-af4c-173295812817",
+      "attributes": [],
+      "ended": false,
+      "link_order": 1
+    }
+  ]
+}

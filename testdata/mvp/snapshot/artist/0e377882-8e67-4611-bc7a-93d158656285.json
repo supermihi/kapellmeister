@@ -1,0 +1,25 @@
+{
+  "mbid": "0e377882-8e67-4611-bc7a-93d158656285",
+  "name": "Ronnie Scott",
+  "sort_name": "Scott, Ronnie",
+  "comment": "a British pop music promoter, group manager and songwriter",
+  "type": "Person",
+  "gender": "Male",
+  "area": "United Kingdom",
+  "ended": true,
+  "aliases": [
+    {
+      "name": "Ronald J. H. Scott",
+      "sort_name": "Scott, Ronald J. H.",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Ronald James Scott",
+      "sort_name": "Scott, Ronald James",
+      "primary": false,
+      "type": "Legal name",
+      "ended": false
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "mbid": "77d21c9a-aae3-4b85-a67f-2a55d0fa7e1d",
+  "name": "Etüde in E-moll, Op. 25 Nr. 5",
+  "length_ms": 181000,
+  "video": false,
+  "artist_credit": [
+    {
+      "artist": "7cc89d05-3db5-4d08-bea0-9c328aa56c39",
+      "name": "Arthur Rubinstein",
+      "join_phrase": ""
+    }
+  ],
+  "relationships": [
+    {
+      "type": "instrument",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "7cc89d05-3db5-4d08-bea0-9c328aa56c39",
+      "attributes": [
+        {
+          "name": "piano"
+        }
+      ],
+      "begin": "1964-10-01",
+      "end": "1964-10-01",
+      "ended": true
+    },
+    {
+      "type": "performance",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "3420d060-dbe3-33f1-aa57-b342608f94a5",
+      "attributes": [],
+      "begin": "1964-10-01",
+      "end": "1964-10-01",
+      "ended": true
+    }
+  ]
+}

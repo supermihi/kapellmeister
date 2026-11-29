@@ -1,0 +1,39 @@
+{
+  "mbid": "94567112-f060-451f-b596-2a650a9cd60e",
+  "name": "Nocturne Nr. 8 Des-dur, Op. 27 Nr. 2",
+  "length_ms": 357000,
+  "video": false,
+  "artist_credit": [
+    {
+      "artist": "7cc89d05-3db5-4d08-bea0-9c328aa56c39",
+      "name": "Arthur Rubinstein",
+      "join_phrase": ""
+    }
+  ],
+  "relationships": [
+    {
+      "type": "instrument",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "7cc89d05-3db5-4d08-bea0-9c328aa56c39",
+      "attributes": [
+        {
+          "name": "piano"
+        }
+      ],
+      "begin": "1964-10-01",
+      "end": "1964-10-01",
+      "ended": true
+    },
+    {
+      "type": "performance",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "db13a2b1-1bce-3cfa-945d-1cf4df7eeccf",
+      "attributes": [],
+      "begin": "1964-10-01",
+      "end": "1964-10-01",
+      "ended": true
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "mbid": "81b32d1b-b10c-403c-8be3-71c5c94e4626",
+  "name": "Carnaval, Op. 9: XX. Marche des \"Davidsbundler\" contre les Philistins",
+  "length_ms": 243733,
+  "video": false,
+  "artist_credit": [
+    {
+      "artist": "3905011f-ac59-4d50-9095-1545a9944de8",
+      "name": "Claudio Arrau",
+      "join_phrase": ""
+    }
+  ],
+  "relationships": [
+    {
+      "type": "instrument",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "3905011f-ac59-4d50-9095-1545a9944de8",
+      "attributes": [
+        {
+          "name": "piano"
+        }
+      ],
+      "begin": "1966-09",
+      "end": "1966-09",
+      "ended": true
+    },
+    {
+      "type": "performance",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "bf19cc69-eda3-335c-b465-2fbde7ce27a8",
+      "attributes": [],
+      "begin": "1966-09",
+      "end": "1966-09",
+      "ended": true
+    }
+  ]
+}

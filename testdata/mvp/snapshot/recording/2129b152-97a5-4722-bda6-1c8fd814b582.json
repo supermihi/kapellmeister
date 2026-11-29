@@ -1,0 +1,97 @@
+{
+  "mbid": "2129b152-97a5-4722-bda6-1c8fd814b582",
+  "name": "Concerto for Piano and Orchestra in G major, M. 83: 1. Allegramente",
+  "length_ms": 490000,
+  "video": false,
+  "artist_credit": [
+    {
+      "artist": "3bb8b89e-5700-4d7a-aa0b-d48f8706831d",
+      "name": "Martha Argerich",
+      "join_phrase": ", "
+    },
+    {
+      "artist": "dea28aa9-1086-4ffa-8739-0ccc759de1ce",
+      "name": "Berliner Philharmoniker",
+      "join_phrase": ", "
+    },
+    {
+      "artist": "39e84597-3e0f-4ccc-89d2-6ee1dd6fb050",
+      "name": "Claudio Abbado",
+      "join_phrase": ""
+    }
+  ],
+  "relationships": [
+    {
+      "type": "balance",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "b424c64e-7ec7-42cd-bd0d-d70ac18c9409",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "conductor",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "39e84597-3e0f-4ccc-89d2-6ee1dd6fb050",
+      "attributes": [],
+      "begin": "1967-05",
+      "end": "1967-06",
+      "ended": true
+    },
+    {
+      "type": "instrument",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "3bb8b89e-5700-4d7a-aa0b-d48f8706831d",
+      "attributes": [
+        {
+          "name": "piano"
+        }
+      ],
+      "begin": "1967-05",
+      "end": "1967-06",
+      "ended": true
+    },
+    {
+      "type": "performance",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "4b81c3ce-7c5e-3dbd-a0a5-d3744b867d2d",
+      "attributes": [],
+      "begin": "1967-06",
+      "end": "1967-06",
+      "ended": true
+    },
+    {
+      "type": "performing orchestra",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "dea28aa9-1086-4ffa-8739-0ccc759de1ce",
+      "attributes": [],
+      "begin": "1967-05",
+      "end": "1967-06",
+      "ended": true
+    },
+    {
+      "type": "producer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "cf7fe783-d1e9-4342-ac62-6eaa8bb99b49",
+      "attributes": [
+        {
+          "name": "executive"
+        }
+      ],
+      "ended": false
+    },
+    {
+      "type": "producer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "db0f70dc-798f-4c86-91b1-d394807703c1",
+      "attributes": [],
+      "ended": false
+    }
+  ]
+}

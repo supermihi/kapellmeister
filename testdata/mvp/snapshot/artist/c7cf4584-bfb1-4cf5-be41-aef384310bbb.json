@@ -1,0 +1,30 @@
+{
+  "mbid": "c7cf4584-bfb1-4cf5-be41-aef384310bbb",
+  "name": "The Shadows",
+  "sort_name": "Shadows, The",
+  "comment": "British pop/rock band that once backed Cliff Richard",
+  "type": "Group",
+  "area": "United Kingdom",
+  "begin": "1959-10",
+  "ended": false,
+  "aliases": [
+    {
+      "name": "Shades of Grey",
+      "sort_name": "Shades of Grey",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Shadows",
+      "sort_name": "Shadows",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Shadows, The",
+      "sort_name": "Shadows, The",
+      "primary": false,
+      "ended": false
+    }
+  ]
+}

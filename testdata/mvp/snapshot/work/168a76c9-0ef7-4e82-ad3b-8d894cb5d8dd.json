@@ -1,0 +1,58 @@
+{
+  "mbid": "168a76c9-0ef7-4e82-ad3b-8d894cb5d8dd",
+  "name": "Ballades, op. 10",
+  "languages": [
+    "zxx"
+  ],
+  "attributes": [],
+  "iswcs": [],
+  "aliases": [],
+  "relationships": [
+    {
+      "type": "composer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "c70d12a2-24fe-4f83-a6e6-57d84f8efb51",
+      "attributes": [],
+      "begin": "1854",
+      "end": "1854",
+      "ended": true
+    },
+    {
+      "type": "parts",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "49939c8b-edea-319a-8f68-0bd8e1689171",
+      "attributes": [],
+      "ended": false,
+      "link_order": 4
+    },
+    {
+      "type": "parts",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "6bb5f446-974b-368a-b69d-a8de10a0f26a",
+      "attributes": [],
+      "ended": false,
+      "link_order": 2
+    },
+    {
+      "type": "parts",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "a09ba645-b470-3439-a0fd-3b9e72b834a9",
+      "attributes": [],
+      "ended": false,
+      "link_order": 3
+    },
+    {
+      "type": "parts",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "febc4ba0-4dd0-323d-bac5-961acb00462d",
+      "attributes": [],
+      "ended": false,
+      "link_order": 1
+    }
+  ]
+}

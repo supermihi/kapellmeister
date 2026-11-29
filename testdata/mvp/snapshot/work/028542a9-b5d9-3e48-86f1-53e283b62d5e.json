@@ -1,0 +1,287 @@
+{
+  "mbid": "028542a9-b5d9-3e48-86f1-53e283b62d5e",
+  "name": "Something",
+  "type": "Song",
+  "languages": [
+    "eng"
+  ],
+  "attributes": [
+    {
+      "type": "AGADU ID",
+      "value": "5052659"
+    },
+    {
+      "type": "AGADU ID",
+      "value": "5052660"
+    },
+    {
+      "type": "AGADU ID",
+      "value": "6066808"
+    },
+    {
+      "type": "AKM ID",
+      "value": "18932901"
+    },
+    {
+      "type": "APA ID",
+      "value": "4054492"
+    },
+    {
+      "type": "APDAYC ID",
+      "value": "1061114"
+    },
+    {
+      "type": "APRA ID",
+      "value": "GW01138864"
+    },
+    {
+      "type": "ASCAP ID",
+      "value": "490272845"
+    },
+    {
+      "type": "COMPASS ID",
+      "value": "13459667"
+    },
+    {
+      "type": "ECAD ID",
+      "value": "1176917"
+    },
+    {
+      "type": "GEMA ID",
+      "value": "1332947-001"
+    },
+    {
+      "type": "JASRAC ID",
+      "value": "0S0-3104-3"
+    },
+    {
+      "type": "PRS tune code",
+      "value": "6619700E"
+    },
+    {
+      "type": "SABAM ID",
+      "value": "000972500"
+    },
+    {
+      "type": "SACEM ID",
+      "value": "68 470 563 11"
+    },
+    {
+      "type": "SACEM ID",
+      "value": "77 115 793 11"
+    },
+    {
+      "type": "SACM ID",
+      "value": "13837594"
+    },
+    {
+      "type": "SACVEN ID",
+      "value": "1453741"
+    },
+    {
+      "type": "SADAIC ID",
+      "value": "225322"
+    },
+    {
+      "type": "SAYCE ID",
+      "value": "714704"
+    },
+    {
+      "type": "SAYCO ID",
+      "value": "714704"
+    },
+    {
+      "type": "SGAE ID",
+      "value": "2.067.703"
+    },
+    {
+      "type": "SIAE ID",
+      "value": "76101527800"
+    },
+    {
+      "type": "SOCAN ID",
+      "value": "12438224"
+    },
+    {
+      "type": "SPA ID",
+      "value": "10877"
+    },
+    {
+      "type": "SUISA ID",
+      "value": "000097 195 72"
+    }
+  ],
+  "iswcs": [
+    "T-010.098.696-6"
+  ],
+  "aliases": [
+    {
+      "name": "Something (X Factor performance)",
+      "sort_name": "Something (X Factor performance)",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Something (live)",
+      "sort_name": "Something (live)",
+      "primary": false,
+      "ended": false
+    }
+  ],
+  "relationships": [
+    {
+      "type": "arrangement",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "a18759a3-5dc2-42af-a444-05819c217f27",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "based on",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "b4006678-f835-4776-9aa2-c6f05e320a5a",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "composer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "42a8f507-8412-4611-854f-926571049fa0",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "lyricist",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "42a8f507-8412-4611-854f-926571049fa0",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "medley",
+      "direction": "backward",
+      "target_type": "work",
+      "target": "2a0fd0fc-7a33-48d4-89d1-e198d3de5de7",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "medley",
+      "direction": "backward",
+      "target_type": "work",
+      "target": "78ede928-a08c-4007-a2e1-25afeb01e198",
+      "attributes": [],
+      "ended": false,
+      "link_order": 14
+    },
+    {
+      "type": "medley",
+      "direction": "backward",
+      "target_type": "work",
+      "target": "c9b2e85a-aa10-4c6d-a319-76bc74198614",
+      "attributes": [],
+      "ended": false,
+      "link_order": 1
+    },
+    {
+      "type": "other version",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "0cb45146-69c0-4f90-9de2-b2a66617dc3d",
+      "attributes": [
+        {
+          "name": "translated"
+        }
+      ],
+      "ended": false
+    },
+    {
+      "type": "other version",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "173302ee-dc51-3fe0-9239-0841af82501c",
+      "attributes": [
+        {
+          "name": "translated"
+        }
+      ],
+      "ended": false
+    },
+    {
+      "type": "other version",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "18f721b1-2090-4742-aa57-ee94a5ab4944",
+      "attributes": [
+        {
+          "name": "translated"
+        }
+      ],
+      "ended": false
+    },
+    {
+      "type": "other version",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "1d0e7676-cdd0-41d4-a90d-cbad85f5310f",
+      "attributes": [
+        {
+          "name": "translated"
+        }
+      ],
+      "ended": false
+    },
+    {
+      "type": "other version",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "acbfdcb7-b93a-41dc-b366-b70b235a9385",
+      "attributes": [
+        {
+          "name": "parody"
+        }
+      ],
+      "ended": false
+    },
+    {
+      "type": "other version",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "ad4c2cfe-ff9a-44a8-b7ef-31f1b58738ba",
+      "attributes": [
+        {
+          "name": "translated"
+        }
+      ],
+      "ended": false
+    },
+    {
+      "type": "other version",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "b00cfc0d-c234-4ac8-95c0-d172a3b41414",
+      "attributes": [
+        {
+          "name": "translated"
+        }
+      ],
+      "ended": false
+    },
+    {
+      "type": "other version",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "d6084ca5-f19d-43c5-8ead-1bfc57d3d939",
+      "attributes": [
+        {
+          "name": "translated"
+        }
+      ],
+      "ended": false
+    }
+  ]
+}

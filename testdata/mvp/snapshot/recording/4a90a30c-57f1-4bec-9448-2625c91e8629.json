@@ -1,0 +1,39 @@
+{
+  "mbid": "4a90a30c-57f1-4bec-9448-2625c91e8629",
+  "name": "Fantasie C-moll, KV. 475",
+  "length_ms": 660786,
+  "video": false,
+  "artist_credit": [
+    {
+      "artist": "29c75fb9-d75c-4186-8892-6752d4bbc0a2",
+      "name": "Edwin Fischer",
+      "join_phrase": ""
+    }
+  ],
+  "relationships": [
+    {
+      "type": "instrument",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "29c75fb9-d75c-4186-8892-6752d4bbc0a2",
+      "attributes": [
+        {
+          "name": "piano"
+        }
+      ],
+      "begin": "1931",
+      "end": "1931",
+      "ended": true
+    },
+    {
+      "type": "performance",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "95557a03-c668-3619-ab8f-74a141f277dc",
+      "attributes": [],
+      "begin": "1931",
+      "end": "1931",
+      "ended": true
+    }
+  ]
+}

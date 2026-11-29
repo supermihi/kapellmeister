@@ -1,0 +1,39 @@
+{
+  "mbid": "c179c4ab-bb31-3f14-b4ee-4d17cb60945d",
+  "name": "Bad Seeds",
+  "type": "Song",
+  "languages": [
+    "eng"
+  ],
+  "attributes": [],
+  "iswcs": [
+    "T-910.582.724-5"
+  ],
+  "aliases": [],
+  "relationships": [
+    {
+      "type": "composer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "20db5f03-f625-4cfd-bab3-8a531b28c925",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "composer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "6857ba96-db87-4daa-b048-527f79e48f53",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "composer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "cac7a688-14a8-46c3-8fc8-11cca866677c",
+      "attributes": [],
+      "ended": false
+    }
+  ]
+}

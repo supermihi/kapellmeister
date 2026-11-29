@@ -1,0 +1,50 @@
+{
+  "mbid": "bc554a87-ab9f-3e50-8bb9-7e1b6126c093",
+  "name": "Lied ohne Worte B-Dur, op. 62 Nr. 2",
+  "languages": [
+    "zxx"
+  ],
+  "attributes": [
+    {
+      "type": "Key",
+      "value": "B-flat major"
+    }
+  ],
+  "iswcs": [],
+  "aliases": [
+    {
+      "name": "Song Without Words in B-flat major, Op. 62 No. 2",
+      "sort_name": "Song Without Words in B-flat major, Op. 62 No. 2",
+      "locale": "en",
+      "primary": true,
+      "ended": false
+    },
+    {
+      "name": "Song Without Words Book Five, op. 62: No. 2 in B-flat major - Allegro con fuoco",
+      "sort_name": "Song Without Words Book Five, op. 62: No. 2 in B-flat major - Allegro con fuoco",
+      "primary": false,
+      "ended": false
+    }
+  ],
+  "relationships": [
+    {
+      "type": "composer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "0e85eb79-1c05-44ba-827c-7b259a3d941a",
+      "attributes": [],
+      "begin": "1842",
+      "end": "1844",
+      "ended": true
+    },
+    {
+      "type": "parts",
+      "direction": "backward",
+      "target_type": "work",
+      "target": "fe2e9ed4-1a06-4dee-9b5d-7cade7072c93",
+      "attributes": [],
+      "ended": false,
+      "link_order": 2
+    }
+  ]
+}

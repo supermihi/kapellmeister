@@ -1,0 +1,39 @@
+{
+  "mbid": "db112e75-be5a-451e-9821-38de397072a5",
+  "name": "Carnaval, Op. 9: III. Arlequin",
+  "length_ms": 63800,
+  "video": false,
+  "artist_credit": [
+    {
+      "artist": "3905011f-ac59-4d50-9095-1545a9944de8",
+      "name": "Claudio Arrau",
+      "join_phrase": ""
+    }
+  ],
+  "relationships": [
+    {
+      "type": "instrument",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "3905011f-ac59-4d50-9095-1545a9944de8",
+      "attributes": [
+        {
+          "name": "piano"
+        }
+      ],
+      "begin": "1966-09",
+      "end": "1966-09",
+      "ended": true
+    },
+    {
+      "type": "performance",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "32add338-f218-3a22-a9c0-2c0a4b8435ae",
+      "attributes": [],
+      "begin": "1966-09",
+      "end": "1966-09",
+      "ended": true
+    }
+  ]
+}

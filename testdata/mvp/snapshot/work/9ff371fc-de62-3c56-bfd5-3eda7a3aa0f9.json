@@ -1,0 +1,128 @@
+{
+  "mbid": "9ff371fc-de62-3c56-bfd5-3eda7a3aa0f9",
+  "name": "In the Country",
+  "type": "Song",
+  "languages": [
+    "eng"
+  ],
+  "attributes": [
+    {
+      "type": "AGADU ID",
+      "value": "4791966"
+    },
+    {
+      "type": "AGADU ID",
+      "value": "4888614"
+    },
+    {
+      "type": "APDAYC ID",
+      "value": "10459823"
+    },
+    {
+      "type": "ASCAP ID",
+      "value": "904899545"
+    },
+    {
+      "type": "BMI ID",
+      "value": "719635"
+    },
+    {
+      "type": "BUMA/STEMRA ID",
+      "value": "W-000053680"
+    },
+    {
+      "type": "COMPASS ID",
+      "value": "310726"
+    },
+    {
+      "type": "COMPASS ID",
+      "value": "9004019"
+    },
+    {
+      "type": "GEMA ID",
+      "value": "661467-001"
+    },
+    {
+      "type": "JASRAC ID",
+      "value": "0I1-1270-7"
+    },
+    {
+      "type": "OSA ID",
+      "value": "I000.72.00.92"
+    },
+    {
+      "type": "PRS tune code",
+      "value": "4523EQ"
+    },
+    {
+      "type": "SABAM ID",
+      "value": "026228200"
+    },
+    {
+      "type": "SACEM ID",
+      "value": "64 319 985 11"
+    },
+    {
+      "type": "SACM ID",
+      "value": "065289649"
+    },
+    {
+      "type": "SAYCE ID",
+      "value": "697567"
+    },
+    {
+      "type": "SAYCO ID",
+      "value": "697567"
+    },
+    {
+      "type": "SGAE ID",
+      "value": "62.847"
+    },
+    {
+      "type": "SPA ID",
+      "value": "5594"
+    },
+    {
+      "type": "SUISA ID",
+      "value": "000038 361 11"
+    }
+  ],
+  "iswcs": [
+    "T-071.505.242-8"
+  ],
+  "aliases": [],
+  "relationships": [
+    {
+      "type": "composer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "12bf9214-d021-4f15-9ca0-8e9876df09e0",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "composer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "22c9446f-c781-4b2b-a564-a49a0f8a86a3",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "composer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "6cc6bc76-2ff6-4689-b140-debde1713172",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "composer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "b66bed3d-3f32-4049-8db1-fa7143829450",
+      "attributes": [],
+      "ended": false
+    }
+  ]
+}

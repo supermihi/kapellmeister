@@ -1,0 +1,55 @@
+{
+  "mbid": "a4dd616d-ae38-44ef-bd50-b9039ecfd6ac",
+  "name": "33 Variationen über einen Walzer von Diabelli op. 120: Var. 11 Allegretto",
+  "length_ms": 62666,
+  "video": false,
+  "artist_credit": [
+    {
+      "artist": "afdfd1f3-e3c2-47e7-b861-465678a3dbc2",
+      "name": "Maurizio Pollini",
+      "join_phrase": ""
+    }
+  ],
+  "relationships": [
+    {
+      "type": "instrument",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "afdfd1f3-e3c2-47e7-b861-465678a3dbc2",
+      "attributes": [
+        {
+          "name": "piano"
+        }
+      ],
+      "begin": "1998-09",
+      "end": "1998-09",
+      "ended": true
+    },
+    {
+      "type": "performance",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "48647375-dfa2-31da-a669-a6bc99471fe9",
+      "attributes": [],
+      "begin": "1998",
+      "end": "1998",
+      "ended": true
+    },
+    {
+      "type": "producer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "693835f8-4237-4323-875e-6faa72cda0c0",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "recording",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "7e5e0c74-4259-4608-8398-161aa9da78b1",
+      "attributes": [],
+      "ended": false
+    }
+  ]
+}

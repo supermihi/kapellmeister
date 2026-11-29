@@ -1,0 +1,25 @@
+{
+  "mbid": "6084b80f-73a5-4069-9d05-1c41bfffd0c6",
+  "name": "Bend It",
+  "length_ms": 152000,
+  "video": false,
+  "artist_credit": [
+    {
+      "artist": "dbd34abc-6c52-4850-bf73-7abaa146b621",
+      "name": "Dave Dee, Dozy, Beaky, Mick & Tich",
+      "join_phrase": ""
+    }
+  ],
+  "relationships": [
+    {
+      "type": "performance",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "8065a063-88bf-3122-b607-0b10c12f6894",
+      "attributes": [],
+      "begin": "1966",
+      "end": "1966",
+      "ended": true
+    }
+  ]
+}

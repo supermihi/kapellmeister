@@ -1,0 +1,20 @@
+{
+  "mbid": "661f4239-b745-4240-921b-10597af60519",
+  "name": "Stanisław Wisłocki",
+  "sort_name": "Wisłocki, Stanisław",
+  "comment": "conductor",
+  "type": "Person",
+  "gender": "Male",
+  "area": "Poland",
+  "begin": "1921-07-07",
+  "end": "1998-05-31",
+  "ended": true,
+  "aliases": [
+    {
+      "name": "Stanislaw Wislocki",
+      "sort_name": "Stanislaw Wislocki",
+      "primary": false,
+      "ended": false
+    }
+  ]
+}

@@ -1,0 +1,226 @@
+{
+  "mbid": "424c10aa-a857-4dc6-872e-2a8fb0b707f3",
+  "name": "Eleanor Rigby",
+  "comment": "original stereo studio mix",
+  "length_ms": 127666,
+  "video": false,
+  "artist_credit": [
+    {
+      "artist": "b10bbbfc-cf9e-42e0-be17-e2c3e1d2600d",
+      "name": "The Beatles",
+      "join_phrase": ""
+    }
+  ],
+  "relationships": [
+    {
+      "type": "instrument",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "17ee462b-d251-40f6-96dd-8605114e851a",
+      "attributes": [
+        {
+          "name": "cello"
+        },
+        {
+          "name": "guest"
+        }
+      ],
+      "begin": "1966-04-28",
+      "end": "1966-04-28",
+      "ended": true
+    },
+    {
+      "type": "instrument",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "2397ebdf-892f-4f09-a05f-a0dd8aeeb95a",
+      "attributes": [
+        {
+          "name": "guest"
+        },
+        {
+          "name": "viola"
+        }
+      ],
+      "begin": "1966-04-28",
+      "end": "1966-04-28",
+      "ended": true
+    },
+    {
+      "type": "instrument",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "56908419-3ab8-447b-a9da-7165a4f77e28",
+      "attributes": [
+        {
+          "name": "guest"
+        },
+        {
+          "name": "violin"
+        }
+      ],
+      "begin": "1966-04-28",
+      "end": "1966-04-28",
+      "ended": true
+    },
+    {
+      "type": "instrument",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "5f6e67f2-c85b-477b-bee8-00337d7a1f62",
+      "attributes": [
+        {
+          "name": "guest"
+        },
+        {
+          "name": "violin"
+        }
+      ],
+      "begin": "1966-04-28",
+      "end": "1966-04-28",
+      "ended": true
+    },
+    {
+      "type": "instrument",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "ab6ce138-98d3-44cb-8958-7099d16cce19",
+      "attributes": [
+        {
+          "name": "cello"
+        },
+        {
+          "name": "guest"
+        }
+      ],
+      "begin": "1966-04-28",
+      "end": "1966-04-28",
+      "ended": true
+    },
+    {
+      "type": "instrument",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "bfe61e03-b5d6-4f94-92a6-6606e2d1e525",
+      "attributes": [
+        {
+          "name": "guest"
+        },
+        {
+          "name": "viola"
+        }
+      ],
+      "begin": "1966-04-28",
+      "end": "1966-04-28",
+      "ended": true
+    },
+    {
+      "type": "instrument",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "f8b6b5e9-28e2-4582-86ad-1a7c15174651",
+      "attributes": [
+        {
+          "name": "guest"
+        },
+        {
+          "name": "violin"
+        }
+      ],
+      "begin": "1966-04-28",
+      "end": "1966-04-28",
+      "ended": true
+    },
+    {
+      "type": "instrument",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "ffc0ceb0-4dbd-44fb-9f0f-52f0dc002ee1",
+      "attributes": [
+        {
+          "name": "guest"
+        },
+        {
+          "name": "violin"
+        }
+      ],
+      "begin": "1966-04-28",
+      "end": "1966-04-28",
+      "ended": true
+    },
+    {
+      "type": "performance",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "388613bc-d5f1-366e-896d-e50df985b796",
+      "attributes": [],
+      "begin": "1966-04-28",
+      "end": "1966-06-06",
+      "ended": true
+    },
+    {
+      "type": "producer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "26fa8b67-6c7f-406c-ad64-a1d070092df2",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "vocal",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "42a8f507-8412-4611-854f-926571049fa0",
+      "attributes": [
+        {
+          "name": "background vocals"
+        }
+      ],
+      "begin": "1966-04-29",
+      "end": "1966-04-29",
+      "ended": true
+    },
+    {
+      "type": "vocal",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "4d5447d7-c61c-4120-ba1b-d7f471d385b9",
+      "attributes": [
+        {
+          "name": "background vocals"
+        }
+      ],
+      "begin": "1966-04-29",
+      "end": "1966-04-29",
+      "ended": true
+    },
+    {
+      "type": "vocal",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "ba550d0e-adac-4864-b88b-407cab5e76af",
+      "attributes": [
+        {
+          "name": "lead vocals"
+        }
+      ],
+      "begin": "1966-04-28",
+      "end": "1966-04-28",
+      "ended": true
+    },
+    {
+      "type": "vocal",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "ba550d0e-adac-4864-b88b-407cab5e76af",
+      "attributes": [
+        {
+          "name": "background vocals"
+        }
+      ],
+      "begin": "1966-06-06",
+      "end": "1966-06-06",
+      "ended": true
+    }
+  ]
+}

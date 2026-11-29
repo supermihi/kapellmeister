@@ -1,0 +1,46 @@
+{
+  "mbid": "741af0cf-e42e-3697-9267-ad2541b99f23",
+  "name": "Carnaval, op. 9: XVIII. Promenade",
+  "languages": [
+    "zxx"
+  ],
+  "attributes": [],
+  "iswcs": [],
+  "aliases": [
+    {
+      "name": "Carnaval, Op. 9: Promenade",
+      "sort_name": "Carnaval, Op. 9: Promenade",
+      "primary": false,
+      "ended": false
+    }
+  ],
+  "relationships": [
+    {
+      "type": "arrangement",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "e03a078b-d377-471b-b042-194cd50bf395",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "composer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "3cd3882c-00f8-4362-a0c2-ad89ed248533",
+      "attributes": [],
+      "begin": "1834",
+      "end": "1835",
+      "ended": true
+    },
+    {
+      "type": "parts",
+      "direction": "backward",
+      "target_type": "work",
+      "target": "20cb8152-c2ad-3e20-a818-bc32624b1838",
+      "attributes": [],
+      "ended": false,
+      "link_order": 20
+    }
+  ]
+}

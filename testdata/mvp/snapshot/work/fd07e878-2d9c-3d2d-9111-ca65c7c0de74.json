@@ -1,0 +1,75 @@
+{
+  "mbid": "fd07e878-2d9c-3d2d-9111-ca65c7c0de74",
+  "name": "3 intermezzi, op. 117: Nr. 3 in cis‐Moll. Andante con moto",
+  "languages": [
+    "zxx"
+  ],
+  "attributes": [
+    {
+      "type": "Key",
+      "value": "C-sharp minor"
+    }
+  ],
+  "iswcs": [],
+  "aliases": [
+    {
+      "name": "3 Intermezzi, op. 117: No. 3 in C-sharp minor. Andante con moto",
+      "sort_name": "3 Intermezzi, op. 117: No. 3 in C-sharp minor. Andante con moto",
+      "locale": "en",
+      "primary": true,
+      "ended": false
+    },
+    {
+      "name": "Intermezzo in C-sharp minor, Op. 117 No. 3: Andante con moto",
+      "sort_name": "Intermezzo in C-sharp minor, Op. 117 No. 3: Andante con moto",
+      "locale": "en",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Drei Intermezzi, Op. 117: III. Andante con moto",
+      "sort_name": "Drei Intermezzi, Op. 117: III. Andante con moto",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Intermezzo No. 3 in C-sharp minor, Op. 117: Andante con moto",
+      "sort_name": "Intermezzo No. 3 in C-sharp minor, Op. 117: Andante con moto",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Intermezzo in C-sharp minor, Op. 117 No. 3: III. Andante con molto",
+      "sort_name": "Intermezzo in C-sharp minor, Op. 117 No. 3: III. Andante con molto",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Intermezzo in C-sharp minor, Op. 117, No. 3: Andante con moto",
+      "sort_name": "Intermezzo in C-sharp minor, Op. 117, No. 3: Andante con moto",
+      "primary": false,
+      "ended": false
+    }
+  ],
+  "relationships": [
+    {
+      "type": "composer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "c70d12a2-24fe-4f83-a6e6-57d84f8efb51",
+      "attributes": [],
+      "begin": "1892",
+      "end": "1892",
+      "ended": true
+    },
+    {
+      "type": "parts",
+      "direction": "backward",
+      "target_type": "work",
+      "target": "915d1a6f-4817-48ae-91fa-c56bbff0c0e7",
+      "attributes": [],
+      "ended": false,
+      "link_order": 3
+    }
+  ]
+}

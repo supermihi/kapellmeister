@@ -1,0 +1,54 @@
+{
+  "mbid": "0972131a-22db-327b-a9dc-e5adae5b74cb",
+  "name": "Carnaval, op. 9: VII. Coquette",
+  "languages": [
+    "zxx"
+  ],
+  "attributes": [],
+  "iswcs": [],
+  "aliases": [
+    {
+      "name": "Carnaval, Op. 9: Coquette",
+      "sort_name": "Carnaval, Op. 9: Coquette",
+      "primary": false,
+      "ended": false
+    }
+  ],
+  "relationships": [
+    {
+      "type": "arrangement",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "5e563353-acb1-413c-967f-e45cf468d109",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "arrangement",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "a170e02c-852e-4add-a640-71229340c03c",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "composer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "3cd3882c-00f8-4362-a0c2-ad89ed248533",
+      "attributes": [],
+      "begin": "1834",
+      "end": "1835",
+      "ended": true
+    },
+    {
+      "type": "parts",
+      "direction": "backward",
+      "target_type": "work",
+      "target": "20cb8152-c2ad-3e20-a818-bc32624b1838",
+      "attributes": [],
+      "ended": false,
+      "link_order": 7
+    }
+  ]
+}

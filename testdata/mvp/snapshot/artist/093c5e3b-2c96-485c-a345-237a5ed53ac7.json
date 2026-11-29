@@ -1,0 +1,149 @@
+{
+  "mbid": "093c5e3b-2c96-485c-a345-237a5ed53ac7",
+  "name": "Orkiestra Symfoniczna Filharmonii Narodowej",
+  "sort_name": "Orkiestra Symfoniczna Filharmonii Narodowej",
+  "type": "Orchestra",
+  "area": "Warsaw",
+  "begin": "1901-11-05",
+  "ended": false,
+  "aliases": [
+    {
+      "name": "Sinfonieorchester der Nationalen Philharmonie Warschau",
+      "sort_name": "Sinfonieorchester der Nationalen Philharmonie Warschau",
+      "locale": "de",
+      "primary": false,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "Symphonie-Orchester der Nationalen Philharmonie Warschau",
+      "sort_name": "Symphonie-Orchester der Nationalen Philharmonie Warschau",
+      "locale": "de",
+      "primary": false,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "Warschauer Nationalphilharmonie",
+      "sort_name": "Warschauer Nationalphilharmonie",
+      "locale": "de",
+      "primary": false,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "National Orchestra of Poland",
+      "sort_name": "National Orchestra of Poland",
+      "locale": "en",
+      "primary": false,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "Symphony Orchestra of Warsaw National Philharmonic",
+      "sort_name": "Symphony Orchestra of Warsaw National Philharmonic",
+      "locale": "en",
+      "primary": false,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "The Warsaw National Philharmonic Orchestra",
+      "sort_name": "Warsaw National Philharmonic Orchestra, The",
+      "locale": "en",
+      "primary": true,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "The Warsaw Philharmonia",
+      "sort_name": "Warsaw Philharmonia, The",
+      "locale": "en",
+      "primary": false,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "The Warsaw Philharmonia Orchestra",
+      "sort_name": "Warsaw Philharmonia Orchestra, The",
+      "locale": "en",
+      "primary": false,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "The Warsaw Philharmonic Orchestra",
+      "sort_name": "Warsaw Philharmonic Orchestra, The",
+      "locale": "en",
+      "primary": false,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "Warsaw National Philharmonic Orchestra",
+      "sort_name": "Warsaw National Philharmonic Orchestra",
+      "locale": "en",
+      "primary": false,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "Warsaw Philharmonic Orchestra",
+      "sort_name": "Warsaw Philharmonic Orchestra",
+      "locale": "en",
+      "primary": false,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "ワルシャワ国立フィルハーモニー管弦楽団",
+      "sort_name": "ワルシャワ国立フィルハーモニー管弦楽団",
+      "locale": "ja",
+      "primary": false,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "国立ワルシャワ・フィルハーモニー管弦楽団",
+      "sort_name": "国立ワルシャワ・フィルハーモニー管弦楽団",
+      "locale": "ja",
+      "primary": false,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "Orkiestra Symfoniczna Filharmonii Narodowej",
+      "sort_name": "Orkiestra Symfoniczna Filharmonii Narodowej",
+      "locale": "pl",
+      "primary": true,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "Orkiestra Symfoniczna Filharmonii Narodowej w Warszawie",
+      "sort_name": "Orkiestra Symfoniczna Filharmonii Narodowej w Warszawie",
+      "locale": "pl",
+      "primary": false,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "National Philarmony of Varsovia",
+      "sort_name": "National Philarmony of Varsovia",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "National Philharmonic Orchestra Warsaw",
+      "sort_name": "National Philharmonic Orchestra Warsaw",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Nationales Philharmonisches Orchester Warschau",
+      "sort_name": "Nationales Philharmonisches Orchester Warschau",
+      "primary": false,
+      "ended": false
+    }
+  ]
+}

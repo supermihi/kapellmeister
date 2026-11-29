@@ -1,0 +1,26 @@
+{
+  "mbid": "3bb8b89e-5700-4d7a-aa0b-d48f8706831d",
+  "name": "Martha Argerich",
+  "sort_name": "Argerich, Martha",
+  "comment": "Argentine pianist",
+  "type": "Person",
+  "gender": "Female",
+  "area": "Argentina",
+  "begin": "1941-06-05",
+  "ended": false,
+  "aliases": [
+    {
+      "name": "マルタ・アルゲリッチ",
+      "sort_name": "マルタ・アルゲリッチ",
+      "locale": "ja",
+      "primary": true,
+      "ended": false
+    },
+    {
+      "name": "Martha Argerich and Friends",
+      "sort_name": "Argerich, Martha, and Friends",
+      "primary": false,
+      "ended": false
+    }
+  ]
+}

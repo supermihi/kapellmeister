@@ -1,0 +1,89 @@
+{
+  "mbid": "9b2804ae-3991-4ad0-bbee-98d235c8a185",
+  "name": "Sonata for Piano no. 21 in B-flat major, D. 960",
+  "type": "Sonata",
+  "languages": [
+    "zxx"
+  ],
+  "attributes": [
+    {
+      "type": "Key",
+      "value": "B-flat major"
+    }
+  ],
+  "iswcs": [],
+  "aliases": [
+    {
+      "name": "Sonate pour piano nº 21 en si bémol majeur, D. 960",
+      "sort_name": "Sonate pour piano nº 21 en si bémol majeur, D. 960",
+      "locale": "fr",
+      "primary": false,
+      "type": "Work name",
+      "ended": false
+    }
+  ],
+  "relationships": [
+    {
+      "type": "composer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "f91e3a88-24ee-4563-8963-fab73d2765ed",
+      "attributes": [],
+      "begin": "1828-09",
+      "end": "1828-09",
+      "ended": true
+    },
+    {
+      "type": "parts",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "13172930-8fee-3d7c-9064-438e2bcf8e87",
+      "attributes": [
+        {
+          "name": "movement"
+        }
+      ],
+      "ended": false,
+      "link_order": 2
+    },
+    {
+      "type": "parts",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "20d79a72-c652-3126-b22d-8281a6b1a0fb",
+      "attributes": [
+        {
+          "name": "movement"
+        }
+      ],
+      "ended": false,
+      "link_order": 4
+    },
+    {
+      "type": "parts",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "2cccdd4b-69b4-38e0-be0d-7af50b984d74",
+      "attributes": [
+        {
+          "name": "movement"
+        }
+      ],
+      "ended": false,
+      "link_order": 3
+    },
+    {
+      "type": "parts",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "a3f1c983-1e58-33cc-a667-21a36dd33f93",
+      "attributes": [
+        {
+          "name": "movement"
+        }
+      ],
+      "ended": false,
+      "link_order": 1
+    }
+  ]
+}

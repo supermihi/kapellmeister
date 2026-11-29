@@ -1,0 +1,123 @@
+{
+  "mbid": "fc3f2e7d-e90e-3897-bc3f-43726b5fcf35",
+  "name": "Concerto for Piano and Orchestra no. 1 in D minor, op. 15: I. Maestoso",
+  "languages": [
+    "zxx"
+  ],
+  "attributes": [
+    {
+      "type": "Key",
+      "value": "D minor"
+    }
+  ],
+  "iswcs": [],
+  "aliases": [
+    {
+      "name": "Concerto No. 1 for Piano and Orchestra in D minor, Op. 15: I. Maestoso",
+      "sort_name": "Concerto No. 1 for Piano and Orchestra in D minor, Op. 15: I. Maestoso",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Concerto No. 1 in D Minor, Op. 15: I. Maestoso",
+      "sort_name": "Concerto No. 1 in D Minor, Op. 15: I. Maestoso",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Concerto for Piano and Orchestra No. 1 in D minor, Op. 15: I. Maestoso. Pocu piu moderato",
+      "sort_name": "Concerto for Piano and Orchestra No. 1 in D minor, Op. 15: I. Maestoso. Pocu piu moderato",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Concerto pour piano et orchestre No. 1 en ré mineur, Op. 15: I. Maestoso",
+      "sort_name": "Concerto pour piano et orchestre No. 1 en ré mineur, Op. 15: I. Maestoso",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Klavierkonzert Nr. 1 d-Moll, Op. 15: I. Maestoso",
+      "sort_name": "Klavierkonzert Nr. 1 d-Moll, Op. 15: I. Maestoso",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Konzert für Klavier und Orchester Nr. 1 D-moll, Op. 15: I. Maestoso",
+      "sort_name": "Konzert für Klavier und Orchester Nr. 1 D-moll, Op. 15: I. Maestoso",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Konzert für Klavier und Orchester Nr. 1 d-Moll, Op. 15: I. Maestoso",
+      "sort_name": "Konzert für Klavier und Orchester Nr. 1 d-Moll, Op. 15: I. Maestoso",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Piano Concerto No. 1 in D minor, Op. 15: I. Maestoso",
+      "sort_name": "Piano Concerto No. 1 in D minor, Op. 15: I. Maestoso",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Piano Concerto No. 1 in D minor, Op. 15: I. Maestoso - Poco più moderato",
+      "sort_name": "Piano Concerto No. 1 in D minor, Op. 15: I. Maestoso - Poco più moderato",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Piano Concerto No. 1 in D minor, Op. 15: I. Maestoso – Poco più moderato",
+      "sort_name": "Piano Concerto No. 1 in D minor, Op. 15: I. Maestoso – Poco più moderato",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Piano Concerto No. 1, Op. 15: I. Maestoso",
+      "sort_name": "Piano Concerto No. 1, Op. 15: I. Maestoso",
+      "primary": false,
+      "ended": false
+    }
+  ],
+  "relationships": [
+    {
+      "type": "arrangement",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "d696278d-069c-4169-80e6-2314c9195e96",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "arrangement",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "ec2cba6f-ac31-4ab1-a188-fa8ff070534c",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "composer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "c70d12a2-24fe-4f83-a6e6-57d84f8efb51",
+      "attributes": [],
+      "begin": "1854",
+      "end": "1859",
+      "ended": true
+    },
+    {
+      "type": "parts",
+      "direction": "backward",
+      "target_type": "work",
+      "target": "b078677e-f408-4c95-9d48-62cbb3f6f6e1",
+      "attributes": [
+        {
+          "name": "movement"
+        }
+      ],
+      "ended": false,
+      "link_order": 1
+    }
+  ]
+}

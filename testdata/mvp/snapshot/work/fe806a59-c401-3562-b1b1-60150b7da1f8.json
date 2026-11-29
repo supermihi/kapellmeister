@@ -1,0 +1,237 @@
+{
+  "mbid": "fe806a59-c401-3562-b1b1-60150b7da1f8",
+  "name": "Maxwell’s Silver Hammer",
+  "type": "Song",
+  "languages": [
+    "eng"
+  ],
+  "attributes": [
+    {
+      "type": "ACAM ID",
+      "value": "5028578"
+    },
+    {
+      "type": "AGADU ID",
+      "value": "6281691"
+    },
+    {
+      "type": "AKM ID",
+      "value": "17762601"
+    },
+    {
+      "type": "APA ID",
+      "value": "5244167"
+    },
+    {
+      "type": "APDAYC ID",
+      "value": "9348544"
+    },
+    {
+      "type": "APRA ID",
+      "value": "GW03455783"
+    },
+    {
+      "type": "ASCAP ID",
+      "value": "430194471"
+    },
+    {
+      "type": "BMI ID",
+      "value": "966558"
+    },
+    {
+      "type": "BUMA/STEMRA ID",
+      "value": "W-000076284"
+    },
+    {
+      "type": "COMPASS ID",
+      "value": "10252596"
+    },
+    {
+      "type": "COMPASS ID",
+      "value": "10617898"
+    },
+    {
+      "type": "COMPASS ID",
+      "value": "4774189"
+    },
+    {
+      "type": "COMPASS ID",
+      "value": "7207448"
+    },
+    {
+      "type": "ECAD ID",
+      "value": "26634"
+    },
+    {
+      "type": "GEMA ID",
+      "value": "634951-001"
+    },
+    {
+      "type": "JASRAC ID",
+      "value": "0M2-5430-9"
+    },
+    {
+      "type": "PRS tune code",
+      "value": "34931H"
+    },
+    {
+      "type": "SABAM ID",
+      "value": "000612200"
+    },
+    {
+      "type": "SACEM ID",
+      "value": "60 821 162 11"
+    },
+    {
+      "type": "SACM ID",
+      "value": "017153802"
+    },
+    {
+      "type": "SACVEN ID",
+      "value": "3352153"
+    },
+    {
+      "type": "SADAIC ID",
+      "value": "223979"
+    },
+    {
+      "type": "SAYCE ID",
+      "value": "1366486"
+    },
+    {
+      "type": "SAYCO ID",
+      "value": "1366486"
+    },
+    {
+      "type": "SGAE ID",
+      "value": "10.332.221"
+    },
+    {
+      "type": "SGAE ID",
+      "value": "40.859"
+    },
+    {
+      "type": "SIAE ID",
+      "value": "75100221700"
+    },
+    {
+      "type": "SOCAN ID",
+      "value": "12309163"
+    },
+    {
+      "type": "SPA ID",
+      "value": "1469247"
+    },
+    {
+      "type": "SPA ID",
+      "value": "26551"
+    },
+    {
+      "type": "SUISA ID",
+      "value": "000015 234 45"
+    }
+  ],
+  "iswcs": [
+    "T-010.436.356-5"
+  ],
+  "aliases": [],
+  "relationships": [
+    {
+      "type": "medley",
+      "direction": "backward",
+      "target_type": "work",
+      "target": "78ede928-a08c-4007-a2e1-25afeb01e198",
+      "attributes": [],
+      "ended": false,
+      "link_order": 12
+    },
+    {
+      "type": "other version",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "01c35c32-730b-462c-95fa-b5883104ec79",
+      "attributes": [
+        {
+          "name": "translated"
+        }
+      ],
+      "ended": false
+    },
+    {
+      "type": "other version",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "2e199dcf-e01c-4a67-a4ad-031126b8a338",
+      "attributes": [
+        {
+          "name": "translated"
+        }
+      ],
+      "ended": false
+    },
+    {
+      "type": "other version",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "4e321dc7-2930-380b-bf2d-322794642525",
+      "attributes": [
+        {
+          "name": "translated"
+        }
+      ],
+      "ended": false
+    },
+    {
+      "type": "other version",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "a0b8aa7f-5a01-486d-aa71-06f00d18eaa2",
+      "attributes": [
+        {
+          "name": "parody"
+        }
+      ],
+      "ended": false
+    },
+    {
+      "type": "other version",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "c234e148-2bed-4a5f-b198-420b2f62a2d6",
+      "attributes": [
+        {
+          "name": "translated"
+        }
+      ],
+      "ended": false
+    },
+    {
+      "type": "other version",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "f7ff55b6-3be0-4a48-bd6e-14bdf51d19d3",
+      "attributes": [
+        {
+          "name": "translated"
+        }
+      ],
+      "ended": false
+    },
+    {
+      "type": "writer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "4d5447d7-c61c-4120-ba1b-d7f471d385b9",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "writer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "ba550d0e-adac-4864-b88b-407cab5e76af",
+      "attributes": [],
+      "ended": false
+    }
+  ]
+}

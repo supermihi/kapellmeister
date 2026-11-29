@@ -1,0 +1,33 @@
+{
+  "mbid": "8247a3f2-3a8e-4256-b322-6c57b03a4e36",
+  "name": "Bill Evans",
+  "sort_name": "Evans, Bill",
+  "comment": "pianist",
+  "type": "Person",
+  "gender": "Male",
+  "area": "United States",
+  "begin": "1929-08-16",
+  "end": "1980-09-15",
+  "ended": true,
+  "aliases": [
+    {
+      "name": "Bill Evans & Tony Bennett",
+      "sort_name": "Duo",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Evans, Bill",
+      "sort_name": "Evans, Bill",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "William John Evans",
+      "sort_name": "Evans, William John",
+      "primary": false,
+      "type": "Legal name",
+      "ended": false
+    }
+  ]
+}

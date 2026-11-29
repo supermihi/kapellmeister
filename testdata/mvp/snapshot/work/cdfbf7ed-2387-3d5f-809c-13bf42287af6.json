@@ -1,0 +1,129 @@
+{
+  "mbid": "cdfbf7ed-2387-3d5f-809c-13bf42287af6",
+  "name": "Piano Concerto no. 3 in C major, op. 26: II. Tema con variazioni (Andantino)",
+  "languages": [
+    "zxx"
+  ],
+  "attributes": [],
+  "iswcs": [],
+  "aliases": [
+    {
+      "name": "Concerto for Piano and Orchestra No. 3 in C major, Op. 26: II. Thema: Andantino / Var. I: L'istesso tempo / Var. II: Allegro / Var. III: Allegro moderato / Var. IV: Andantino meditativo / Var. V: Allegro giusto / Thema: L'istesso tempo",
+      "sort_name": "Concerto for Piano and Orchestra No. 3 in C major, Op. 26: II. Thema: Andantino / Var. I: L'istesso tempo / Var. II: Allegro / Var. III: Allegro moderato / Var. IV: Andantino meditativo / Var. V: Allegro giusto / Thema: L'istesso tempo",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Piano Concerto No. 3 in C major, Op. 26: II. Thema (and variations)",
+      "sort_name": "Piano Concerto No. 3 in C major, Op. 26: II. Thema (and variations)",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Piano Concerto No. 3 in C major, Op. 26: II. Theme and Variations",
+      "sort_name": "Piano Concerto No. 3 in C major, Op. 26: II. Theme and Variations",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Piano Concerto No. 3 in C major, Op. 26: II. Theme and Variations (Andantino)",
+      "sort_name": "Piano Concerto No. 3 in C major, Op. 26: II. Theme and Variations (Andantino)",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Piano Concerto No. 3 in C major: II. Theme and Variations. Andantino",
+      "sort_name": "Piano Concerto No. 3 in C major: II. Theme and Variations. Andantino",
+      "primary": false,
+      "ended": false
+    }
+  ],
+  "relationships": [
+    {
+      "type": "composer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "0e43fe9d-c472-4b62-be9e-55f971a023e1",
+      "attributes": [],
+      "begin": "1917",
+      "end": "1921",
+      "ended": true
+    },
+    {
+      "type": "parts",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "03e23eb6-9c3b-4beb-aab1-6872189fc283",
+      "attributes": [],
+      "ended": false,
+      "link_order": 7
+    },
+    {
+      "type": "parts",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "1b62d5d2-b390-4707-b616-229eec4a585b",
+      "attributes": [],
+      "ended": false,
+      "link_order": 2
+    },
+    {
+      "type": "parts",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "305723d7-0d1e-425a-a426-3303dc63600a",
+      "attributes": [],
+      "ended": false,
+      "link_order": 1
+    },
+    {
+      "type": "parts",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "5508e94d-2ba9-45cc-94c3-80c68295bae1",
+      "attributes": [],
+      "ended": false,
+      "link_order": 6
+    },
+    {
+      "type": "parts",
+      "direction": "backward",
+      "target_type": "work",
+      "target": "7598a5f7-825a-42ee-8641-3ed34fcf08fc",
+      "attributes": [
+        {
+          "name": "movement"
+        }
+      ],
+      "ended": false,
+      "link_order": 2
+    },
+    {
+      "type": "parts",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "8d2b4b83-2eab-4c47-82d6-9be704b146cb",
+      "attributes": [],
+      "ended": false,
+      "link_order": 4
+    },
+    {
+      "type": "parts",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "a9959429-563b-4cd0-a412-bf93b7db3350",
+      "attributes": [],
+      "ended": false,
+      "link_order": 5
+    },
+    {
+      "type": "parts",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "f9f18ebf-92e5-4968-bbe0-e52a0eea389e",
+      "attributes": [],
+      "ended": false,
+      "link_order": 3
+    }
+  ]
+}

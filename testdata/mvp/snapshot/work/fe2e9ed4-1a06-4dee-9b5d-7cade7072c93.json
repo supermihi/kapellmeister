@@ -1,0 +1,94 @@
+{
+  "mbid": "fe2e9ed4-1a06-4dee-9b5d-7cade7072c93",
+  "name": "Lieder ohne Worte, op. 62",
+  "comment": "for piano",
+  "languages": [
+    "zxx"
+  ],
+  "attributes": [],
+  "iswcs": [],
+  "aliases": [
+    {
+      "name": "Songs Without Words, op. 62",
+      "sort_name": "Songs Without Words, op. 62",
+      "locale": "en",
+      "primary": true,
+      "type": "Work name",
+      "ended": false
+    }
+  ],
+  "relationships": [
+    {
+      "type": "composer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "0e85eb79-1c05-44ba-827c-7b259a3d941a",
+      "attributes": [],
+      "begin": "1841-01-24",
+      "end": "1844-01-12",
+      "ended": true
+    },
+    {
+      "type": "dedication",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "36df8e64-6ec6-4342-9045-e962ab9effb3",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "parts",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "2cbd8f6f-ee73-31d7-a91c-4100587d14d5",
+      "attributes": [],
+      "ended": false,
+      "link_order": 5
+    },
+    {
+      "type": "parts",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "879048e6-a7b7-36e3-9d3a-4a1b3bbc1412",
+      "attributes": [],
+      "ended": false,
+      "link_order": 3
+    },
+    {
+      "type": "parts",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "a9669983-0daa-35a1-8cbd-ac9ffd3c9624",
+      "attributes": [],
+      "ended": false,
+      "link_order": 6
+    },
+    {
+      "type": "parts",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "bc554a87-ab9f-3e50-8bb9-7e1b6126c093",
+      "attributes": [],
+      "ended": false,
+      "link_order": 2
+    },
+    {
+      "type": "parts",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "bce81e9b-3297-39f2-ab90-dfb71c5b375a",
+      "attributes": [],
+      "ended": false,
+      "link_order": 1
+    },
+    {
+      "type": "parts",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "ffc176b7-fd77-3c0a-add2-a8397f3322d0",
+      "attributes": [],
+      "ended": false,
+      "link_order": 4
+    }
+  ]
+}

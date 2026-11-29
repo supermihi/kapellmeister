@@ -1,0 +1,54 @@
+{
+  "mbid": "5b2efa67-9cae-39b5-80a8-3f6a0a19a0d9",
+  "name": "Carnaval, op. 9: II. Pierrot",
+  "languages": [
+    "zxx"
+  ],
+  "attributes": [],
+  "iswcs": [],
+  "aliases": [
+    {
+      "name": "Carnaval, Op. 9: Pierrot",
+      "sort_name": "Carnaval, Op. 9: Pierrot",
+      "primary": false,
+      "ended": false
+    }
+  ],
+  "relationships": [
+    {
+      "type": "arrangement",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "09311e9c-47b9-4498-bf05-a63354fa9c6d",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "composer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "3cd3882c-00f8-4362-a0c2-ad89ed248533",
+      "attributes": [],
+      "begin": "1834",
+      "end": "1835",
+      "ended": true
+    },
+    {
+      "type": "orchestration",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "6ec91ff2-8763-461a-99cb-94d7e1d24fae",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "parts",
+      "direction": "backward",
+      "target_type": "work",
+      "target": "20cb8152-c2ad-3e20-a818-bc32624b1838",
+      "attributes": [],
+      "ended": false,
+      "link_order": 2
+    }
+  ]
+}

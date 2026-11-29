@@ -1,0 +1,169 @@
+{
+  "mbid": "721b62bc-3590-34da-a3b3-358c2607c987",
+  "name": "Waltz no. 3 in A minor, op. 34 no. 2",
+  "languages": [
+    "zxx"
+  ],
+  "attributes": [
+    {
+      "type": "Key",
+      "value": "A minor"
+    }
+  ],
+  "iswcs": [],
+  "aliases": [
+    {
+      "name": "13 Waltzes - No. 3 in A minor, Op. 34-2 - Valse Brillante",
+      "sort_name": "13 Waltzes - No. 3 in A minor, Op. 34-2 - Valse Brillante",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Grande Valse Brillante in A minor, Op. 34 No. 2",
+      "sort_name": "Grande Valse Brillante in A minor, Op. 34 No. 2",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Grande Valse brillante en la mineur op. 34 n° 2\"",
+      "sort_name": "Grande Valse brillante en la mineur op. 34 n° 2\"",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "No. 3 in A minor, Op. 34 No. 2 \"Valse\"",
+      "sort_name": "No. 3 in A minor, Op. 34 No. 2 \"Valse\"",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Valse No. 2 en La mineur, Op. 34",
+      "sort_name": "Valse No. 2 en La mineur, Op. 34",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Waltz No. 2 in A minor, Op. 34: Lento",
+      "sort_name": "Waltz No. 2 in A minor, Op. 34: Lento",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Waltz No. 3 in A minor, Op. 34 \"Valse Brilliante\" No. 2",
+      "sort_name": "Waltz No. 3 in A minor, Op. 34 \"Valse Brilliante\" No. 2",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Waltz No. 3 in A minor, Op. 34 No. 2 (piano: Jean-Marc Luisada)",
+      "sort_name": "Waltz No. 3 in A minor, Op. 34 No. 2 (piano: Jean-Marc Luisada)",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Waltz for piano No. 3 in A minor, Op. 34 No. 2 CT. 209",
+      "sort_name": "Waltz for piano No. 3 in A minor, Op. 34 No. 2 CT. 209",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Waltz for piano in A minor, Op. 34 No. 2",
+      "sort_name": "Waltz for piano in A minor, Op. 34 No. 2",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Waltz in A minor, Op. 34 No. 2",
+      "sort_name": "Waltz in A minor, Op. 34 No. 2",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Waltz in A minor, Op. 34 No. 2 'Valse brillante'",
+      "sort_name": "Waltz in A minor, Op. 34 No. 2 'Valse brillante'",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Waltz in A minor, Op. 34 No. 2: Valse brillante",
+      "sort_name": "Waltz in A minor, Op. 34 No. 2: Valse brillante",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Waltz in A minor, Op. 34, No. 2",
+      "sort_name": "Waltz in A minor, Op. 34, No. 2",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Waltz, Op. 34 No. 2",
+      "sort_name": "Waltz, Op. 34 No. 2",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Waltze No. 3 in A minor, Op. 34 No. 2",
+      "sort_name": "Waltze No. 3 in A minor, Op. 34 No. 2",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Walzer Op. 34 No. 2 in A-Moll",
+      "sort_name": "Walzer Op. 34 No. 2 in A-Moll",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Walzer in a-Moll, Op. 34 Nr. 2",
+      "sort_name": "Walzer in a-Moll, Op. 34 Nr. 2",
+      "primary": false,
+      "ended": false
+    }
+  ],
+  "relationships": [
+    {
+      "type": "arrangement",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "5df1ff3e-0311-465e-b3a7-da39bfbc02c7",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "arrangement",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "ad3ff45f-c926-4784-bf27-47c2c087c6ed",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "arrangement",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "fcdf8eaf-f4b6-4138-b084-131114aa714d",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "composer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "09ff1fe8-d61c-4b98-bb82-18487c74d7b7",
+      "attributes": [],
+      "begin": "1835",
+      "end": "1838",
+      "ended": true
+    },
+    {
+      "type": "parts",
+      "direction": "backward",
+      "target_type": "work",
+      "target": "91029a84-8965-4b2d-8f1d-c9ff23e15ced",
+      "attributes": [],
+      "ended": false,
+      "link_order": 2
+    }
+  ]
+}

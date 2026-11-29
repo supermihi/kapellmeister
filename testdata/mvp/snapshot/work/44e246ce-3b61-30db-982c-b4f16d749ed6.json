@@ -1,0 +1,153 @@
+{
+  "mbid": "44e246ce-3b61-30db-982c-b4f16d749ed6",
+  "name": "Concerto for Piano and Orchestra no. 1 in D minor, op. 15: III. Rondo. Allegro non troppo",
+  "languages": [
+    "zxx"
+  ],
+  "attributes": [
+    {
+      "type": "Key",
+      "value": "D minor"
+    }
+  ],
+  "iswcs": [],
+  "aliases": [
+    {
+      "name": "Concerto No. 1 for Piano and Orchestra in D minor, Op. 15: III. Rondo. Allegro non troppo",
+      "sort_name": "Concerto No. 1 for Piano and Orchestra in D minor, Op. 15: III. Rondo. Allegro non troppo",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Concerto No. 1 in D Minor, Op. 15: III. Rondo",
+      "sort_name": "Concerto No. 1 in D Minor, Op. 15: III. Rondo",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Concerto pour piano et orchestre No. 1 en ré mineur, Op. 15: III. Rondo. Allegro non troppo",
+      "sort_name": "Concerto pour piano et orchestre No. 1 en ré mineur, Op. 15: III. Rondo. Allegro non troppo",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Klavierkonzert No. 1 d-Moll, Op. 15: III. Rondo. Allegro non troppo",
+      "sort_name": "Klavierkonzert No. 1 d-Moll, Op. 15: III. Rondo. Allegro non troppo",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Klavierkonzert Nr. 1 d-Moll, Op. 15: III. Rondo - Allegro non troppo",
+      "sort_name": "Klavierkonzert Nr. 1 d-Moll, Op. 15: III. Rondo - Allegro non troppo",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Klavierkonzert Nr. 1 d-Moll, Op. 15: III. Rondo. Allegro non troppo",
+      "sort_name": "Klavierkonzert Nr. 1 d-Moll, Op. 15: III. Rondo. Allegro non troppo",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Konzert für Klavier und Orchester Nr. 1 D-moll, Op. 15: III. Allegro non troppo",
+      "sort_name": "Konzert für Klavier und Orchester Nr. 1 D-moll, Op. 15: III. Allegro non troppo",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Konzert für Klavier und Orchester Nr. 1 d-Moll, Op. 15: III. Rondo. Allegro non troppo",
+      "sort_name": "Konzert für Klavier und Orchester Nr. 1 d-Moll, Op. 15: III. Rondo. Allegro non troppo",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Piano Concerto No. 1 in D minor, Op. 15: III. Rondo (Allegro non troppo - Più animato - Tempo I)",
+      "sort_name": "Piano Concerto No. 1 in D minor, Op. 15: III. Rondo (Allegro non troppo - Più animato - Tempo I)",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Piano Concerto No. 1 in D minor, Op. 15: III. Rondo - Allegro non troppo",
+      "sort_name": "Piano Concerto No. 1 in D minor, Op. 15: III. Rondo - Allegro non troppo",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Piano Concerto No. 1 in D minor, Op. 15: III. Rondo. Allegro non troppo",
+      "sort_name": "Piano Concerto No. 1 in D minor, Op. 15: III. Rondo. Allegro non troppo",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Piano Concerto No. 1 in D minor, Op. 15: III. Rondo. Allegro non troppo - Più animato - Tempo I",
+      "sort_name": "Piano Concerto No. 1 in D minor, Op. 15: III. Rondo. Allegro non troppo - Più animato - Tempo I",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Piano Concerto No. 1 in D minor, Op. 15: III. Rondo: Allegro ma non troppo",
+      "sort_name": "Piano Concerto No. 1 in D minor, Op. 15: III. Rondo: Allegro ma non troppo",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Piano Concerto No. 1 in D minor, Op. 15: III. Rondo: Allegro non troppo",
+      "sort_name": "Piano Concerto No. 1 in D minor, Op. 15: III. Rondo: Allegro non troppo",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Piano Concerto No. 1, Op. 15: III. Allegro non troppo",
+      "sort_name": "Piano Concerto No. 1, Op. 15: III. Allegro non troppo",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Piano Concerto No. 1, Op. 15: III. Rondo. Allegro non troppo",
+      "sort_name": "Piano Concerto No. 1, Op. 15: III. Rondo. Allegro non troppo",
+      "primary": false,
+      "ended": false
+    }
+  ],
+  "relationships": [
+    {
+      "type": "arrangement",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "02eaef01-4e61-4cd0-aab8-5cd4d4233ee7",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "arrangement",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "9c3198a1-632a-404a-b681-42ab686d4b65",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "composer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "c70d12a2-24fe-4f83-a6e6-57d84f8efb51",
+      "attributes": [],
+      "begin": "1854",
+      "end": "1859",
+      "ended": true
+    },
+    {
+      "type": "parts",
+      "direction": "backward",
+      "target_type": "work",
+      "target": "b078677e-f408-4c95-9d48-62cbb3f6f6e1",
+      "attributes": [
+        {
+          "name": "movement"
+        }
+      ],
+      "ended": false,
+      "link_order": 3
+    }
+  ]
+}

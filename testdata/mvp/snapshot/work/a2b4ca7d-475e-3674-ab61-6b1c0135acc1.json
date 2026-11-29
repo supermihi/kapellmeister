@@ -1,0 +1,105 @@
+{
+  "mbid": "a2b4ca7d-475e-3674-ab61-6b1c0135acc1",
+  "name": "Lied ohne Worte E-Dur, op. 19b Nr. 1",
+  "type": "Song",
+  "languages": [
+    "zxx"
+  ],
+  "attributes": [
+    {
+      "type": "Key",
+      "value": "E major"
+    }
+  ],
+  "iswcs": [],
+  "aliases": [
+    {
+      "name": "Song Without Words in E major, Op. 19b No. 1",
+      "sort_name": "Song Without Words in E major, Op. 19b No. 1",
+      "locale": "en",
+      "primary": true,
+      "ended": false
+    },
+    {
+      "name": "Chant sans paroles en mi majeur (Andante con moto)",
+      "sort_name": "Chant sans paroles en mi majeur (Andante con moto)",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Lieder ohne Worte, Op. 19 No. 1 in E major \"Sweet Remembrance\": Andante con moto",
+      "sort_name": "Lieder ohne Worte, Op. 19 No. 1 in E major \"Sweet Remembrance\": Andante con moto",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Sechs Lieder ohne Worte, Op. 19 No. 1: Andante con moto",
+      "sort_name": "Sechs Lieder ohne Worte, Op. 19 No. 1: Andante con moto",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Song Without Words Book One, Op. 19b: No. 1 in E major - Andante con moto",
+      "sort_name": "Song Without Words Book One, Op. 19b: No. 1 in E major - Andante con moto",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Songs Without Words, Op. 19: No. 1 in E major \"Sweet Remembrance\"",
+      "sort_name": "Songs Without Words, Op. 19: No. 1 in E major \"Sweet Remembrance\"",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "op. 19/1. Andante con moto",
+      "sort_name": "op. 19/1. Andante con moto",
+      "primary": false,
+      "ended": false
+    }
+  ],
+  "relationships": [
+    {
+      "type": "arrangement",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "691c4811-9f7d-4e03-9c8c-34795659a098",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "arrangement",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "6cd661a3-af11-42f2-a11a-b188bbac7865",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "arrangement",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "bc61987c-67ba-4f4e-87ac-c1311f76c8de",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "composer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "0e85eb79-1c05-44ba-827c-7b259a3d941a",
+      "attributes": [],
+      "begin": "1829",
+      "end": "1830",
+      "ended": true
+    },
+    {
+      "type": "parts",
+      "direction": "backward",
+      "target_type": "work",
+      "target": "f70722cf-13f0-4bde-816c-5306172133f8",
+      "attributes": [],
+      "ended": false,
+      "link_order": 1
+    }
+  ]
+}

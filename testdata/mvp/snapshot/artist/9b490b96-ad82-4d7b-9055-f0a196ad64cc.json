@@ -1,0 +1,71 @@
+{
+  "mbid": "9b490b96-ad82-4d7b-9055-f0a196ad64cc",
+  "name": "Arnold Schönberg",
+  "sort_name": "Schönberg, Arnold",
+  "comment": "composer",
+  "type": "Person",
+  "gender": "Male",
+  "area": "Austria",
+  "begin": "1874-09-13",
+  "end": "1951-07-13",
+  "ended": true,
+  "aliases": [
+    {
+      "name": "Arnold Schönberg",
+      "sort_name": "Arnold Schönberg",
+      "locale": "de",
+      "primary": true,
+      "ended": false
+    },
+    {
+      "name": "Arnold Schoenberg",
+      "sort_name": "Schoenberg, Arnold",
+      "locale": "en",
+      "primary": true,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "A. Schoenberg",
+      "sort_name": "A. Schoenberg",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Arnold Franz Walter Schoenberg",
+      "sort_name": "Arnold Franz Walter Schoenberg",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Arnold Franz Walter Schönberg",
+      "sort_name": "Arnold Franz Walter Schönberg",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Arnold Schonberg",
+      "sort_name": "Arnold Schonberg",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Arnold Shoenberg",
+      "sort_name": "Arnold Shoenberg",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Arnold Shönberg",
+      "sort_name": "Arnold Shönberg",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Schoenberg",
+      "sort_name": "Schoenberg",
+      "primary": false,
+      "ended": false
+    }
+  ]
+}

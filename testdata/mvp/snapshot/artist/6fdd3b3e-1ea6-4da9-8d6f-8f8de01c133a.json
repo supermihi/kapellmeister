@@ -1,0 +1,66 @@
+{
+  "mbid": "6fdd3b3e-1ea6-4da9-8d6f-8f8de01c133a",
+  "name": "Maurice Ravel",
+  "sort_name": "Ravel, Maurice",
+  "comment": "French composer",
+  "type": "Person",
+  "gender": "Male",
+  "area": "France",
+  "begin": "1875-03-07",
+  "end": "1937-12-28",
+  "ended": true,
+  "aliases": [
+    {
+      "name": "Maurice Ravel",
+      "sort_name": "Ravel, Maurice",
+      "locale": "en",
+      "primary": true,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "Ravel",
+      "sort_name": "Ravel",
+      "locale": "en",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Maurice Ravel",
+      "sort_name": "Ravel, Maurice",
+      "locale": "fr",
+      "primary": true,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "モーリス・ラヴェル",
+      "sort_name": "ラヴェル モーリス",
+      "locale": "ja",
+      "primary": false,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "ラヴェル",
+      "sort_name": "ラヴェル",
+      "locale": "ja",
+      "primary": true,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "M. Ravel",
+      "sort_name": "M. Ravel",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Marice Ravel",
+      "sort_name": "Marice Ravel",
+      "primary": false,
+      "type": "Search hint",
+      "ended": false
+    }
+  ]
+}

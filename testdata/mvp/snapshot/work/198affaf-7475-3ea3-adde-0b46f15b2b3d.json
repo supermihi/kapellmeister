@@ -1,0 +1,124 @@
+{
+  "mbid": "198affaf-7475-3ea3-adde-0b46f15b2b3d",
+  "name": "Étude in A‐flat major, op. 25 no. 1 “Aeolian Harp”: Allegro sostenuto",
+  "type": "Étude",
+  "languages": [
+    "zxx"
+  ],
+  "attributes": [
+    {
+      "type": "Key",
+      "value": "A-flat major"
+    }
+  ],
+  "iswcs": [],
+  "aliases": [
+    {
+      "name": "12 Études Op. 25: No. 1 in A-flat major",
+      "sort_name": "12 Études Op. 25: No. 1 in A-flat major",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Etude No. 13 in A flat major \"Aeolian Harp\", Op. 25 No. 1",
+      "sort_name": "Etude No. 13 in A flat major \"Aeolian Harp\", Op. 25 No. 1",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Etude No. 13 in A flat major, Op. 25, No. 1 (Aeolian Harp)",
+      "sort_name": "Etude No. 13 in A flat major, Op. 25, No. 1 (Aeolian Harp)",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Etude in A-flat major, Op. 25 No. 1",
+      "sort_name": "Etude in A-flat major, Op. 25 No. 1",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Etude in A-flat major, Op. 25 No. 1 \"Harp Study\"",
+      "sort_name": "Etude in A-flat major, Op. 25 No. 1 \"Harp Study\"",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Etude in A-flat major, Op. 25 No. 1 \"aoelian harp\"",
+      "sort_name": "Etude in A-flat major, Op. 25 No. 1 \"aoelian harp\"",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Etude, Op. 25 No. 1 in A-flat major",
+      "sort_name": "Etude, Op. 25 No. 1 in A-flat major",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Etudes Op. 24 No. 1 in A-flat major \"The shepherd boy\"",
+      "sort_name": "Etudes Op. 24 No. 1 in A-flat major \"The shepherd boy\"",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Étude in A Flat, Op. 25, No. 1",
+      "sort_name": "Étude in A Flat, Op. 25, No. 1",
+      "primary": false,
+      "ended": false
+    }
+  ],
+  "relationships": [
+    {
+      "type": "arrangement",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "9ea5f992-4add-4197-9dbf-ca56f912a17a",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "based on",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "0366bc99-ee9b-4fc0-8473-b2dc7e688d5b",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "based on",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "a1f298c3-01f6-4820-bb1e-10be936d00d3",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "based on",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "bda6d853-b0db-4651-8869-2c38760dd60e",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "composer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "09ff1fe8-d61c-4b98-bb82-18487c74d7b7",
+      "attributes": [],
+      "begin": "1836",
+      "end": "1836",
+      "ended": true
+    },
+    {
+      "type": "parts",
+      "direction": "backward",
+      "target_type": "work",
+      "target": "4e2cd2d3-52bc-4031-bce7-caccaa9b52fa",
+      "attributes": [],
+      "ended": false,
+      "link_order": 1
+    }
+  ]
+}

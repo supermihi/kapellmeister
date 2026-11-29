@@ -1,0 +1,196 @@
+{
+  "mbid": "0e85eb79-1c05-44ba-827c-7b259a3d941a",
+  "name": "Felix Mendelssohn",
+  "sort_name": "Mendelssohn, Felix",
+  "comment": "composer",
+  "type": "Person",
+  "gender": "Male",
+  "area": "Germany",
+  "begin": "1809-02-03",
+  "end": "1847-11-04",
+  "ended": true,
+  "aliases": [
+    {
+      "name": "Felix Mendelssohn Bartholdy",
+      "sort_name": "Mendelssohn Bartholdy, Felix",
+      "locale": "de",
+      "primary": true,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "Jakob Ludwig Felix Mendelssohn Bartholdy",
+      "sort_name": "Mendelssohn Bartholdy, Jakob Ludwig Felix",
+      "locale": "de",
+      "primary": false,
+      "type": "Legal name",
+      "ended": false
+    },
+    {
+      "name": "Felix Mendelssohn",
+      "sort_name": "Mendelssohn, Felix",
+      "locale": "en",
+      "primary": true,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "Felix Mendelssohn-Bartholdy",
+      "sort_name": "Mendelssohn-Bartholdy, Felix",
+      "locale": "en",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Mendelssohn",
+      "sort_name": "Mendelssohn",
+      "locale": "en",
+      "primary": false,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "フェリックス・メンデルスゾーン",
+      "sort_name": "フェリックス・メンデルスゾーン",
+      "locale": "ja",
+      "primary": true,
+      "ended": false
+    },
+    {
+      "name": "Феликс Мендельсон",
+      "sort_name": "Мендельсон, Феликс",
+      "locale": "ru",
+      "primary": true,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "(F. Mendelssohn-Bartholdy)",
+      "sort_name": "(F. Mendelssohn-Bartholdy)",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "F. Mendelssohn",
+      "sort_name": "F. Mendelssohn",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "F. Mendelssohn-Bartholdy",
+      "sort_name": "F. Mendelssohn-Bartholdy",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Felix Bartholdy Mendelssohn",
+      "sort_name": "Felix Bartholdy Mendelssohn",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Felix Mendellsohn-Bartholdy",
+      "sort_name": "Felix Mendellsohn-Bartholdy",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Felix Mendelsohn",
+      "sort_name": "Felix Mendelsohn",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Felix Mendelson",
+      "sort_name": "Felix Mendelson",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Felix Mendelssohn (1809-1847)",
+      "sort_name": "Felix Mendelssohn (1809-1847)",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Felix Mendelssohn-Barthology",
+      "sort_name": "Felix Mendelssohn-Barthology",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Filix Mendelssohn",
+      "sort_name": "Filix Mendelssohn",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Félix Mendelssohn",
+      "sort_name": "Félix Mendelssohn",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Mendelsohhn",
+      "sort_name": "Mendelsohhn",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Mendelsohn",
+      "sort_name": "Mendelsohn",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Mendelsohn, Felix",
+      "sort_name": "Mendelsohn, Felix",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Mendelsshohn-Bartholdy",
+      "sort_name": "Mendelsshohn-Bartholdy",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Mendelssohm",
+      "sort_name": "Mendelssohm",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Mendelssohn Bartholdy",
+      "sort_name": "Mendelssohn Bartholdy",
+      "primary": false,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "Mendelssohn-Bartholdy",
+      "sort_name": "Mendelssohn-Bartholdy",
+      "primary": false,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "Mendelssohn-Bartholdy, Jakob Ludwig Felix",
+      "sort_name": "Mendelssohn-Bartholdy, Jakob Ludwig Felix",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Mendlessohn",
+      "sort_name": "Mendlessohn",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "メンデルスゾーン",
+      "sort_name": "メンデルスゾーン",
+      "primary": false,
+      "ended": false
+    }
+  ]
+}

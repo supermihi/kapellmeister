@@ -1,0 +1,19 @@
+{
+  "mbid": "f8df9750-4f73-4c6c-b16b-24cbc57d10f6",
+  "name": "Mal Evans",
+  "sort_name": "Evans, Mal",
+  "type": "Person",
+  "gender": "Male",
+  "area": "United Kingdom",
+  "begin": "1935-05-27",
+  "end": "1976-01-05",
+  "ended": true,
+  "aliases": [
+    {
+      "name": "Mal Evans",
+      "sort_name": "Mal Evans",
+      "primary": false,
+      "ended": false
+    }
+  ]
+}

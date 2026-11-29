@@ -1,0 +1,51 @@
+{
+  "mbid": "ffbd09fd-30ca-4941-8e83-968c31076891",
+  "name": "Marty Wilde",
+  "sort_name": "Wilde, Marty",
+  "type": "Person",
+  "gender": "Male",
+  "area": "United Kingdom",
+  "begin": "1939-04-15",
+  "ended": false,
+  "aliases": [
+    {
+      "name": "M. Wilde",
+      "sort_name": "Wilde, M.",
+      "locale": "en",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Frere Manston",
+      "sort_name": "Frere Manston",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Reggie Smith",
+      "sort_name": "Reggie Smith",
+      "primary": false,
+      "type": "Search hint",
+      "ended": false
+    },
+    {
+      "name": "Reginald Leonard Smith",
+      "sort_name": "Smith, Reginald Leonard",
+      "primary": false,
+      "type": "Legal name",
+      "ended": false
+    },
+    {
+      "name": "Shannon",
+      "sort_name": "Shannon",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "zappo",
+      "sort_name": "zappo",
+      "primary": false,
+      "ended": false
+    }
+  ]
+}

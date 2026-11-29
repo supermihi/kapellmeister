@@ -1,0 +1,39 @@
+{
+  "mbid": "7544caf1-3edd-4655-92f5-011b67755899",
+  "name": "Walzer Nr. 2 As-dur, Op. 34 Nr. 1",
+  "length_ms": 267000,
+  "video": false,
+  "artist_credit": [
+    {
+      "artist": "7cc89d05-3db5-4d08-bea0-9c328aa56c39",
+      "name": "Arthur Rubinstein",
+      "join_phrase": ""
+    }
+  ],
+  "relationships": [
+    {
+      "type": "instrument",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "7cc89d05-3db5-4d08-bea0-9c328aa56c39",
+      "attributes": [
+        {
+          "name": "piano"
+        }
+      ],
+      "begin": "1964-10-01",
+      "end": "1964-10-01",
+      "ended": true
+    },
+    {
+      "type": "performance",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "17f54152-63a6-3b20-b191-6a9045274e1d",
+      "attributes": [],
+      "begin": "1964-10-01",
+      "end": "1964-10-01",
+      "ended": true
+    }
+  ]
+}

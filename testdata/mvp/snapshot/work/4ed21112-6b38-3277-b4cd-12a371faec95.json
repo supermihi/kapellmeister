@@ -1,0 +1,50 @@
+{
+  "mbid": "4ed21112-6b38-3277-b4cd-12a371faec95",
+  "name": "Jesu, Joy of Man’s Desire, from BWV 147",
+  "comment": "for piano, Myra Hess",
+  "languages": [
+    "zxx"
+  ],
+  "attributes": [],
+  "iswcs": [],
+  "aliases": [
+    {
+      "name": "Jesu, Joy of Man's Desiring, BWV 147 (piano transcription: Myra Hess)",
+      "sort_name": "Jesu, Joy of Man's Desiring, BWV 147 (piano transcription: Myra Hess)",
+      "locale": "en",
+      "primary": false,
+      "type": "Work name",
+      "ended": false
+    }
+  ],
+  "relationships": [
+    {
+      "type": "arrangement",
+      "direction": "backward",
+      "target_type": "work",
+      "target": "bb71e7f6-8cd0-37fa-8eef-dac459e03a09",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "composer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "24f1766e-9635-4d58-a4d4-9413f9f98a4c",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "instrument arranger",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "3016bf08-6677-4f71-9fb5-3e54cdc607bb",
+      "attributes": [
+        {
+          "name": "piano"
+        }
+      ],
+      "ended": false
+    }
+  ]
+}

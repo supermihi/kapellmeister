@@ -1,0 +1,72 @@
+{
+  "mbid": "44005510-4961-41ef-91fb-f6d36a3a92c1",
+  "name": "Piano Concerto no. 1 in B-flat minor, op. 23: II. Andantino semplice",
+  "length_ms": 367386,
+  "video": false,
+  "artist_credit": [
+    {
+      "artist": "88b4ad33-63ba-4923-947e-26a720631156",
+      "name": "Emil Gilels",
+      "join_phrase": ", "
+    },
+    {
+      "artist": "67e5938c-3953-4dfe-9d63-860bef0d8475",
+      "name": "USSR State Symphony Orchestra",
+      "join_phrase": ", "
+    },
+    {
+      "artist": "ca668bdc-b289-4ca9-b4d2-5a20ff057fb5",
+      "name": "Kyrill Kondrashin",
+      "join_phrase": ""
+    }
+  ],
+  "relationships": [
+    {
+      "type": "conductor",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "ca668bdc-b289-4ca9-b4d2-5a20ff057fb5",
+      "target_credit": "Kyrill Kondrashin",
+      "attributes": [],
+      "begin": "1949-03-17",
+      "end": "1949-03-17",
+      "ended": true
+    },
+    {
+      "type": "instrument",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "88b4ad33-63ba-4923-947e-26a720631156",
+      "target_credit": "Emil Gilels",
+      "attributes": [
+        {
+          "name": "piano"
+        }
+      ],
+      "begin": "1949-03-17",
+      "end": "1949-03-17",
+      "ended": true
+    },
+    {
+      "type": "performance",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "0a72eacf-ea9a-34e5-bb4f-7e4b8133e8f8",
+      "attributes": [],
+      "begin": "1949-03-17",
+      "end": "1949-03-17",
+      "ended": true
+    },
+    {
+      "type": "performing orchestra",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "67e5938c-3953-4dfe-9d63-860bef0d8475",
+      "target_credit": "USSR State Symphony Orchestra",
+      "attributes": [],
+      "begin": "1949-03-17",
+      "end": "1949-03-17",
+      "ended": true
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "mbid": "6ed7e1b0-d7ff-35ed-be6c-561041de97b5",
+  "name": "Au bord d'une source, S. 160 no. 4",
+  "comment": "version from Années de pèlerinage",
+  "languages": [
+    "zxx"
+  ],
+  "attributes": [],
+  "iswcs": [],
+  "aliases": [
+    {
+      "name": "Années de pèlerinage: Premier année: Suisse, S 160: 4. Au bord d'une source",
+      "sort_name": "Années de pèlerinage: Premier année: Suisse, S 160: 4. Au bord d'une source",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Au Bord d'une Source",
+      "sort_name": "Au Bord d'une Source",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Au bord d'une source",
+      "sort_name": "Au bord d'une source",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Au bord d'une source (Beside a Spring)",
+      "sort_name": "Au bord d'une source (Beside a Spring)",
+      "primary": false,
+      "ended": false
+    }
+  ],
+  "relationships": [
+    {
+      "type": "composer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "2cd475bb-1abd-40c4-9904-6d4b691c752c",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "parts",
+      "direction": "backward",
+      "target_type": "work",
+      "target": "29954628-3a98-41f9-87a1-14dc00bcfbe6",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "parts",
+      "direction": "backward",
+      "target_type": "work",
+      "target": "d5800420-373c-46b3-af4c-173295812817",
+      "attributes": [],
+      "ended": false,
+      "link_order": 4
+    },
+    {
+      "type": "revision of",
+      "direction": "backward",
+      "target_type": "work",
+      "target": "01d0f40b-ffa7-4344-9a5c-044e75d887c7",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "revision of",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "564f3525-208f-4539-a219-6382e8091096",
+      "attributes": [],
+      "ended": false
+    }
+  ]
+}

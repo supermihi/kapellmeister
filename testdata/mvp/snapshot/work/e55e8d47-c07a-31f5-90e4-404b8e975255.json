@@ -1,0 +1,109 @@
+{
+  "mbid": "e55e8d47-c07a-31f5-90e4-404b8e975255",
+  "name": "Piano Concerto no. 3 in D minor, op. 30: I. Allegro ma non tanto",
+  "languages": [],
+  "attributes": [],
+  "iswcs": [],
+  "aliases": [
+    {
+      "name": "Konzert für Klavier und Orchester Nr. 3 D-Moll, Op. 30: I. Allegro Ma Non Tanto",
+      "sort_name": "Konzert für Klavier und Orchester Nr. 3 D-Moll, Op. 30: I. Allegro Ma Non Tanto",
+      "locale": "de",
+      "primary": true,
+      "type": "Work name",
+      "ended": false
+    },
+    {
+      "name": "Concerto No. 3 D minor I. Allegro ma non tanto",
+      "sort_name": "Concerto No. 3 D minor I. Allegro ma non tanto",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Concerto for Piano and Orchestra No. 3 in D minor, Op. 30: I Allegro Ma Non Tanto",
+      "sort_name": "Concerto for Piano and Orchestra No. 3 in D minor, Op. 30: I Allegro Ma Non Tanto",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Concerto for Piano and Orchestra No. 3 in D minor, Op. 30: I. Allegro ma non tanto",
+      "sort_name": "Concerto for Piano and Orchestra No. 3 in D minor, Op. 30: I. Allegro ma non tanto",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Piano Concerto No. 3 in D minor Op. 30: Allegro ma non tanto",
+      "sort_name": "Piano Concerto No. 3 in D minor Op. 30: Allegro ma non tanto",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Piano Concerto No. 3 in D minor, Op. 30 I. Allegro ma non tanto",
+      "sort_name": "Piano Concerto No. 3 in D minor, Op. 30 I. Allegro ma non tanto",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Piano Concerto No. 3 in D minor, Op. 30: I. Allegro",
+      "sort_name": "Piano Concerto No. 3 in D minor, Op. 30: I. Allegro",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Piano Concerto No. 3 in D-minor, Op. 30: I. Allegro ma non tanto",
+      "sort_name": "Piano Concerto No. 3 in D-minor, Op. 30: I. Allegro ma non tanto",
+      "primary": false,
+      "ended": false
+    }
+  ],
+  "relationships": [
+    {
+      "type": "arrangement",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "dd22be10-edc6-4d77-a297-80cc6fb7ecd0",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "arrangement",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "f59f235d-ffbe-46db-b059-4d9104b0d1bc",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "arrangement",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "fc34dcfa-e98e-4983-b42a-84ebcda174a5",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "composer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "44b16e44-da77-4580-b851-0d765904573e",
+      "target_credit": "Sergei Rachmaninov",
+      "attributes": [],
+      "begin": "1909",
+      "end": "1909-09-23",
+      "ended": true
+    },
+    {
+      "type": "parts",
+      "direction": "backward",
+      "target_type": "work",
+      "target": "21b5596b-5b70-320c-bf3f-c7285f770783",
+      "attributes": [
+        {
+          "name": "movement"
+        }
+      ],
+      "ended": false,
+      "link_order": 1
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "mbid": "7babdb8a-cb46-4f59-a37a-48f81432dd15",
+  "name": "Images Heft 1: Hommage à Rameau (Lent et grave)",
+  "length_ms": 391000,
+  "video": false,
+  "artist_credit": [
+    {
+      "artist": "f0eca52a-cece-4844-9902-46c55f82aa5a",
+      "name": "Arturo Benedetti Michelangeli",
+      "join_phrase": ""
+    }
+  ],
+  "relationships": [
+    {
+      "type": "instrument",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "f0eca52a-cece-4844-9902-46c55f82aa5a",
+      "attributes": [
+        {
+          "name": "piano"
+        }
+      ],
+      "begin": "1971",
+      "end": "1971",
+      "ended": true
+    },
+    {
+      "type": "performance",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "d650beb5-3a7f-3c61-847d-85b6a418dece",
+      "attributes": [],
+      "begin": "1971",
+      "end": "1971",
+      "ended": true
+    }
+  ]
+}

@@ -1,0 +1,217 @@
+{
+  "mbid": "15127932-c879-466e-b0f8-a1c5022d16e7",
+  "name": "Octopus’s Garden",
+  "comment": "original studio mix",
+  "length_ms": 171000,
+  "video": false,
+  "artist_credit": [
+    {
+      "artist": "b10bbbfc-cf9e-42e0-be17-e2c3e1d2600d",
+      "name": "The Beatles",
+      "join_phrase": ""
+    }
+  ],
+  "relationships": [
+    {
+      "type": "engineer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "91e7ebdb-07b3-4819-b269-08dab097e0ba",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "engineer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "b3daedfa-9f92-49f3-9dd8-9d29c110406f",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "instrument",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "300c4c73-33ac-4255-9d57-4e32627f5e13",
+      "attributes": [
+        {
+          "name": "drums (drum set)",
+          "credited_as": "1968 Ludwig Hollywood Maple"
+        }
+      ],
+      "begin": "1969-04-26",
+      "end": "1969-04-26",
+      "ended": true
+    },
+    {
+      "type": "instrument",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "300c4c73-33ac-4255-9d57-4e32627f5e13",
+      "attributes": [
+        {
+          "name": "drums (drum set)"
+        }
+      ],
+      "begin": "1969-07-18",
+      "end": "1969-07-18",
+      "ended": true
+    },
+    {
+      "type": "instrument",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "300c4c73-33ac-4255-9d57-4e32627f5e13",
+      "attributes": [
+        {
+          "name": "effects"
+        }
+      ],
+      "begin": "1969-07-17",
+      "end": "1969-07-17",
+      "ended": true
+    },
+    {
+      "type": "instrument",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "42a8f507-8412-4611-854f-926571049fa0",
+      "attributes": [
+        {
+          "name": "electric guitar",
+          "credited_as": "1968 Fender Rosewood Telecaster"
+        }
+      ],
+      "begin": "1969-04-26",
+      "end": "1969-04-26",
+      "ended": true
+    },
+    {
+      "type": "instrument",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "4d5447d7-c61c-4120-ba1b-d7f471d385b9",
+      "attributes": [
+        {
+          "name": "electric guitar",
+          "credited_as": "1965 Epiphone ES-230TD Casino"
+        }
+      ],
+      "begin": "1969-04-26",
+      "end": "1969-04-26",
+      "ended": true
+    },
+    {
+      "type": "instrument",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "ba550d0e-adac-4864-b88b-407cab5e76af",
+      "attributes": [
+        {
+          "name": "piano",
+          "credited_as": "Hamburg Steinway Baby Grand"
+        }
+      ],
+      "begin": "1969-04-29",
+      "end": "1969-04-29",
+      "ended": true
+    },
+    {
+      "type": "instrument",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "ba550d0e-adac-4864-b88b-407cab5e76af",
+      "attributes": [
+        {
+          "name": "electric bass guitar",
+          "credited_as": "1964 Rickenbacker 4001 S"
+        }
+      ],
+      "begin": "1969-04-26",
+      "end": "1969-04-26",
+      "ended": true
+    },
+    {
+      "type": "instrument",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "ba550d0e-adac-4864-b88b-407cab5e76af",
+      "attributes": [
+        {
+          "name": "piano"
+        }
+      ],
+      "begin": "1969-07-17",
+      "end": "1969-07-17",
+      "ended": true
+    },
+    {
+      "type": "performance",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "4986b89e-1316-3143-ba60-173fb0bd7a03",
+      "attributes": [],
+      "begin": "1969-04-26",
+      "end": "1969-07-18",
+      "ended": true
+    },
+    {
+      "type": "producer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "26fa8b67-6c7f-406c-ad64-a1d070092df2",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "producer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "2a25263b-54ad-42c5-acea-e50b3913369c",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "vocal",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "300c4c73-33ac-4255-9d57-4e32627f5e13",
+      "attributes": [
+        {
+          "name": "lead vocals"
+        }
+      ],
+      "begin": "1969-07-18",
+      "end": "1969-07-18",
+      "ended": true
+    },
+    {
+      "type": "vocal",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "42a8f507-8412-4611-854f-926571049fa0",
+      "attributes": [
+        {
+          "name": "background vocals"
+        }
+      ],
+      "begin": "1969-07-17",
+      "end": "1969-07-17",
+      "ended": true
+    },
+    {
+      "type": "vocal",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "ba550d0e-adac-4864-b88b-407cab5e76af",
+      "attributes": [
+        {
+          "name": "background vocals"
+        }
+      ],
+      "begin": "1969-07-17",
+      "end": "1969-07-17",
+      "ended": true
+    }
+  ]
+}

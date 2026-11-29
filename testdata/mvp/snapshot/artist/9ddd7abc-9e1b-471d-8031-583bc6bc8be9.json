@@ -1,0 +1,700 @@
+{
+  "mbid": "9ddd7abc-9e1b-471d-8031-583bc6bc8be9",
+  "name": "Пётр Ильич Чайковский",
+  "sort_name": "Tchaikovsky, Pyotr Ilyich",
+  "comment": "Russian romantic composer",
+  "type": "Person",
+  "gender": "Male",
+  "area": "Russia",
+  "begin": "1840-05-07",
+  "end": "1893-11-06",
+  "ended": true,
+  "aliases": [
+    {
+      "name": "Pjotr Tsjaikofski",
+      "sort_name": "Tsjaikofski, Pjotr",
+      "locale": "af",
+      "primary": true,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "بيتر إليتش تشايكوفسكي",
+      "sort_name": "بيتر إليتش تشايكوفسكي",
+      "locale": "ar",
+      "primary": true,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "Pjotr Iljitj Tjajkovskij",
+      "sort_name": "Tjajkovskij, Pjotr Iljitj",
+      "locale": "da",
+      "primary": true,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "Peter Tschaikowsky",
+      "sort_name": "Tschaikowsky, Peter",
+      "locale": "de",
+      "primary": false,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "Pjotr Iljitsch Tschaikowski",
+      "sort_name": "Tschaikowski, Pjotr Iljitsch",
+      "locale": "de",
+      "primary": true,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "Peter I. Tschaikowsky",
+      "sort_name": "Tschaikowsky, Peter I.",
+      "locale": "en",
+      "primary": false,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "Peter Ilyich Tchaikovsky",
+      "sort_name": "Tchaikovsky, Peter Ilyich",
+      "locale": "en",
+      "primary": false,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "Peter Tchaikovsky",
+      "sort_name": "Tchaikovsky, Peter",
+      "locale": "en",
+      "primary": false,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "Pyotr Ilyich Tchaikovsky",
+      "sort_name": "Tchaikovsky, Pyotr Ilyich",
+      "locale": "en",
+      "primary": true,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "Tchaikovsky",
+      "sort_name": "Tchaikovsky",
+      "locale": "en",
+      "primary": false,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "Pjotr Tšaikovski",
+      "sort_name": "Tšaikovski, Pjotr",
+      "locale": "et",
+      "primary": true,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "Pjotr Tšaikovski",
+      "sort_name": "Tšaikovski, Pjotr",
+      "locale": "fi",
+      "primary": true,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "Piotr Ilitch Tchaïkovski",
+      "sort_name": "Tchaïkovski, Piotr Ilitch",
+      "locale": "fr",
+      "primary": false,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "Piotr Ilitch Tchaïkovski",
+      "sort_name": "Tchaïkovski, Piotr Ilitch",
+      "locale": "fr",
+      "primary": true,
+      "type": "Legal name",
+      "ended": false
+    },
+    {
+      "name": "Pjotr Iljics Csajkovszkij",
+      "sort_name": "Csajkovszkij, Pjotr Iljics",
+      "locale": "hu",
+      "primary": true,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "Pjotr Iljitsj Tsjaíkovskíj",
+      "sort_name": "Tsjaíkovskíj, Pjotr Iljitsj",
+      "locale": "is",
+      "primary": true,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "Pëtr Il’ič Čajkovskij",
+      "sort_name": "Čajkovskij, Pëtr Il’ič",
+      "locale": "it",
+      "primary": true,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "チャイコフスキー",
+      "sort_name": "チャイコフスキー",
+      "locale": "ja",
+      "primary": true,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "ピョートル・チャイコフスキー",
+      "sort_name": "チャイコフスキー ピョートル",
+      "locale": "ja",
+      "primary": false,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "표트르 일리치 차이콥스키",
+      "sort_name": "차이콥스키, 표트르 일리치",
+      "locale": "ko",
+      "primary": true,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "Pjotrs Čaikovskis",
+      "sort_name": "Čaikovskis, Pjotrs",
+      "locale": "lv",
+      "primary": false,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "Pēteris Čaikovskis",
+      "sort_name": "Čaikovskis, Pēteris",
+      "locale": "lv",
+      "primary": true,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "Pjotr Tsjajkovskij",
+      "sort_name": "Pjotr Tsjajkovskij",
+      "locale": "nb",
+      "primary": true,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "Pjotr Iljitsj Tsjaikovski",
+      "sort_name": "Tsjaikovski, Pjotr Iljitsj",
+      "locale": "nl",
+      "primary": true,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "Pjotr Tsjajkovskij",
+      "sort_name": "Tsjajkovskij, Pjotr",
+      "locale": "nn",
+      "primary": true,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "Piotr Czajkowski",
+      "sort_name": "Czajkowski, Piotr",
+      "locale": "pl",
+      "primary": true,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "Piotr Ilyich Tchaikovski",
+      "sort_name": "Tchaikovski, Piotr Ilyich",
+      "locale": "pt_PT",
+      "primary": true,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "Пётр Ильич Чайковский",
+      "sort_name": "Чайковский, Пётр Ильич",
+      "locale": "ru",
+      "primary": false,
+      "type": "Legal name",
+      "ended": false
+    },
+    {
+      "name": "Пётр Чайковский",
+      "sort_name": "Чайковский, Пётр",
+      "locale": "ru",
+      "primary": true,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "Piotr Iljič Čajkovskij",
+      "sort_name": "Piotr Iljič Čajkovskij",
+      "locale": "sk",
+      "primary": true,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "Pjotr Iljitj Tjajkovskij",
+      "sort_name": "Tjajkovskij, Pjotr Iljitj",
+      "locale": "sv",
+      "primary": false,
+      "type": "Legal name",
+      "ended": false
+    },
+    {
+      "name": "Pjotr Tjajkovskij",
+      "sort_name": "Tjajkovskij, Pjotr",
+      "locale": "sv",
+      "primary": true,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "Pyotr İlyiç Çaykovski",
+      "sort_name": "Pyotr İlyiç Çaykovski",
+      "locale": "tr",
+      "primary": true,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "Петро Ілліч Чайковський",
+      "sort_name": "Чайковський, Петро Ілліч",
+      "locale": "uk",
+      "primary": true,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "彼得·伊里奇·柴可夫斯基",
+      "sort_name": "彼得·伊里奇·柴可夫斯基",
+      "locale": "zh",
+      "primary": true,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "彼得·伊里奇·柴科夫斯基",
+      "sort_name": "彼得·伊里奇·柴科夫斯基",
+      "locale": "zh",
+      "primary": false,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "Chaikovsky",
+      "sort_name": "Chaikovsky",
+      "primary": false,
+      "type": "Search hint",
+      "ended": false
+    },
+    {
+      "name": "Ciaikosvsky",
+      "sort_name": "Ciaikosvsky",
+      "primary": false,
+      "type": "Search hint",
+      "ended": false
+    },
+    {
+      "name": "Ciaikovsky",
+      "sort_name": "Ciaikovsky",
+      "primary": false,
+      "type": "Search hint",
+      "ended": false
+    },
+    {
+      "name": "Csajkovszkij",
+      "sort_name": "Csajkovszkij",
+      "primary": false,
+      "type": "Search hint",
+      "ended": false
+    },
+    {
+      "name": "Hich",
+      "sort_name": "Hich",
+      "primary": false,
+      "type": "Search hint",
+      "ended": false
+    },
+    {
+      "name": "II'yich",
+      "sort_name": "II'yich",
+      "primary": false,
+      "type": "Search hint",
+      "ended": false
+    },
+    {
+      "name": "Il'yich",
+      "sort_name": "Il'yich",
+      "primary": false,
+      "type": "Search hint",
+      "ended": false
+    },
+    {
+      "name": "Ilic",
+      "sort_name": "Ilic",
+      "primary": false,
+      "type": "Search hint",
+      "ended": false
+    },
+    {
+      "name": "Ilich",
+      "sort_name": "Ilich",
+      "primary": false,
+      "type": "Search hint",
+      "ended": false
+    },
+    {
+      "name": "Ilitsch",
+      "sort_name": "Ilitsch",
+      "primary": false,
+      "type": "Search hint",
+      "ended": false
+    },
+    {
+      "name": "Iljitsch",
+      "sort_name": "Iljitsch",
+      "primary": false,
+      "type": "Search hint",
+      "ended": false
+    },
+    {
+      "name": "Illich",
+      "sort_name": "Illich",
+      "primary": false,
+      "type": "Search hint",
+      "ended": false
+    },
+    {
+      "name": "Illitch",
+      "sort_name": "Illitch",
+      "primary": false,
+      "type": "Search hint",
+      "ended": false
+    },
+    {
+      "name": "Illyich",
+      "sort_name": "Illyich",
+      "primary": false,
+      "type": "Search hint",
+      "ended": false
+    },
+    {
+      "name": "Ilych",
+      "sort_name": "Ilych",
+      "primary": false,
+      "type": "Search hint",
+      "ended": false
+    },
+    {
+      "name": "Ilyitch",
+      "sort_name": "Ilyitch",
+      "primary": false,
+      "type": "Search hint",
+      "ended": false
+    },
+    {
+      "name": "Llyich",
+      "sort_name": "Llyich",
+      "primary": false,
+      "type": "Search hint",
+      "ended": false
+    },
+    {
+      "name": "P. Čaikovskis",
+      "sort_name": "P. Čaikovskis",
+      "primary": false,
+      "type": "Search hint",
+      "ended": false
+    },
+    {
+      "name": "Peter Ilich Tchaikovsky",
+      "sort_name": "Tchaikovsky, Peter Ilich",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Peter Iljitsch Tschaikowsky",
+      "sort_name": "Tschaikowsky, Peter Iljitsch",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Peter Tschaikovsky",
+      "sort_name": "Peter Tschaikovsky",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Petr Ilich Chajkovskij",
+      "sort_name": "Petr Ilich Chajkovskij",
+      "primary": false,
+      "type": "Search hint",
+      "ended": false
+    },
+    {
+      "name": "Piotr Iljitsch Tschaikowski",
+      "sort_name": "Tschaikowski",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Piotr Ilyich Tchaikovsky",
+      "sort_name": "Tchaikovsky, Piotr Ilyich",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Pyotor",
+      "sort_name": "Pyotor",
+      "primary": false,
+      "type": "Search hint",
+      "ended": false
+    },
+    {
+      "name": "Pyotr Il'yich Tchaikovsky",
+      "sort_name": "Pyotr Il'yich Tchaikovsky",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Pyotr Tchaikovsky",
+      "sort_name": "Tchaikovsky, Pyotr",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Tchaikivsky",
+      "sort_name": "Tchaikivsky",
+      "primary": false,
+      "type": "Search hint",
+      "ended": false
+    },
+    {
+      "name": "Tchaikoskvy",
+      "sort_name": "Tchaikoskvy",
+      "primary": false,
+      "type": "Search hint",
+      "ended": false
+    },
+    {
+      "name": "Tchaikovisky",
+      "sort_name": "Tchaikovisky",
+      "primary": false,
+      "type": "Search hint",
+      "ended": false
+    },
+    {
+      "name": "Tchaikovshy",
+      "sort_name": "Tchaikovshy",
+      "primary": false,
+      "type": "Search hint",
+      "ended": false
+    },
+    {
+      "name": "Tchaikovski",
+      "sort_name": "Tchaikovski",
+      "primary": false,
+      "type": "Search hint",
+      "ended": false
+    },
+    {
+      "name": "Tchaikovskij",
+      "sort_name": "Tchaikovskij",
+      "primary": false,
+      "type": "Search hint",
+      "ended": false
+    },
+    {
+      "name": "Tchaikovsky Pyotr Ilyich",
+      "sort_name": "Tchaikovsky P.I.",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Tchaikovskyes",
+      "sort_name": "Tchaikovskyes",
+      "primary": false,
+      "type": "Search hint",
+      "ended": false
+    },
+    {
+      "name": "Tchaikovskys",
+      "sort_name": "Tchaikovskys",
+      "primary": false,
+      "type": "Search hint",
+      "ended": false
+    },
+    {
+      "name": "Tchaikovsly",
+      "sort_name": "Tchaikovsly",
+      "primary": false,
+      "type": "Search hint",
+      "ended": false
+    },
+    {
+      "name": "Tchaikovsy",
+      "sort_name": "Tchaikovsy",
+      "primary": false,
+      "type": "Search hint",
+      "ended": false
+    },
+    {
+      "name": "Tchaikowski",
+      "sort_name": "Tchaikowski",
+      "primary": false,
+      "type": "Search hint",
+      "ended": false
+    },
+    {
+      "name": "Tchaikowsky",
+      "sort_name": "Tchaikowsky",
+      "primary": false,
+      "type": "Search hint",
+      "ended": false
+    },
+    {
+      "name": "Tchailovisky",
+      "sort_name": "Tchailovisky",
+      "primary": false,
+      "type": "Search hint",
+      "ended": false
+    },
+    {
+      "name": "Tchakovsky",
+      "sort_name": "Tchakovsky",
+      "primary": false,
+      "type": "Search hint",
+      "ended": false
+    },
+    {
+      "name": "Tchaïkovki",
+      "sort_name": "Tchaïkovki",
+      "primary": false,
+      "type": "Search hint",
+      "ended": false
+    },
+    {
+      "name": "Tchiakovsky",
+      "sort_name": "Tchiakovsky",
+      "primary": false,
+      "type": "Search hint",
+      "ended": false
+    },
+    {
+      "name": "Tchikovsky",
+      "sort_name": "Tchikovsky",
+      "primary": false,
+      "type": "Search hint",
+      "ended": false
+    },
+    {
+      "name": "Tjakovski",
+      "sort_name": "Tjakovski",
+      "primary": false,
+      "type": "Search hint",
+      "ended": false
+    },
+    {
+      "name": "Tjakovsky",
+      "sort_name": "Tjakovsky",
+      "primary": false,
+      "type": "Search hint",
+      "ended": false
+    },
+    {
+      "name": "Tschaikovsky",
+      "sort_name": "Tschaikovsky",
+      "primary": false,
+      "type": "Search hint",
+      "ended": false
+    },
+    {
+      "name": "Tschaikowski",
+      "sort_name": "Tschaikowski",
+      "primary": false,
+      "type": "Search hint",
+      "ended": false
+    },
+    {
+      "name": "Tschaikowskij",
+      "sort_name": "Tschaikowskij",
+      "primary": false,
+      "type": "Search hint",
+      "ended": false
+    },
+    {
+      "name": "Tschaikowsky",
+      "sort_name": "Tschaikowsky",
+      "primary": false,
+      "type": "Search hint",
+      "ended": false
+    },
+    {
+      "name": "Tsjaikovski",
+      "sort_name": "Tsjaikovski",
+      "primary": false,
+      "type": "Search hint",
+      "ended": false
+    },
+    {
+      "name": "Tsjaikovsky",
+      "sort_name": "Tsjaikovsky",
+      "primary": false,
+      "type": "Search hint",
+      "ended": false
+    },
+    {
+      "name": "Tsjajkovskij",
+      "sort_name": "Tsjajkovskij",
+      "primary": false,
+      "type": "Search hint",
+      "ended": false
+    },
+    {
+      "name": "Txhaikovsky",
+      "sort_name": "Txhaikovsky",
+      "primary": false,
+      "type": "Search hint",
+      "ended": false
+    },
+    {
+      "name": "Èajkovskij",
+      "sort_name": "Èajkovskij",
+      "primary": false,
+      "type": "Search hint",
+      "ended": false
+    },
+    {
+      "name": "Čajkovski",
+      "sort_name": "Čajkovski",
+      "primary": false,
+      "type": "Search hint",
+      "ended": false
+    },
+    {
+      "name": "Петр Ильич Чайковский",
+      "sort_name": "Петр Ильич Чайковский",
+      "primary": false,
+      "type": "Search hint",
+      "ended": false
+    }
+  ]
+}

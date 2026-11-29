@@ -1,0 +1,55 @@
+{
+  "mbid": "7d39f190-c744-3565-8718-dd507afd779a",
+  "name": "Sonata in B minor, K 87, L 33",
+  "type": "Sonata",
+  "languages": [
+    "zxx"
+  ],
+  "attributes": [
+    {
+      "type": "Key",
+      "value": "B minor"
+    }
+  ],
+  "iswcs": [],
+  "aliases": [
+    {
+      "name": "Domenico Scarlatti - Sonata No. 33 in B minor",
+      "sort_name": "Domenico Scarlatti - Sonata No. 33 in B minor",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Sonata No. 87",
+      "sort_name": "Sonata No. 87",
+      "primary": false,
+      "ended": false
+    }
+  ],
+  "relationships": [
+    {
+      "type": "arrangement",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "0da8ad77-b980-431d-ba04-46605cfa8603",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "based on",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "e684dbf9-12b4-4021-9805-7691d27b00f2",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "composer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "95c7a1d1-5cfd-41d5-99f9-0611262de8e1",
+      "attributes": [],
+      "ended": false
+    }
+  ]
+}

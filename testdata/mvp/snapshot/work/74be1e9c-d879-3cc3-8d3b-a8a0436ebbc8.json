@@ -1,0 +1,111 @@
+{
+  "mbid": "74be1e9c-d879-3cc3-8d3b-a8a0436ebbc8",
+  "name": "Concerto for Piano and Orchestra no. 1 in D minor, op. 15: II. Adagio",
+  "languages": [
+    "zxx"
+  ],
+  "attributes": [
+    {
+      "type": "Key",
+      "value": "D major"
+    }
+  ],
+  "iswcs": [],
+  "aliases": [
+    {
+      "name": "Concerto No. 1 for Piano and Orchestra in D minor, Op. 15: II. Adagio",
+      "sort_name": "Concerto No. 1 for Piano and Orchestra in D minor, Op. 15: II. Adagio",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Concerto No. 1 in D Minor, Op. 15: II. Adagio",
+      "sort_name": "Concerto No. 1 in D Minor, Op. 15: II. Adagio",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Concerto pour piano et orchestre No. 1 en ré mineur, Op. 15: II. Adagio",
+      "sort_name": "Concerto pour piano et orchestre No. 1 en ré mineur, Op. 15: II. Adagio",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Klavierkonzert Nr. 1 d-Moll, Op. 15: II. Adagio",
+      "sort_name": "Klavierkonzert Nr. 1 d-Moll, Op. 15: II. Adagio",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Konzert für Klavier und Orchester Nr. 1 D-moll, Op. 15: II. Adagio",
+      "sort_name": "Konzert für Klavier und Orchester Nr. 1 D-moll, Op. 15: II. Adagio",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Konzert für Klavier und Orchester Nr. 1 d-Moll, Op. 15: II. Adagio",
+      "sort_name": "Konzert für Klavier und Orchester Nr. 1 d-Moll, Op. 15: II. Adagio",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Piano Concerto No. 1 in D minor, Op. 15: Adagio",
+      "sort_name": "Piano Concerto No. 1 in D minor, Op. 15: Adagio",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Piano Concerto No. 1 in D minor, Op. 15: II. Adagio",
+      "sort_name": "Piano Concerto No. 1 in D minor, Op. 15: II. Adagio",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Piano Concerto No. 1, Op. 15: II. Adagio",
+      "sort_name": "Piano Concerto No. 1, Op. 15: II. Adagio",
+      "primary": false,
+      "ended": false
+    }
+  ],
+  "relationships": [
+    {
+      "type": "arrangement",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "3f2e4439-1a09-413e-a3eb-2b4f0fe30a8a",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "arrangement",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "a57f5094-b404-44f2-85dd-b65284347a07",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "composer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "c70d12a2-24fe-4f83-a6e6-57d84f8efb51",
+      "attributes": [],
+      "begin": "1854",
+      "end": "1859",
+      "ended": true
+    },
+    {
+      "type": "parts",
+      "direction": "backward",
+      "target_type": "work",
+      "target": "b078677e-f408-4c95-9d48-62cbb3f6f6e1",
+      "attributes": [
+        {
+          "name": "movement"
+        }
+      ],
+      "ended": false,
+      "link_order": 2
+    }
+  ]
+}

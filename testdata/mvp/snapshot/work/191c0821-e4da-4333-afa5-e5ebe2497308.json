@@ -1,0 +1,87 @@
+{
+  "mbid": "191c0821-e4da-4333-afa5-e5ebe2497308",
+  "name": "Piano Concerto in G major, M. 83",
+  "type": "Concerto",
+  "languages": [
+    "zxx"
+  ],
+  "attributes": [
+    {
+      "type": "JASRAC ID",
+      "value": "0C9-0550-1"
+    },
+    {
+      "type": "Key",
+      "value": "G major"
+    }
+  ],
+  "iswcs": [],
+  "aliases": [],
+  "relationships": [
+    {
+      "type": "based on",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "3c1d471a-05fd-380d-a3ff-c53e62af09cd",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "composer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "6fdd3b3e-1ea6-4da9-8d6f-8f8de01c133a",
+      "attributes": [],
+      "begin": "1929",
+      "end": "1931",
+      "ended": true
+    },
+    {
+      "type": "dedication",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "ccc6d27d-1d18-477e-8e99-5085cb8ac7d7",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "parts",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "4b81c3ce-7c5e-3dbd-a0a5-d3744b867d2d",
+      "attributes": [
+        {
+          "name": "movement"
+        }
+      ],
+      "ended": false,
+      "link_order": 1
+    },
+    {
+      "type": "parts",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "95399729-16ca-349c-93f5-c92666a299c1",
+      "attributes": [
+        {
+          "name": "movement"
+        }
+      ],
+      "ended": false,
+      "link_order": 3
+    },
+    {
+      "type": "parts",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "9cd60669-5784-3eba-b475-871f7bbaa4cb",
+      "attributes": [
+        {
+          "name": "movement"
+        }
+      ],
+      "ended": false,
+      "link_order": 2
+    }
+  ]
+}

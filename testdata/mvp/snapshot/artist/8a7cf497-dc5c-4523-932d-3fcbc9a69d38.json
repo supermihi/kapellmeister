@@ -1,0 +1,21 @@
+{
+  "mbid": "8a7cf497-dc5c-4523-932d-3fcbc9a69d38",
+  "name": "Billy Preston",
+  "sort_name": "Preston, Billy",
+  "type": "Person",
+  "gender": "Male",
+  "area": "United States",
+  "begin": "1946-09-02",
+  "end": "2006-06-06",
+  "ended": true,
+  "aliases": [
+    {
+      "name": "Билли Престон",
+      "sort_name": "Престон, Билли",
+      "locale": "ru",
+      "primary": false,
+      "type": "Artist name",
+      "ended": false
+    }
+  ]
+}

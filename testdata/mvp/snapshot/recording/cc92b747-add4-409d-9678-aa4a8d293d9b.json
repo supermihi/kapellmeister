@@ -1,0 +1,55 @@
+{
+  "mbid": "cc92b747-add4-409d-9678-aa4a8d293d9b",
+  "name": "Kreisleriana, op. 16: V. Sehr lebhaft",
+  "length_ms": 184000,
+  "video": false,
+  "artist_credit": [
+    {
+      "artist": "095311b3-786f-4905-af19-03ae6b242a57",
+      "name": "Wilhelm Kempff",
+      "join_phrase": ""
+    }
+  ],
+  "relationships": [
+    {
+      "type": "balance",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "b424c64e-7ec7-42cd-bd0d-d70ac18c9409",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "instrument",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "095311b3-786f-4905-af19-03ae6b242a57",
+      "attributes": [
+        {
+          "name": "piano"
+        }
+      ],
+      "begin": "1956-05-03",
+      "end": "1956-05-03",
+      "ended": true
+    },
+    {
+      "type": "performance",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "4628f2c8-616b-3738-be14-04fb71031886",
+      "attributes": [],
+      "begin": "1956-05-03",
+      "end": "1956-05-03",
+      "ended": true
+    },
+    {
+      "type": "producer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "6f4de7ee-6dee-4335-a509-6e7714b3f54d",
+      "attributes": [],
+      "ended": false
+    }
+  ]
+}

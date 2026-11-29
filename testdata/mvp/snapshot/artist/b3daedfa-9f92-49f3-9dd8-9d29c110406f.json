@@ -1,0 +1,18 @@
+{
+  "mbid": "b3daedfa-9f92-49f3-9dd8-9d29c110406f",
+  "name": "Jeff Jarratt",
+  "sort_name": "Jarratt, Jeff",
+  "comment": "producer",
+  "type": "Person",
+  "gender": "Male",
+  "area": "United Kingdom",
+  "ended": false,
+  "aliases": [
+    {
+      "name": "Jeff Jarrett",
+      "sort_name": "Jarrett, Jeff",
+      "primary": false,
+      "ended": false
+    }
+  ]
+}

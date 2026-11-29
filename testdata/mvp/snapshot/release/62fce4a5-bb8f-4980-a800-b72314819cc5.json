@@ -1,0 +1,124 @@
+{
+  "mbid": "62fce4a5-bb8f-4980-a800-b72314819cc5",
+  "name": "Kind of Blue",
+  "status": "Official",
+  "barcode": "5099706206620",
+  "artist_credit": [
+    {
+      "artist": "561d854a-6a28-4aa7-8c99-323e6ce46c2a",
+      "name": "Miles Davis",
+      "join_phrase": ""
+    }
+  ],
+  "release_group": {
+    "mbid": "8e8a594f-2175-38c7-a871-abb68ec363e7",
+    "name": "Kind of Blue",
+    "primary_type": "Album",
+    "secondary_types": [],
+    "first_release_date": "1959-08-17",
+    "artist_credit": [
+      {
+        "artist": "561d854a-6a28-4aa7-8c99-323e6ce46c2a",
+        "name": "Miles Davis",
+        "join_phrase": ""
+      }
+    ]
+  },
+  "events": [
+    {
+      "date": "1986",
+      "country": "Netherlands"
+    }
+  ],
+  "labels": [
+    {
+      "label": "CBS",
+      "catalog_number": "CDCBS 62066"
+    }
+  ],
+  "medium_count": 1,
+  "relationships": [],
+  "media": [
+    {
+      "position": 1,
+      "format": "CD",
+      "tracks": [
+        {
+          "mbid": "4d3f8a19-060c-4313-9f99-cd0fbfdcd632",
+          "position": 1,
+          "number": "1",
+          "name": "So What",
+          "length_ms": 545426,
+          "artist_credit": [
+            {
+              "artist": "561d854a-6a28-4aa7-8c99-323e6ce46c2a",
+              "name": "Miles Davis",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "60f750f4-d222-46b7-ad5c-905334c9a48a"
+        },
+        {
+          "mbid": "8c63bd32-9b3b-4548-b120-b91eec433706",
+          "position": 2,
+          "number": "2",
+          "name": "Freddie Freeloader",
+          "length_ms": 575800,
+          "artist_credit": [
+            {
+              "artist": "561d854a-6a28-4aa7-8c99-323e6ce46c2a",
+              "name": "Miles Davis",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "852bf62a-29f9-4026-abc5-86d6e973196f"
+        },
+        {
+          "mbid": "32fc6435-4cb9-44ec-a40e-15140ec9aa93",
+          "position": 3,
+          "number": "3",
+          "name": "Blue in Green",
+          "length_ms": 328666,
+          "artist_credit": [
+            {
+              "artist": "561d854a-6a28-4aa7-8c99-323e6ce46c2a",
+              "name": "Miles Davis",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "67a9794c-153a-4a24-82ec-9eace7e208f2"
+        },
+        {
+          "mbid": "2cb60890-d5e4-45b8-b832-a4ec7c486141",
+          "position": 4,
+          "number": "4",
+          "name": "All Blues",
+          "length_ms": 693800,
+          "artist_credit": [
+            {
+              "artist": "561d854a-6a28-4aa7-8c99-323e6ce46c2a",
+              "name": "Miles Davis",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "b7ebe185-21e9-4400-a17a-3d0cee232925"
+        },
+        {
+          "mbid": "291c2b97-72c4-468f-b44a-a6d85d8cf309",
+          "position": 5,
+          "number": "5",
+          "name": "Flamenco Sketches",
+          "length_ms": 564800,
+          "artist_credit": [
+            {
+              "artist": "561d854a-6a28-4aa7-8c99-323e6ce46c2a",
+              "name": "Miles Davis",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "250b3f1d-7620-42a9-87b3-5d1a166e0f2f"
+        }
+      ]
+    }
+  ]
+}

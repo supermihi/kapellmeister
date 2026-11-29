@@ -1,0 +1,247 @@
+{
+  "mbid": "1f9df192-a621-4f54-8850-2c5373b7eac9",
+  "name": "Ludwig van Beethoven",
+  "sort_name": "Beethoven, Ludwig van",
+  "comment": "German composer",
+  "type": "Person",
+  "gender": "Male",
+  "area": "Germany",
+  "begin": "1770-12-17",
+  "end": "1827-03-26",
+  "ended": true,
+  "aliases": [
+    {
+      "name": "Beethoven",
+      "sort_name": "Beethoven",
+      "locale": "en",
+      "primary": false,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "L.Van Beethoven",
+      "sort_name": "Beethoven, L.Van",
+      "locale": "en",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Ludwig van Beethoven",
+      "sort_name": "Beethoven, Ludwig van",
+      "locale": "en",
+      "primary": true,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "ベートーヴェン",
+      "sort_name": "ベートーヴェン",
+      "locale": "ja",
+      "primary": true,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "ルートヴィヒ・ヴァン・ベートーヴェン",
+      "sort_name": "ベートーヴェン ルートヴィヒヴァン",
+      "locale": "ja",
+      "primary": false,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "베토벤",
+      "sort_name": "Beethoven",
+      "locale": "ko",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Liudvigas van Bethovenas",
+      "sort_name": "Bethovenas, Liudvigas van",
+      "locale": "lt",
+      "primary": true,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "L. Van Bēthovens",
+      "sort_name": "Bēthovens, L. Van",
+      "locale": "lv",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Ludvigs van Bēthovens",
+      "sort_name": "Bēthovens, Ludvigs van",
+      "locale": "lv",
+      "primary": true,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "Бетховен",
+      "sort_name": "Beethoven",
+      "locale": "ru",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Л. Бетховен",
+      "sort_name": "Бетховен, Л.",
+      "locale": "ru",
+      "primary": false,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "Людвиг ван Бетховен",
+      "sort_name": "Бетховен, Людвиг ван",
+      "locale": "ru",
+      "primary": true,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "貝多芬",
+      "sort_name": "bèi duō fēn",
+      "locale": "zh_Hant",
+      "primary": true,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "貝多芬",
+      "sort_name": "貝多芬",
+      "locale": "zh_Hant_TW",
+      "primary": true,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "路德維希・范・貝多芬",
+      "sort_name": "路德維希・范・貝多芬",
+      "locale": "zh_Hant_TW",
+      "primary": false,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "Beethoven _ Ludwig Van",
+      "sort_name": "Beethoven _ Ludwig Van",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Beethoven, Ludwig",
+      "sort_name": "Beethoven, Ludwig",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Beethoven, Ludwig Van",
+      "sort_name": "Beethoven, Ludwig Van",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Beethoven, Ludwig Van (1770 - 1827)",
+      "sort_name": "Beethoven, Ludwig Van (1770 - 1827)",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Beethoven, Ludwig Von",
+      "sort_name": "Beethoven, Ludwig Von",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Beethoven, Ludwig van (1770-1827)",
+      "sort_name": "Beethoven, Ludwig van (1770-1827)",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Beethoven, Ludwig van, 1770-1827",
+      "sort_name": "Beethoven, Ludwig van, 1770-1827",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Bethoveen",
+      "sort_name": "Bethoveen",
+      "primary": false,
+      "type": "Search hint",
+      "ended": false
+    },
+    {
+      "name": "L v Beethoven",
+      "sort_name": "L v Beethoven",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "L. Von Beethoven",
+      "sort_name": "Beethoven, L. Von",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "L. van Beethoven",
+      "sort_name": "Beethoven, L. van",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Ludvig Von Beethoven",
+      "sort_name": "Beethoven, Ludvig Von",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Ludvig van Beethoven",
+      "sort_name": "Beethoven, Ludvig van",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Ludwid van Beethoven",
+      "sort_name": "Beethoven, Ludwid van",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Ludwig Beethoven",
+      "sort_name": "Beethoven, Ludwig",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Ludwig Van Beethoven (1770-1827)",
+      "sort_name": "Beethoven, Ludwig Van (1770-1827)",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Ludwig Von Beethoven",
+      "sort_name": "Beethoven, Ludwig Von",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "LvB",
+      "sort_name": "LvB",
+      "primary": false,
+      "type": "Search hint",
+      "ended": false
+    },
+    {
+      "name": "bheetoven",
+      "sort_name": "bheetoven",
+      "primary": false,
+      "type": "Search hint",
+      "ended": false
+    }
+  ]
+}

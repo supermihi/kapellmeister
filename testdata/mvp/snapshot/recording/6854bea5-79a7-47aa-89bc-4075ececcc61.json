@@ -1,0 +1,44 @@
+{
+  "mbid": "6854bea5-79a7-47aa-89bc-4075ececcc61",
+  "name": "Pictures at an Exhibition: XII. Catacoms (Sepulchrum romanum)",
+  "length_ms": 75000,
+  "video": false,
+  "artist_credit": [
+    {
+      "artist": "81269a28-c616-4e87-8942-a6f8e59b68e4",
+      "name": "Vladimir Horowitz",
+      "join_phrase": ""
+    }
+  ],
+  "relationships": [
+    {
+      "type": "instrument",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "81269a28-c616-4e87-8942-a6f8e59b68e4",
+      "target_credit": "Vladimir Horowitz",
+      "attributes": [
+        {
+          "name": "piano"
+        }
+      ],
+      "begin": "1947-11-07",
+      "end": "1947-12-22",
+      "ended": true
+    },
+    {
+      "type": "performance",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "1dbf50aa-cafb-41af-b99d-8ab90ad6eef7",
+      "attributes": [
+        {
+          "name": "partial"
+        }
+      ],
+      "begin": "1947-11-07",
+      "end": "1947-12-22",
+      "ended": true
+    }
+  ]
+}

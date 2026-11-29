@@ -1,0 +1,44 @@
+{
+  "mbid": "ded94a27-cb28-328f-8f86-8d872f868b12",
+  "name": "10 Preludes, op. 23: No. 7 in C minor: Allegro",
+  "languages": [
+    "zxx"
+  ],
+  "attributes": [],
+  "iswcs": [],
+  "aliases": [
+    {
+      "name": "Prelude in C minor, Op. 23 No. 7: Allegro",
+      "sort_name": "Prelude in C minor, Op. 23 No. 7: Allegro",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Prélude in C minor, Op. 23, No. 7",
+      "sort_name": "Prélude in C minor, Op. 23, No. 7",
+      "primary": false,
+      "ended": false
+    }
+  ],
+  "relationships": [
+    {
+      "type": "composer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "44b16e44-da77-4580-b851-0d765904573e",
+      "attributes": [],
+      "begin": "1903",
+      "end": "1903",
+      "ended": true
+    },
+    {
+      "type": "parts",
+      "direction": "backward",
+      "target_type": "work",
+      "target": "820e42e0-a3ea-4d23-981b-16e20ccd87e9",
+      "attributes": [],
+      "ended": false,
+      "link_order": 7
+    }
+  ]
+}

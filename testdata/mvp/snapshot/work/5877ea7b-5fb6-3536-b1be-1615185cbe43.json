@@ -1,0 +1,103 @@
+{
+  "mbid": "5877ea7b-5fb6-3536-b1be-1615185cbe43",
+  "name": "Concerto for Piano and Orchestra no. 4 in G major, op. 58: II. Andante con moto",
+  "languages": [
+    "zxx"
+  ],
+  "attributes": [
+    {
+      "type": "Key",
+      "value": "G major"
+    }
+  ],
+  "iswcs": [],
+  "aliases": [
+    {
+      "name": "Concerto No. 4 for Piano and Orchestra in G major, Op. 58: II. Andante con moto",
+      "sort_name": "Concerto No. 4 for Piano and Orchestra in G major, Op. 58: II. Andante con moto",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Concerto for Piano and Orchestra No. 4 in G major, Op. 58: II. Andante con moto (cadenza: Ludwig van Beethoven)",
+      "sort_name": "Concerto for Piano and Orchestra No. 4 in G major, Op. 58: II. Andante con moto (cadenza: Ludwig van Beethoven)",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Concerto pour piano No. 4 en sol majeur, Op. 58: II. Andante con moto",
+      "sort_name": "Concerto pour piano No. 4 en sol majeur, Op. 58: II. Andante con moto",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Klavierkonzert Nr. 4 G-Dur, Op. 58: II. Andante con moto",
+      "sort_name": "Klavierkonzert Nr. 4 G-Dur, Op. 58: II. Andante con moto",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Konzert für Klavier und Orchester Nr. 4 G-Dur, Op. 58: II. Andante con moto",
+      "sort_name": "Konzert für Klavier und Orchester Nr. 4 G-Dur, Op. 58: II. Andante con moto",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Konzert für Klavier und Orchester Nr. 4 in G-Dur, Op. 58: II. Andante con moto",
+      "sort_name": "Konzert für Klavier und Orchester Nr. 4 in G-Dur, Op. 58: II. Andante con moto",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Piano Concerto No. 4 in G major, Op. 58: II. Andante con molto",
+      "sort_name": "Piano Concerto No. 4 in G major, Op. 58: II. Andante con molto",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Piano Concerto No. 4 in G major, Op. 58: II. Andante con moto",
+      "sort_name": "Piano Concerto No. 4 in G major, Op. 58: II. Andante con moto",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "for Piano No. 4 in G major, Op. 58: II. Andante con moto",
+      "sort_name": "for Piano No. 4 in G major, Op. 58: II. Andante con moto",
+      "primary": false,
+      "ended": false
+    }
+  ],
+  "relationships": [
+    {
+      "type": "arrangement",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "0d9dc0cc-6f13-4c18-b722-ee4d058a4210",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "composer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "1f9df192-a621-4f54-8850-2c5373b7eac9",
+      "attributes": [],
+      "begin": "1804",
+      "end": "1807",
+      "ended": true
+    },
+    {
+      "type": "parts",
+      "direction": "backward",
+      "target_type": "work",
+      "target": "2dd17c0c-8b35-41a3-b23d-e47786277fb4",
+      "attributes": [
+        {
+          "name": "movement"
+        }
+      ],
+      "ended": false,
+      "link_order": 2
+    }
+  ]
+}

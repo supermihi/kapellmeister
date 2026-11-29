@@ -1,0 +1,74 @@
+{
+  "mbid": "9727e632-c228-47f8-a7ae-398df94f00c7",
+  "name": "The Beat",
+  "sort_name": "Beat, The",
+  "comment": "UK ska band aka The English Beat",
+  "type": "Group",
+  "area": "United Kingdom",
+  "begin": "1979-03",
+  "ended": false,
+  "aliases": [
+    {
+      "name": "The British Beat",
+      "sort_name": "British Beat, The",
+      "locale": "en_AU",
+      "primary": true,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "The English Beat",
+      "sort_name": "English Beat, The",
+      "locale": "en_CA",
+      "primary": true,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "The Beat",
+      "sort_name": "Beat, The",
+      "locale": "en_GB",
+      "primary": true,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "English Beat",
+      "sort_name": "English Beat",
+      "locale": "en_US",
+      "primary": false,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "The Beat Starring Dave Wakeling",
+      "sort_name": "Beat Starring Dave Wakeling, The",
+      "locale": "en_US",
+      "primary": false,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "The English Beat",
+      "sort_name": "English Beat, The",
+      "locale": "en_US",
+      "primary": true,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "The English Beat Starring Dave Wakeling",
+      "sort_name": "English Beat Starring Dave Wakeling, The",
+      "locale": "en_US",
+      "primary": false,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "The Beat starring Dave Wakeling",
+      "sort_name": "Beat starring Dave Wakeling, The",
+      "primary": false,
+      "ended": false
+    }
+  ]
+}

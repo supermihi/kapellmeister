@@ -1,0 +1,285 @@
+{
+  "mbid": "d74365b0-288d-3b85-b344-7f9f603378b6",
+  "name": "Revolver",
+  "comment": "stereo",
+  "status": "Official",
+  "barcode": "077774644129",
+  "artist_credit": [
+    {
+      "artist": "b10bbbfc-cf9e-42e0-be17-e2c3e1d2600d",
+      "name": "The Beatles",
+      "join_phrase": ""
+    }
+  ],
+  "release_group": {
+    "mbid": "72d15666-99a7-321e-b1f3-a3f8c09dff9f",
+    "name": "Revolver",
+    "primary_type": "Album",
+    "secondary_types": [],
+    "first_release_date": "1966-08-05",
+    "artist_credit": [
+      {
+        "artist": "b10bbbfc-cf9e-42e0-be17-e2c3e1d2600d",
+        "name": "The Beatles",
+        "join_phrase": ""
+      }
+    ]
+  },
+  "events": [
+    {
+      "date": "1987-04-30",
+      "country": "United Kingdom"
+    }
+  ],
+  "labels": [
+    {
+      "label": "Parlophone",
+      "catalog_number": "CDP 7 46441 2"
+    }
+  ],
+  "medium_count": 1,
+  "relationships": [
+    {
+      "type": "design",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "3f114714-880f-46d7-8240-c873b4d3f3b6",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "engineer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "3ff7a3d9-a800-4de4-94a6-41a35c96c0ae",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "photography",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "bdcb5fb9-60d1-4d60-ad9a-378f6e3b8101",
+      "attributes": [],
+      "ended": false
+    }
+  ],
+  "media": [
+    {
+      "position": 1,
+      "format": "CD",
+      "tracks": [
+        {
+          "mbid": "5f3549a6-db68-3410-8bc8-3207f50a78c7",
+          "position": 1,
+          "number": "1",
+          "name": "Taxman",
+          "length_ms": 161000,
+          "artist_credit": [
+            {
+              "artist": "b10bbbfc-cf9e-42e0-be17-e2c3e1d2600d",
+              "name": "The Beatles",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "fc95bdb1-14ba-42fd-ab93-905d81b432b3"
+        },
+        {
+          "mbid": "8c78cb12-386a-3b5a-8e8c-fe9a6c545f4e",
+          "position": 2,
+          "number": "2",
+          "name": "Eleanor Rigby",
+          "length_ms": 130000,
+          "artist_credit": [
+            {
+              "artist": "b10bbbfc-cf9e-42e0-be17-e2c3e1d2600d",
+              "name": "The Beatles",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "424c10aa-a857-4dc6-872e-2a8fb0b707f3"
+        },
+        {
+          "mbid": "a2213f36-ecaf-3879-b726-0bc70169436c",
+          "position": 3,
+          "number": "3",
+          "name": "I’m Only Sleeping",
+          "length_ms": 184000,
+          "artist_credit": [
+            {
+              "artist": "b10bbbfc-cf9e-42e0-be17-e2c3e1d2600d",
+              "name": "The Beatles",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "4f2dee49-a3cf-4101-abbc-f98eb11422cc"
+        },
+        {
+          "mbid": "0dff8b22-0ae5-3c19-8750-c01ea6e85924",
+          "position": 4,
+          "number": "4",
+          "name": "Love You To",
+          "length_ms": 183000,
+          "artist_credit": [
+            {
+              "artist": "b10bbbfc-cf9e-42e0-be17-e2c3e1d2600d",
+              "name": "The Beatles",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "8d89f4a0-ce99-4336-b460-c1989210f834"
+        },
+        {
+          "mbid": "bcba24e1-467b-33e6-9e14-ffaa6b1f8289",
+          "position": 5,
+          "number": "5",
+          "name": "Here, There and Everywhere",
+          "length_ms": 148000,
+          "artist_credit": [
+            {
+              "artist": "b10bbbfc-cf9e-42e0-be17-e2c3e1d2600d",
+              "name": "The Beatles",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "0bc0d92b-5b30-4f51-9da0-6164bbf7f448"
+        },
+        {
+          "mbid": "42c71791-0b39-3e75-b41f-cdaffcad3fbb",
+          "position": 6,
+          "number": "6",
+          "name": "Yellow Submarine",
+          "length_ms": 162000,
+          "artist_credit": [
+            {
+              "artist": "b10bbbfc-cf9e-42e0-be17-e2c3e1d2600d",
+              "name": "The Beatles",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "b2181aae-5cba-496c-bb0c-b4cc0109ebf8"
+        },
+        {
+          "mbid": "cef337b1-da10-3b71-b3ac-e6401512e66a",
+          "position": 7,
+          "number": "7",
+          "name": "She Said She Said",
+          "length_ms": 159000,
+          "artist_credit": [
+            {
+              "artist": "b10bbbfc-cf9e-42e0-be17-e2c3e1d2600d",
+              "name": "The Beatles",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "9e50d1db-d2f1-4ef2-bfa9-1eb7a71af489"
+        },
+        {
+          "mbid": "49d1d2ad-1ff8-3156-8f10-77548da32b10",
+          "position": 8,
+          "number": "8",
+          "name": "Good Day Sunshine",
+          "length_ms": 132000,
+          "artist_credit": [
+            {
+              "artist": "b10bbbfc-cf9e-42e0-be17-e2c3e1d2600d",
+              "name": "The Beatles",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "809947a1-4836-46e1-9b59-bdd30e611e5a"
+        },
+        {
+          "mbid": "d6924440-ff40-3ad2-985d-827c74b94b96",
+          "position": 9,
+          "number": "9",
+          "name": "And Your Bird Can Sing",
+          "length_ms": 124000,
+          "artist_credit": [
+            {
+              "artist": "b10bbbfc-cf9e-42e0-be17-e2c3e1d2600d",
+              "name": "The Beatles",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "a2f688ec-9842-4080-898f-01bac56bd495"
+        },
+        {
+          "mbid": "28f625be-a2bc-3a55-8298-67aab9ea3494",
+          "position": 10,
+          "number": "10",
+          "name": "For No One",
+          "length_ms": 124000,
+          "artist_credit": [
+            {
+              "artist": "b10bbbfc-cf9e-42e0-be17-e2c3e1d2600d",
+              "name": "The Beatles",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "c7580771-2c10-43dc-8833-1da0d46980f0"
+        },
+        {
+          "mbid": "4787b3eb-ed75-3973-a577-61e6f402ab6a",
+          "position": 11,
+          "number": "11",
+          "name": "Doctor Robert",
+          "length_ms": 137000,
+          "artist_credit": [
+            {
+              "artist": "b10bbbfc-cf9e-42e0-be17-e2c3e1d2600d",
+              "name": "The Beatles",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "59e6487b-6c90-4e2a-82db-2e6a75afdb7e"
+        },
+        {
+          "mbid": "0058a7de-c177-399d-90fd-ba9dccbba974",
+          "position": 12,
+          "number": "12",
+          "name": "I Want to Tell You",
+          "length_ms": 152000,
+          "artist_credit": [
+            {
+              "artist": "b10bbbfc-cf9e-42e0-be17-e2c3e1d2600d",
+              "name": "The Beatles",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "f80f65f4-3d60-4036-82c3-4be412bb3b6c"
+        },
+        {
+          "mbid": "c7ca0dc7-ad3d-3eff-9add-f93ffc7fc5e2",
+          "position": 13,
+          "number": "13",
+          "name": "Got to Get You Into My Life",
+          "length_ms": 153000,
+          "artist_credit": [
+            {
+              "artist": "b10bbbfc-cf9e-42e0-be17-e2c3e1d2600d",
+              "name": "The Beatles",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "94daa927-6dbf-4a62-b6a5-77dd10e05be0"
+        },
+        {
+          "mbid": "b3c8c98c-49cd-370e-b732-bb86ba94512b",
+          "position": 14,
+          "number": "14",
+          "name": "Tomorrow Never Knows",
+          "length_ms": 177000,
+          "artist_credit": [
+            {
+              "artist": "b10bbbfc-cf9e-42e0-be17-e2c3e1d2600d",
+              "name": "The Beatles",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "fe5faa4b-3f74-4bdd-b508-5d11e36df7ff"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "mbid": "81269a28-c616-4e87-8942-a6f8e59b68e4",
+  "name": "Vladimir Horowitz",
+  "sort_name": "Horowitz, Vladimir",
+  "comment": "Ukrainian‐American pianist and composer",
+  "type": "Person",
+  "gender": "Male",
+  "area": "United States",
+  "begin": "1903-09-18",
+  "end": "1989-11-05",
+  "ended": true,
+  "aliases": [
+    {
+      "name": "Vladimir Horowitz",
+      "sort_name": "Horowitz, Vladimir",
+      "locale": "en",
+      "primary": true,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "ウラディミール・ホロヴィッツ",
+      "sort_name": "ウラディミール・ホロヴィッツ",
+      "locale": "ja",
+      "primary": true,
+      "ended": false
+    },
+    {
+      "name": "Vladimir Horowitz",
+      "sort_name": "Horowitz, Vladimir",
+      "locale": "sv",
+      "primary": true,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "Horowitz",
+      "sort_name": "Horowitz",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Horowitz, Vladimir",
+      "sort_name": "Horowitz, Vladimir",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Vladimir Horowitz",
+      "sort_name": "Vladimir Horowitz",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Vladimir Samoylovich Horowitz",
+      "sort_name": "Horowitz, Vladimir Samoylovich",
+      "primary": false,
+      "type": "Legal name",
+      "ended": false
+    },
+    {
+      "name": "Владимир Самойлович Горовиц",
+      "sort_name": "Горовиц, Владимир Самойлович",
+      "primary": false,
+      "type": "Legal name",
+      "ended": false
+    },
+    {
+      "name": "Володимир Самійлович Горовиць",
+      "sort_name": "Володимир Самійлович Горовиць",
+      "primary": false,
+      "ended": false
+    }
+  ]
+}

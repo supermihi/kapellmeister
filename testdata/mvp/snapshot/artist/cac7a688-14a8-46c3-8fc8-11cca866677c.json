@@ -1,0 +1,19 @@
+{
+  "mbid": "cac7a688-14a8-46c3-8fc8-11cca866677c",
+  "name": "Calvin Johnson",
+  "sort_name": "Johnson, Calvin",
+  "comment": "US guitarist, vocalist, songwriter, producer & DJ",
+  "type": "Person",
+  "gender": "Male",
+  "area": "United States",
+  "begin": "1962-11-01",
+  "ended": false,
+  "aliases": [
+    {
+      "name": "Calvin Johnston",
+      "sort_name": "Calvin Johnston",
+      "primary": false,
+      "ended": false
+    }
+  ]
+}

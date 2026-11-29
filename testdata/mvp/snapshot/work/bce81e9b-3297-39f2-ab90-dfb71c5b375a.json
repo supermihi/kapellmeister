@@ -1,0 +1,70 @@
+{
+  "mbid": "bce81e9b-3297-39f2-ab90-dfb71c5b375a",
+  "name": "Lied ohne Worte G-Dur, op. 62 Nr. 1",
+  "languages": [
+    "zxx"
+  ],
+  "attributes": [
+    {
+      "type": "Key",
+      "value": "G major"
+    }
+  ],
+  "iswcs": [],
+  "aliases": [
+    {
+      "name": "Song Without Words in G major, Op. 62 No. 1",
+      "sort_name": "Song Without Words in G major, Op. 62 No. 1",
+      "locale": "en",
+      "primary": true,
+      "ended": false
+    },
+    {
+      "name": "May Breezes from \"Songs Without Words\"",
+      "sort_name": "May Breezes from \"Songs Without Words\"",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Song Without Words Book Five, op. 62: No. 1 in G major - Andante espressivo",
+      "sort_name": "Song Without Words Book Five, op. 62: No. 1 in G major - Andante espressivo",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Songs Without Words, Op. 62: No. 1 in G major \"May Breezes\"",
+      "sort_name": "Songs Without Words, Op. 62: No. 1 in G major \"May Breezes\"",
+      "primary": false,
+      "ended": false
+    }
+  ],
+  "relationships": [
+    {
+      "type": "arrangement",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "755e2a7b-ab2f-4828-9f0e-200c82eec808",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "composer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "0e85eb79-1c05-44ba-827c-7b259a3d941a",
+      "attributes": [],
+      "begin": "1842",
+      "end": "1844",
+      "ended": true
+    },
+    {
+      "type": "parts",
+      "direction": "backward",
+      "target_type": "work",
+      "target": "fe2e9ed4-1a06-4dee-9b5d-7cade7072c93",
+      "attributes": [],
+      "ended": false,
+      "link_order": 1
+    }
+  ]
+}

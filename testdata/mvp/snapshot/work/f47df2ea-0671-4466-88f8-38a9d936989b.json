@@ -1,0 +1,91 @@
+{
+  "mbid": "f47df2ea-0671-4466-88f8-38a9d936989b",
+  "name": "Symphony no. 5 in C minor, S. 464 no. 5",
+  "comment": "for piano solo, Liszt",
+  "languages": [
+    "zxx"
+  ],
+  "attributes": [],
+  "iswcs": [],
+  "aliases": [],
+  "relationships": [
+    {
+      "type": "arrangement",
+      "direction": "backward",
+      "target_type": "work",
+      "target": "d03bff61-26fc-301b-98ac-4d8e85771cbc",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "arranger",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "2cd475bb-1abd-40c4-9904-6d4b691c752c",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "composer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "1f9df192-a621-4f54-8850-2c5373b7eac9",
+      "attributes": [],
+      "begin": "1804",
+      "end": "1808",
+      "ended": true
+    },
+    {
+      "type": "parts",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "66dd99d1-7b15-40c4-8873-c16182e18b64",
+      "attributes": [
+        {
+          "name": "movement"
+        }
+      ],
+      "ended": false,
+      "link_order": 4
+    },
+    {
+      "type": "parts",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "6861fd94-7537-48e1-ab3e-a6f637aed481",
+      "attributes": [
+        {
+          "name": "movement"
+        }
+      ],
+      "ended": false,
+      "link_order": 2
+    },
+    {
+      "type": "parts",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "9145caa8-6b3c-4781-be85-817d6046baa2",
+      "attributes": [
+        {
+          "name": "movement"
+        }
+      ],
+      "ended": false,
+      "link_order": 3
+    },
+    {
+      "type": "parts",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "91851de6-c168-3707-8b96-20c6bf2fdb11",
+      "attributes": [
+        {
+          "name": "movement"
+        }
+      ],
+      "ended": false,
+      "link_order": 1
+    }
+  ]
+}

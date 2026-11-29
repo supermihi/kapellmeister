@@ -1,0 +1,92 @@
+{
+  "mbid": "d99878bf-924d-3709-b4f0-9e573014b3fd",
+  "name": "Concerto for Piano and Orchestra in A minor, op. 54: III. Allegro vivace",
+  "languages": [
+    "zxx"
+  ],
+  "attributes": [],
+  "iswcs": [],
+  "aliases": [
+    {
+      "name": "Concerto for Piano in A minor, Op. 54: III. Allegro vivace",
+      "sort_name": "Concerto for Piano in A minor, Op. 54: III. Allegro vivace",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Concerto per pianoforte e orchestra in La minore, Op. 54: III. Allegro vivace",
+      "sort_name": "Concerto per pianoforte e orchestra in La minore, Op. 54: III. Allegro vivace",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Klavierkonzert a-Moll, Op. 54: III. Allegro vivace",
+      "sort_name": "Klavierkonzert a-Moll, Op. 54: III. Allegro vivace",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Klavierkonzert a-Moll, Op. 54: III. Allegro vivace",
+      "sort_name": "Klavierkonzert a-Moll, Op. 54: III. Allegro vivace",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Konzert für Klavier und Orchester a-Moll Op. 54: III. Allegro vivace",
+      "sort_name": "Konzert für Klavier und Orchester a-Moll Op. 54: III. Allegro vivace",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Konzert für Klavier und Orchester a-Moll, Op. 54: III. Allegro vivace",
+      "sort_name": "Konzert für Klavier und Orchester a-Moll, Op. 54: III. Allegro vivace",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Piano Concerto in A minor, Op. 54: III. Allegro vivace",
+      "sort_name": "Piano Concerto in A minor, Op. 54: III. Allegro vivace",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Piano Concerto in A minor, Op. 54: IV. Allegro vivace",
+      "sort_name": "Piano Concerto in A minor, Op. 54: IV. Allegro vivace",
+      "primary": false,
+      "ended": false
+    }
+  ],
+  "relationships": [
+    {
+      "type": "arrangement",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "8404f091-9d49-43c5-b222-b12ff05861f8",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "composer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "3cd3882c-00f8-4362-a0c2-ad89ed248533",
+      "attributes": [],
+      "begin": "1845",
+      "end": "1845",
+      "ended": true
+    },
+    {
+      "type": "parts",
+      "direction": "backward",
+      "target_type": "work",
+      "target": "0883b91a-f2c5-32b1-befb-f009af0ffbd7",
+      "attributes": [
+        {
+          "name": "movement"
+        }
+      ],
+      "ended": false,
+      "link_order": 3
+    }
+  ]
+}

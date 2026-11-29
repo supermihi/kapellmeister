@@ -1,0 +1,72 @@
+{
+  "mbid": "42a8f507-8412-4611-854f-926571049fa0",
+  "name": "George Harrison",
+  "sort_name": "Harrison, George",
+  "comment": "The Beatles",
+  "type": "Person",
+  "gender": "Male",
+  "area": "United Kingdom",
+  "begin": "1943-02-24",
+  "end": "2001-11-29",
+  "ended": true,
+  "aliases": [
+    {
+      "name": "G. Harrison",
+      "sort_name": "Harrison, G.",
+      "locale": "en",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "George Harrison",
+      "sort_name": "Harrison, George",
+      "locale": "en",
+      "primary": true,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "Джордж Харрисон",
+      "sort_name": "Харрисон, Джордж",
+      "locale": "ru",
+      "primary": true,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "George Harrison MBE",
+      "sort_name": "George Harrison MBE",
+      "primary": false,
+      "type": "Legal name",
+      "ended": false
+    },
+    {
+      "name": "George Harrison and Friends",
+      "sort_name": "George Harrison and Friends",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "George Harrysong",
+      "sort_name": "George Harrysong",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Nelson Wilbury",
+      "sort_name": "Wilbury, Nelson",
+      "primary": false,
+      "begin": "1988",
+      "end": "1988",
+      "ended": true
+    },
+    {
+      "name": "Spike Wilbury",
+      "sort_name": "Wilbury, Spike",
+      "primary": false,
+      "begin": "1990",
+      "end": "1990",
+      "ended": true
+    }
+  ]
+}

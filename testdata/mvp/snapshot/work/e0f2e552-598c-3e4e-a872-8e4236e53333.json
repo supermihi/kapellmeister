@@ -1,0 +1,83 @@
+{
+  "mbid": "e0f2e552-598c-3e4e-a872-8e4236e53333",
+  "name": "Sonata for Piano no. 8 in A minor, K. 300d/310: III. Presto",
+  "languages": [
+    "zxx"
+  ],
+  "attributes": [
+    {
+      "type": "Key",
+      "value": "A minor"
+    }
+  ],
+  "iswcs": [],
+  "aliases": [
+    {
+      "name": "Klaviersonate a-moll KV310: III. Presto",
+      "sort_name": "Klaviersonate a-moll KV310: III. Presto",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Piano Sonata No. 8 In A minor, K. 310: III. Presto",
+      "sort_name": "Piano Sonata No. 8 In A minor, K. 310: III. Presto",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Piano Sonata No. 8 in A minor, K. 300d/310: III. Presto",
+      "sort_name": "Piano Sonata No. 8 in A minor, K. 300d/310: III. Presto",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Piano Sonata No. 8 in A minor, K. 310: III. Presto",
+      "sort_name": "Piano Sonata No. 8 in A minor, K. 310: III. Presto",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Sonata No. 8 in A minor, K. 310: III. Presto",
+      "sort_name": "Sonata No. 8 in A minor, K. 310: III. Presto",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Sonata for Piano No. 8 in A minor, K. 310 (300d): III. Presto",
+      "sort_name": "Sonata for Piano No. 8 in A minor, K. 310 (300d): III. Presto",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Sonata in A minor, K. 310: III. Presto",
+      "sort_name": "Sonata in A minor, K. 310: III. Presto",
+      "primary": false,
+      "ended": false
+    }
+  ],
+  "relationships": [
+    {
+      "type": "composer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "b972f589-fb0e-474e-b64a-803b0364fa75",
+      "attributes": [],
+      "begin": "1778",
+      "end": "1778",
+      "ended": true
+    },
+    {
+      "type": "parts",
+      "direction": "backward",
+      "target_type": "work",
+      "target": "53b2287b-e013-4c53-8498-6ab35c5de503",
+      "attributes": [
+        {
+          "name": "movement"
+        }
+      ],
+      "ended": false,
+      "link_order": 3
+    }
+  ]
+}

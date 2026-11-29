@@ -1,0 +1,86 @@
+{
+  "mbid": "db11a41a-a099-37f4-99dc-262c1ca09bb1",
+  "name": "Kreisleriana, op. 16: III. Sehr aufgeregt",
+  "languages": [
+    "zxx"
+  ],
+  "attributes": [],
+  "iswcs": [],
+  "aliases": [
+    {
+      "name": "Kreisleriana, Op. 16 No. 3: Sehr aufgeregt",
+      "sort_name": "Kreisleriana, Op. 16 No. 3: Sehr aufgeregt",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Kreisleriana, Op. 16 No. 3: Sehr aufgeregt. Molto agitato",
+      "sort_name": "Kreisleriana, Op. 16 No. 3: Sehr aufgeregt. Molto agitato",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Kreisleriana, Op. 16 Nr. 3: Sehr aufgeregt",
+      "sort_name": "Kreisleriana, Op. 16 Nr. 3: Sehr aufgeregt",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Kreisleriana, Op. 16: III. Molto agitato",
+      "sort_name": "Kreisleriana, Op. 16: III. Molto agitato",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Kreisleriana, Op. 16: III. Sehr Aufgeregt - Etwas Langsamer - Erstes Tempo",
+      "sort_name": "Kreisleriana, Op. 16: III. Sehr Aufgeregt - Etwas Langsamer - Erstes Tempo",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Kreisleriana, Op. 16: III. Sehr aufgeregt (Molto Agitato)",
+      "sort_name": "Kreisleriana, Op. 16: III. Sehr aufgeregt (Molto Agitato)",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Kreisleriana, Op. 16: III. Sehr aufgeregt. Molto agitato",
+      "sort_name": "Kreisleriana, Op. 16: III. Sehr aufgeregt. Molto agitato",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Kreisleriana, Op. 16: III. Très agité",
+      "sort_name": "Kreisleriana, Op. 16: III. Très agité",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Kreisleriana, Op. 16: Sehr aufgeregt",
+      "sort_name": "Kreisleriana, Op. 16: Sehr aufgeregt",
+      "primary": false,
+      "ended": false
+    }
+  ],
+  "relationships": [
+    {
+      "type": "composer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "3cd3882c-00f8-4362-a0c2-ad89ed248533",
+      "attributes": [],
+      "begin": "1838-04",
+      "end": "1838-04",
+      "ended": true
+    },
+    {
+      "type": "parts",
+      "direction": "backward",
+      "target_type": "work",
+      "target": "103b79e5-1115-464b-9d71-834aee584633",
+      "attributes": [],
+      "ended": false,
+      "link_order": 3
+    }
+  ]
+}

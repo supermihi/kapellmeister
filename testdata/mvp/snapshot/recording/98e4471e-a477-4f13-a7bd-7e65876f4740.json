@@ -1,0 +1,39 @@
+{
+  "mbid": "98e4471e-a477-4f13-a7bd-7e65876f4740",
+  "name": "Carnaval, Op. 9: XIII. Estrella",
+  "length_ms": 42173,
+  "video": false,
+  "artist_credit": [
+    {
+      "artist": "3905011f-ac59-4d50-9095-1545a9944de8",
+      "name": "Claudio Arrau",
+      "join_phrase": ""
+    }
+  ],
+  "relationships": [
+    {
+      "type": "instrument",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "3905011f-ac59-4d50-9095-1545a9944de8",
+      "attributes": [
+        {
+          "name": "piano"
+        }
+      ],
+      "begin": "1966-09",
+      "end": "1966-09",
+      "ended": true
+    },
+    {
+      "type": "performance",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "c2b90f64-f500-35d0-858b-880b0cba10bf",
+      "attributes": [],
+      "begin": "1966-09",
+      "end": "1966-09",
+      "ended": true
+    }
+  ]
+}

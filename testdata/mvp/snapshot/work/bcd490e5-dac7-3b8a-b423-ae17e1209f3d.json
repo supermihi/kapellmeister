@@ -1,0 +1,242 @@
+{
+  "mbid": "bcd490e5-dac7-3b8a-b423-ae17e1209f3d",
+  "name": "Come Together",
+  "type": "Song",
+  "languages": [
+    "eng"
+  ],
+  "attributes": [
+    {
+      "type": "ACAM ID",
+      "value": "3383356"
+    },
+    {
+      "type": "ACDAM ID",
+      "value": "938997"
+    },
+    {
+      "type": "AGADU ID",
+      "value": "6066810"
+    },
+    {
+      "type": "AKM ID",
+      "value": "17762101"
+    },
+    {
+      "type": "APA ID",
+      "value": "5244693"
+    },
+    {
+      "type": "APDAYC ID",
+      "value": "9008973"
+    },
+    {
+      "type": "APRA ID",
+      "value": "GW01110002"
+    },
+    {
+      "type": "ASCAP ID",
+      "value": "330174155"
+    },
+    {
+      "type": "BMI ID",
+      "value": "233082"
+    },
+    {
+      "type": "BUMA/STEMRA ID",
+      "value": "W-000239681"
+    },
+    {
+      "type": "COMPASS ID",
+      "value": "10083367"
+    },
+    {
+      "type": "COMPASS ID",
+      "value": "1973254"
+    },
+    {
+      "type": "COMPASS ID",
+      "value": "4640548"
+    },
+    {
+      "type": "ECAD ID",
+      "value": "15193"
+    },
+    {
+      "type": "GEMA ID",
+      "value": "633229-001"
+    },
+    {
+      "type": "JASRAC ID",
+      "value": "0C2-2090-7"
+    },
+    {
+      "type": "PRS tune code",
+      "value": "34944A"
+    },
+    {
+      "type": "SABAM ID",
+      "value": "001127900"
+    },
+    {
+      "type": "SACEM ID",
+      "value": "62 084 587 11"
+    },
+    {
+      "type": "SACM ID",
+      "value": "015589179"
+    },
+    {
+      "type": "SACVEN ID",
+      "value": "3269241"
+    },
+    {
+      "type": "SADAIC ID",
+      "value": "231886"
+    },
+    {
+      "type": "SAYCE ID",
+      "value": "11938107"
+    },
+    {
+      "type": "SAYCE ID",
+      "value": "1366459"
+    },
+    {
+      "type": "SAYCO ID",
+      "value": "1366459"
+    },
+    {
+      "type": "SGAE ID",
+      "value": "2.068.129"
+    },
+    {
+      "type": "SIAE ID",
+      "value": "77200105900"
+    },
+    {
+      "type": "SOCAN ID",
+      "value": "12078201"
+    },
+    {
+      "type": "SOCAN ID",
+      "value": "71823369"
+    },
+    {
+      "type": "SUISA ID",
+      "value": "000015 175 35"
+    }
+  ],
+  "iswcs": [
+    "T-010.797.648-6",
+    "T-900.009.636-6"
+  ],
+  "aliases": [
+    {
+      "name": "Come Together (1982 Revelations remix)",
+      "sort_name": "Come Together (1982 Revelations remix)",
+      "primary": false,
+      "ended": false
+    }
+  ],
+  "relationships": [
+    {
+      "type": "based on",
+      "direction": "backward",
+      "target_type": "work",
+      "target": "382bf890-465f-3001-8ce3-3e2ff0a28096",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "based on",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "3ee9c0f5-b442-4ec1-bd16-2aecf162ff8e",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "based on",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "ce287ef5-62e1-4f33-8de3-3ff3c54a7fa8",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "medley",
+      "direction": "backward",
+      "target_type": "work",
+      "target": "1fba3393-4264-4866-bd70-0bd5613a9b05",
+      "attributes": [],
+      "ended": false,
+      "link_order": 1
+    },
+    {
+      "type": "medley",
+      "direction": "backward",
+      "target_type": "work",
+      "target": "2da48a64-c9d4-4902-9926-b31881ddd183",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "medley",
+      "direction": "backward",
+      "target_type": "work",
+      "target": "ccd55d19-3a77-4786-b289-ac00c6addd8e",
+      "attributes": [],
+      "ended": false,
+      "link_order": 17
+    },
+    {
+      "type": "musical quotation",
+      "direction": "backward",
+      "target_type": "work",
+      "target": "3815ece0-7480-3c17-bca1-ba7ccf57851b",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "other version",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "5b34aedb-1176-421e-9390-391dab834760",
+      "attributes": [
+        {
+          "name": "translated"
+        }
+      ],
+      "ended": false
+    },
+    {
+      "type": "other version",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "663b4f8f-f39f-4491-bf41-db0727c49fbb",
+      "attributes": [
+        {
+          "name": "translated"
+        }
+      ],
+      "ended": false
+    },
+    {
+      "type": "writer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "4d5447d7-c61c-4120-ba1b-d7f471d385b9",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "writer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "ba550d0e-adac-4864-b88b-407cab5e76af",
+      "attributes": [],
+      "ended": false
+    }
+  ]
+}

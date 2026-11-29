@@ -1,0 +1,172 @@
+{
+  "mbid": "500ecdf1-a82e-3afc-9268-382bacca0923",
+  "name": "Freddie Freeloader",
+  "comment": "original Miles Davis instrumental version",
+  "languages": [
+    "zxx"
+  ],
+  "attributes": [
+    {
+      "type": "AGADU ID",
+      "value": "6216467"
+    },
+    {
+      "type": "AKM ID",
+      "value": "13749001"
+    },
+    {
+      "type": "AKM ID",
+      "value": "832081301"
+    },
+    {
+      "type": "AMRA ID",
+      "value": "AWK207414"
+    },
+    {
+      "type": "APA ID",
+      "value": "3928175"
+    },
+    {
+      "type": "APDAYC ID",
+      "value": "149741"
+    },
+    {
+      "type": "APRA ID",
+      "value": "GW00243420"
+    },
+    {
+      "type": "BMI ID",
+      "value": "442655"
+    },
+    {
+      "type": "BUMA/STEMRA ID",
+      "value": "W-000189160"
+    },
+    {
+      "type": "COMPASS ID",
+      "value": "10608995"
+    },
+    {
+      "type": "COMPASS ID",
+      "value": "18870926"
+    },
+    {
+      "type": "COMPASS ID",
+      "value": "2620786"
+    },
+    {
+      "type": "COMPASS ID",
+      "value": "9481925"
+    },
+    {
+      "type": "ECAD ID",
+      "value": "24219232"
+    },
+    {
+      "type": "ECAD ID",
+      "value": "5037583"
+    },
+    {
+      "type": "ECAD ID",
+      "value": "5130424"
+    },
+    {
+      "type": "ECAD ID",
+      "value": "6594553"
+    },
+    {
+      "type": "GEMA ID",
+      "value": "10386179-001"
+    },
+    {
+      "type": "JASRAC ID",
+      "value": "0F0-5732-2"
+    },
+    {
+      "type": "PRS tune code",
+      "value": "43042E"
+    },
+    {
+      "type": "SABAM ID",
+      "value": "091681100"
+    },
+    {
+      "type": "SACEM ID",
+      "value": "82 120 435 11"
+    },
+    {
+      "type": "SACM ID",
+      "value": "057526368"
+    },
+    {
+      "type": "SADAIC ID",
+      "value": "799804"
+    },
+    {
+      "type": "SAYCE ID",
+      "value": "5287397"
+    },
+    {
+      "type": "SAYCO ID",
+      "value": "5287397"
+    },
+    {
+      "type": "SGAE ID",
+      "value": "17.022.263"
+    },
+    {
+      "type": "SGAE ID",
+      "value": "707.671"
+    },
+    {
+      "type": "SIAE ID",
+      "value": "66200469900"
+    },
+    {
+      "type": "SOCAN ID",
+      "value": "12144962"
+    },
+    {
+      "type": "SOCAN ID",
+      "value": "72436700"
+    },
+    {
+      "type": "SPA ID",
+      "value": "49253"
+    },
+    {
+      "type": "SUISA ID",
+      "value": "000139 205 13"
+    }
+  ],
+  "iswcs": [
+    "T-073.092.747-5"
+  ],
+  "aliases": [],
+  "relationships": [
+    {
+      "type": "composer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "561d854a-6a28-4aa7-8c99-323e6ce46c2a",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "included works",
+      "direction": "backward",
+      "target_type": "work",
+      "target": "014dee7e-20f1-4545-a650-e6b0ab0856ff",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "other version",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "32f89832-ff9d-426c-85b6-566d9ccc6a50",
+      "attributes": [],
+      "ended": false
+    }
+  ]
+}

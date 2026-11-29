@@ -1,0 +1,21 @@
+{
+  "mbid": "b428097b-31b6-4af2-b366-bb16217a19f8",
+  "name": "Ken Howard",
+  "sort_name": "Howard, Ken",
+  "comment": "English songwriter, one half of the songwrting team Ken Howard & Alan Blaikley, author and television director",
+  "type": "Person",
+  "gender": "Male",
+  "area": "United Kingdom",
+  "begin": "1939-12-26",
+  "end": "2024-09-24",
+  "ended": true,
+  "aliases": [
+    {
+      "name": "Kenneth Charles Howard",
+      "sort_name": "Howard, Kenneth Charles",
+      "primary": false,
+      "type": "Legal name",
+      "ended": false
+    }
+  ]
+}

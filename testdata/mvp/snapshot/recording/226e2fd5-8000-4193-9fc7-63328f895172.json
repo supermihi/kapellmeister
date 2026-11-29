@@ -1,0 +1,39 @@
+{
+  "mbid": "226e2fd5-8000-4193-9fc7-63328f895172",
+  "name": "Carnaval, Op. 9: X. ASCH-SCHA Lettres dansantes",
+  "length_ms": 66506,
+  "video": false,
+  "artist_credit": [
+    {
+      "artist": "3905011f-ac59-4d50-9095-1545a9944de8",
+      "name": "Claudio Arrau",
+      "join_phrase": ""
+    }
+  ],
+  "relationships": [
+    {
+      "type": "instrument",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "3905011f-ac59-4d50-9095-1545a9944de8",
+      "attributes": [
+        {
+          "name": "piano"
+        }
+      ],
+      "begin": "1966-09",
+      "end": "1966-09",
+      "ended": true
+    },
+    {
+      "type": "performance",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "d29107ed-c087-3fec-970d-013c1c49cd80",
+      "attributes": [],
+      "begin": "1966-09",
+      "end": "1966-09",
+      "ended": true
+    }
+  ]
+}

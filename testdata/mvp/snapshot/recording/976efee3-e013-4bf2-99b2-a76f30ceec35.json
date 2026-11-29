@@ -1,0 +1,39 @@
+{
+  "mbid": "976efee3-e013-4bf2-99b2-a76f30ceec35",
+  "name": "Carnaval, Op. 9: I. Préambule",
+  "length_ms": 144000,
+  "video": false,
+  "artist_credit": [
+    {
+      "artist": "3905011f-ac59-4d50-9095-1545a9944de8",
+      "name": "Claudio Arrau",
+      "join_phrase": ""
+    }
+  ],
+  "relationships": [
+    {
+      "type": "instrument",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "3905011f-ac59-4d50-9095-1545a9944de8",
+      "attributes": [
+        {
+          "name": "piano"
+        }
+      ],
+      "begin": "1966-09",
+      "end": "1966-09",
+      "ended": true
+    },
+    {
+      "type": "performance",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "521e6d1d-cbe6-3560-88e0-7d88d86a0285",
+      "attributes": [],
+      "begin": "1966-09",
+      "end": "1966-09",
+      "ended": true
+    }
+  ]
+}

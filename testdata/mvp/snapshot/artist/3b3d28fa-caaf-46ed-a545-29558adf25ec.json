@@ -1,0 +1,20 @@
+{
+  "mbid": "3b3d28fa-caaf-46ed-a545-29558adf25ec",
+  "name": "Artur Schnabel",
+  "sort_name": "Schnabel, Artur",
+  "comment": "Austrian classical pianist and teacher",
+  "type": "Person",
+  "gender": "Male",
+  "area": "Austria",
+  "begin": "1882-04-17",
+  "end": "1951-08-15",
+  "ended": true,
+  "aliases": [
+    {
+      "name": "Arthur Schnabel",
+      "sort_name": "Arthur Schnabel",
+      "primary": false,
+      "ended": false
+    }
+  ]
+}

@@ -1,0 +1,149 @@
+{
+  "mbid": "ebac52bd-5131-30b3-ba53-1d3aa12e060b",
+  "name": "I’m Only Sleeping",
+  "type": "Song",
+  "languages": [
+    "eng"
+  ],
+  "attributes": [
+    {
+      "type": "AGADU ID",
+      "value": "6352793"
+    },
+    {
+      "type": "AKM ID",
+      "value": "9762901"
+    },
+    {
+      "type": "APA ID",
+      "value": "5243518"
+    },
+    {
+      "type": "APDAYC ID",
+      "value": "9348527"
+    },
+    {
+      "type": "APRA ID",
+      "value": "GW00320565"
+    },
+    {
+      "type": "ASCAP ID",
+      "value": "390210136"
+    },
+    {
+      "type": "BMI ID",
+      "value": "663476"
+    },
+    {
+      "type": "BUMA/STEMRA ID",
+      "value": "W-000192396"
+    },
+    {
+      "type": "COMPASS ID",
+      "value": "10581760"
+    },
+    {
+      "type": "COMPASS ID",
+      "value": "6965914"
+    },
+    {
+      "type": "ECAD ID",
+      "value": "69761"
+    },
+    {
+      "type": "GEMA ID",
+      "value": "634472-001"
+    },
+    {
+      "type": "PRS tune code",
+      "value": "71308V"
+    },
+    {
+      "type": "SABAM ID",
+      "value": "008826500"
+    },
+    {
+      "type": "SACEM ID",
+      "value": "64 227 557 11"
+    },
+    {
+      "type": "SACM ID",
+      "value": "016001153"
+    },
+    {
+      "type": "SACVEN ID",
+      "value": "3864772"
+    },
+    {
+      "type": "SACVEN ID",
+      "value": "3864953"
+    },
+    {
+      "type": "SACVEN ID",
+      "value": "3975540"
+    },
+    {
+      "type": "SADAIC ID",
+      "value": "214932"
+    },
+    {
+      "type": "SAYCE ID",
+      "value": "1366424"
+    },
+    {
+      "type": "SAYCO ID",
+      "value": "1366424"
+    },
+    {
+      "type": "SGAE ID",
+      "value": "63.824"
+    },
+    {
+      "type": "SIAE ID",
+      "value": "75100166400"
+    },
+    {
+      "type": "SOCAN ID",
+      "value": "12215163"
+    },
+    {
+      "type": "SPA ID",
+      "value": "5415"
+    },
+    {
+      "type": "SUISA ID",
+      "value": "000087 238 86"
+    }
+  ],
+  "iswcs": [
+    "T-900.010.715-3"
+  ],
+  "aliases": [],
+  "relationships": [
+    {
+      "type": "medley",
+      "direction": "backward",
+      "target_type": "work",
+      "target": "8e22f7fb-0f3d-4e8c-a862-18f5a1f61122",
+      "attributes": [],
+      "ended": false,
+      "link_order": 2
+    },
+    {
+      "type": "writer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "4d5447d7-c61c-4120-ba1b-d7f471d385b9",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "writer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "ba550d0e-adac-4864-b88b-407cab5e76af",
+      "attributes": [],
+      "ended": false
+    }
+  ]
+}

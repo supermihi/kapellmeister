@@ -1,0 +1,47 @@
+{
+  "mbid": "d97dc331-4e79-4132-8b9b-f1d16a9f16b2",
+  "name": "4 Impromptus D. 935 Nr. 3 B-dur",
+  "length_ms": 574786,
+  "video": false,
+  "artist_credit": [
+    {
+      "artist": "29c75fb9-d75c-4186-8892-6752d4bbc0a2",
+      "name": "Edwin Fischer",
+      "join_phrase": ""
+    }
+  ],
+  "relationships": [
+    {
+      "type": "balance",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "d6bbb845-cd6d-456a-a865-824782ea7e43",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "instrument",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "29c75fb9-d75c-4186-8892-6752d4bbc0a2",
+      "attributes": [
+        {
+          "name": "piano"
+        }
+      ],
+      "begin": "1938-03-08",
+      "end": "1938-03-09",
+      "ended": true
+    },
+    {
+      "type": "performance",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "89085bfd-e15b-379d-a8a8-ccc1005232a0",
+      "attributes": [],
+      "begin": "1938-03-08",
+      "end": "1938-03-09",
+      "ended": true
+    }
+  ]
+}

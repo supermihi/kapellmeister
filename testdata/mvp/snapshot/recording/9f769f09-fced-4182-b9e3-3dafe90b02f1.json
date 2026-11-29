@@ -1,0 +1,43 @@
+{
+  "mbid": "9f769f09-fced-4182-b9e3-3dafe90b02f1",
+  "name": "Klaviersonate A-dur, L. 494: Allegro",
+  "length_ms": 141000,
+  "video": false,
+  "artist_credit": [
+    {
+      "artist": "81269a28-c616-4e87-8942-a6f8e59b68e4",
+      "name": "Vladimir Horowitz",
+      "join_phrase": ""
+    }
+  ],
+  "relationships": [
+    {
+      "type": "instrument",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "81269a28-c616-4e87-8942-a6f8e59b68e4",
+      "attributes": [
+        {
+          "name": "piano"
+        }
+      ],
+      "begin": "1981",
+      "end": "1981",
+      "ended": true
+    },
+    {
+      "type": "performance",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "8d6ffb8a-30fc-4abd-95d4-2f3049e7bbd9",
+      "attributes": [
+        {
+          "name": "live"
+        }
+      ],
+      "begin": "1981",
+      "end": "1981",
+      "ended": true
+    }
+  ]
+}

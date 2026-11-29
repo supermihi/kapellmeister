@@ -1,0 +1,173 @@
+{
+  "mbid": "79ac4273-37e7-3fe1-864a-58bbbe9a721e",
+  "name": "Taxman",
+  "type": "Song",
+  "languages": [
+    "eng"
+  ],
+  "attributes": [
+    {
+      "type": "ACAM ID",
+      "value": "4047234"
+    },
+    {
+      "type": "AGADU ID",
+      "value": "6245388"
+    },
+    {
+      "type": "AKM ID",
+      "value": "10706401"
+    },
+    {
+      "type": "APA ID",
+      "value": "5243527"
+    },
+    {
+      "type": "APDAYC ID",
+      "value": "9218556"
+    },
+    {
+      "type": "APRA ID",
+      "value": "GW02667418"
+    },
+    {
+      "type": "ASCAP ID",
+      "value": "500176312"
+    },
+    {
+      "type": "BUMA/STEMRA ID",
+      "value": "W-000102887"
+    },
+    {
+      "type": "COMPASS ID",
+      "value": "13175376"
+    },
+    {
+      "type": "COMPASS ID",
+      "value": "2548698"
+    },
+    {
+      "type": "COMPASS ID",
+      "value": "3628631"
+    },
+    {
+      "type": "ECAD ID",
+      "value": "15907269"
+    },
+    {
+      "type": "ECAD ID",
+      "value": "3850085"
+    },
+    {
+      "type": "GEMA ID",
+      "value": "528937-001"
+    },
+    {
+      "type": "PRS tune code",
+      "value": "3537DV"
+    },
+    {
+      "type": "SABAM ID",
+      "value": "001607900"
+    },
+    {
+      "type": "SACEM ID",
+      "value": "68 906 945 11"
+    },
+    {
+      "type": "SACM ID",
+      "value": "009886352"
+    },
+    {
+      "type": "SACVEN ID",
+      "value": "3241853"
+    },
+    {
+      "type": "SADAIC ID",
+      "value": "215609"
+    },
+    {
+      "type": "SAYCE ID",
+      "value": "1346014"
+    },
+    {
+      "type": "SAYCO ID",
+      "value": "1346014"
+    },
+    {
+      "type": "SGAE ID",
+      "value": "61.660"
+    },
+    {
+      "type": "SIAE ID",
+      "value": "75101250800"
+    },
+    {
+      "type": "SOCAN ID",
+      "value": "12465191"
+    },
+    {
+      "type": "SPA ID",
+      "value": "11420"
+    },
+    {
+      "type": "SUISA ID",
+      "value": "000047 450 11"
+    }
+  ],
+  "iswcs": [
+    "T-010.158.845-7"
+  ],
+  "aliases": [],
+  "relationships": [
+    {
+      "type": "based on",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "a34738a0-b9a9-4407-ae45-843972b8ab63",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "composer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "42a8f507-8412-4611-854f-926571049fa0",
+      "attributes": [],
+      "begin": "1966-04",
+      "end": "1966-04",
+      "ended": true
+    },
+    {
+      "type": "lyricist",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "42a8f507-8412-4611-854f-926571049fa0",
+      "attributes": [],
+      "begin": "1966-04",
+      "end": "1966-04",
+      "ended": true
+    },
+    {
+      "type": "medley",
+      "direction": "backward",
+      "target_type": "work",
+      "target": "45b0694c-8461-452a-af1b-f0fe960f18a7",
+      "attributes": [],
+      "ended": false,
+      "link_order": 25
+    },
+    {
+      "type": "other version",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "3240dbe0-ce31-357e-b6cc-dc6fd05fb7df",
+      "attributes": [
+        {
+          "name": "parody"
+        }
+      ],
+      "ended": false
+    }
+  ]
+}

@@ -1,0 +1,154 @@
+{
+  "mbid": "9e50d1db-d2f1-4ef2-bfa9-1eb7a71af489",
+  "name": "She Said She Said",
+  "comment": "original stereo studio mix",
+  "length_ms": 157133,
+  "video": false,
+  "artist_credit": [
+    {
+      "artist": "b10bbbfc-cf9e-42e0-be17-e2c3e1d2600d",
+      "name": "The Beatles",
+      "join_phrase": ""
+    }
+  ],
+  "relationships": [
+    {
+      "type": "engineer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "3ff7a3d9-a800-4de4-94a6-41a35c96c0ae",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "instrument",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "300c4c73-33ac-4255-9d57-4e32627f5e13",
+      "attributes": [
+        {
+          "name": "drums (drum set)"
+        }
+      ],
+      "begin": "1966-06-21",
+      "end": "1966-06-21",
+      "ended": true
+    },
+    {
+      "type": "instrument",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "300c4c73-33ac-4255-9d57-4e32627f5e13",
+      "attributes": [
+        {
+          "name": "shakers"
+        }
+      ],
+      "begin": "1966-06-21",
+      "end": "1966-06-21",
+      "ended": true
+    },
+    {
+      "type": "instrument",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "42a8f507-8412-4611-854f-926571049fa0",
+      "attributes": [
+        {
+          "name": "guitar"
+        }
+      ],
+      "begin": "1966-06-21",
+      "end": "1966-06-21",
+      "ended": true
+    },
+    {
+      "type": "instrument",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "42a8f507-8412-4611-854f-926571049fa0",
+      "attributes": [
+        {
+          "name": "bass guitar"
+        }
+      ],
+      "begin": "1966-06-21",
+      "end": "1966-06-21",
+      "ended": true
+    },
+    {
+      "type": "instrument",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "4d5447d7-c61c-4120-ba1b-d7f471d385b9",
+      "attributes": [
+        {
+          "name": "Hammond organ"
+        }
+      ],
+      "begin": "1966-06-21",
+      "end": "1966-06-21",
+      "ended": true
+    },
+    {
+      "type": "instrument",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "4d5447d7-c61c-4120-ba1b-d7f471d385b9",
+      "attributes": [
+        {
+          "name": "guitar"
+        }
+      ],
+      "begin": "1966-06-21",
+      "end": "1966-06-21",
+      "ended": true
+    },
+    {
+      "type": "performance",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "25e7aa88-98e5-3777-a640-5aae6e791e4f",
+      "attributes": [],
+      "begin": "1966-06-21",
+      "end": "1966-06-21",
+      "ended": true
+    },
+    {
+      "type": "producer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "26fa8b67-6c7f-406c-ad64-a1d070092df2",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "vocal",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "42a8f507-8412-4611-854f-926571049fa0",
+      "attributes": [
+        {
+          "name": "background vocals"
+        }
+      ],
+      "begin": "1966-06-21",
+      "end": "1966-06-21",
+      "ended": true
+    },
+    {
+      "type": "vocal",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "4d5447d7-c61c-4120-ba1b-d7f471d385b9",
+      "attributes": [
+        {
+          "name": "lead vocals"
+        }
+      ],
+      "begin": "1966-06-21",
+      "end": "1966-06-21",
+      "ended": true
+    }
+  ]
+}

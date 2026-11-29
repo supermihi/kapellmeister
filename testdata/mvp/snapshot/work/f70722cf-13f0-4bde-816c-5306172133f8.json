@@ -1,0 +1,85 @@
+{
+  "mbid": "f70722cf-13f0-4bde-816c-5306172133f8",
+  "name": "Lieder ohne Worte, op. 19b",
+  "languages": [
+    "zxx"
+  ],
+  "attributes": [],
+  "iswcs": [],
+  "aliases": [
+    {
+      "name": "Songs Without Words, op. 19b",
+      "sort_name": "Songs Without Words, op. 19b",
+      "locale": "en",
+      "primary": true,
+      "type": "Work name",
+      "ended": false
+    }
+  ],
+  "relationships": [
+    {
+      "type": "composer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "0e85eb79-1c05-44ba-827c-7b259a3d941a",
+      "attributes": [],
+      "begin": "1829-09-14",
+      "end": "1830-12-11",
+      "ended": true
+    },
+    {
+      "type": "parts",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "394cb933-4c33-3dad-87f6-7c6100a7681c",
+      "attributes": [],
+      "ended": false,
+      "link_order": 3
+    },
+    {
+      "type": "parts",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "9970ddf1-b745-30b9-a824-c5e9a03793f6",
+      "attributes": [],
+      "ended": false,
+      "link_order": 5
+    },
+    {
+      "type": "parts",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "a28570ad-f4a7-3b1a-98f0-0a0d024f3148",
+      "attributes": [],
+      "ended": false,
+      "link_order": 6
+    },
+    {
+      "type": "parts",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "a2b4ca7d-475e-3674-ab61-6b1c0135acc1",
+      "attributes": [],
+      "ended": false,
+      "link_order": 1
+    },
+    {
+      "type": "parts",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "a50d2d00-5e57-39ce-b686-9c195009a856",
+      "attributes": [],
+      "ended": false,
+      "link_order": 2
+    },
+    {
+      "type": "parts",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "e5df405c-0a9b-3cbc-8e83-8b6ab75ee3f5",
+      "attributes": [],
+      "ended": false,
+      "link_order": 4
+    }
+  ]
+}

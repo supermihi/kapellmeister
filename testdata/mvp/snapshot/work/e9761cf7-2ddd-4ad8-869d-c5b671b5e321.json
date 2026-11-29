@@ -1,0 +1,118 @@
+{
+  "mbid": "e9761cf7-2ddd-4ad8-869d-c5b671b5e321",
+  "name": "Pictures at an Exhibition: [Untitled] (Interlude, Promenade theme, 3rd)",
+  "comment": "original piano version, often called Promenade 4",
+  "languages": [
+    "zxx"
+  ],
+  "attributes": [],
+  "iswcs": [],
+  "aliases": [
+    {
+      "name": "Bilder einer Ausstellung: VIII. Promenade",
+      "sort_name": "Bilder einer Ausstellung: VIII. Promenade",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Pictures at an Exhibition: VIII. Promenade, tranquillo",
+      "sort_name": "Pictures at an Exhibition: VIII. Promenade, tranquillo",
+      "primary": false,
+      "ended": false
+    }
+  ],
+  "relationships": [
+    {
+      "type": "arrangement",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "0e3e2698-acb2-4412-81e2-7a1cde784463",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "arrangement",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "404b213f-c571-4617-bcb2-6251677d0355",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "arrangement",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "c5ab1edc-798d-40c3-83f6-00c9882c6570",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "arrangement",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "eb9ee761-2250-4830-9bf8-50cbdd5c7db7",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "composer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "c1380b12-3909-47d8-a5fd-d20e76123310",
+      "attributes": [],
+      "begin": "1874-06-02",
+      "end": "1874-06-22",
+      "ended": true
+    },
+    {
+      "type": "dedication",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "6518cda2-3b5f-4f4c-9015-be045d2d65d0",
+      "target_credit": "Viktor Hartmann",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "orchestration",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "293049a9-b326-4a7d-9c4a-bc0f294eff99",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "orchestration",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "bb2a580e-3184-46cb-8781-c328b9cd1536",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "orchestration",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "c4bd68f4-7faa-3b67-a277-43a81d204ba1",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "orchestration",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "c89800bb-98fd-3434-b2df-0633cdb3b148",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "parts",
+      "direction": "backward",
+      "target_type": "work",
+      "target": "fef21cee-269d-45cb-b41e-f90980979aca",
+      "attributes": [],
+      "ended": false,
+      "link_order": 8
+    }
+  ]
+}

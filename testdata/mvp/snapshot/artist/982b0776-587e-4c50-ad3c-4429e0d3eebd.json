@@ -1,0 +1,19 @@
+{
+  "mbid": "982b0776-587e-4c50-ad3c-4429e0d3eebd",
+  "name": "Eddie Thornton",
+  "sort_name": "Thornton, Eddie",
+  "type": "Person",
+  "gender": "Male",
+  "area": "Jamaica",
+  "begin": "1932",
+  "end": "2025-12-11",
+  "ended": true,
+  "aliases": [
+    {
+      "name": "Eddie \"Tan Tan\" Thornton",
+      "sort_name": "Eddie \"Tan Tan\" Thornton",
+      "primary": false,
+      "ended": false
+    }
+  ]
+}

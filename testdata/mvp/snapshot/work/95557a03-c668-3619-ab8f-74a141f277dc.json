@@ -1,0 +1,288 @@
+{
+  "mbid": "95557a03-c668-3619-ab8f-74a141f277dc",
+  "name": "Fantasia no. 4 in C minor, K. 475",
+  "languages": [
+    "zxx"
+  ],
+  "attributes": [
+    {
+      "type": "Key",
+      "value": "C minor"
+    }
+  ],
+  "iswcs": [],
+  "aliases": [
+    {
+      "name": "Fantasie No. 4 in c-Moll, KV 475",
+      "sort_name": "Fantasie No. 4 in c-Moll, KV 475",
+      "locale": "de",
+      "primary": true,
+      "ended": false
+    },
+    {
+      "name": "Fantasie Nr. 4 in c-Moll, KV 475",
+      "sort_name": "Fantasie Nr. 4 in c-Moll, KV 475",
+      "locale": "de",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Fantasie in c-Moll, KV 475",
+      "sort_name": "Fantasie in c-Moll, KV 475",
+      "locale": "de",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Fantaisie en ut mineur KV 475",
+      "sort_name": "Fantaisie en ut mineur KV 475",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Fantasia for Piano in C major, K. 475",
+      "sort_name": "Fantasia for Piano in C major, K. 475",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Fantasia for Piano in C minor, K. 475: Adagio - Allegro - Anadantino - Più allegro - Tempo I",
+      "sort_name": "Fantasia for Piano in C minor, K. 475: Adagio - Allegro - Anadantino - Più allegro - Tempo I",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Fantasia for Piano in C minor, K. 475: Adagio - Allegro - Andantino - Più allegro - Tempo I",
+      "sort_name": "Fantasia for Piano in C minor, K. 475: Adagio - Allegro - Andantino - Più allegro - Tempo I",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Fantasia for piano in C minor, KV 475",
+      "sort_name": "Fantasia for piano in C minor, KV 475",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Fantasia in C Minor (KV 475)",
+      "sort_name": "Fantasia in C Minor (KV 475)",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Fantasia in C Minor K. 475",
+      "sort_name": "Fantasia in C Minor K. 475",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Fantasia in C Minor, K. 475",
+      "sort_name": "Fantasia in C Minor, K. 475",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Fantasia in C minor, K 475",
+      "sort_name": "Fantasia in C minor, K 475",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Fantasia in C minor, K. 475",
+      "sort_name": "Fantasia in C minor, K. 475",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Fantasia in C minor, K. 475: Adagio - Allegro - Andantino - Più allegro - Primo tempo",
+      "sort_name": "Fantasia in C minor, K. 475: Adagio - Allegro - Andantino - Più allegro - Primo tempo",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Fantasia in C minor, K. 475: Adagio / Allegro / Andantino / Più allegro / Tempo I",
+      "sort_name": "Fantasia in C minor, K. 475: Adagio / Allegro / Andantino / Più allegro / Tempo I",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Fantasia in C minor, K. 475: Adagio; Allegro; Andantino; Più allegro; Tempo primo",
+      "sort_name": "Fantasia in C minor, K. 475: Adagio; Allegro; Andantino; Più allegro; Tempo primo",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Fantasia in C minor, KV 475",
+      "sort_name": "Fantasia in C minor, KV 475",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Fantasia in C minor, KV 475: Adagio - Allegro - Andantino - Piu allegro - Tempo I",
+      "sort_name": "Fantasia in C minor, KV 475: Adagio - Allegro - Andantino - Piu allegro - Tempo I",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Fantasie In C minor, K. 475: Adagio - Allegro - Andantino - Piu allegro - Primo tempo",
+      "sort_name": "Fantasie In C minor, K. 475: Adagio - Allegro - Andantino - Piu allegro - Primo tempo",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Fantasie No. 4 in C minor, KV 475",
+      "sort_name": "Fantasie No. 4 in C minor, KV 475",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Fantasie in C minor, KV 475",
+      "sort_name": "Fantasie in C minor, KV 475",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Fantasy In C Minor (KV 475)",
+      "sort_name": "Fantasy In C Minor (KV 475)",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Fantasy K 475 in C minor",
+      "sort_name": "Fantasy K 475 in C minor",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Fantasy for Piano No. 4 in C Minor, K. 475: Adagio - Allegro - Andantino - Più allegro - Tempo primo",
+      "sort_name": "Fantasy for Piano No. 4 in C Minor, K. 475: Adagio - Allegro - Andantino - Più allegro - Tempo primo",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Fantasy in C minor, K. 475",
+      "sort_name": "Fantasy in C minor, K. 475",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Fantasy in C minor, KV 475",
+      "sort_name": "Fantasy in C minor, KV 475",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Fantasy in C minor, KV 475: Adagio - Allegro - Andantino - Più Allegro - Tempo primo",
+      "sort_name": "Fantasy in C minor, KV 475: Adagio - Allegro - Andantino - Più Allegro - Tempo primo",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Fantasy, C Minor, KV 475",
+      "sort_name": "Fantasy, C Minor, KV 475",
+      "primary": false,
+      "ended": false
+    }
+  ],
+  "relationships": [
+    {
+      "type": "arrangement",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "03db160b-8943-490b-b7ad-850e8f522533",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "arrangement",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "7faaa89f-5ac0-42ed-a5c0-8b13b8c98d03",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "arrangement",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "a4546384-ba4f-4e5b-9463-b0a4a15f851c",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "composer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "b972f589-fb0e-474e-b64a-803b0364fa75",
+      "attributes": [],
+      "begin": "1785",
+      "end": "1785",
+      "ended": true
+    },
+    {
+      "type": "parts",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "01649542-f250-3af1-91c4-610b9f39b2e7",
+      "attributes": [
+        {
+          "name": "movement"
+        }
+      ],
+      "ended": false,
+      "link_order": 1
+    },
+    {
+      "type": "parts",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "14081dc8-eff4-3db9-b608-d1236d6ae05c",
+      "attributes": [
+        {
+          "name": "movement"
+        }
+      ],
+      "ended": false,
+      "link_order": 3
+    },
+    {
+      "type": "parts",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "16d9e5fb-a7cf-30f9-831a-3b924d09f96f",
+      "attributes": [
+        {
+          "name": "movement"
+        }
+      ],
+      "ended": false,
+      "link_order": 4
+    },
+    {
+      "type": "parts",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "4ccfdaaa-7c8b-324f-821f-c8caa2978d99",
+      "attributes": [
+        {
+          "name": "movement"
+        }
+      ],
+      "ended": false,
+      "link_order": 2
+    },
+    {
+      "type": "parts",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "4da386d0-cd16-368c-bece-7e1036fbe6bd",
+      "attributes": [
+        {
+          "name": "movement"
+        }
+      ],
+      "ended": false,
+      "link_order": 5
+    }
+  ]
+}

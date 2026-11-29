@@ -1,0 +1,26 @@
+{
+  "mbid": "a2175670-3804-43e8-8506-d79eea325f15",
+  "name": "Spike Milligan",
+  "sort_name": "Milligan, Spike",
+  "type": "Person",
+  "gender": "Male",
+  "area": "Ireland",
+  "begin": "1918-04-16",
+  "end": "2002-02-27",
+  "ended": true,
+  "aliases": [
+    {
+      "name": "Spike Milligan & His Small Guitar",
+      "sort_name": "Spike Milligan & His Small Guitar",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Terence Alan Patrick Seán Milligan",
+      "sort_name": "Milligan, Terence Alan Patrick Seán",
+      "primary": false,
+      "type": "Legal name",
+      "ended": false
+    }
+  ]
+}

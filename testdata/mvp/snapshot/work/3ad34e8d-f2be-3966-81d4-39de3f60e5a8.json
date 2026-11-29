@@ -1,0 +1,86 @@
+{
+  "mbid": "3ad34e8d-f2be-3966-81d4-39de3f60e5a8",
+  "name": "33 Variations for Piano in C major on a Waltz by Anton Diabelli, op. 120: Var. IX. Allegro pesante e risoluto",
+  "languages": [
+    "zxx"
+  ],
+  "attributes": [],
+  "iswcs": [],
+  "aliases": [
+    {
+      "name": "33 Variations for Piano in C major on a Waltz by Anton Diabelli, Op. 120: Var. 9. Allegro pesante e risoluto",
+      "sort_name": "33 Variations for Piano in C major on a Waltz by Anton Diabelli, Op. 120: Var. 9. Allegro pesante e risoluto",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "33 Variations in C on a Waltz by Anton Diabelli, Op. 120: Var. IX. Allegro pesante e risoluto",
+      "sort_name": "33 Variations in C on a Waltz by Anton Diabelli, Op. 120: Var. IX. Allegro pesante e risoluto",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "33 Variations on a Waltz by Anton Diabelli in C major, Op. 120: Variation IX. Allegro pesante e risoluto",
+      "sort_name": "33 Variations on a Waltz by Anton Diabelli in C major, Op. 120: Variation IX. Allegro pesante e risoluto",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "33 Variations on a Waltz by Diabelli, Op. 120: Variation 9: Allegro pesante e risoluto",
+      "sort_name": "33 Variations on a Waltz by Diabelli, Op. 120: Variation 9: Allegro pesante e risoluto",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Diabelli Variations, Op. 120: IX. Allegro pesante e risoluto",
+      "sort_name": "Diabelli Variations, Op. 120: IX. Allegro pesante e risoluto",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Piano Variations in C on a Waltz by Anton Diabelli, Op. 120: Variation IX, Allegro pesante e risoluto",
+      "sort_name": "Piano Variations in C on a Waltz by Anton Diabelli, Op. 120: Variation IX, Allegro pesante e risoluto",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Thirty-Three Variations on a Waltz by Anton Diabelli in C major, Op. 120: Variation 9: Allegro pesante e risoluto",
+      "sort_name": "Thirty-Three Variations on a Waltz by Anton Diabelli in C major, Op. 120: Variation 9: Allegro pesante e risoluto",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Variation IX: Allegro pesante e risoluto",
+      "sort_name": "Variation IX: Allegro pesante e risoluto",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Variations Diabelli, Op. 120: X. Var. IX",
+      "sort_name": "Variations Diabelli, Op. 120: X. Var. IX",
+      "primary": false,
+      "ended": false
+    }
+  ],
+  "relationships": [
+    {
+      "type": "composer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "1f9df192-a621-4f54-8850-2c5373b7eac9",
+      "attributes": [],
+      "begin": "1819",
+      "end": "1823",
+      "ended": true
+    },
+    {
+      "type": "parts",
+      "direction": "backward",
+      "target_type": "work",
+      "target": "1c9f6dbc-ea30-4a2c-b775-db345d277d96",
+      "attributes": [],
+      "ended": false,
+      "link_order": 10
+    }
+  ]
+}

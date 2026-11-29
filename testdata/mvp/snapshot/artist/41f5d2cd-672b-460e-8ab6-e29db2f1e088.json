@@ -1,0 +1,34 @@
+{
+  "mbid": "41f5d2cd-672b-460e-8ab6-e29db2f1e088",
+  "name": "Hal David",
+  "sort_name": "David, Hal",
+  "type": "Person",
+  "gender": "Male",
+  "area": "United States",
+  "begin": "1921-05-25",
+  "end": "2012-09-01",
+  "ended": true,
+  "aliases": [
+    {
+      "name": "David",
+      "sort_name": "David",
+      "locale": "en",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "H. David",
+      "sort_name": "David, H.",
+      "primary": false,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "Harold Lane David",
+      "sort_name": "David, Harold Lane",
+      "primary": false,
+      "type": "Legal name",
+      "ended": false
+    }
+  ]
+}

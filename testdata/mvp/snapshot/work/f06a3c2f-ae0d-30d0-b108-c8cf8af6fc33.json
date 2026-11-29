@@ -1,0 +1,152 @@
+{
+  "mbid": "f06a3c2f-ae0d-30d0-b108-c8cf8af6fc33",
+  "name": "Piano Concerto no. 2 in C minor, op. 18: III. Allegro scherzando",
+  "languages": [
+    "zxx"
+  ],
+  "attributes": [
+    {
+      "type": "ASCAP ID",
+      "value": "310153545"
+    },
+    {
+      "type": "CASH ID",
+      "value": "C-1257183085"
+    },
+    {
+      "type": "COMPASS ID",
+      "value": "3167775"
+    },
+    {
+      "type": "ECAD ID",
+      "value": "2570386"
+    },
+    {
+      "type": "SAYCE ID",
+      "value": "747957"
+    },
+    {
+      "type": "SAYCO ID",
+      "value": "747957"
+    }
+  ],
+  "iswcs": [
+    "T-071.926.821-9"
+  ],
+  "aliases": [
+    {
+      "name": "Concerto No. 2 C minor - III. Allegro scherzando",
+      "sort_name": "Concerto No. 2 C minor - III. Allegro scherzando",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Concerto No. 2 for piano and orchestra, Op. 18 in C Minor/Allegro: III. Scherzando",
+      "sort_name": "Concerto No. 2 for piano and orchestra, Op. 18 in C Minor/Allegro: III. Scherzando",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Concerto for Piano and Orchestra No. 2 in C minor, Op. 18: III. Allegro scherzando - Moderato - Allegro scherzando - Presto - Moderato - Allegro scherzando - Alla breve - Presto - Maestoso - Risoluto",
+      "sort_name": "Concerto for Piano and Orchestra No. 2 in C minor, Op. 18: III. Allegro scherzando - Moderato - Allegro scherzando - Presto - Moderato - Allegro scherzando - Alla breve - Presto - Maestoso - Risoluto",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Konzert für Klavier und Orchester Nr. 2 C-Moll, Op. 18: III. Allegro Scherzando",
+      "sort_name": "Konzert für Klavier und Orchester Nr. 2 C-Moll, Op. 18: III. Allegro Scherzando",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Konzert für Klavier und Orchester Nr.2 in c-Moll, Op. 18: Allegro scherzando",
+      "sort_name": "Konzert für Klavier und Orchester Nr.2 in c-Moll, Op. 18: Allegro scherzando",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Piano Concerto No. 2 in C Minor, Op. 18: Allegro Scherzando",
+      "sort_name": "Piano Concerto No. 2 in C Minor, Op. 18: Allegro Scherzando",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Piano Concerto No. 2 in C minor Op. 18: III. Allegro scherzando",
+      "sort_name": "Piano Concerto No. 2 in C minor Op. 18: III. Allegro scherzando",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Piano Concerto No. 2 in C minor, Op. 18 - 3. Allegro scherzando",
+      "sort_name": "Piano Concerto No. 2 in C minor, Op. 18 - 3. Allegro scherzando",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Piano Concerto No. 2 in C minor, Op. 18 III. Allegro scherzando",
+      "sort_name": "Piano Concerto No. 2 in C minor, Op. 18 III. Allegro scherzando",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Piano Concerto No. 2 in C minor, Op. 18: 3. Allegro scherzando",
+      "sort_name": "Piano Concerto No. 2 in C minor, Op. 18: 3. Allegro scherzando",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Piano Concerto No. 2 in C minor, Op. 18: Allegro scherzando",
+      "sort_name": "Piano Concerto No. 2 in C minor, Op. 18: Allegro scherzando",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Piano Concerto No. 2 in C minor, Op. 18: III. Allegro vivace",
+      "sort_name": "Piano Concerto No. 2 in C minor, Op. 18: III. Allegro vivace",
+      "primary": false,
+      "ended": false
+    }
+  ],
+  "relationships": [
+    {
+      "type": "arrangement",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "a0362e46-37ff-4299-90e8-61f6fc236579",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "arrangement",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "dd4c4c22-b741-4c9d-974e-e397ea090b04",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "composer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "44b16e44-da77-4580-b851-0d765904573e",
+      "target_credit": "Sergei Rachmaninoff",
+      "attributes": [],
+      "begin": "1900",
+      "end": "1901-04",
+      "ended": true
+    },
+    {
+      "type": "parts",
+      "direction": "backward",
+      "target_type": "work",
+      "target": "aca4167a-b927-41f5-a839-99cf9ad476cc",
+      "attributes": [
+        {
+          "name": "movement"
+        }
+      ],
+      "ended": false,
+      "link_order": 3
+    }
+  ]
+}

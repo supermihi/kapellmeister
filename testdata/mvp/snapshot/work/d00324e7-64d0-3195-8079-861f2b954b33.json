@@ -1,0 +1,86 @@
+{
+  "mbid": "d00324e7-64d0-3195-8079-861f2b954b33",
+  "name": "33 Variations for Piano in C major on a Waltz by Anton Diabelli, op. 120: Var. XXI. Allegro con brio",
+  "languages": [
+    "zxx"
+  ],
+  "attributes": [],
+  "iswcs": [],
+  "aliases": [
+    {
+      "name": "33 Variations for Piano in C major on a Waltz by Anton Diabelli, Op. 120: Var. 21. Allegro con brio - Meno allegro",
+      "sort_name": "33 Variations for Piano in C major on a Waltz by Anton Diabelli, Op. 120: Var. 21. Allegro con brio - Meno allegro",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "33 Variations in C on a Waltz by Anton Diabelli, Op. 120: Var. XXI. Allegro con brio - Meno allegro",
+      "sort_name": "33 Variations in C on a Waltz by Anton Diabelli, Op. 120: Var. XXI. Allegro con brio - Meno allegro",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "33 Variations on a Waltz by Anton Diabelli in C major, Op. 120: Variation XXI. Allegro con brio - Meno allegro - Tempo I",
+      "sort_name": "33 Variations on a Waltz by Anton Diabelli in C major, Op. 120: Variation XXI. Allegro con brio - Meno allegro - Tempo I",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "33 Variations on a Waltz by Diabelli, Op. 120: Variation 21: Allegro con brio",
+      "sort_name": "33 Variations on a Waltz by Diabelli, Op. 120: Variation 21: Allegro con brio",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Diabelli Variations, Op. 120: XXI. Allegro con brio - Meno allegro",
+      "sort_name": "Diabelli Variations, Op. 120: XXI. Allegro con brio - Meno allegro",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Piano Variations in C on a Waltz by Anton Diabelli, Op. 120: Variation XXI, Allegro con brio, Meno allegro, Tempo I",
+      "sort_name": "Piano Variations in C on a Waltz by Anton Diabelli, Op. 120: Variation XXI, Allegro con brio, Meno allegro, Tempo I",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Thirty-Three Variations on a Waltz by Anton Diabelli in C major, Op. 120: Variation 21: Allegro con brio; Meno allegro; Tempo I",
+      "sort_name": "Thirty-Three Variations on a Waltz by Anton Diabelli in C major, Op. 120: Variation 21: Allegro con brio; Meno allegro; Tempo I",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Variation XXI: Allegro con brio - Meno allegro",
+      "sort_name": "Variation XXI: Allegro con brio - Meno allegro",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Variations Diabelli, Op. 120: XXII. Var. XXI",
+      "sort_name": "Variations Diabelli, Op. 120: XXII. Var. XXI",
+      "primary": false,
+      "ended": false
+    }
+  ],
+  "relationships": [
+    {
+      "type": "composer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "1f9df192-a621-4f54-8850-2c5373b7eac9",
+      "attributes": [],
+      "begin": "1819",
+      "end": "1823",
+      "ended": true
+    },
+    {
+      "type": "parts",
+      "direction": "backward",
+      "target_type": "work",
+      "target": "1c9f6dbc-ea30-4a2c-b775-db345d277d96",
+      "attributes": [],
+      "ended": false,
+      "link_order": 22
+    }
+  ]
+}

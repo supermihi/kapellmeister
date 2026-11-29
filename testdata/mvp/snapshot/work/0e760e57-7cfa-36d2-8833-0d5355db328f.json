@@ -1,0 +1,60 @@
+{
+  "mbid": "0e760e57-7cfa-36d2-8833-0d5355db328f",
+  "name": "Lied ohne Worte B-Dur, op. 67 Nr. 3",
+  "type": "Song",
+  "languages": [
+    "zxx"
+  ],
+  "attributes": [],
+  "iswcs": [],
+  "aliases": [
+    {
+      "name": "Song Without Words in B-flat major, Op. 67 No. 3",
+      "sort_name": "Song Without Words in B-flat major, Op. 67 No. 3",
+      "locale": "en",
+      "primary": true,
+      "ended": false
+    },
+    {
+      "name": "Songs Without Words, Op. 67: No. 3 in B flat major",
+      "sort_name": "Songs Without Words, Op. 67: No. 3 in B flat major",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "op. 67/3. Andante tranquillo",
+      "sort_name": "op. 67/3. Andante tranquillo",
+      "primary": false,
+      "ended": false
+    }
+  ],
+  "relationships": [
+    {
+      "type": "composer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "0e85eb79-1c05-44ba-827c-7b259a3d941a",
+      "attributes": [],
+      "begin": "1843",
+      "end": "1845",
+      "ended": true
+    },
+    {
+      "type": "medley",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "a646ba8a-01a3-306b-a4bf-411d8328e848",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "parts",
+      "direction": "backward",
+      "target_type": "work",
+      "target": "82b881e8-5c78-4399-b4a2-60cb16b70523",
+      "attributes": [],
+      "ended": false,
+      "link_order": 3
+    }
+  ]
+}

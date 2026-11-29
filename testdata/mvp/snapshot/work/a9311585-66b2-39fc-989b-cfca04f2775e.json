@@ -1,0 +1,153 @@
+{
+  "mbid": "a9311585-66b2-39fc-989b-cfca04f2775e",
+  "name": "You Never Give Me Your Money",
+  "type": "Song",
+  "languages": [
+    "eng"
+  ],
+  "attributes": [
+    {
+      "type": "AGADU ID",
+      "value": "6281695"
+    },
+    {
+      "type": "AKM ID",
+      "value": "17763201"
+    },
+    {
+      "type": "APA ID",
+      "value": "5243812"
+    },
+    {
+      "type": "APDAYC ID",
+      "value": "9282694"
+    },
+    {
+      "type": "APRA ID",
+      "value": "GW00426256"
+    },
+    {
+      "type": "ASCAP ID",
+      "value": "550066945"
+    },
+    {
+      "type": "BMI ID",
+      "value": "1725492"
+    },
+    {
+      "type": "BUMA/STEMRA ID",
+      "value": "W-000198946"
+    },
+    {
+      "type": "COMPASS ID",
+      "value": "6966786"
+    },
+    {
+      "type": "COMPASS ID",
+      "value": "9239742"
+    },
+    {
+      "type": "ECAD ID",
+      "value": "55003"
+    },
+    {
+      "type": "GEMA ID",
+      "value": "636101-001"
+    },
+    {
+      "type": "JASRAC ID",
+      "value": "0Y0-0413-7"
+    },
+    {
+      "type": "OSA ID",
+      "value": "I000.36.91.52"
+    },
+    {
+      "type": "PRS tune code",
+      "value": "36483H"
+    },
+    {
+      "type": "SABAM ID",
+      "value": "2675600"
+    },
+    {
+      "type": "SACM ID",
+      "value": "17220916"
+    },
+    {
+      "type": "SACVEN ID",
+      "value": "3505398"
+    },
+    {
+      "type": "SADAIC ID",
+      "value": "220385"
+    },
+    {
+      "type": "SAYCE ID",
+      "value": "6424180"
+    },
+    {
+      "type": "SAYCO ID",
+      "value": "6424180"
+    },
+    {
+      "type": "SGAE ID",
+      "value": "53.625"
+    },
+    {
+      "type": "SIAE ID",
+      "value": "75100425500"
+    },
+    {
+      "type": "SOCAN ID",
+      "value": "12545450"
+    },
+    {
+      "type": "SOCAN ID",
+      "value": "23446604"
+    },
+    {
+      "type": "SUISA ID",
+      "value": "000087 269 75"
+    }
+  ],
+  "iswcs": [
+    "T-010.436.499-9",
+    "T-010.578.204-4"
+  ],
+  "aliases": [],
+  "relationships": [
+    {
+      "type": "lyrical quotation",
+      "direction": "backward",
+      "target_type": "work",
+      "target": "9a0ccbec-2f2c-4a30-b4bb-267178dd76d6",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "musical quotation",
+      "direction": "backward",
+      "target_type": "work",
+      "target": "9a0ccbec-2f2c-4a30-b4bb-267178dd76d6",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "writer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "4d5447d7-c61c-4120-ba1b-d7f471d385b9",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "writer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "ba550d0e-adac-4864-b88b-407cab5e76af",
+      "attributes": [],
+      "ended": false
+    }
+  ]
+}

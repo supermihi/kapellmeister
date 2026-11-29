@@ -1,0 +1,110 @@
+{
+  "mbid": "873125f1-57a9-3427-8d12-11daf2faa55e",
+  "name": "Mazurka no. 49 in F minor, op. 68 no. 4",
+  "languages": [
+    "zxx"
+  ],
+  "attributes": [
+    {
+      "type": "Key",
+      "value": "F minor"
+    }
+  ],
+  "iswcs": [],
+  "aliases": [
+    {
+      "name": "Mazurek F-moll, Op. 68",
+      "sort_name": "Mazurek F-moll, Op. 68",
+      "primary": false,
+      "type": "Work name",
+      "ended": false
+    },
+    {
+      "name": "Mazurek F-moll, Op. 68 No. 4",
+      "sort_name": "Mazurek F-moll, Op. 68 No. 4",
+      "primary": false,
+      "type": "Work name",
+      "ended": false
+    },
+    {
+      "name": "Mazurka No. 49 in F minor, Op. 68 No. 4",
+      "sort_name": "Mazurka No. 49 in F minor, Op. 68 No. 4",
+      "primary": false,
+      "type": "Work name",
+      "ended": false
+    },
+    {
+      "name": "Mazurka No. 49 in F minor, Op. 68 No. 4: Andantino",
+      "sort_name": "Mazurka No. 49 in F minor, Op. 68 No. 4: Andantino",
+      "primary": false,
+      "type": "Work name",
+      "ended": false
+    },
+    {
+      "name": "Mazurka en fa mineur, op. 68 no. 4 (d'après l'Esquisse manuscrite)",
+      "sort_name": "Mazurka en fa mineur, op. 68 no. 4 (d'après l'Esquisse manuscrite)",
+      "primary": false,
+      "type": "Work name",
+      "ended": false
+    },
+    {
+      "name": "Mazurka in fa minore op.68 no.4",
+      "sort_name": "Mazurka in fa minore op.68 no.4",
+      "primary": false,
+      "type": "Work name",
+      "ended": false
+    },
+    {
+      "name": "Mazurkas, Op. 68 No. 4 in F minor",
+      "sort_name": "Mazurkas, Op. 68 No. 4 in F minor",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Mazurkas, Op. 68: No. 4 in F minor",
+      "sort_name": "Mazurkas, Op. 68: No. 4 in F minor",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Mazurke in Fa minore, op. 68 n. 4",
+      "sort_name": "Mazurke in Fa minore, op. 68 n. 4",
+      "primary": false,
+      "type": "Work name",
+      "ended": false
+    },
+    {
+      "name": "Op.68 No.4 (posthumous) in F Minor",
+      "sort_name": "Op.68 No.4 (posthumous) in F Minor",
+      "primary": false,
+      "type": "Work name",
+      "ended": false
+    },
+    {
+      "name": "Op.68, N4 En Fa Mineur/in F Minor",
+      "sort_name": "Op.68, N4 En Fa Mineur/in F Minor",
+      "primary": false,
+      "type": "Work name",
+      "ended": false
+    }
+  ],
+  "relationships": [
+    {
+      "type": "composer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "09ff1fe8-d61c-4b98-bb82-18487c74d7b7",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "parts",
+      "direction": "backward",
+      "target_type": "work",
+      "target": "c0afa6d3-2aaa-4bd7-8dfb-3ddbbec5db86",
+      "attributes": [],
+      "ended": false,
+      "link_order": 4
+    }
+  ]
+}

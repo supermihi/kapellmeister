@@ -1,0 +1,20 @@
+{
+  "mbid": "6356a56d-ce24-48aa-9d40-48613627bad1",
+  "name": "Dave Wakeling",
+  "sort_name": "Wakeling, Dave",
+  "type": "Person",
+  "gender": "Male",
+  "area": "United Kingdom",
+  "begin": "1956-02-19",
+  "ended": false,
+  "aliases": [
+    {
+      "name": "David Frederick Wakeling",
+      "sort_name": "Wakeling, David Frederick",
+      "locale": "en",
+      "primary": false,
+      "type": "Legal name",
+      "ended": false
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "mbid": "71bcb5be-394c-4c04-bb38-35982e8a94d3",
+  "name": "Robin Gibb",
+  "sort_name": "Gibb, Robin",
+  "type": "Person",
+  "gender": "Male",
+  "area": "United Kingdom",
+  "begin": "1949-12-22",
+  "end": "2012-05-20",
+  "ended": true,
+  "aliases": [
+    {
+      "name": "R Gibb",
+      "sort_name": "Gibb, R",
+      "locale": "en",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Robin Gibb",
+      "sort_name": "Gibb, Robin",
+      "locale": "en",
+      "primary": true,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "Robin Hugh Gibb",
+      "sort_name": "Gibb, Robin Hugh",
+      "locale": "en",
+      "primary": false,
+      "type": "Legal name",
+      "ended": false
+    },
+    {
+      "name": "R. Gibb",
+      "sort_name": "R. Gibb",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Robbin Gibb",
+      "sort_name": "Robbin Gibb",
+      "primary": false,
+      "type": "Search hint",
+      "ended": false
+    }
+  ]
+}

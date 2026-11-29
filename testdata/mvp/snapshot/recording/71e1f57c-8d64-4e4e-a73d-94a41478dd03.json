@@ -1,0 +1,85 @@
+{
+  "mbid": "71e1f57c-8d64-4e4e-a73d-94a41478dd03",
+  "name": "Piano Concerto in A minor, op. 54: II. Intermezzo. Andante grazioso",
+  "length_ms": 326000,
+  "video": false,
+  "artist_credit": [
+    {
+      "artist": "dff7bf31-661a-4c7e-962b-4b75eea6fdeb",
+      "name": "Dinu Lipatti",
+      "join_phrase": ", "
+    },
+    {
+      "artist": "5610302e-bfd9-421c-80e2-03d790a0f5e5",
+      "name": "Philharmonia Orchestra",
+      "join_phrase": ", "
+    },
+    {
+      "artist": "d2ced2f1-6b58-47cf-ae87-5943e2ab6d99",
+      "name": "Herbert von Karajan",
+      "join_phrase": ""
+    }
+  ],
+  "relationships": [
+    {
+      "type": "balance",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "3bf38b26-38a5-4895-84e9-c717f0a998a0",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "conductor",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "d2ced2f1-6b58-47cf-ae87-5943e2ab6d99",
+      "attributes": [],
+      "begin": "1948-04-09",
+      "end": "1948-04-10",
+      "ended": true
+    },
+    {
+      "type": "instrument",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "dff7bf31-661a-4c7e-962b-4b75eea6fdeb",
+      "attributes": [
+        {
+          "name": "piano"
+        }
+      ],
+      "begin": "1948-04-09",
+      "end": "1948-04-10",
+      "ended": true
+    },
+    {
+      "type": "performance",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "bb636e91-b4ec-3e94-bb09-0e5757a5d178",
+      "attributes": [],
+      "begin": "1948-04-09",
+      "end": "1948-04-10",
+      "ended": true
+    },
+    {
+      "type": "performing orchestra",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "5610302e-bfd9-421c-80e2-03d790a0f5e5",
+      "attributes": [],
+      "begin": "1948-04-09",
+      "end": "1948-04-10",
+      "ended": true
+    },
+    {
+      "type": "producer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "08cdbe82-ba81-491b-93a6-00b19af7b557",
+      "attributes": [],
+      "ended": false
+    }
+  ]
+}

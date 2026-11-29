@@ -1,0 +1,54 @@
+{
+  "mbid": "ff7110c0-6086-4323-9bfe-a84405449625",
+  "name": "Hands Off... She's Mine",
+  "type": "Song",
+  "languages": [
+    "eng"
+  ],
+  "attributes": [],
+  "iswcs": [],
+  "aliases": [],
+  "relationships": [
+    {
+      "type": "writer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "3d6e9a6f-b94a-4243-adb4-450fdd1d5f38",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "writer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "6356a56d-ce24-48aa-9d40-48613627bad1",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "writer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "85990bba-e011-4f52-bed1-d279761edd35",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "writer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "d3e55cec-f046-4abf-9b2c-36dc657bc9d4",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "writer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "ebd6c658-2347-452f-921f-c14fc0d4675a",
+      "target_credit": "Roger Charlery",
+      "attributes": [],
+      "ended": false
+    }
+  ]
+}

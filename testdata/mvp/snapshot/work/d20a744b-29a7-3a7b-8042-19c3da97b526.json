@@ -1,0 +1,38 @@
+{
+  "mbid": "d20a744b-29a7-3a7b-8042-19c3da97b526",
+  "name": "Humoreske, op. 20: V. Sehr lebhaft – Immer lebhafter",
+  "languages": [
+    "zxx"
+  ],
+  "attributes": [],
+  "iswcs": [],
+  "aliases": [
+    {
+      "name": "Humoreske, op. 20: VII. Sehr lebhaft - Stretto - Mit einigem Pomp",
+      "sort_name": "Humoreske, op. 20: VII. Sehr lebhaft - Stretto - Mit einigem Pomp",
+      "primary": false,
+      "ended": false
+    }
+  ],
+  "relationships": [
+    {
+      "type": "composer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "3cd3882c-00f8-4362-a0c2-ad89ed248533",
+      "attributes": [],
+      "begin": "1839",
+      "end": "1839",
+      "ended": true
+    },
+    {
+      "type": "parts",
+      "direction": "backward",
+      "target_type": "work",
+      "target": "f28c047f-c0be-43b6-b1bf-4ca19c033487",
+      "attributes": [],
+      "ended": false,
+      "link_order": 5
+    }
+  ]
+}

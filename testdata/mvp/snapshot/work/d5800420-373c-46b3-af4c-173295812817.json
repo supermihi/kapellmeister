@@ -1,0 +1,113 @@
+{
+  "mbid": "d5800420-373c-46b3-af4c-173295812817",
+  "name": "Années de pèlerinage : Première année : Suisse, S. 160",
+  "type": "Suite",
+  "languages": [
+    "zxx"
+  ],
+  "attributes": [],
+  "iswcs": [],
+  "aliases": [],
+  "relationships": [
+    {
+      "type": "composer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "2cd475bb-1abd-40c4-9904-6d4b691c752c",
+      "attributes": [],
+      "begin": "1848",
+      "end": "1854",
+      "ended": true
+    },
+    {
+      "type": "parts",
+      "direction": "backward",
+      "target_type": "work",
+      "target": "29954628-3a98-41f9-87a1-14dc00bcfbe6",
+      "attributes": [],
+      "ended": false,
+      "link_order": 1
+    },
+    {
+      "type": "parts",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "3a47f337-9e3b-44d0-b36d-2d59293b633f",
+      "attributes": [],
+      "ended": false,
+      "link_order": 7
+    },
+    {
+      "type": "parts",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "5804701d-54a6-4c9d-afb9-3e01d6704e5a",
+      "attributes": [],
+      "ended": false,
+      "link_order": 1
+    },
+    {
+      "type": "parts",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "676f6953-af37-465e-8af6-711cf727567c",
+      "attributes": [],
+      "ended": false,
+      "link_order": 9
+    },
+    {
+      "type": "parts",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "67bb0266-41c3-4a0a-86ff-9735b608bfa2",
+      "attributes": [],
+      "ended": false,
+      "link_order": 2
+    },
+    {
+      "type": "parts",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "6ed7e1b0-d7ff-35ed-be6c-561041de97b5",
+      "attributes": [],
+      "ended": false,
+      "link_order": 4
+    },
+    {
+      "type": "parts",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "711c761a-c766-41b4-a509-68240d5f259e",
+      "attributes": [],
+      "ended": false,
+      "link_order": 5
+    },
+    {
+      "type": "parts",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "b428b55c-1f68-4a34-a643-a65a6b791b65",
+      "attributes": [],
+      "ended": false,
+      "link_order": 6
+    },
+    {
+      "type": "parts",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "c8a09f21-a7cd-49e5-aac7-60f0e427a7ce",
+      "attributes": [],
+      "ended": false,
+      "link_order": 8
+    },
+    {
+      "type": "parts",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "dd78778a-3d31-4ac0-9809-398bf0a2ddeb",
+      "attributes": [],
+      "ended": false,
+      "link_order": 3
+    }
+  ]
+}

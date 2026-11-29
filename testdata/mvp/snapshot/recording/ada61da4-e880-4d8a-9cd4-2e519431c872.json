@@ -1,0 +1,39 @@
+{
+  "mbid": "ada61da4-e880-4d8a-9cd4-2e519431c872",
+  "name": "Piano Sonata no. 23 in F minor, op. 57 \"Appassionata\": I. Allegro assai",
+  "length_ms": 539000,
+  "video": false,
+  "artist_credit": [
+    {
+      "artist": "3b3d28fa-caaf-46ed-a545-29558adf25ec",
+      "name": "Artur Schnabel",
+      "join_phrase": ""
+    }
+  ],
+  "relationships": [
+    {
+      "type": "instrument",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "3b3d28fa-caaf-46ed-a545-29558adf25ec",
+      "attributes": [
+        {
+          "name": "piano"
+        }
+      ],
+      "begin": "1933-04-11",
+      "end": "1933-04-11",
+      "ended": true
+    },
+    {
+      "type": "performance",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "c813b9f9-97c5-3e21-8f99-265c0ecef0b8",
+      "attributes": [],
+      "begin": "1933-04-11",
+      "end": "1933-04-11",
+      "ended": true
+    }
+  ]
+}

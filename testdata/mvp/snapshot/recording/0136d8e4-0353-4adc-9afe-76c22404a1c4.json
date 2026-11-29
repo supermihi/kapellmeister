@@ -1,0 +1,43 @@
+{
+  "mbid": "0136d8e4-0353-4adc-9afe-76c22404a1c4",
+  "name": "Piano Sonata no. 7 in B-flat, op. 83: III. Preciptato",
+  "length_ms": 214360,
+  "video": false,
+  "artist_credit": [
+    {
+      "artist": "3bb8b89e-5700-4d7a-aa0b-d48f8706831d",
+      "name": "Martha Argerich",
+      "join_phrase": ""
+    }
+  ],
+  "relationships": [
+    {
+      "type": "instrument",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "3bb8b89e-5700-4d7a-aa0b-d48f8706831d",
+      "attributes": [
+        {
+          "name": "piano"
+        }
+      ],
+      "begin": "1979-04-22",
+      "end": "1979-04-22",
+      "ended": true
+    },
+    {
+      "type": "performance",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "f0c557ad-95ab-38cd-8c4e-238a9caccbd8",
+      "attributes": [
+        {
+          "name": "live"
+        }
+      ],
+      "begin": "1979-04-22",
+      "end": "1979-04-22",
+      "ended": true
+    }
+  ]
+}

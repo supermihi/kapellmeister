@@ -1,0 +1,69 @@
+{
+  "mbid": "fabb904b-bf7f-3698-8c1b-ce2923850e09",
+  "name": "Sonata for Piano no. 27 in E minor, op. 90",
+  "type": "Sonata",
+  "languages": [
+    "zxx"
+  ],
+  "attributes": [
+    {
+      "type": "Key",
+      "value": "E minor"
+    }
+  ],
+  "iswcs": [],
+  "aliases": [
+    {
+      "name": "Piano Sonata No. 27 in E minor, Op. 90",
+      "sort_name": "Piano Sonata No. 27 in E minor, Op. 90",
+      "primary": false,
+      "ended": false
+    }
+  ],
+  "relationships": [
+    {
+      "type": "composer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "1f9df192-a621-4f54-8850-2c5373b7eac9",
+      "attributes": [],
+      "begin": "1814",
+      "end": "1814",
+      "ended": true
+    },
+    {
+      "type": "dedication",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "4a8cb282-cda0-4c1a-9032-fbf9387138d2",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "parts",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "56e36407-22ba-3a74-9a37-75c3b1d0baea",
+      "attributes": [
+        {
+          "name": "movement"
+        }
+      ],
+      "ended": false,
+      "link_order": 2
+    },
+    {
+      "type": "parts",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "8c0310e2-3b11-316e-9699-7ef41d55e5db",
+      "attributes": [
+        {
+          "name": "movement"
+        }
+      ],
+      "ended": false,
+      "link_order": 1
+    }
+  ]
+}

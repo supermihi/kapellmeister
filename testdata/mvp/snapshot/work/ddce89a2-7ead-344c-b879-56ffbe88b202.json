@@ -1,0 +1,116 @@
+{
+  "mbid": "ddce89a2-7ead-344c-b879-56ffbe88b202",
+  "name": "She Came In Through the Bathroom Window",
+  "type": "Song",
+  "languages": [
+    "eng"
+  ],
+  "attributes": [
+    {
+      "type": "AKM ID",
+      "value": "17762901"
+    },
+    {
+      "type": "APDAYC ID",
+      "value": "2510628"
+    },
+    {
+      "type": "APRA ID",
+      "value": "GW02438746"
+    },
+    {
+      "type": "ASCAP ID",
+      "value": "490274370"
+    },
+    {
+      "type": "BMI ID",
+      "value": "1321315"
+    },
+    {
+      "type": "BUMA/STEMRA ID",
+      "value": "W-000100816"
+    },
+    {
+      "type": "COMPASS ID",
+      "value": "10617904"
+    },
+    {
+      "type": "COMPASS ID",
+      "value": "5839047"
+    },
+    {
+      "type": "ECAD ID",
+      "value": "58043"
+    },
+    {
+      "type": "GEMA ID",
+      "value": "635621-001"
+    },
+    {
+      "type": "JASRAC ID",
+      "value": "0S3-4450-5"
+    },
+    {
+      "type": "PRS tune code",
+      "value": "34027T"
+    },
+    {
+      "type": "SABAM ID",
+      "value": "007329700"
+    },
+    {
+      "type": "SACM ID",
+      "value": "017153704"
+    },
+    {
+      "type": "SACVEN ID",
+      "value": "3266851"
+    },
+    {
+      "type": "SAYCE ID",
+      "value": "1358048"
+    },
+    {
+      "type": "SAYCO ID",
+      "value": "1358048"
+    },
+    {
+      "type": "SGAE ID",
+      "value": "75.000"
+    },
+    {
+      "type": "SOCAN ID",
+      "value": "12420746"
+    },
+    {
+      "type": "SPA ID",
+      "value": "13424"
+    },
+    {
+      "type": "SUISA ID",
+      "value": "000015 258 31"
+    }
+  ],
+  "iswcs": [
+    "T-010.436.254-0"
+  ],
+  "aliases": [],
+  "relationships": [
+    {
+      "type": "writer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "4d5447d7-c61c-4120-ba1b-d7f471d385b9",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "writer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "ba550d0e-adac-4864-b88b-407cab5e76af",
+      "attributes": [],
+      "ended": false
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "mbid": "f54e30a2-897d-47e2-b0f1-b4baa7c8240f",
+  "name": "Константин Бальмонт",
+  "sort_name": "Balmont, Konstantin",
+  "comment": "Russian symbolist poet and translator, major figure of the Silver Age of Russian Poetry",
+  "type": "Person",
+  "gender": "Male",
+  "area": "Russia",
+  "begin": "1867-06-15",
+  "end": "1942-12-23",
+  "ended": true,
+  "aliases": [
+    {
+      "name": "Konstantin Balmont",
+      "sort_name": "Balmont, Konstantin",
+      "locale": "en",
+      "primary": true,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "Константин Бальмонт",
+      "sort_name": "Бальмонт, Константин",
+      "locale": "ru",
+      "primary": true,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "Константин Дмитриевич Бальмонт",
+      "sort_name": "Бальмонт, Константин Дмитриевич",
+      "locale": "ru",
+      "primary": false,
+      "type": "Legal name",
+      "ended": false
+    }
+  ]
+}

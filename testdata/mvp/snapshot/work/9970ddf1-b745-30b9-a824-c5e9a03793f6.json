@@ -1,0 +1,45 @@
+{
+  "mbid": "9970ddf1-b745-30b9-a824-c5e9a03793f6",
+  "name": "Lied ohne Worte fis-Moll, op. 19b Nr. 5",
+  "languages": [
+    "zxx"
+  ],
+  "attributes": [],
+  "iswcs": [],
+  "aliases": [
+    {
+      "name": "Song Without Words in F-sharp minor, Op. 19b No. 5",
+      "sort_name": "Song Without Words in F-sharp minor, Op. 19b No. 5",
+      "locale": "en",
+      "primary": true,
+      "ended": false
+    },
+    {
+      "name": "Songs Without Words, Op. 19: No. 5 in F sharp minor \"Restlessness\"",
+      "sort_name": "Songs Without Words, Op. 19: No. 5 in F sharp minor \"Restlessness\"",
+      "primary": false,
+      "ended": false
+    }
+  ],
+  "relationships": [
+    {
+      "type": "composer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "0e85eb79-1c05-44ba-827c-7b259a3d941a",
+      "attributes": [],
+      "begin": "1829",
+      "end": "1830",
+      "ended": true
+    },
+    {
+      "type": "parts",
+      "direction": "backward",
+      "target_type": "work",
+      "target": "f70722cf-13f0-4bde-816c-5306172133f8",
+      "attributes": [],
+      "ended": false,
+      "link_order": 5
+    }
+  ]
+}

@@ -1,0 +1,312 @@
+{
+  "mbid": "24f1766e-9635-4d58-a4d4-9413f9f98a4c",
+  "name": "Johann Sebastian Bach",
+  "sort_name": "Bach, Johann Sebastian",
+  "comment": "German Baroque period composer & musician",
+  "type": "Person",
+  "gender": "Male",
+  "area": "Germany",
+  "begin": "1685-03-21",
+  "end": "1750-07-28",
+  "ended": true,
+  "aliases": [
+    {
+      "name": "يوهان سباستيان باخ",
+      "sort_name": "يوهان سباستيان باخ",
+      "locale": "ar",
+      "primary": true,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "J. S. Bach",
+      "sort_name": "Bach, J. S.",
+      "locale": "cs",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Johann Sebastian Bach",
+      "sort_name": "Bach, Johann Sebastian",
+      "locale": "de",
+      "primary": true,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "Γιόχαν Σεμπάστιαν Μπαχ",
+      "sort_name": "Μπαχ, Γιόχαν Σεμπάστιαν",
+      "locale": "el",
+      "primary": true,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "Bach",
+      "sort_name": "Bach",
+      "locale": "en",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Johann Sebastian Bach",
+      "sort_name": "Bach, Johann Sebastian",
+      "locale": "en",
+      "primary": false,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "Johann Sebastian Bach",
+      "sort_name": "Bach, Johann Sebastian",
+      "locale": "en",
+      "primary": true,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "Jean‐Sébastien Bach",
+      "sort_name": "Bach, Jean‐Sébastien",
+      "locale": "fr",
+      "primary": true,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "Johann Sebastian Bach",
+      "sort_name": "Bach, Johann Sebastian",
+      "locale": "fr",
+      "primary": false,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "J.S.バッハ",
+      "sort_name": "バッハ ヨハンゼバスティアン",
+      "locale": "ja",
+      "primary": true,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "バッハ",
+      "sort_name": "バッハ",
+      "locale": "ja",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "ヨハン・ゼバスティアン・バッハ",
+      "sort_name": "バッハ ヨハンゼバスティアン",
+      "locale": "ja",
+      "primary": false,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "바흐",
+      "sort_name": "바흐",
+      "locale": "ko",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "J. S. Bahs",
+      "sort_name": "Bahs, J. S.",
+      "locale": "lv",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "J.S. Bahs",
+      "sort_name": "Bahs, J.S.",
+      "locale": "lv",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "J.S.Bahs",
+      "sort_name": "Bahs, J.S.",
+      "locale": "lv",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Jan Sebastian Bach",
+      "sort_name": "Bach, Jan Sebastian",
+      "locale": "pl_PL",
+      "primary": true,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "Иоганн Себастьян Бах",
+      "sort_name": "Бах, Иоганн Себастьян",
+      "locale": "ru",
+      "primary": true,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "Иоганн Севастьян Бах",
+      "sort_name": "Бах, Иоганн Севастьян",
+      "locale": "ru",
+      "primary": false,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "Йоганн Себастьян Бах",
+      "sort_name": "Bach, Johann Sebastian",
+      "locale": "uk",
+      "primary": true,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "Bach",
+      "sort_name": "Bach",
+      "primary": false,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "Bach (1685-1750)",
+      "sort_name": "Bach (1685-1750)",
+      "primary": false,
+      "type": "Search hint",
+      "ended": false
+    },
+    {
+      "name": "J S Bach",
+      "sort_name": "J S Bach",
+      "primary": false,
+      "type": "Search hint",
+      "ended": false
+    },
+    {
+      "name": "J. S. Bacj",
+      "sort_name": "J. S. Bacj",
+      "primary": false,
+      "type": "Search hint",
+      "ended": false
+    },
+    {
+      "name": "J.S Bach",
+      "sort_name": "J.S Bach",
+      "primary": false,
+      "type": "Search hint",
+      "ended": false
+    },
+    {
+      "name": "J.S. Bach",
+      "sort_name": "J.S. Bach",
+      "primary": false,
+      "type": "Search hint",
+      "ended": false
+    },
+    {
+      "name": "J.S.Bach",
+      "sort_name": "J.S.Bach",
+      "primary": false,
+      "type": "Search hint",
+      "ended": false
+    },
+    {
+      "name": "J.S.Bash",
+      "sort_name": "J.S.Bash",
+      "primary": false,
+      "type": "Search hint",
+      "ended": false
+    },
+    {
+      "name": "JS Bach",
+      "sort_name": "JS Bach",
+      "primary": false,
+      "type": "Search hint",
+      "ended": false
+    },
+    {
+      "name": "Jan Sebastian Bach",
+      "sort_name": "Jan Sebastian Bach",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Johan Sebastian Bach",
+      "sort_name": "Johan Sebastian Bach",
+      "primary": false,
+      "type": "Search hint",
+      "ended": false
+    },
+    {
+      "name": "Johann S. Bach",
+      "sort_name": "Johann S. Bach",
+      "primary": false,
+      "type": "Search hint",
+      "ended": false
+    },
+    {
+      "name": "Johann Sabastian Bach",
+      "sort_name": "Johann Sabastian Bach",
+      "primary": false,
+      "type": "Search hint",
+      "ended": false
+    },
+    {
+      "name": "Johann Savastian Bach",
+      "sort_name": "Johann Savastian Bach",
+      "primary": false,
+      "type": "Search hint",
+      "ended": false
+    },
+    {
+      "name": "Johann Sebasitan Bach",
+      "sort_name": "Johann Sebasitan Bach",
+      "primary": false,
+      "type": "Search hint",
+      "ended": false
+    },
+    {
+      "name": "Johann Sebastion Bach",
+      "sort_name": "Johann Sebastion Bach",
+      "primary": false,
+      "type": "Search hint",
+      "ended": false
+    },
+    {
+      "name": "Johann Sebastuan Bach",
+      "sort_name": "Johann Sebastuan Bach",
+      "primary": false,
+      "type": "Search hint",
+      "ended": false
+    },
+    {
+      "name": "Johann Sebstian Bach",
+      "sort_name": "Johann Sebstian Bach",
+      "primary": false,
+      "type": "Search hint",
+      "ended": false
+    },
+    {
+      "name": "Johann-sebastian Bach",
+      "sort_name": "Johann-sebastian Bach",
+      "primary": false,
+      "type": "Search hint",
+      "ended": false
+    },
+    {
+      "name": "Johnann Sebastian Bach",
+      "sort_name": "Johnann Sebastian Bach",
+      "primary": false,
+      "type": "Search hint",
+      "ended": false
+    },
+    {
+      "name": "Себастьян Бах",
+      "sort_name": "Себастьян Бах",
+      "primary": false,
+      "ended": false
+    }
+  ]
+}

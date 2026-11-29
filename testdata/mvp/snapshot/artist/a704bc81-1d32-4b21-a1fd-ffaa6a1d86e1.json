@@ -1,0 +1,21 @@
+{
+  "mbid": "a704bc81-1d32-4b21-a1fd-ffaa6a1d86e1",
+  "name": "Brian Jones",
+  "sort_name": "Jones, Brian",
+  "comment": "Rolling Stones member",
+  "type": "Person",
+  "gender": "Male",
+  "area": "United Kingdom",
+  "begin": "1942-02-28",
+  "end": "1969-07-03",
+  "ended": true,
+  "aliases": [
+    {
+      "name": "Lewis Brian Dawson Jones",
+      "sort_name": "Jones, Lewis Brian Dawson",
+      "primary": false,
+      "type": "Legal name",
+      "ended": false
+    }
+  ]
+}

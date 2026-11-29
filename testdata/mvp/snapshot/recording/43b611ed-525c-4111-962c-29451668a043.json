@@ -1,0 +1,55 @@
+{
+  "mbid": "43b611ed-525c-4111-962c-29451668a043",
+  "name": "Kreisleriana, op. 16: I. Äußerst bewegt",
+  "length_ms": 149000,
+  "video": false,
+  "artist_credit": [
+    {
+      "artist": "095311b3-786f-4905-af19-03ae6b242a57",
+      "name": "Wilhelm Kempff",
+      "join_phrase": ""
+    }
+  ],
+  "relationships": [
+    {
+      "type": "balance",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "b424c64e-7ec7-42cd-bd0d-d70ac18c9409",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "instrument",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "095311b3-786f-4905-af19-03ae6b242a57",
+      "attributes": [
+        {
+          "name": "piano"
+        }
+      ],
+      "begin": "1956-01-16",
+      "end": "1956-01-17",
+      "ended": true
+    },
+    {
+      "type": "performance",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "427970a0-271e-32e3-bc2c-27e37f0358e9",
+      "attributes": [],
+      "begin": "1956-01-16",
+      "end": "1956-01-17",
+      "ended": true
+    },
+    {
+      "type": "producer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "6f4de7ee-6dee-4335-a509-6e7714b3f54d",
+      "attributes": [],
+      "ended": false
+    }
+  ]
+}

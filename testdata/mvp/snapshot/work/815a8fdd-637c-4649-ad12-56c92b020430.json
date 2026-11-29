@@ -1,0 +1,39 @@
+{
+  "mbid": "815a8fdd-637c-4649-ad12-56c92b020430",
+  "name": "Foggy Eyes",
+  "type": "Song",
+  "languages": [
+    "eng"
+  ],
+  "attributes": [],
+  "iswcs": [
+    "T-910.581.305-6"
+  ],
+  "aliases": [],
+  "relationships": [
+    {
+      "type": "writer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "20db5f03-f625-4cfd-bab3-8a531b28c925",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "writer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "6857ba96-db87-4daa-b048-527f79e48f53",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "writer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "cac7a688-14a8-46c3-8fc8-11cca866677c",
+      "attributes": [],
+      "ended": false
+    }
+  ]
+}

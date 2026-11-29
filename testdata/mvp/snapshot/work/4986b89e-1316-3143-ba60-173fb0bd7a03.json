@@ -1,0 +1,181 @@
+{
+  "mbid": "4986b89e-1316-3143-ba60-173fb0bd7a03",
+  "name": "Octopus’s Garden",
+  "type": "Song",
+  "languages": [
+    "eng"
+  ],
+  "attributes": [
+    {
+      "type": "ACAM ID",
+      "value": "5008490"
+    },
+    {
+      "type": "AKM ID",
+      "value": "19148901"
+    },
+    {
+      "type": "APA ID",
+      "value": "5267592"
+    },
+    {
+      "type": "APDAYC ID",
+      "value": "9002069"
+    },
+    {
+      "type": "APRA ID",
+      "value": "GW00978122"
+    },
+    {
+      "type": "ASCAP ID",
+      "value": "450095004"
+    },
+    {
+      "type": "BMI ID",
+      "value": "1098740"
+    },
+    {
+      "type": "COMPASS ID",
+      "value": "312292"
+    },
+    {
+      "type": "COMPASS ID",
+      "value": "9233241"
+    },
+    {
+      "type": "COMPASS ID",
+      "value": "9913080"
+    },
+    {
+      "type": "ECAD ID",
+      "value": "1013837"
+    },
+    {
+      "type": "GEMA ID",
+      "value": "823089-001"
+    },
+    {
+      "type": "JASRAC ID",
+      "value": "0O0-7021-3"
+    },
+    {
+      "type": "PRS tune code",
+      "value": "2735LR"
+    },
+    {
+      "type": "SABAM ID",
+      "value": "003993200"
+    },
+    {
+      "type": "SACEM ID",
+      "value": "66 432 250 11"
+    },
+    {
+      "type": "SACM ID",
+      "value": "018362494"
+    },
+    {
+      "type": "SACVEN ID",
+      "value": "3269474"
+    },
+    {
+      "type": "SADAIC ID",
+      "value": "816275"
+    },
+    {
+      "type": "SAYCE ID",
+      "value": "705953"
+    },
+    {
+      "type": "SAYCO ID",
+      "value": "705953"
+    },
+    {
+      "type": "SGAE ID",
+      "value": "61.482"
+    },
+    {
+      "type": "SOCAN ID",
+      "value": "12349477"
+    },
+    {
+      "type": "SUISA ID",
+      "value": "000171 700 19"
+    }
+  ],
+  "iswcs": [
+    "T-010.029.771-9"
+  ],
+  "aliases": [
+    {
+      "name": "Octopus's Garden",
+      "sort_name": "Octopus's Garden",
+      "primary": false,
+      "ended": false
+    }
+  ],
+  "relationships": [
+    {
+      "type": "composer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "300c4c73-33ac-4255-9d57-4e32627f5e13",
+      "target_credit": "Richard Starkey",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "lyricist",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "300c4c73-33ac-4255-9d57-4e32627f5e13",
+      "target_credit": "Richard Starkey",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "other version",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "806ea0b5-6434-4227-8ed0-aad9fa09b645",
+      "attributes": [
+        {
+          "name": "parody"
+        }
+      ],
+      "ended": false
+    },
+    {
+      "type": "other version",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "8e47d4e3-35b0-475e-be02-105face50f32",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "other version",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "ac7670e3-f19c-312a-b2a0-60b975e05676",
+      "attributes": [
+        {
+          "name": "parody"
+        }
+      ],
+      "ended": false
+    },
+    {
+      "type": "other version",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "c8b81661-491e-4c4f-ac6f-5c9edb20dc85",
+      "attributes": [
+        {
+          "name": "translated"
+        }
+      ],
+      "ended": false
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "mbid": "e3a6e56a-a244-4aaf-8f68-cb1aef1a8e29",
+  "name": "Sonata no. 29 in B‐flat major, op. 106 “Hammerklavier”: IV. Largo – Un poco piu vivace – Allegro – Tempo – Prestissimo – Allegroris",
+  "length_ms": 758000,
+  "video": false,
+  "artist_credit": [
+    {
+      "artist": "06b6282e-812f-48b6-b14e-4a75de493fc9",
+      "name": "Solomon",
+      "join_phrase": ""
+    }
+  ],
+  "relationships": [
+    {
+      "type": "instrument",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "06b6282e-812f-48b6-b14e-4a75de493fc9",
+      "attributes": [
+        {
+          "name": "piano"
+        }
+      ],
+      "begin": "1952-09-15",
+      "end": "1952-11-22",
+      "ended": true
+    },
+    {
+      "type": "performance",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "cfa82cd6-bcb5-39dd-9beb-c98e275c7c84",
+      "attributes": [],
+      "begin": "1952-09-15",
+      "end": "1952-11-22",
+      "ended": true
+    }
+  ]
+}

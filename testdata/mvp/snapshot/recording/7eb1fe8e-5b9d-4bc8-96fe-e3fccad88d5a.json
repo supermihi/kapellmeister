@@ -1,0 +1,31 @@
+{
+  "mbid": "7eb1fe8e-5b9d-4bc8-96fe-e3fccad88d5a",
+  "name": "Best Friend",
+  "length_ms": 182933,
+  "video": false,
+  "artist_credit": [
+    {
+      "artist": "9727e632-c228-47f8-a7ae-398df94f00c7",
+      "name": "The Beat",
+      "join_phrase": ""
+    }
+  ],
+  "relationships": [
+    {
+      "type": "performance",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "2f98c2dd-e628-49c0-acb0-fac0a848d444",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "producer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "c5bf7c90-04da-463d-98e4-b6b12c47b8d9",
+      "attributes": [],
+      "ended": false
+    }
+  ]
+}

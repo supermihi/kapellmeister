@@ -1,0 +1,57 @@
+{
+  "mbid": "a50d2d00-5e57-39ce-b686-9c195009a856",
+  "name": "Lied ohne Worte a-Moll, op. 19b Nr. 2",
+  "languages": [
+    "zxx"
+  ],
+  "attributes": [],
+  "iswcs": [],
+  "aliases": [
+    {
+      "name": "Song Without Words in A minor, Op. 19b No. 2",
+      "sort_name": "Song Without Words in A minor, Op. 19b No. 2",
+      "locale": "en",
+      "primary": true,
+      "ended": false
+    },
+    {
+      "name": "Lieder ohne Worte, Op. 19 No. 2 in A minor: Andante espressivo",
+      "sort_name": "Lieder ohne Worte, Op. 19 No. 2 in A minor: Andante espressivo",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Song Without Words Book One, Op. 19b: No. 2 in A minor - Andante espressivo",
+      "sort_name": "Song Without Words Book One, Op. 19b: No. 2 in A minor - Andante espressivo",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Songs Without Words, Op. 19: No. 2 in A minor \"Regrets\"",
+      "sort_name": "Songs Without Words, Op. 19: No. 2 in A minor \"Regrets\"",
+      "primary": false,
+      "ended": false
+    }
+  ],
+  "relationships": [
+    {
+      "type": "composer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "0e85eb79-1c05-44ba-827c-7b259a3d941a",
+      "attributes": [],
+      "begin": "1829",
+      "end": "1830",
+      "ended": true
+    },
+    {
+      "type": "parts",
+      "direction": "backward",
+      "target_type": "work",
+      "target": "f70722cf-13f0-4bde-816c-5306172133f8",
+      "attributes": [],
+      "ended": false,
+      "link_order": 2
+    }
+  ]
+}

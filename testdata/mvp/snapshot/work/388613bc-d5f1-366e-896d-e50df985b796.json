@@ -1,0 +1,398 @@
+{
+  "mbid": "388613bc-d5f1-366e-896d-e50df985b796",
+  "name": "Eleanor Rigby",
+  "type": "Song",
+  "languages": [
+    "eng"
+  ],
+  "attributes": [
+    {
+      "type": "AACIMH ID",
+      "value": "4045912"
+    },
+    {
+      "type": "ACAM ID",
+      "value": "2166926"
+    },
+    {
+      "type": "ACAM ID",
+      "value": "4045912"
+    },
+    {
+      "type": "ACUM ID",
+      "value": "2019156"
+    },
+    {
+      "type": "AEI ID",
+      "value": "4045912"
+    },
+    {
+      "type": "AGADU ID",
+      "value": "6066799"
+    },
+    {
+      "type": "AKM ID",
+      "value": "9651501"
+    },
+    {
+      "type": "APA ID",
+      "value": "2166926"
+    },
+    {
+      "type": "APDAYC ID",
+      "value": "8924026"
+    },
+    {
+      "type": "APRA ID",
+      "value": "GW02730732"
+    },
+    {
+      "type": "ASCAP ID",
+      "value": "350051731"
+    },
+    {
+      "type": "BMI ID",
+      "value": "368406"
+    },
+    {
+      "type": "COMPASS ID",
+      "value": "12529095"
+    },
+    {
+      "type": "COMPASS ID",
+      "value": "1975018"
+    },
+    {
+      "type": "COMPASS ID",
+      "value": "7714502"
+    },
+    {
+      "type": "COMPASS ID",
+      "value": "8809878"
+    },
+    {
+      "type": "ECAD ID",
+      "value": "23823"
+    },
+    {
+      "type": "GEMA ID",
+      "value": "633446-001"
+    },
+    {
+      "type": "NICAUTOR ID",
+      "value": "4045912"
+    },
+    {
+      "type": "PRS tune code",
+      "value": "07853X"
+    },
+    {
+      "type": "SABAM ID",
+      "value": "000304400"
+    },
+    {
+      "type": "SABAM ID",
+      "value": "324342700"
+    },
+    {
+      "type": "SACEM ID",
+      "value": "62 900 930 11"
+    },
+    {
+      "type": "SACIM ID",
+      "value": "4045912"
+    },
+    {
+      "type": "SACM ID",
+      "value": "009741682"
+    },
+    {
+      "type": "SACVEN ID",
+      "value": "3245928"
+    },
+    {
+      "type": "SACVEN ID",
+      "value": "3365151"
+    },
+    {
+      "type": "SADAIC ID",
+      "value": "214750"
+    },
+    {
+      "type": "SAYCE ID",
+      "value": "1366468"
+    },
+    {
+      "type": "SAYCO ID",
+      "value": "1366468"
+    },
+    {
+      "type": "SGACEDOM ID",
+      "value": "4045912"
+    },
+    {
+      "type": "SGAE ID",
+      "value": "2.067.079"
+    },
+    {
+      "type": "SIAE ID",
+      "value": "78200168100"
+    },
+    {
+      "type": "SOBODAYCOM ID",
+      "value": "4045912"
+    },
+    {
+      "type": "SOCAN ID",
+      "value": "12121319"
+    },
+    {
+      "type": "SPA ID",
+      "value": "3511"
+    },
+    {
+      "type": "SPAC ID",
+      "value": "4045912"
+    },
+    {
+      "type": "SUISA ID",
+      "value": "000015 184 34"
+    }
+  ],
+  "iswcs": [
+    "T-900.008.832-4"
+  ],
+  "aliases": [],
+  "relationships": [
+    {
+      "type": "arrangement",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "4f5ac2cd-27d4-49ff-abba-eb5089aab21b",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "arrangement",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "7d94103f-a532-4384-b465-c35a89ba643c",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "based on",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "6a0659bc-1884-4ead-9881-673c6fbca29e",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "based on",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "a0bc5c25-d642-4fb5-a0e9-4dbfd3da9898",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "based on",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "a496a50f-66af-4e9e-b465-1f9883d46bf4",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "medley",
+      "direction": "backward",
+      "target_type": "work",
+      "target": "2da48a64-c9d4-4902-9926-b31881ddd183",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "medley",
+      "direction": "backward",
+      "target_type": "work",
+      "target": "4106027d-a6d8-4c09-895c-9725726a2252",
+      "attributes": [],
+      "ended": false,
+      "link_order": 3
+    },
+    {
+      "type": "medley",
+      "direction": "backward",
+      "target_type": "work",
+      "target": "45b0694c-8461-452a-af1b-f0fe960f18a7",
+      "attributes": [],
+      "ended": false,
+      "link_order": 12
+    },
+    {
+      "type": "medley",
+      "direction": "backward",
+      "target_type": "work",
+      "target": "76f037dd-61d2-4535-9e36-504643abe373",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "medley",
+      "direction": "backward",
+      "target_type": "work",
+      "target": "9bf307ab-7a60-426f-a448-4078f65cc38c",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "medley",
+      "direction": "backward",
+      "target_type": "work",
+      "target": "ccd55d19-3a77-4786-b289-ac00c6addd8e",
+      "attributes": [],
+      "ended": false,
+      "link_order": 4
+    },
+    {
+      "type": "medley",
+      "direction": "backward",
+      "target_type": "work",
+      "target": "f57df1a5-04e4-4d26-a902-57f5a6dd8a05",
+      "attributes": [],
+      "ended": false,
+      "link_order": 1
+    },
+    {
+      "type": "orchestration",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "aac58482-5669-4e66-9f1a-8dd74ded80fc",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "orchestration",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "d85c684b-a599-4977-a9b7-4aef086644b8",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "other version",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "34243ec0-15cc-4295-a2c5-4e15f3dd0c95",
+      "attributes": [
+        {
+          "name": "parody"
+        }
+      ],
+      "ended": false
+    },
+    {
+      "type": "other version",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "4106027d-a6d8-4c09-895c-9725726a2252",
+      "attributes": [
+        {
+          "name": "translated"
+        }
+      ],
+      "ended": false
+    },
+    {
+      "type": "other version",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "a52cb670-64ae-4b30-af23-0cd8ad789a45",
+      "attributes": [
+        {
+          "name": "translated"
+        }
+      ],
+      "ended": false
+    },
+    {
+      "type": "other version",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "c6d4e546-d0ee-4027-8799-8c3864682d19",
+      "attributes": [
+        {
+          "name": "translated"
+        }
+      ],
+      "ended": false
+    },
+    {
+      "type": "other version",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "c8a4ee0b-d8d1-3214-883b-e4356eea2c3a",
+      "attributes": [
+        {
+          "name": "translated"
+        }
+      ],
+      "ended": false
+    },
+    {
+      "type": "other version",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "cb7dc58a-c5b8-40e9-b02c-c4df08a17d78",
+      "attributes": [
+        {
+          "name": "translated"
+        }
+      ],
+      "ended": false
+    },
+    {
+      "type": "other version",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "f3418bdc-0e68-42af-81be-16f134cfe771",
+      "attributes": [
+        {
+          "name": "translated"
+        }
+      ],
+      "ended": false
+    },
+    {
+      "type": "other version",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "fa9543ab-2c89-4b3d-9be2-d06c49e76905",
+      "attributes": [
+        {
+          "name": "translated"
+        }
+      ],
+      "ended": false
+    },
+    {
+      "type": "writer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "4d5447d7-c61c-4120-ba1b-d7f471d385b9",
+      "target_credit": "John Lennon",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "writer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "ba550d0e-adac-4864-b88b-407cab5e76af",
+      "target_credit": "Paul McCartney",
+      "attributes": [],
+      "ended": false
+    }
+  ]
+}

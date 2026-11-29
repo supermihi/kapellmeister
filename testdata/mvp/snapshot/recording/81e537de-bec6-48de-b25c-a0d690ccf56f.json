@@ -1,0 +1,55 @@
+{
+  "mbid": "81e537de-bec6-48de-b25c-a0d690ccf56f",
+  "name": "Piano Sonata no. 3 in B minor, op. 58: I. Allegro maestoso",
+  "length_ms": 528000,
+  "video": false,
+  "artist_credit": [
+    {
+      "artist": "dff7bf31-661a-4c7e-962b-4b75eea6fdeb",
+      "name": "Dinu Lipatti",
+      "join_phrase": ""
+    }
+  ],
+  "relationships": [
+    {
+      "type": "engineer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "6ae8c698-d55c-4765-9ae0-3af41c4bbdf3",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "instrument",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "dff7bf31-661a-4c7e-962b-4b75eea6fdeb",
+      "attributes": [
+        {
+          "name": "piano"
+        }
+      ],
+      "begin": "1947-03-01",
+      "end": "1947-03-04",
+      "ended": true
+    },
+    {
+      "type": "performance",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "156d62b0-be01-38ab-ada4-fd459feb9fba",
+      "attributes": [],
+      "begin": "1947-03-01",
+      "end": "1947-03-04",
+      "ended": true
+    },
+    {
+      "type": "producer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "08cdbe82-ba81-491b-93a6-00b19af7b557",
+      "attributes": [],
+      "ended": false
+    }
+  ]
+}

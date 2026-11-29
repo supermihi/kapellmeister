@@ -1,0 +1,213 @@
+{
+  "mbid": "d476a330-db54-3e23-9282-593fed5e338c",
+  "name": "Got to Get You Into My Life",
+  "type": "Song",
+  "languages": [
+    "eng"
+  ],
+  "attributes": [
+    {
+      "type": "ACDAM ID",
+      "value": "1333671"
+    },
+    {
+      "type": "AGADU ID",
+      "value": "6212221"
+    },
+    {
+      "type": "AKM ID",
+      "value": "11791301"
+    },
+    {
+      "type": "APA ID",
+      "value": "5243514"
+    },
+    {
+      "type": "APDAYC ID",
+      "value": "3260383"
+    },
+    {
+      "type": "APRA ID",
+      "value": "GW01120659"
+    },
+    {
+      "type": "ASCAP ID",
+      "value": "370083204"
+    },
+    {
+      "type": "BMI ID",
+      "value": "501503"
+    },
+    {
+      "type": "BUMA/STEMRA ID",
+      "value": "W-000038183"
+    },
+    {
+      "type": "CASH ID",
+      "value": "C-1010901635"
+    },
+    {
+      "type": "COMPASS ID",
+      "value": "13470667"
+    },
+    {
+      "type": "COMPASS ID",
+      "value": "1974435"
+    },
+    {
+      "type": "COMPASS ID",
+      "value": "3735460"
+    },
+    {
+      "type": "COMPASS ID",
+      "value": "9917445"
+    },
+    {
+      "type": "COMPASS ID",
+      "value": "9935747"
+    },
+    {
+      "type": "COMPASS ID",
+      "value": "9955203"
+    },
+    {
+      "type": "ECAD ID",
+      "value": "5006"
+    },
+    {
+      "type": "GEMA ID",
+      "value": "633868-001"
+    },
+    {
+      "type": "PRS tune code",
+      "value": "08176A"
+    },
+    {
+      "type": "SABAM ID",
+      "value": "000566800"
+    },
+    {
+      "type": "SACEM ID",
+      "value": "64 637 926 11"
+    },
+    {
+      "type": "SACM ID",
+      "value": "009886058"
+    },
+    {
+      "type": "SACVEN ID",
+      "value": "3271095"
+    },
+    {
+      "type": "SADAIC ID",
+      "value": "214866"
+    },
+    {
+      "type": "SAYCE ID",
+      "value": "1357932"
+    },
+    {
+      "type": "SAYCO ID",
+      "value": "1357932"
+    },
+    {
+      "type": "SGAE ID",
+      "value": "51.869"
+    },
+    {
+      "type": "SIAE ID",
+      "value": "78200227500"
+    },
+    {
+      "type": "SOCAN ID",
+      "value": "12163786"
+    },
+    {
+      "type": "SPA ID",
+      "value": "31321"
+    },
+    {
+      "type": "SUISA ID",
+      "value": "000015 199 21"
+    }
+  ],
+  "iswcs": [
+    "T-010.162.856-1"
+  ],
+  "aliases": [],
+  "relationships": [
+    {
+      "type": "arrangement",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "6bbfc967-1edb-4d60-9cca-c1a2fbd0b962",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "arrangement",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "959d7423-8b55-42a0-8d9f-0b4a7edd73b4",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "based on",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "2cda793c-635d-411a-88b8-c9c93db3364a",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "medley",
+      "direction": "backward",
+      "target_type": "work",
+      "target": "78ede928-a08c-4007-a2e1-25afeb01e198",
+      "attributes": [],
+      "ended": false,
+      "link_order": 8
+    },
+    {
+      "type": "other version",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "6ee14d0a-99bc-497a-838b-610d12bfff8a",
+      "attributes": [
+        {
+          "name": "translated"
+        }
+      ],
+      "ended": false
+    },
+    {
+      "type": "other version",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "d8bd4ca2-29b2-4028-b152-bd16954a2f81",
+      "attributes": [
+        {
+          "name": "translated"
+        }
+      ],
+      "ended": false
+    },
+    {
+      "type": "writer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "4d5447d7-c61c-4120-ba1b-d7f471d385b9",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "writer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "ba550d0e-adac-4864-b88b-407cab5e76af",
+      "attributes": [],
+      "ended": false
+    }
+  ]
+}

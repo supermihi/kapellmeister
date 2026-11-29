@@ -1,0 +1,39 @@
+{
+  "mbid": "9d624e78-ca7d-4ccb-b05c-f82f731420bb",
+  "name": "Klaviersonate Nr. 2 B-moll, Op. 35: IV. Finale: Presto",
+  "length_ms": 93000,
+  "video": false,
+  "artist_credit": [
+    {
+      "artist": "7cc89d05-3db5-4d08-bea0-9c328aa56c39",
+      "name": "Arthur Rubinstein",
+      "join_phrase": ""
+    }
+  ],
+  "relationships": [
+    {
+      "type": "instrument",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "7cc89d05-3db5-4d08-bea0-9c328aa56c39",
+      "attributes": [
+        {
+          "name": "piano"
+        }
+      ],
+      "begin": "1964-10-01",
+      "end": "1964-10-01",
+      "ended": true
+    },
+    {
+      "type": "performance",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "2a5ae4c7-34bb-3d2b-8c51-8644bcfe05f6",
+      "attributes": [],
+      "begin": "1964-10-01",
+      "end": "1964-10-01",
+      "ended": true
+    }
+  ]
+}

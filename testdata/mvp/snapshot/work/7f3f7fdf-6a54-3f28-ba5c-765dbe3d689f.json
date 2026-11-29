@@ -1,0 +1,114 @@
+{
+  "mbid": "7f3f7fdf-6a54-3f28-ba5c-765dbe3d689f",
+  "name": "Sonata for Piano no. 2 in B‐flat minor, op. 35 “Funeral March”",
+  "type": "Sonata",
+  "languages": [
+    "zxx"
+  ],
+  "attributes": [
+    {
+      "type": "Key",
+      "value": "B-flat minor"
+    }
+  ],
+  "iswcs": [],
+  "aliases": [
+    {
+      "name": "Piano Sonata No. 2",
+      "sort_name": "Piano Sonata No. 2",
+      "primary": false,
+      "type": "Search hint",
+      "ended": false
+    },
+    {
+      "name": "Piano Sonata No. 2 in B-flat minor, Op. 35",
+      "sort_name": "Piano Sonata No. 2 in B-flat minor, Op. 35",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Piano Sonata No. 2 in B♭ minor, Op. 35",
+      "sort_name": "Piano Sonata No. 2 in B♭ minor, Op. 35",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "The Funeral March",
+      "sort_name": "The Funeral March",
+      "primary": false,
+      "ended": false
+    }
+  ],
+  "relationships": [
+    {
+      "type": "arrangement",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "e32fedb4-c93a-408e-bf4f-e754fc4ffc2a",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "based on",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "54c36346-9e22-42f5-bb76-ad151946e81f",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "based on",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "8baf80b5-346f-47e7-a0e9-d58617fac6eb",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "composer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "09ff1fe8-d61c-4b98-bb82-18487c74d7b7",
+      "attributes": [],
+      "begin": "1839",
+      "end": "1839",
+      "ended": true
+    },
+    {
+      "type": "parts",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "049ff4b5-07f3-3bad-8cf4-be186092c96e",
+      "attributes": [],
+      "ended": false,
+      "link_order": 1
+    },
+    {
+      "type": "parts",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "2a5ae4c7-34bb-3d2b-8c51-8644bcfe05f6",
+      "attributes": [],
+      "ended": false,
+      "link_order": 4
+    },
+    {
+      "type": "parts",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "4c44b1e9-6155-36fa-828a-5b99ae82c0f8",
+      "attributes": [],
+      "ended": false,
+      "link_order": 3
+    },
+    {
+      "type": "parts",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "70d36c18-186f-35ed-943c-798e85432db6",
+      "attributes": [],
+      "ended": false,
+      "link_order": 2
+    }
+  ]
+}

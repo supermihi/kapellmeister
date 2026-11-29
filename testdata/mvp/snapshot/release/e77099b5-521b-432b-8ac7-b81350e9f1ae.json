@@ -1,0 +1,179 @@
+{
+  "mbid": "e77099b5-521b-432b-8ac7-b81350e9f1ae",
+  "name": "Prokofieff: Klavierkonzert Nr. 3 C-Dur / Ravel: Klavierkonzert G-Dur",
+  "comment": "Original LP release",
+  "status": "Official",
+  "barcode": "",
+  "artist_credit": [
+    {
+      "artist": "0e43fe9d-c472-4b62-be9e-55f971a023e1",
+      "name": "Prokofiev",
+      "join_phrase": ", "
+    },
+    {
+      "artist": "6fdd3b3e-1ea6-4da9-8d6f-8f8de01c133a",
+      "name": "Ravel",
+      "join_phrase": "; "
+    },
+    {
+      "artist": "3bb8b89e-5700-4d7a-aa0b-d48f8706831d",
+      "name": "Martha Argerich",
+      "join_phrase": ", "
+    },
+    {
+      "artist": "dea28aa9-1086-4ffa-8739-0ccc759de1ce",
+      "name": "Berliner Philharmoniker",
+      "join_phrase": ", "
+    },
+    {
+      "artist": "39e84597-3e0f-4ccc-89d2-6ee1dd6fb050",
+      "name": "Claudio Abbado",
+      "join_phrase": ""
+    }
+  ],
+  "release_group": {
+    "mbid": "6264be24-70ff-3685-975b-709205142ba4",
+    "name": "Prokofiev: Klavierkonzert Nr. 3 C-Dur / Ravel: Klavierkonzert G-Dur",
+    "primary_type": "Album",
+    "secondary_types": [],
+    "first_release_date": "1967",
+    "artist_credit": [
+      {
+        "artist": "0e43fe9d-c472-4b62-be9e-55f971a023e1",
+        "name": "Prokofiev",
+        "join_phrase": ", "
+      },
+      {
+        "artist": "6fdd3b3e-1ea6-4da9-8d6f-8f8de01c133a",
+        "name": "Ravel",
+        "join_phrase": "; "
+      },
+      {
+        "artist": "3bb8b89e-5700-4d7a-aa0b-d48f8706831d",
+        "name": "Martha Argerich",
+        "join_phrase": ", "
+      },
+      {
+        "artist": "dea28aa9-1086-4ffa-8739-0ccc759de1ce",
+        "name": "Berliner Philharmoniker",
+        "join_phrase": ", "
+      },
+      {
+        "artist": "39e84597-3e0f-4ccc-89d2-6ee1dd6fb050",
+        "name": "Claudio Abbado",
+        "join_phrase": ""
+      }
+    ]
+  },
+  "events": [
+    {
+      "date": "1967"
+    }
+  ],
+  "labels": [
+    {
+      "label": "Deutsche Grammophon",
+      "catalog_number": "139 349"
+    }
+  ],
+  "medium_count": 1,
+  "relationships": [],
+  "media": [
+    {
+      "position": 1,
+      "format": "12\" Vinyl",
+      "tracks": [
+        {
+          "mbid": "55307ed5-07cc-355b-bed6-22d71c0b1392",
+          "position": 1,
+          "number": "1",
+          "name": "Konzert für Klavier und Orchester Nr. 3 C-Dur, op. 26: I. Andante - Allegro",
+          "length_ms": 541000,
+          "artist_credit": [
+            {
+              "artist": "0e43fe9d-c472-4b62-be9e-55f971a023e1",
+              "name": "Sergei Sergeyevich Prokofieff",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "2703df67-5b7a-4b78-b9e1-d4d0d34bb07f"
+        },
+        {
+          "mbid": "89ecbe80-139a-3701-917d-ac1f48dc6de8",
+          "position": 2,
+          "number": "2",
+          "name": "Konzert für Klavier und Orchester Nr. 3 C-Dur, op. 26: II. Tema con variazione",
+          "length_ms": 543000,
+          "artist_credit": [
+            {
+              "artist": "0e43fe9d-c472-4b62-be9e-55f971a023e1",
+              "name": "Sergei Sergeyevich Prokofieff",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "9754ccf3-f57a-4b73-9710-1e3ddcbb9d61"
+        },
+        {
+          "mbid": "2bc7183c-217e-348e-9197-40feb94d8f01",
+          "position": 3,
+          "number": "3",
+          "name": "Konzert für Klavier und Orchester Nr. 3 C-Dur, op. 26: III. Allegro ma non troppo",
+          "length_ms": 549000,
+          "artist_credit": [
+            {
+              "artist": "0e43fe9d-c472-4b62-be9e-55f971a023e1",
+              "name": "Sergei Sergeyevich Prokofieff",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "fd19e056-e8cc-4cdb-9c72-66b3285f6ea0"
+        },
+        {
+          "mbid": "7803b023-d8bc-3784-b83f-ff89e9794ee9",
+          "position": 4,
+          "number": "4",
+          "name": "Konzert für Klavier und Orchester G-Dur: I. Allegramente",
+          "length_ms": 490000,
+          "artist_credit": [
+            {
+              "artist": "6fdd3b3e-1ea6-4da9-8d6f-8f8de01c133a",
+              "name": "Maurice Ravel",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "2129b152-97a5-4722-bda6-1c8fd814b582"
+        },
+        {
+          "mbid": "2b2dcad9-9e61-31c5-88a6-93c8b4fe822a",
+          "position": 5,
+          "number": "5",
+          "name": "Konzert für Klavier und Orchester G-Dur: II. Adagio assai",
+          "length_ms": 543000,
+          "artist_credit": [
+            {
+              "artist": "6fdd3b3e-1ea6-4da9-8d6f-8f8de01c133a",
+              "name": "Maurice Ravel",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "df0d6966-b60e-46ec-b56f-8c31a3af0e84"
+        },
+        {
+          "mbid": "fa46d10e-2d49-386c-a1a5-2b30ad8508d9",
+          "position": 6,
+          "number": "6",
+          "name": "Konzert für Klavier und Orchester G-Dur: III. Presto",
+          "length_ms": 243000,
+          "artist_credit": [
+            {
+              "artist": "6fdd3b3e-1ea6-4da9-8d6f-8f8de01c133a",
+              "name": "Maurice Ravel",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "99a4d645-0902-4786-9092-5b1364f61387"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,93 @@
+{
+  "mbid": "95399729-16ca-349c-93f5-c92666a299c1",
+  "name": "Piano Concerto in G major, M. 83: III. Presto",
+  "languages": [
+    "zxx"
+  ],
+  "attributes": [
+    {
+      "type": "Key",
+      "value": "G major"
+    }
+  ],
+  "iswcs": [],
+  "aliases": [
+    {
+      "name": "Concerto en Sol majeur pour piano et orchestre, M. 83: III. Presto",
+      "sort_name": "Concerto en Sol majeur pour piano et orchestre, M. 83: III. Presto",
+      "primary": false,
+      "type": "Work name",
+      "ended": false
+    },
+    {
+      "name": "Concerto en sol majeur pour piano et orchestre : III. Presto",
+      "sort_name": "Concerto en sol majeur pour piano et orchestre : III. Presto",
+      "primary": false,
+      "type": "Work name",
+      "ended": false
+    },
+    {
+      "name": "Concerto en sol majeur: Presto",
+      "sort_name": "Concerto en sol majeur: Presto",
+      "primary": false,
+      "type": "Work name",
+      "ended": false
+    },
+    {
+      "name": "Concerto for Piano and Orchestra in G Major: III. Presto",
+      "sort_name": "Concerto for Piano and Orchestra in G Major: III. Presto",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Concerto for Piano and Orchestra in G major: III. Presto",
+      "sort_name": "Concerto for Piano and Orchestra in G major: III. Presto",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Concerto for Piano and Orchestra in G major: Presto",
+      "sort_name": "Concerto for Piano and Orchestra in G major: Presto",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Concerto pour piano et orchestre en sol majeur: III. Presto",
+      "sort_name": "Concerto pour piano et orchestre en sol majeur: III. Presto",
+      "primary": false,
+      "type": "Work name",
+      "ended": false
+    },
+    {
+      "name": "Klavierkonzert in G-Dur: Presto",
+      "sort_name": "Klavierkonzert in G-Dur: Presto",
+      "primary": false,
+      "ended": false
+    }
+  ],
+  "relationships": [
+    {
+      "type": "composer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "6fdd3b3e-1ea6-4da9-8d6f-8f8de01c133a",
+      "attributes": [],
+      "begin": "1929",
+      "end": "1931",
+      "ended": true
+    },
+    {
+      "type": "parts",
+      "direction": "backward",
+      "target_type": "work",
+      "target": "191c0821-e4da-4333-afa5-e5ebe2497308",
+      "attributes": [
+        {
+          "name": "movement"
+        }
+      ],
+      "ended": false,
+      "link_order": 3
+    }
+  ]
+}

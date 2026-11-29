@@ -1,0 +1,101 @@
+{
+  "mbid": "39f562a0-2087-430d-a5a8-59072dd6dd3d",
+  "name": "Romances sans paroles, op. 19: no. 4 en la majeur: Moderato",
+  "length_ms": 122000,
+  "video": false,
+  "artist_credit": [
+    {
+      "artist": "fac566b2-7a0e-4977-ad92-533f43420975",
+      "name": "Daniel Barenboim",
+      "join_phrase": ""
+    }
+  ],
+  "relationships": [
+    {
+      "type": "balance",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "88a5c251-3e44-44a9-a7c6-d216869d5eaf",
+      "attributes": [],
+      "begin": "1973-06",
+      "end": "1973-06",
+      "ended": true
+    },
+    {
+      "type": "instrument",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "fac566b2-7a0e-4977-ad92-533f43420975",
+      "attributes": [
+        {
+          "name": "piano"
+        }
+      ],
+      "begin": "1974",
+      "end": "1974",
+      "ended": true
+    },
+    {
+      "type": "instrument",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "fac566b2-7a0e-4977-ad92-533f43420975",
+      "attributes": [
+        {
+          "name": "piano"
+        }
+      ],
+      "begin": "1973-06",
+      "end": "1973-06",
+      "ended": true
+    },
+    {
+      "type": "performance",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "e5df405c-0a9b-3cbc-8e83-8b6ab75ee3f5",
+      "attributes": [],
+      "begin": "1974",
+      "end": "1974",
+      "ended": true
+    },
+    {
+      "type": "performance",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "e5df405c-0a9b-3cbc-8e83-8b6ab75ee3f5",
+      "attributes": [],
+      "begin": "1973-06",
+      "end": "1973-06",
+      "ended": true
+    },
+    {
+      "type": "producer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "4597dded-bc51-4d06-92b7-a61d6ddc09e3",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "producer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "5c6b2546-8220-40ca-890d-efe5fd615242",
+      "attributes": [
+        {
+          "name": "executive"
+        }
+      ],
+      "ended": false
+    },
+    {
+      "type": "recording",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "ac1b3506-062f-48e0-9069-332ceaa09af7",
+      "attributes": [],
+      "ended": false
+    }
+  ]
+}

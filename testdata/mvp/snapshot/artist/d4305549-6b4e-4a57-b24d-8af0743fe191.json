@@ -1,0 +1,23 @@
+{
+  "mbid": "d4305549-6b4e-4a57-b24d-8af0743fe191",
+  "name": "The Hollies",
+  "sort_name": "Hollies, The",
+  "type": "Group",
+  "area": "United Kingdom",
+  "begin": "1963",
+  "ended": false,
+  "aliases": [
+    {
+      "name": "Graham Nash & the Hollies",
+      "sort_name": "Graham Nash & the Hollies",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Hollies",
+      "sort_name": "Hollies",
+      "primary": false,
+      "ended": false
+    }
+  ]
+}

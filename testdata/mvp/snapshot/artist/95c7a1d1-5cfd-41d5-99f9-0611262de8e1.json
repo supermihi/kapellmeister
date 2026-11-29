@@ -1,0 +1,60 @@
+{
+  "mbid": "95c7a1d1-5cfd-41d5-99f9-0611262de8e1",
+  "name": "Domenico Scarlatti",
+  "sort_name": "Scarlatti, Domenico",
+  "comment": "composer",
+  "type": "Person",
+  "gender": "Male",
+  "area": "Italy",
+  "begin": "1685-10-26",
+  "end": "1757-07-23",
+  "ended": true,
+  "aliases": [
+    {
+      "name": "Scarlatti",
+      "sort_name": "Scarlatti",
+      "locale": "en",
+      "primary": false,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "ドメニコ・スカルラッティ",
+      "sort_name": "ドメニコ・スカルラッティ",
+      "locale": "ja_JP",
+      "primary": true,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "D. Scarlatti",
+      "sort_name": "D. Scarlatti",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Domenico Scarlatti (1685-1757)",
+      "sort_name": "Domenico Scarlatti (1685-1757)",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Domenico Scarltti",
+      "sort_name": "Domenico Scarltti",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Donenico Scarlatti",
+      "sort_name": "Donenico Scarlatti",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Scarlatti, D.",
+      "sort_name": "Scarlatti, D.",
+      "primary": false,
+      "ended": false
+    }
+  ]
+}

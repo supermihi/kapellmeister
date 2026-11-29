@@ -1,0 +1,39 @@
+{
+  "mbid": "6bae442a-c392-4e5d-b738-5aebbbaa793b",
+  "name": "Lieder ohne Worte Auswahl aus Op. 38: Nr. 6 As-dur \"Duetto\"",
+  "length_ms": 133000,
+  "video": false,
+  "artist_credit": [
+    {
+      "artist": "fac566b2-7a0e-4977-ad92-533f43420975",
+      "name": "Daniel Barenboim",
+      "join_phrase": ""
+    }
+  ],
+  "relationships": [
+    {
+      "type": "instrument",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "fac566b2-7a0e-4977-ad92-533f43420975",
+      "attributes": [
+        {
+          "name": "piano"
+        }
+      ],
+      "begin": "1974",
+      "end": "1974",
+      "ended": true
+    },
+    {
+      "type": "performance",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "d6512c4c-c6d2-33ad-af2e-02961ef6b42a",
+      "attributes": [],
+      "begin": "1974",
+      "end": "1974",
+      "ended": true
+    }
+  ]
+}

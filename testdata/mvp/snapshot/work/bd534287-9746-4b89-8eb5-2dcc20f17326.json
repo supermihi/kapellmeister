@@ -1,0 +1,118 @@
+{
+  "mbid": "bd534287-9746-4b89-8eb5-2dcc20f17326",
+  "name": "Pictures at an Exhibition: [Untitled] (Interlude, Promenade theme, 1st)",
+  "comment": "original piano version, often called Promenade 2",
+  "languages": [
+    "zxx"
+  ],
+  "attributes": [],
+  "iswcs": [],
+  "aliases": [
+    {
+      "name": "Bilder einer Ausstellung: III. Promenade",
+      "sort_name": "Bilder einer Ausstellung: III. Promenade",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Pictures at an Exhibition: III. Promenade, moderato commodo assai e con delicatezza",
+      "sort_name": "Pictures at an Exhibition: III. Promenade, moderato commodo assai e con delicatezza",
+      "primary": false,
+      "ended": false
+    }
+  ],
+  "relationships": [
+    {
+      "type": "arrangement",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "0ab0fada-b5e5-472c-99c7-15bf61cadc9c",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "arrangement",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "2d1df4a2-189f-4a78-ab26-eca509d784bf",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "arrangement",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "bb3f6ff4-4fae-4748-a3a5-29660c4e45cc",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "arrangement",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "f2ead66c-7061-4755-96ac-3d83f6847898",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "composer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "c1380b12-3909-47d8-a5fd-d20e76123310",
+      "attributes": [],
+      "begin": "1874-06-02",
+      "end": "1874-06-22",
+      "ended": true
+    },
+    {
+      "type": "dedication",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "6518cda2-3b5f-4f4c-9015-be045d2d65d0",
+      "target_credit": "Viktor Hartmann",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "orchestration",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "6fce3cde-1493-47de-a628-e3faef873fc2",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "orchestration",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "73f79276-82fb-3834-9b79-9b2613d9fb0f",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "orchestration",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "c7c1c411-851c-397b-a2cd-43a5fb09fc52",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "orchestration",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "eec45f68-731b-4376-99ae-fb90c6216af1",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "parts",
+      "direction": "backward",
+      "target_type": "work",
+      "target": "fef21cee-269d-45cb-b41e-f90980979aca",
+      "attributes": [],
+      "ended": false,
+      "link_order": 3
+    }
+  ]
+}

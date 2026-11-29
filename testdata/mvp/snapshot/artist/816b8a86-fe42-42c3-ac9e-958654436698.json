@@ -1,0 +1,20 @@
+{
+  "mbid": "816b8a86-fe42-42c3-ac9e-958654436698",
+  "name": "Wilhelm Furtwängler",
+  "sort_name": "Furtwängler, Wilhelm",
+  "comment": "conductor",
+  "type": "Person",
+  "gender": "Male",
+  "area": "Germany",
+  "begin": "1886-01-25",
+  "end": "1954-11-30",
+  "ended": true,
+  "aliases": [
+    {
+      "name": "FurtWangler, Wilhelm",
+      "sort_name": "FurtWangler, Wilhelm",
+      "primary": false,
+      "ended": false
+    }
+  ]
+}

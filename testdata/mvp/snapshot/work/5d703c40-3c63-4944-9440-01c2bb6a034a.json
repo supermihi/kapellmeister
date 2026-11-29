@@ -1,0 +1,150 @@
+{
+  "mbid": "5d703c40-3c63-4944-9440-01c2bb6a034a",
+  "name": "Pictures at an Exhibition: No. 9 “Избушка на курьихъ ножкахъ” (Баба-Яга) [Izbushka na kuryikh nozhkakh (Baba-Yagá)]",
+  "comment": "original piano version",
+  "languages": [
+    "zxx"
+  ],
+  "attributes": [],
+  "iswcs": [],
+  "aliases": [
+    {
+      "name": "Bilder einer Ausstellung: XIV. La cabane sur des pattes de poule",
+      "sort_name": "Bilder einer Ausstellung: XIV. La cabane sur des pattes de poule",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Pictures at an Exhibition: The Hut on Hen's Legs (Baba Yaga)",
+      "sort_name": "Pictures at an Exhibition: The Hut on Hen's Legs (Baba Yaga)",
+      "primary": false,
+      "ended": false
+    }
+  ],
+  "relationships": [
+    {
+      "type": "arrangement",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "08b9763f-3793-4a0b-bc4d-4e079638a390",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "arrangement",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "1c1c48c7-9069-40cf-bb49-5b4847333afc",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "arrangement",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "97c9b6b2-5c22-3a69-b98e-f4bb01e27182",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "arrangement",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "9daa30c7-a357-45ca-bb46-86a46c707980",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "arrangement",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "c7e88688-a669-4781-a729-847db7e947be",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "arrangement",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "d146b441-c1ed-482f-ab77-bb47fce632a4",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "based on",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "547e4198-fb57-4110-b818-a24ff138c613",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "composer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "c1380b12-3909-47d8-a5fd-d20e76123310",
+      "attributes": [],
+      "begin": "1874-06-02",
+      "end": "1874-06-22",
+      "ended": true
+    },
+    {
+      "type": "dedication",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "6518cda2-3b5f-4f4c-9015-be045d2d65d0",
+      "target_credit": "Viktor Hartmann",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "orchestration",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "18c598ad-7dd4-342f-898b-1158aeaca9f3",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "orchestration",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "3b03078c-8997-3c17-aa71-aec8242314be",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "orchestration",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "9d6413ce-596d-4e72-bb51-2f32a108ef56",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "orchestration",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "9ded4954-e00e-4fb3-af62-19aacbecce9c",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "orchestration",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "f30092d8-6ce7-45a3-811f-b6e8741adaae",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "parts",
+      "direction": "backward",
+      "target_type": "work",
+      "target": "fef21cee-269d-45cb-b41e-f90980979aca",
+      "attributes": [],
+      "ended": false,
+      "link_order": 14
+    }
+  ]
+}

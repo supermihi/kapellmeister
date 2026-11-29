@@ -1,0 +1,39 @@
+{
+  "mbid": "48858819-a534-4969-a8f7-3c514efe8cf5",
+  "name": "Klaviersonate Nr. 27 e-moll, Op. 90: I. Mit Lebhaftigkeit und durchaus mit Empfindung und Ausdruck",
+  "length_ms": 372000,
+  "video": false,
+  "artist_credit": [
+    {
+      "artist": "fac566b2-7a0e-4977-ad92-533f43420975",
+      "name": "Daniel Barenboim",
+      "join_phrase": ""
+    }
+  ],
+  "relationships": [
+    {
+      "type": "instrument",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "fac566b2-7a0e-4977-ad92-533f43420975",
+      "attributes": [
+        {
+          "name": "piano"
+        }
+      ],
+      "begin": "1984",
+      "end": "1984",
+      "ended": true
+    },
+    {
+      "type": "performance",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "8c0310e2-3b11-316e-9699-7ef41d55e5db",
+      "attributes": [],
+      "begin": "1984",
+      "end": "1984",
+      "ended": true
+    }
+  ]
+}

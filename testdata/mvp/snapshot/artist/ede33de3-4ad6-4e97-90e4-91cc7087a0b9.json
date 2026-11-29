@@ -1,0 +1,27 @@
+{
+  "mbid": "ede33de3-4ad6-4e97-90e4-91cc7087a0b9",
+  "name": "Papa Saxa",
+  "sort_name": "Saxa, Papa",
+  "type": "Person",
+  "gender": "Male",
+  "area": "Jamaica",
+  "begin": "1930-01-05",
+  "end": "2017-05-03",
+  "ended": true,
+  "aliases": [
+    {
+      "name": "Lionel Augustus Martin",
+      "sort_name": "Lionel Augustus Martin",
+      "primary": false,
+      "type": "Legal name",
+      "ended": false
+    },
+    {
+      "name": "Papa Saxa",
+      "sort_name": "Papa Saxa",
+      "primary": false,
+      "type": "Artist name",
+      "ended": false
+    }
+  ]
+}

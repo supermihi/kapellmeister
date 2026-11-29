@@ -1,0 +1,188 @@
+{
+  "mbid": "809947a1-4836-46e1-9b59-bdd30e611e5a",
+  "name": "Good Day Sunshine",
+  "comment": "original stereo studio mix",
+  "length_ms": 129759,
+  "video": false,
+  "artist_credit": [
+    {
+      "artist": "b10bbbfc-cf9e-42e0-be17-e2c3e1d2600d",
+      "name": "The Beatles",
+      "join_phrase": ""
+    }
+  ],
+  "relationships": [
+    {
+      "type": "instrument",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "26fa8b67-6c7f-406c-ad64-a1d070092df2",
+      "attributes": [
+        {
+          "name": "piano"
+        }
+      ],
+      "begin": "1966-06-09",
+      "end": "1966-06-09",
+      "ended": true
+    },
+    {
+      "type": "instrument",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "300c4c73-33ac-4255-9d57-4e32627f5e13",
+      "attributes": [
+        {
+          "name": "drums (drum set)"
+        }
+      ],
+      "begin": "1966-06-08",
+      "end": "1966-06-09",
+      "ended": true
+    },
+    {
+      "type": "instrument",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "300c4c73-33ac-4255-9d57-4e32627f5e13",
+      "attributes": [
+        {
+          "name": "handclaps"
+        }
+      ],
+      "begin": "1966-06-09",
+      "end": "1966-06-09",
+      "ended": true
+    },
+    {
+      "type": "instrument",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "42a8f507-8412-4611-854f-926571049fa0",
+      "attributes": [
+        {
+          "name": "handclaps"
+        }
+      ],
+      "begin": "1966-06-09",
+      "end": "1966-06-09",
+      "ended": true
+    },
+    {
+      "type": "instrument",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "4d5447d7-c61c-4120-ba1b-d7f471d385b9",
+      "attributes": [
+        {
+          "name": "handclaps"
+        }
+      ],
+      "begin": "1966-06-09",
+      "end": "1966-06-09",
+      "ended": true
+    },
+    {
+      "type": "instrument",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "ba550d0e-adac-4864-b88b-407cab5e76af",
+      "attributes": [
+        {
+          "name": "bass"
+        }
+      ],
+      "begin": "1966-06-08",
+      "end": "1966-06-08",
+      "ended": true
+    },
+    {
+      "type": "instrument",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "ba550d0e-adac-4864-b88b-407cab5e76af",
+      "attributes": [
+        {
+          "name": "handclaps"
+        }
+      ],
+      "begin": "1966-06-09",
+      "end": "1966-06-09",
+      "ended": true
+    },
+    {
+      "type": "instrument",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "ba550d0e-adac-4864-b88b-407cab5e76af",
+      "attributes": [
+        {
+          "name": "piano"
+        }
+      ],
+      "begin": "1966-06-08",
+      "end": "1966-06-08",
+      "ended": true
+    },
+    {
+      "type": "performance",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "09de7db7-b41c-3373-a4aa-e8e4972e6ff0",
+      "attributes": [],
+      "begin": "1966-06-08",
+      "end": "1966-06-09",
+      "ended": true
+    },
+    {
+      "type": "producer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "26fa8b67-6c7f-406c-ad64-a1d070092df2",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "vocal",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "42a8f507-8412-4611-854f-926571049fa0",
+      "attributes": [
+        {
+          "name": "background vocals"
+        }
+      ],
+      "begin": "1966-06-08",
+      "end": "1966-06-09",
+      "ended": true
+    },
+    {
+      "type": "vocal",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "4d5447d7-c61c-4120-ba1b-d7f471d385b9",
+      "attributes": [
+        {
+          "name": "background vocals"
+        }
+      ],
+      "begin": "1966-06-08",
+      "end": "1966-06-09",
+      "ended": true
+    },
+    {
+      "type": "vocal",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "ba550d0e-adac-4864-b88b-407cab5e76af",
+      "attributes": [
+        {
+          "name": "lead vocals"
+        }
+      ],
+      "begin": "1966-06-08",
+      "end": "1966-06-08",
+      "ended": true
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "mbid": "2beee07c-4cc8-49f2-88af-6adfd623ba68",
+  "name": "Click Click",
+  "type": "Song",
+  "languages": [
+    "eng"
+  ],
+  "attributes": [],
+  "iswcs": [],
+  "aliases": [],
+  "relationships": [
+    {
+      "type": "writer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "9727e632-c228-47f8-a7ae-398df94f00c7",
+      "attributes": [],
+      "ended": false
+    }
+  ]
+}

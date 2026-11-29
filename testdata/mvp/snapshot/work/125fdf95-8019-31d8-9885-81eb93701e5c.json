@@ -1,0 +1,92 @@
+{
+  "mbid": "125fdf95-8019-31d8-9885-81eb93701e5c",
+  "name": "Images, Livre 2, L. 111, CD 120 : No. 2. Et la lune descend sur le temple qui fut",
+  "languages": [
+    "zxx"
+  ],
+  "attributes": [],
+  "iswcs": [],
+  "aliases": [
+    {
+      "name": "Images, Book II: 2. Et la lune descend sur le temple qui fut",
+      "sort_name": "Images, Book II: 2. Et la lune descend sur le temple qui fut",
+      "locale": "en",
+      "primary": true,
+      "type": "Work name",
+      "ended": false
+    },
+    {
+      "name": "Images II, L. 111: II. Et la lune descend sur le temple qui fut",
+      "sort_name": "Images II, L. 111: II. Et la lune descend sur le temple qui fut",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Images II: II. Et la lune descend sur le temple qui fut",
+      "sort_name": "Images II: II. Et la lune descend sur le temple qui fut",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Images, Deuxième Livre: II. Et la lune descend sur le temple qui fut",
+      "sort_name": "Images, Deuxième Livre: II. Et la lune descend sur le temple qui fut",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "bilder: månen over templet",
+      "sort_name": "bilder: månen over templet",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "images: And the moon descends over the temple",
+      "sort_name": "images: And the moon descends over the temple",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "映像 第２集：荒れた寺にかかる月",
+      "sort_name": "映像 第２集：荒れた寺にかかる月",
+      "primary": false,
+      "ended": false
+    }
+  ],
+  "relationships": [
+    {
+      "type": "composer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "be50643c-0377-4968-b48c-47e06b2e2a3b",
+      "attributes": [],
+      "begin": "1907-10",
+      "end": "1907-10",
+      "ended": true
+    },
+    {
+      "type": "dedication",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "70ac63ff-2508-43f3-80da-831ea8c56978",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "orchestration",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "475d5ccf-66bd-4368-8177-cae0a52a70c9",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "parts",
+      "direction": "backward",
+      "target_type": "work",
+      "target": "732c6498-cc95-43a7-be0a-f2092396bd88",
+      "attributes": [],
+      "ended": false,
+      "link_order": 2
+    }
+  ]
+}

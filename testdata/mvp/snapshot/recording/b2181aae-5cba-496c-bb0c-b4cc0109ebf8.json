@@ -1,0 +1,414 @@
+{
+  "mbid": "b2181aae-5cba-496c-bb0c-b4cc0109ebf8",
+  "name": "Yellow Submarine",
+  "comment": "original stereo studio mix",
+  "length_ms": 160000,
+  "video": false,
+  "artist_credit": [
+    {
+      "artist": "b10bbbfc-cf9e-42e0-be17-e2c3e1d2600d",
+      "name": "The Beatles",
+      "join_phrase": ""
+    }
+  ],
+  "relationships": [
+    {
+      "type": "instrument",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "300c4c73-33ac-4255-9d57-4e32627f5e13",
+      "attributes": [
+        {
+          "name": "drums (drum set)",
+          "credited_as": "1964 Ludwig Super Classic Black Oyster Pearl"
+        }
+      ],
+      "begin": "1966-05-26",
+      "end": "1966-05-26",
+      "ended": true
+    },
+    {
+      "type": "instrument",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "42a8f507-8412-4611-854f-926571049fa0",
+      "attributes": [
+        {
+          "name": "tambourine"
+        }
+      ],
+      "begin": "1966-05-26",
+      "end": "1966-05-26",
+      "ended": true
+    },
+    {
+      "type": "instrument",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "4d5447d7-c61c-4120-ba1b-d7f471d385b9",
+      "attributes": [
+        {
+          "name": "acoustic guitar"
+        }
+      ],
+      "begin": "1966-05-26",
+      "end": "1966-05-26",
+      "ended": true
+    },
+    {
+      "type": "instrument",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "a704bc81-1d32-4b21-a1fd-ffaa6a1d86e1",
+      "attributes": [
+        {
+          "name": "ocarina"
+        }
+      ],
+      "begin": "1966-06-01",
+      "end": "1966-06-01",
+      "ended": true
+    },
+    {
+      "type": "instrument",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "ba550d0e-adac-4864-b88b-407cab5e76af",
+      "attributes": [
+        {
+          "name": "bass guitar",
+          "credited_as": "1964 Rickenbacker 4001S"
+        }
+      ],
+      "begin": "1966-05-26",
+      "end": "1966-05-26",
+      "ended": true
+    },
+    {
+      "type": "instrument",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "f8df9750-4f73-4c6c-b16b-24cbc57d10f6",
+      "attributes": [
+        {
+          "name": "bass drum"
+        }
+      ],
+      "begin": "1966-06-01",
+      "end": "1966-06-01",
+      "ended": true
+    },
+    {
+      "type": "performance",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "b85845e2-38fc-3092-a992-d373e7d517e9",
+      "attributes": [],
+      "begin": "1966-05-26",
+      "end": "1966-06-01",
+      "ended": true
+    },
+    {
+      "type": "producer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "26fa8b67-6c7f-406c-ad64-a1d070092df2",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "recording",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "3ff7a3d9-a800-4de4-94a6-41a35c96c0ae",
+      "attributes": [],
+      "begin": "1966-05-26",
+      "end": "1966-06-01",
+      "ended": true
+    },
+    {
+      "type": "vocal",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "14ed9dea-1bb0-4743-ba32-39674a71da89",
+      "attributes": [
+        {
+          "name": "background vocals"
+        }
+      ],
+      "begin": "1966-06-01",
+      "end": "1966-06-01",
+      "ended": true
+    },
+    {
+      "type": "vocal",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "26fa8b67-6c7f-406c-ad64-a1d070092df2",
+      "attributes": [
+        {
+          "name": "additional"
+        },
+        {
+          "name": "background vocals"
+        }
+      ],
+      "begin": "1966-06-01",
+      "end": "1966-06-01",
+      "ended": true
+    },
+    {
+      "type": "vocal",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "300c4c73-33ac-4255-9d57-4e32627f5e13",
+      "attributes": [
+        {
+          "name": "lead vocals"
+        }
+      ],
+      "begin": "1966-05-26",
+      "end": "1966-05-26",
+      "ended": true
+    },
+    {
+      "type": "vocal",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "300c4c73-33ac-4255-9d57-4e32627f5e13",
+      "attributes": [
+        {
+          "name": "spoken vocals"
+        }
+      ],
+      "begin": "1966-06-01",
+      "end": "1966-06-01",
+      "ended": true
+    },
+    {
+      "type": "vocal",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "301bd202-5a57-49d5-b719-8012eef480d4",
+      "attributes": [
+        {
+          "name": "additional"
+        },
+        {
+          "name": "background vocals"
+        },
+        {
+          "name": "guest"
+        }
+      ],
+      "begin": "1966-06-01",
+      "end": "1966-06-01",
+      "ended": true
+    },
+    {
+      "type": "vocal",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "3feb22b7-8c7d-4e3e-9b80-2180f07e8910",
+      "attributes": [
+        {
+          "name": "background vocals"
+        }
+      ],
+      "begin": "1966-06-01",
+      "end": "1966-06-01",
+      "ended": true
+    },
+    {
+      "type": "vocal",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "3ff7a3d9-a800-4de4-94a6-41a35c96c0ae",
+      "attributes": [
+        {
+          "name": "additional"
+        },
+        {
+          "name": "background vocals"
+        }
+      ],
+      "begin": "1966-06-01",
+      "end": "1966-06-01",
+      "ended": true
+    },
+    {
+      "type": "vocal",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "42a8f507-8412-4611-854f-926571049fa0",
+      "attributes": [
+        {
+          "name": "background vocals"
+        }
+      ],
+      "begin": "1966-05-26",
+      "end": "1966-06-01",
+      "ended": true
+    },
+    {
+      "type": "vocal",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "4d5447d7-c61c-4120-ba1b-d7f471d385b9",
+      "attributes": [
+        {
+          "name": "background vocals"
+        },
+        {
+          "name": "spoken vocals"
+        }
+      ],
+      "begin": "1966-05-26",
+      "end": "1966-06-01",
+      "ended": true
+    },
+    {
+      "type": "vocal",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "4d5447d7-c61c-4120-ba1b-d7f471d385b9",
+      "attributes": [
+        {
+          "name": "background vocals"
+        }
+      ],
+      "begin": "1966-05-26",
+      "end": "1966-06-01",
+      "ended": true
+    },
+    {
+      "type": "vocal",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "4d5447d7-c61c-4120-ba1b-d7f471d385b9",
+      "attributes": [
+        {
+          "name": "spoken vocals"
+        }
+      ],
+      "begin": "1966-06-01",
+      "end": "1966-06-01",
+      "ended": true
+    },
+    {
+      "type": "vocal",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "7a4d4b04-cda2-410e-b50e-efae3afd1512",
+      "attributes": [
+        {
+          "name": "background vocals"
+        }
+      ],
+      "begin": "1966-06-01",
+      "end": "1966-06-01",
+      "ended": true
+    },
+    {
+      "type": "vocal",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "a704bc81-1d32-4b21-a1fd-ffaa6a1d86e1",
+      "attributes": [
+        {
+          "name": "background vocals"
+        }
+      ],
+      "begin": "1966-06-01",
+      "end": "1966-06-01",
+      "ended": true
+    },
+    {
+      "type": "vocal",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "aada1ac9-37cf-4fc0-af06-b2ed0bd99670",
+      "attributes": [
+        {
+          "name": "background vocals"
+        }
+      ],
+      "begin": "1966-06-01",
+      "end": "1966-06-01",
+      "ended": true
+    },
+    {
+      "type": "vocal",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "b4f8a14b-79dc-4bb9-a87d-82203ac9682a",
+      "attributes": [
+        {
+          "name": "background vocals"
+        }
+      ],
+      "begin": "1966-06-01",
+      "end": "1966-06-01",
+      "ended": true
+    },
+    {
+      "type": "vocal",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "ba550d0e-adac-4864-b88b-407cab5e76af",
+      "attributes": [
+        {
+          "name": "background vocals"
+        },
+        {
+          "name": "spoken vocals"
+        }
+      ],
+      "begin": "1966-05-26",
+      "end": "1966-06-01",
+      "ended": true
+    },
+    {
+      "type": "vocal",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "ba550d0e-adac-4864-b88b-407cab5e76af",
+      "attributes": [
+        {
+          "name": "background vocals"
+        }
+      ],
+      "begin": "1966-05-26",
+      "end": "1966-06-01",
+      "ended": true
+    },
+    {
+      "type": "vocal",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "ba550d0e-adac-4864-b88b-407cab5e76af",
+      "attributes": [
+        {
+          "name": "spoken vocals"
+        }
+      ],
+      "begin": "1966-06-01",
+      "end": "1966-06-01",
+      "ended": true
+    },
+    {
+      "type": "vocal",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "f8df9750-4f73-4c6c-b16b-24cbc57d10f6",
+      "attributes": [
+        {
+          "name": "background vocals"
+        }
+      ],
+      "begin": "1966-06-01",
+      "end": "1966-06-01",
+      "ended": true
+    }
+  ]
+}

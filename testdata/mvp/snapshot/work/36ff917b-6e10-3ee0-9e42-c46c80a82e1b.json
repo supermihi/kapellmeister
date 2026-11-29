@@ -1,0 +1,36 @@
+{
+  "mbid": "36ff917b-6e10-3ee0-9e42-c46c80a82e1b",
+  "name": "Flamenco Sketches",
+  "type": "Song",
+  "languages": [
+    "zxx"
+  ],
+  "attributes": [],
+  "iswcs": [],
+  "aliases": [
+    {
+      "name": "Flamenco Sketches (alternate take)",
+      "sort_name": "Flamenco Sketches (alternate take)",
+      "primary": false,
+      "ended": false
+    }
+  ],
+  "relationships": [
+    {
+      "type": "composer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "561d854a-6a28-4aa7-8c99-323e6ce46c2a",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "composer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "8247a3f2-3a8e-4256-b322-6c57b03a4e36",
+      "attributes": [],
+      "ended": false
+    }
+  ]
+}

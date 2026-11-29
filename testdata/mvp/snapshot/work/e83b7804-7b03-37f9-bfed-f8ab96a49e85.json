@@ -1,0 +1,96 @@
+{
+  "mbid": "e83b7804-7b03-37f9-bfed-f8ab96a49e85",
+  "name": "Sonata for Piano no. 31 in A-flat major, op. 110: II. Allegro molto",
+  "languages": [
+    "zxx"
+  ],
+  "attributes": [],
+  "iswcs": [],
+  "aliases": [
+    {
+      "name": "Allegro Molto from Sonata No. 31, Op. 110",
+      "sort_name": "Allegro Molto from Sonata No. 31, Op. 110",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Klaviersonate Nr. 31 As-Dur, Op. 110: II. Allegro molto",
+      "sort_name": "Klaviersonate Nr. 31 As-Dur, Op. 110: II. Allegro molto",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Piano Sonata No. 31 As-dur, Op. 110: II. Allegro molto",
+      "sort_name": "Piano Sonata No. 31 As-dur, Op. 110: II. Allegro molto",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Piano Sonata No. 31 in A-flat major, Op. 110: II. Allegro molto",
+      "sort_name": "Piano Sonata No. 31 in A-flat major, Op. 110: II. Allegro molto",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Piano Sonata No. 31 in A-flat major, Op. 110: II. Allegro molto –",
+      "sort_name": "Piano Sonata No. 31 in A-flat major, Op. 110: II. Allegro molto –",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Piano sonata No. 31 in A-flat major, Op. 110: II. Allegro molto",
+      "sort_name": "Piano sonata No. 31 in A-flat major, Op. 110: II. Allegro molto",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Sonata No. 31 in A-flat major, Op. 110: II Allegro molto",
+      "sort_name": "Sonata No. 31 in A-flat major, Op. 110: II Allegro molto",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Sonata No. 31 in A-flat major, Op. 110: II. Allegro molto",
+      "sort_name": "Sonata No. 31 in A-flat major, Op. 110: II. Allegro molto",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Sonata no. 31 in A-flat major, op. 110: II. Allegro molto. Coda: Poco più mosso",
+      "sort_name": "Sonata no. 31 in A-flat major, op. 110: II. Allegro molto. Coda: Poco più mosso",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Sonate Nr. 31 As-Dur, Op. 110: II. Allegro molto",
+      "sort_name": "Sonate Nr. 31 As-Dur, Op. 110: II. Allegro molto",
+      "primary": false,
+      "ended": false
+    }
+  ],
+  "relationships": [
+    {
+      "type": "composer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "1f9df192-a621-4f54-8850-2c5373b7eac9",
+      "attributes": [],
+      "begin": "1821",
+      "end": "1821",
+      "ended": true
+    },
+    {
+      "type": "parts",
+      "direction": "backward",
+      "target_type": "work",
+      "target": "1c310018-3a56-400a-a6bb-ec0cbebe0545",
+      "attributes": [
+        {
+          "name": "movement"
+        }
+      ],
+      "ended": false,
+      "link_order": 2
+    }
+  ]
+}

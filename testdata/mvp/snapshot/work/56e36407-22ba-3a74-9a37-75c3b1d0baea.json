@@ -1,0 +1,132 @@
+{
+  "mbid": "56e36407-22ba-3a74-9a37-75c3b1d0baea",
+  "name": "Sonata for Piano no. 27 in E minor, op. 90: II. Nicht zu geschwind und sehr singbar vorzutragen",
+  "languages": [
+    "zxx"
+  ],
+  "attributes": [],
+  "iswcs": [],
+  "aliases": [
+    {
+      "name": "Klaviersonate No. 27 in e-Moll, Op. 90: II. Nicht zu geschwind und sehr singbar vorzutragen",
+      "sort_name": "Klaviersonate No. 27 in e-Moll, Op. 90: II. Nicht zu geschwind und sehr singbar vorzutragen",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Klaviersonate Nr. 27 e-Moll, Op. 90: II. Nicht zu geschwind und sehr singbar vorgetragen",
+      "sort_name": "Klaviersonate Nr. 27 e-Moll, Op. 90: II. Nicht zu geschwind und sehr singbar vorgetragen",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Piano Sonata No. 27 E-moll, Op. 90: II. Nicht zu geschwind und sehr singbar vorgetragen",
+      "sort_name": "Piano Sonata No. 27 E-moll, Op. 90: II. Nicht zu geschwind und sehr singbar vorgetragen",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Piano Sonata No. 27 in E minor, Op. 90: II. Nicht zu geschwind",
+      "sort_name": "Piano Sonata No. 27 in E minor, Op. 90: II. Nicht zu geschwind",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Piano Sonata No. 27 in E minor, Op. 90: II. Nicht zu geschwind und sehr singbar vorgetragen",
+      "sort_name": "Piano Sonata No. 27 in E minor, Op. 90: II. Nicht zu geschwind und sehr singbar vorgetragen",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Piano Sonata No. 27 in E minor, Op. 90: II. Nicht zu geschwind und sehr singbar vorzutragen",
+      "sort_name": "Piano Sonata No. 27 in E minor, Op. 90: II. Nicht zu geschwind und sehr singbar vorzutragen",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Piano Sonata No. 27 in E minor, Op. 90: II. Nicht zu geschwind und sehr singbar vorzutragen (Non troppo presto e molto cantabile)",
+      "sort_name": "Piano Sonata No. 27 in E minor, Op. 90: II. Nicht zu geschwind und sehr singbar vorzutragen (Non troppo presto e molto cantabile)",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Piano Sonata No. 27 in E minor, Op. 90: II. Non troppo vivo e cantabile",
+      "sort_name": "Piano Sonata No. 27 in E minor, Op. 90: II. Non troppo vivo e cantabile",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Sonata No. 27 in E minor, Op. 90: II. Nicht zu geschwind",
+      "sort_name": "Sonata No. 27 in E minor, Op. 90: II. Nicht zu geschwind",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Sonata No. 27 in E minor, Op. 90: II. Nicht zu geschwind und doch sehr singbar vorzutragen",
+      "sort_name": "Sonata No. 27 in E minor, Op. 90: II. Nicht zu geschwind und doch sehr singbar vorzutragen",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Sonata No. 27 in E minor, Op. 90: II. Nicht zu geschwind und sehr singbar vorgetragen",
+      "sort_name": "Sonata No. 27 in E minor, Op. 90: II. Nicht zu geschwind und sehr singbar vorgetragen",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Sonata No. 27 in E minor, Op. 90: II. Nicht zu geschwind und sehr singbar vorzutragen",
+      "sort_name": "Sonata No. 27 in E minor, Op. 90: II. Nicht zu geschwind und sehr singbar vorzutragen",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Sonata No. 27 in E minor, Op. 90: II. Non tanto mosso e molto cantabile",
+      "sort_name": "Sonata No. 27 in E minor, Op. 90: II. Non tanto mosso e molto cantabile",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Sonata No. 27 in E minor, Op. 90: II. Rondo. Nicht zu geschwind und sehr singbar vorzutragen",
+      "sort_name": "Sonata No. 27 in E minor, Op. 90: II. Rondo. Nicht zu geschwind und sehr singbar vorzutragen",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Sonata No. 27, Op. 90: II. Nicht zu geschwind und sehr singbar vorzutragen",
+      "sort_name": "Sonata No. 27, Op. 90: II. Nicht zu geschwind und sehr singbar vorzutragen",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Sonate für Klavier Nr. 27 e-Moll, Op. 90: II. Nicht zu geschwind und sehr singbar vorzutragen",
+      "sort_name": "Sonate für Klavier Nr. 27 e-Moll, Op. 90: II. Nicht zu geschwind und sehr singbar vorzutragen",
+      "primary": false,
+      "ended": false
+    }
+  ],
+  "relationships": [
+    {
+      "type": "composer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "1f9df192-a621-4f54-8850-2c5373b7eac9",
+      "attributes": [],
+      "begin": "1814",
+      "end": "1814",
+      "ended": true
+    },
+    {
+      "type": "parts",
+      "direction": "backward",
+      "target_type": "work",
+      "target": "fabb904b-bf7f-3698-8c1b-ce2923850e09",
+      "attributes": [
+        {
+          "name": "movement"
+        }
+      ],
+      "ended": false,
+      "link_order": 2
+    }
+  ]
+}

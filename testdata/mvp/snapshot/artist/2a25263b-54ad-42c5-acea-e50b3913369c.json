@@ -1,0 +1,27 @@
+{
+  "mbid": "2a25263b-54ad-42c5-acea-e50b3913369c",
+  "name": "Chris Thomas",
+  "sort_name": "Thomas, Chris",
+  "comment": "UK record producer / remixer",
+  "type": "Person",
+  "gender": "Male",
+  "area": "United Kingdom",
+  "begin": "1947-01-13",
+  "ended": false,
+  "aliases": [
+    {
+      "name": "Christopher P. Thomas",
+      "sort_name": "Christopher P. Thomas",
+      "primary": false,
+      "type": "Legal name",
+      "ended": false
+    },
+    {
+      "name": "Christopher Thomas",
+      "sort_name": "Christopher Thomas",
+      "primary": false,
+      "type": "Legal name",
+      "ended": false
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "mbid": "faaac863-7896-3b7b-90bd-8d912c9c85c2",
+  "name": "13 Preludes, op. 32: No. 2 in B-flat minor: Allegretto",
+  "languages": [
+    "zxx"
+  ],
+  "attributes": [],
+  "iswcs": [],
+  "aliases": [
+    {
+      "name": "Prelude No. 2 in B-flat minor, Op. 32",
+      "sort_name": "Prelude No. 2 in B-flat minor, Op. 32",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Prelude in B-flat minor, Op. 32 No. 2: Allegretto",
+      "sort_name": "Prelude in B-flat minor, Op. 32 No. 2: Allegretto",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Prélude in B flat minor, Op. 32, No. 2",
+      "sort_name": "Prélude in B flat minor, Op. 32, No. 2",
+      "primary": false,
+      "ended": false
+    }
+  ],
+  "relationships": [
+    {
+      "type": "composer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "44b16e44-da77-4580-b851-0d765904573e",
+      "attributes": [],
+      "begin": "1910",
+      "end": "1910",
+      "ended": true
+    },
+    {
+      "type": "parts",
+      "direction": "backward",
+      "target_type": "work",
+      "target": "b1fc68bd-e444-40d7-b019-5623cce498dd",
+      "attributes": [],
+      "ended": false,
+      "link_order": 2
+    }
+  ]
+}

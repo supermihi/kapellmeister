@@ -1,0 +1,53 @@
+{
+  "mbid": "5b875b3e-1a60-3ff4-b1eb-a80cd1d0714b",
+  "name": "Lied ohne Worte a-Moll, op. 53 Nr. 5",
+  "languages": [
+    "zxx"
+  ],
+  "attributes": [],
+  "iswcs": [],
+  "aliases": [
+    {
+      "name": "Song Without Words in A minor, Op. 53 No. 5",
+      "sort_name": "Song Without Words in A minor, Op. 53 No. 5",
+      "locale": "en",
+      "primary": true,
+      "ended": false
+    },
+    {
+      "name": "Song Without Words Book Four, op. 53: No. 5 in A minor - Allegro con fuoco \"Folksong\"",
+      "sort_name": "Song Without Words Book Four, op. 53: No. 5 in A minor - Allegro con fuoco \"Folksong\"",
+      "primary": false,
+      "ended": false
+    }
+  ],
+  "relationships": [
+    {
+      "type": "arrangement",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "a0e5b4e7-3ac4-42ba-860b-560b34f93396",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "composer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "0e85eb79-1c05-44ba-827c-7b259a3d941a",
+      "attributes": [],
+      "begin": "1839",
+      "end": "1841",
+      "ended": true
+    },
+    {
+      "type": "parts",
+      "direction": "backward",
+      "target_type": "work",
+      "target": "43607dad-bf8c-4684-b91d-a080d02c1a3d",
+      "attributes": [],
+      "ended": false,
+      "link_order": 5
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "mbid": "d9b0b493-b696-4d20-880a-ae1e8c361ac3",
+  "name": "Piano Sonata no. 21 in B-flat major, D. 960: II. Andante sostenuto",
+  "length_ms": 681000,
+  "video": false,
+  "artist_credit": [
+    {
+      "artist": "3b3d28fa-caaf-46ed-a545-29558adf25ec",
+      "name": "Artur Schnabel",
+      "join_phrase": ""
+    }
+  ],
+  "relationships": [
+    {
+      "type": "instrument",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "3b3d28fa-caaf-46ed-a545-29558adf25ec",
+      "attributes": [
+        {
+          "name": "piano"
+        }
+      ],
+      "begin": "1939-01-25",
+      "end": "1939-01-26",
+      "ended": true
+    },
+    {
+      "type": "performance",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "13172930-8fee-3d7c-9064-438e2bcf8e87",
+      "attributes": [],
+      "begin": "1939-01-25",
+      "end": "1939-01-26",
+      "ended": true
+    }
+  ]
+}

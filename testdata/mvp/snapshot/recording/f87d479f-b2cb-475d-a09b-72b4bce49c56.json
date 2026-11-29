@@ -1,0 +1,40 @@
+{
+  "mbid": "f87d479f-b2cb-475d-a09b-72b4bce49c56",
+  "name": "Prelude in G minor, op. 23 no. 5: Alla marcia",
+  "length_ms": 225000,
+  "video": false,
+  "artist_credit": [
+    {
+      "artist": "2014bfbb-c65d-45dc-9973-35bead3833fa",
+      "name": "Sviatoslav Richter",
+      "join_phrase": ""
+    }
+  ],
+  "relationships": [
+    {
+      "type": "instrument",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "2014bfbb-c65d-45dc-9973-35bead3833fa",
+      "target_credit": "Sviatoslav Richter",
+      "attributes": [
+        {
+          "name": "piano"
+        }
+      ],
+      "begin": "1959-04-28",
+      "end": "1959-05-02",
+      "ended": true
+    },
+    {
+      "type": "performance",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "aecd9670-5296-3ac9-9eef-a808bb8d29a3",
+      "attributes": [],
+      "begin": "1959-04-28",
+      "end": "1959-05-02",
+      "ended": true
+    }
+  ]
+}

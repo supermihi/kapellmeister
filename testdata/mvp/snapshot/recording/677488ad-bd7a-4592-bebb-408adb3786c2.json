@@ -1,0 +1,55 @@
+{
+  "mbid": "677488ad-bd7a-4592-bebb-408adb3786c2",
+  "name": "Piano Sonata No. 8 in A minor, K. 310: III. Presto",
+  "length_ms": 177000,
+  "video": false,
+  "artist_credit": [
+    {
+      "artist": "dff7bf31-661a-4c7e-962b-4b75eea6fdeb",
+      "name": "Dinu Lipatti",
+      "join_phrase": ""
+    }
+  ],
+  "relationships": [
+    {
+      "type": "engineer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "c8876fad-b15b-4f35-a30d-6e9d650b63e5",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "instrument",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "dff7bf31-661a-4c7e-962b-4b75eea6fdeb",
+      "attributes": [
+        {
+          "name": "piano"
+        }
+      ],
+      "begin": "1950-07-09",
+      "end": "1950-07-09",
+      "ended": true
+    },
+    {
+      "type": "performance",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "e0f2e552-598c-3e4e-a872-8e4236e53333",
+      "attributes": [],
+      "begin": "1950-07-09",
+      "end": "1950-07-09",
+      "ended": true
+    },
+    {
+      "type": "producer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "08cdbe82-ba81-491b-93a6-00b19af7b557",
+      "attributes": [],
+      "ended": false
+    }
+  ]
+}

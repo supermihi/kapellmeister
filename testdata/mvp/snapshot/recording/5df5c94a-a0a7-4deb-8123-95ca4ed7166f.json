@@ -1,0 +1,55 @@
+{
+  "mbid": "5df5c94a-a0a7-4deb-8123-95ca4ed7166f",
+  "name": "Piano Sonata No. 8 in A minor, K. 310: I. Allegro maestoso",
+  "length_ms": 248800,
+  "video": false,
+  "artist_credit": [
+    {
+      "artist": "dff7bf31-661a-4c7e-962b-4b75eea6fdeb",
+      "name": "Dinu Lipatti",
+      "join_phrase": ""
+    }
+  ],
+  "relationships": [
+    {
+      "type": "engineer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "c8876fad-b15b-4f35-a30d-6e9d650b63e5",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "instrument",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "dff7bf31-661a-4c7e-962b-4b75eea6fdeb",
+      "attributes": [
+        {
+          "name": "piano"
+        }
+      ],
+      "begin": "1950-07-09",
+      "end": "1950-07-09",
+      "ended": true
+    },
+    {
+      "type": "performance",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "6eebf654-2344-39bb-866a-9d716f1537f4",
+      "attributes": [],
+      "begin": "1950-07-09",
+      "end": "1950-07-09",
+      "ended": true
+    },
+    {
+      "type": "producer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "08cdbe82-ba81-491b-93a6-00b19af7b557",
+      "attributes": [],
+      "ended": false
+    }
+  ]
+}

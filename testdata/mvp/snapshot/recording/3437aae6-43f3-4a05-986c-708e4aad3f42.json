@@ -1,0 +1,40 @@
+{
+  "mbid": "3437aae6-43f3-4a05-986c-708e4aad3f42",
+  "name": "Pictures at an Exhibition: XI. The Market",
+  "length_ms": 81000,
+  "video": false,
+  "artist_credit": [
+    {
+      "artist": "81269a28-c616-4e87-8942-a6f8e59b68e4",
+      "name": "Vladimir Horowitz",
+      "join_phrase": ""
+    }
+  ],
+  "relationships": [
+    {
+      "type": "instrument",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "81269a28-c616-4e87-8942-a6f8e59b68e4",
+      "target_credit": "Vladimir Horowitz",
+      "attributes": [
+        {
+          "name": "piano"
+        }
+      ],
+      "begin": "1947-11-07",
+      "end": "1947-12-22",
+      "ended": true
+    },
+    {
+      "type": "performance",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "a542068d-8f81-487b-891a-c28ac50a822d",
+      "attributes": [],
+      "begin": "1947-11-07",
+      "end": "1947-12-22",
+      "ended": true
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "mbid": "4d081638-f53e-33a2-8f9d-2ff2f5a056c1",
+  "name": "Lied ohne Worte a-Moll, op. 38 Nr. 5",
+  "languages": [
+    "zxx"
+  ],
+  "attributes": [],
+  "iswcs": [],
+  "aliases": [
+    {
+      "name": "Song Without Words in A minor, Op. 38 No. 5",
+      "sort_name": "Song Without Words in A minor, Op. 38 No. 5",
+      "locale": "en",
+      "primary": true,
+      "ended": false
+    },
+    {
+      "name": "Song Without Words Book Three, op. 38: No. 5 in A minor - Agitato",
+      "sort_name": "Song Without Words Book Three, op. 38: No. 5 in A minor - Agitato",
+      "primary": false,
+      "ended": false
+    }
+  ],
+  "relationships": [
+    {
+      "type": "composer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "0e85eb79-1c05-44ba-827c-7b259a3d941a",
+      "attributes": [],
+      "begin": "1836",
+      "end": "1837",
+      "ended": true
+    },
+    {
+      "type": "parts",
+      "direction": "backward",
+      "target_type": "work",
+      "target": "04254138-1984-4cee-a085-7440a527aab2",
+      "attributes": [],
+      "ended": false,
+      "link_order": 5
+    }
+  ]
+}

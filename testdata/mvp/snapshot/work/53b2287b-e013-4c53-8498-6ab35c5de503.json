@@ -1,0 +1,75 @@
+{
+  "mbid": "53b2287b-e013-4c53-8498-6ab35c5de503",
+  "name": "Sonata for Piano no. 8 in A minor, K. 300d/310",
+  "type": "Sonata",
+  "languages": [
+    "zxx"
+  ],
+  "attributes": [
+    {
+      "type": "Key",
+      "value": "A minor"
+    }
+  ],
+  "iswcs": [],
+  "aliases": [],
+  "relationships": [
+    {
+      "type": "arrangement",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "e75da58a-207a-46cb-9547-4555352bb168",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "composer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "b972f589-fb0e-474e-b64a-803b0364fa75",
+      "attributes": [],
+      "begin": "1778",
+      "end": "1778",
+      "ended": true
+    },
+    {
+      "type": "parts",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "6eebf654-2344-39bb-866a-9d716f1537f4",
+      "attributes": [
+        {
+          "name": "movement"
+        }
+      ],
+      "ended": false,
+      "link_order": 1
+    },
+    {
+      "type": "parts",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "d3202bf6-52c0-300b-b3ca-518a571ee249",
+      "attributes": [
+        {
+          "name": "movement"
+        }
+      ],
+      "ended": false,
+      "link_order": 2
+    },
+    {
+      "type": "parts",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "e0f2e552-598c-3e4e-a872-8e4236e53333",
+      "attributes": [
+        {
+          "name": "movement"
+        }
+      ],
+      "ended": false,
+      "link_order": 3
+    }
+  ]
+}

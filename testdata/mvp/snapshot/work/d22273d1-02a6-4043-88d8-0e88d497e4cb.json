@@ -1,0 +1,88 @@
+{
+  "mbid": "d22273d1-02a6-4043-88d8-0e88d497e4cb",
+  "name": "Concerto for Piano and Orchestra, op. 42",
+  "type": "Concerto",
+  "languages": [
+    "zxx"
+  ],
+  "attributes": [],
+  "iswcs": [],
+  "aliases": [
+    {
+      "name": "Concerto for Piano, op. 42: Andante - Molto allegro - Adagio - Giocoso",
+      "sort_name": "Concerto for Piano, op. 42: Andante - Molto allegro - Adagio - Giocoso",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Piano Concerto, op. 42: Andante - Molto allegro - Giocoso (Moderato) - Commodo grazioso - Stretto",
+      "sort_name": "Piano Concerto, op. 42: Andante - Molto allegro - Giocoso (Moderato) - Commodo grazioso - Stretto",
+      "primary": false,
+      "ended": false
+    }
+  ],
+  "relationships": [
+    {
+      "type": "composer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "9b490b96-ad82-4d7b-9055-f0a196ad64cc",
+      "attributes": [],
+      "begin": "1942-06-27",
+      "end": "1942-12-30",
+      "ended": true
+    },
+    {
+      "type": "parts",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "1273fac3-3791-37fb-9f49-ccae720fa68d",
+      "attributes": [
+        {
+          "name": "movement"
+        }
+      ],
+      "ended": false,
+      "link_order": 4
+    },
+    {
+      "type": "parts",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "244d1b4a-5f05-3190-9f0a-e6104882f478",
+      "attributes": [
+        {
+          "name": "movement"
+        }
+      ],
+      "ended": false,
+      "link_order": 3
+    },
+    {
+      "type": "parts",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "79d514f1-ffb1-3536-b015-fbec5cc08432",
+      "attributes": [
+        {
+          "name": "movement"
+        }
+      ],
+      "ended": false,
+      "link_order": 1
+    },
+    {
+      "type": "parts",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "f8a19e08-d580-38cd-91cb-69b3a44ea067",
+      "attributes": [
+        {
+          "name": "movement"
+        }
+      ],
+      "ended": false,
+      "link_order": 2
+    }
+  ]
+}

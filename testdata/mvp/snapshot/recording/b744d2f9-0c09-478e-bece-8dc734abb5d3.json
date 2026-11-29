@@ -1,0 +1,40 @@
+{
+  "mbid": "b744d2f9-0c09-478e-bece-8dc734abb5d3",
+  "name": "Prelude in C major, op. 32 no. 1: Allegro vivace",
+  "length_ms": 75000,
+  "video": false,
+  "artist_credit": [
+    {
+      "artist": "2014bfbb-c65d-45dc-9973-35bead3833fa",
+      "name": "Святослав Теофилович Рихтер",
+      "join_phrase": ""
+    }
+  ],
+  "relationships": [
+    {
+      "type": "instrument",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "2014bfbb-c65d-45dc-9973-35bead3833fa",
+      "target_credit": "Sviatoslav Richter",
+      "attributes": [
+        {
+          "name": "piano"
+        }
+      ],
+      "begin": "1959-04-28",
+      "end": "1959-05-02",
+      "ended": true
+    },
+    {
+      "type": "performance",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "6b87a2e8-c58a-3328-bb19-f39eaecd4604",
+      "attributes": [],
+      "begin": "1959-04-28",
+      "end": "1959-05-02",
+      "ended": true
+    }
+  ]
+}

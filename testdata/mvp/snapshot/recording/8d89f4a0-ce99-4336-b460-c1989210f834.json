@@ -1,0 +1,146 @@
+{
+  "mbid": "8d89f4a0-ce99-4336-b460-c1989210f834",
+  "name": "Love You To",
+  "comment": "original stereo studio mix",
+  "length_ms": 181013,
+  "video": false,
+  "artist_credit": [
+    {
+      "artist": "b10bbbfc-cf9e-42e0-be17-e2c3e1d2600d",
+      "name": "The Beatles",
+      "join_phrase": ""
+    }
+  ],
+  "relationships": [
+    {
+      "type": "instrument",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "00803998-5e81-4112-a511-1f417d4af572",
+      "attributes": [
+        {
+          "name": "tabla"
+        }
+      ],
+      "begin": "1966-04-11",
+      "end": "1966-04-11",
+      "ended": true
+    },
+    {
+      "type": "instrument",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "300c4c73-33ac-4255-9d57-4e32627f5e13",
+      "attributes": [
+        {
+          "name": "tambourine"
+        }
+      ],
+      "begin": "1966-04-13",
+      "end": "1966-04-13",
+      "ended": true
+    },
+    {
+      "type": "instrument",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "42a8f507-8412-4611-854f-926571049fa0",
+      "attributes": [
+        {
+          "name": "acoustic guitar"
+        }
+      ],
+      "begin": "1966-04-11",
+      "end": "1966-04-11",
+      "ended": true
+    },
+    {
+      "type": "instrument",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "42a8f507-8412-4611-854f-926571049fa0",
+      "attributes": [
+        {
+          "name": "electric guitar"
+        }
+      ],
+      "begin": "1966-04-11",
+      "end": "1966-04-11",
+      "ended": true
+    },
+    {
+      "type": "instrument",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "42a8f507-8412-4611-854f-926571049fa0",
+      "attributes": [
+        {
+          "name": "sitar"
+        }
+      ],
+      "begin": "1966-04-11",
+      "end": "1966-04-11",
+      "ended": true
+    },
+    {
+      "type": "instrument",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "ba550d0e-adac-4864-b88b-407cab5e76af",
+      "attributes": [
+        {
+          "name": "bass"
+        }
+      ],
+      "begin": "1966-04-11",
+      "end": "1966-04-11",
+      "ended": true
+    },
+    {
+      "type": "performance",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "256d5abe-eb18-3ec2-ab92-ed3f8359e226",
+      "attributes": [],
+      "begin": "1966-04-11",
+      "end": "1966-04-13",
+      "ended": true
+    },
+    {
+      "type": "producer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "26fa8b67-6c7f-406c-ad64-a1d070092df2",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "vocal",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "42a8f507-8412-4611-854f-926571049fa0",
+      "attributes": [
+        {
+          "name": "lead vocals"
+        }
+      ],
+      "begin": "1966-04-11",
+      "end": "1966-04-13",
+      "ended": true
+    },
+    {
+      "type": "vocal",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "ba550d0e-adac-4864-b88b-407cab5e76af",
+      "attributes": [
+        {
+          "name": "background vocals"
+        }
+      ],
+      "begin": "1966-04-13",
+      "end": "1966-04-13",
+      "ended": true
+    }
+  ]
+}

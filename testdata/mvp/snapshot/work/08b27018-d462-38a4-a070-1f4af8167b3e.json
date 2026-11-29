@@ -1,0 +1,613 @@
+{
+  "mbid": "08b27018-d462-38a4-a070-1f4af8167b3e",
+  "name": "Concerto for Piano and Orchestra no. 1 in B-flat minor, op. 23: I. Allegro non troppo e molto maestoso",
+  "comment": "1888 version, most often performed",
+  "languages": [
+    "zxx"
+  ],
+  "attributes": [],
+  "iswcs": [],
+  "aliases": [
+    {
+      "name": "Allegro con spirito from Piano Concerto No. 1 in B-flat minor, Op. 23",
+      "sort_name": "Allegro con spirito from Piano Concerto No. 1 in B-flat minor, Op. 23",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Allegro non troppo (Thema, 1.Satz) aus Konzert für Klavier und Orchester Nr. 1 b-Moll, Op. 23",
+      "sort_name": "Allegro non troppo (Thema, 1.Satz) aus Konzert für Klavier und Orchester Nr. 1 b-Moll, Op. 23",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Allegro non troppo e molto maestoso from Piano Concerto No. 1 in B-flat minor, Op. 23",
+      "sort_name": "Allegro non troppo e molto maestoso from Piano Concerto No. 1 in B-flat minor, Op. 23",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Allegro non troppo e molto maestoso – Allegro con spirito from Piano Concerto No. 1 in B-flat minor, Op. 23",
+      "sort_name": "Allegro non troppo e molto maestoso – Allegro con spirito from Piano Concerto No. 1 in B-flat minor, Op. 23",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Allegro non troppo e molto maestoso – Allegro con spirito, del Concierto para Piano Nº 1, en Si bemol menor, Op. 23",
+      "sort_name": "Allegro non troppo e molto maestoso – Allegro con spirito, del Concierto para Piano Nº 1, en Si bemol menor, Op. 23",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Concerto for Piano No. 1 in B-flat minor, Op. 23: First Movement Theme",
+      "sort_name": "Concerto for Piano No. 1 in B-flat minor, Op. 23: First Movement Theme",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Concerto for Piano No. 1 in B-flat minor, Op. 23: I.",
+      "sort_name": "Concerto for Piano No. 1 in B-flat minor, Op. 23: I.",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Concerto for Piano No. 1 in B-flat minor, Op. 23: I.",
+      "sort_name": "Concerto for Piano No. 1 in B-flat minor, Op. 23: I.",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Concerto for Piano and Orchestra No. 1 in B-flat minor, Op. 23: Allegro ma no Troppo",
+      "sort_name": "Concerto for Piano and Orchestra No. 1 in B-flat minor, Op. 23: Allegro ma no Troppo",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Concerto for Piano and Orchestra No. 1 in B-flat minor, Op. 23: I. Allegro ma non troppo e molto",
+      "sort_name": "Concerto for Piano and Orchestra No. 1 in B-flat minor, Op. 23: I. Allegro ma non troppo e molto",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Concerto for Piano and Orchestra No. 1 in B-flat minor, Op. 23: I. Allegro non troppo e molto maestoso",
+      "sort_name": "Concerto for Piano and Orchestra No. 1 in B-flat minor, Op. 23: I. Allegro non troppo e molto maestoso",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Concerto for Piano and Orchestra No. 1 in B-flat minor, Op. 23: I. Allegro non troppo e molto maestoso – Allegro con brio",
+      "sort_name": "Concerto for Piano and Orchestra No. 1 in B-flat minor, Op. 23: I. Allegro non troppo e molto maestoso – Allegro con brio",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Concerto for Piano and Orchestra No. 1 in B-flat minor, Op. 23: I. Allegro non troppo e molto maestoso – Allegro con spirito",
+      "sort_name": "Concerto for Piano and Orchestra No. 1 in B-flat minor, Op. 23: I. Allegro non troppo e molto maestoso – Allegro con spirito",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Concerto for piano No. 1 in B-flat minor, Op. 23: I. Allegro non troppo e molto maestoso - Allegro con spirito",
+      "sort_name": "Concerto for piano No. 1 in B-flat minor, Op. 23: I. Allegro non troppo e molto maestoso - Allegro con spirito",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Concerto para Piano e Orquestra nº 1 -1- Allegro con spirito",
+      "sort_name": "Concerto para Piano e Orquestra nº 1 -1- Allegro con spirito",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Concerto para piano e orquestra No. 1 em si bemol menor, Op. 23: I. Allegro non troppo e molto maestoso - Allegro con spirito",
+      "sort_name": "Concerto para piano e orquestra No. 1 em si bemol menor, Op. 23: I. Allegro non troppo e molto maestoso - Allegro con spirito",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Concerto pour Piano No. 1: I. Allegro non troppo e molto maestoso",
+      "sort_name": "Concerto pour Piano No. 1: I. Allegro non troppo e molto maestoso",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Concerto pour piano No. 1 en si bémol mineur, Op. 23: I. Allegro non troppo",
+      "sort_name": "Concerto pour piano No. 1 en si bémol mineur, Op. 23: I. Allegro non troppo",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Concerto pour piano et orchestre No. 1 en Si bémol mineur, Op. 23: I. Allegro non troppo e molto maestoso",
+      "sort_name": "Concerto pour piano et orchestre No. 1 en Si bémol mineur, Op. 23: I. Allegro non troppo e molto maestoso",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Concerto pour piano et orchestre n°1: I. Allegro non troppo e molto maestoso – Allegro con spirito",
+      "sort_name": "Concerto pour piano et orchestre n°1: I. Allegro non troppo e molto maestoso – Allegro con spirito",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Concerto pour piano n°1 en si b mineur (I. Allegro non troppo e molto maestoso, ouverture)",
+      "sort_name": "Concerto pour piano n°1 en si b mineur (I. Allegro non troppo e molto maestoso, ouverture)",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Concierto para Piano No. 1 en Si bemol menor, Op. 23: I. Allegro non troppo e molto maestoso - Allegro con spirito",
+      "sort_name": "Concierto para Piano No. 1 en Si bemol menor, Op. 23: I. Allegro non troppo e molto maestoso - Allegro con spirito",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Concierto para Piano No. 1, Op. 23: I. Allegro non troppo e molto maestoso",
+      "sort_name": "Concierto para Piano No. 1, Op. 23: I. Allegro non troppo e molto maestoso",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Concierto para piano nº 1, 1er movimiento",
+      "sort_name": "Concierto para piano nº 1, 1er movimiento",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Klavierkonzert No. 1 in b-moll, Op. 23: I. Allegro non troppo",
+      "sort_name": "Klavierkonzert No. 1 in b-moll, Op. 23: I. Allegro non troppo",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Klavierkonzert Nr. 1 b-Moll, Op. 23: 1. Satz, Allegro ma non troppo",
+      "sort_name": "Klavierkonzert Nr. 1 b-Moll, Op. 23: 1. Satz, Allegro ma non troppo",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Klavierkonzert Nr. 1 b-Moll, Op. 23: Allegro",
+      "sort_name": "Klavierkonzert Nr. 1 b-Moll, Op. 23: Allegro",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Klavierkonzert Nr. 1 b-Moll, Op. 23: Allegro non troppo",
+      "sort_name": "Klavierkonzert Nr. 1 b-Moll, Op. 23: Allegro non troppo",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Klavierkonzert Nr. 1 b-Moll, Op. 23: Erster Satz",
+      "sort_name": "Klavierkonzert Nr. 1 b-Moll, Op. 23: Erster Satz",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Klavierkonzert Nr. 1 b-Moll, Op. 23: I. Allegro ma non troppo e molto maestoso - Allegro con spiritu",
+      "sort_name": "Klavierkonzert Nr. 1 b-Moll, Op. 23: I. Allegro ma non troppo e molto maestoso - Allegro con spiritu",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Klavierkonzert Nr. 1 b-Moll, Op. 23: I. Allegro non troppo",
+      "sort_name": "Klavierkonzert Nr. 1 b-Moll, Op. 23: I. Allegro non troppo",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Klavierkonzert Nr. 1 b-Moll, Op. 23: I. Allegro non troppo e molto",
+      "sort_name": "Klavierkonzert Nr. 1 b-Moll, Op. 23: I. Allegro non troppo e molto",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Klavierkonzert Nr. 1 b-Moll, Op. 23: I. Allegro non troppo e molto maestoso. Allegro con spirito",
+      "sort_name": "Klavierkonzert Nr. 1 b-Moll, Op. 23: I. Allegro non troppo e molto maestoso. Allegro con spirito",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Klavierkonzert Nr. 1 b-Moll, Op. 23: Thema: Allegro",
+      "sort_name": "Klavierkonzert Nr. 1 b-Moll, Op. 23: Thema: Allegro",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Konzert für Klavier Nr. 1 b-Moll, Op. 23: I. Allegro con spirito",
+      "sort_name": "Konzert für Klavier Nr. 1 b-Moll, Op. 23: I. Allegro con spirito",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Konzert für Klavier und Orchester Nr. 1 b-Moll, Op. 23: 1. Satz",
+      "sort_name": "Konzert für Klavier und Orchester Nr. 1 b-Moll, Op. 23: 1. Satz",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Konzert für Klavier und Orchester Nr. 1 b-Moll, Op. 23: I. Allegro non troppo e molto maestoso",
+      "sort_name": "Konzert für Klavier und Orchester Nr. 1 b-Moll, Op. 23: I. Allegro non troppo e molto maestoso",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Konzert für Klavier und Orchester Nr. 1 b-Moll, Op. 23: I. Allegro non troppo e molto maestoso. Allegro con spirito",
+      "sort_name": "Konzert für Klavier und Orchester Nr. 1 b-Moll, Op. 23: I. Allegro non troppo e molto maestoso. Allegro con spirito",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Opening of Piano Concerto No. 1 in B-flat minor, Op. 23",
+      "sort_name": "Opening of Piano Concerto No. 1 in B-flat minor, Op. 23",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Piano Concerto No. 1 in B-flat minor, Op. 23 (First Movement)",
+      "sort_name": "Piano Concerto No. 1 in B-flat minor, Op. 23 (First Movement)",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Piano Concerto No. 1 in B-flat minor, Op. 23 (Theme)",
+      "sort_name": "Piano Concerto No. 1 in B-flat minor, Op. 23 (Theme)",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Piano Concerto No. 1 in B-flat minor, Op. 23 (beginning)",
+      "sort_name": "Piano Concerto No. 1 in B-flat minor, Op. 23 (beginning)",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Piano Concerto No. 1 in B-flat minor, Op. 23: 1st Movement",
+      "sort_name": "Piano Concerto No. 1 in B-flat minor, Op. 23: 1st Movement",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Piano Concerto No. 1 in B-flat minor, Op. 23: 1st Movement",
+      "sort_name": "Piano Concerto No. 1 in B-flat minor, Op. 23: 1st Movement",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Piano Concerto No. 1 in B-flat minor, Op. 23: 1st Mvt",
+      "sort_name": "Piano Concerto No. 1 in B-flat minor, Op. 23: 1st Mvt",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Piano Concerto No. 1 in B-flat minor, Op. 23: Allegro",
+      "sort_name": "Piano Concerto No. 1 in B-flat minor, Op. 23: Allegro",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Piano Concerto No. 1 in B-flat minor, Op. 23: Allegro con spirito",
+      "sort_name": "Piano Concerto No. 1 in B-flat minor, Op. 23: Allegro con spirito",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Piano Concerto No. 1 in B-flat minor, Op. 23: Allegro ma non troppo",
+      "sort_name": "Piano Concerto No. 1 in B-flat minor, Op. 23: Allegro ma non troppo",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Piano Concerto No. 1 in B-flat minor, Op. 23: Allegro non troppo",
+      "sort_name": "Piano Concerto No. 1 in B-flat minor, Op. 23: Allegro non troppo",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Piano Concerto No. 1 in B-flat minor, Op. 23: Allegro non troppo",
+      "sort_name": "Piano Concerto No. 1 in B-flat minor, Op. 23: Allegro non troppo",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Piano Concerto No. 1 in B-flat minor, Op. 23: Allegro non troppo",
+      "sort_name": "Piano Concerto No. 1 in B-flat minor, Op. 23: Allegro non troppo",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Piano Concerto No. 1 in B-flat minor, Op. 23: Allegro non troppo e molto maestoso",
+      "sort_name": "Piano Concerto No. 1 in B-flat minor, Op. 23: Allegro non troppo e molto maestoso",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Piano Concerto No. 1 in B-flat minor, Op. 23: Allegro non troppo e molto maestoso - Allegro con spirito",
+      "sort_name": "Piano Concerto No. 1 in B-flat minor, Op. 23: Allegro non troppo e molto maestoso - Allegro con spirito",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Piano Concerto No. 1 in B-flat minor, Op. 23: Allegro non troppo e molto maestoso – Allegro",
+      "sort_name": "Piano Concerto No. 1 in B-flat minor, Op. 23: Allegro non troppo e molto maestoso – Allegro",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Piano Concerto No. 1 in B-flat minor, Op. 23: Finale",
+      "sort_name": "Piano Concerto No. 1 in B-flat minor, Op. 23: Finale",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Piano Concerto No. 1 in B-flat minor, Op. 23: I.",
+      "sort_name": "Piano Concerto No. 1 in B-flat minor, Op. 23: I.",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Piano Concerto No. 1 in B-flat minor, Op. 23: I.",
+      "sort_name": "Piano Concerto No. 1 in B-flat minor, Op. 23: I.",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Piano Concerto No. 1 in B-flat minor, Op. 23: I. Allegro",
+      "sort_name": "Piano Concerto No. 1 in B-flat minor, Op. 23: I. Allegro",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Piano Concerto No. 1 in B-flat minor, Op. 23: I. Allegro",
+      "sort_name": "Piano Concerto No. 1 in B-flat minor, Op. 23: I. Allegro",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Piano Concerto No. 1 in B-flat minor, Op. 23: I. Allegro non troppo",
+      "sort_name": "Piano Concerto No. 1 in B-flat minor, Op. 23: I. Allegro non troppo",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Piano Concerto No. 1 in B-flat minor, Op. 23: I. Allegro non troppo",
+      "sort_name": "Piano Concerto No. 1 in B-flat minor, Op. 23: I. Allegro non troppo",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Piano Concerto No. 1 in B-flat minor, Op. 23: I. Allegro non troppo",
+      "sort_name": "Piano Concerto No. 1 in B-flat minor, Op. 23: I. Allegro non troppo",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Piano Concerto No. 1 in B-flat minor, Op. 23: I. Allegro non troppo - Allegro con spirto",
+      "sort_name": "Piano Concerto No. 1 in B-flat minor, Op. 23: I. Allegro non troppo - Allegro con spirto",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Piano Concerto No. 1 in B-flat minor, Op. 23: I. Allegro non troppo e molto",
+      "sort_name": "Piano Concerto No. 1 in B-flat minor, Op. 23: I. Allegro non troppo e molto",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Piano Concerto No. 1 in B-flat minor, Op. 23: I. Allegro non troppo e molto maestoso",
+      "sort_name": "Piano Concerto No. 1 in B-flat minor, Op. 23: I. Allegro non troppo e molto maestoso",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Piano Concerto No. 1 in B-flat minor, Op. 23: I. Allegro non troppo e molto maestoso",
+      "sort_name": "Piano Concerto No. 1 in B-flat minor, Op. 23: I. Allegro non troppo e molto maestoso",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Piano Concerto No. 1 in B-flat minor, Op. 23: I. Allegro non troppo e molto maestoso",
+      "sort_name": "Piano Concerto No. 1 in B-flat minor, Op. 23: I. Allegro non troppo e molto maestoso",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Piano Concerto No. 1 in B-flat minor, Op. 23: I. Allegro non troppo e molto maestoso",
+      "sort_name": "Piano Concerto No. 1 in B-flat minor, Op. 23: I. Allegro non troppo e molto maestoso",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Piano Concerto No. 1 in B-flat minor, Op. 23: I. Allegro non troppo e molto maestoso",
+      "sort_name": "Piano Concerto No. 1 in B-flat minor, Op. 23: I. Allegro non troppo e molto maestoso",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Piano Concerto No. 1 in B-flat minor, Op. 23: I. Allegro non troppo e molto maestoso - Allegro con spirito",
+      "sort_name": "Piano Concerto No. 1 in B-flat minor, Op. 23: I. Allegro non troppo e molto maestoso - Allegro con spirito",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Piano Concerto No. 1 in B-flat minor, Op. 23: I. Allegro non troppo e molto maestoso - Allegro con spirito - Cadenza - Tempo 1",
+      "sort_name": "Piano Concerto No. 1 in B-flat minor, Op. 23: I. Allegro non troppo e molto maestoso - Allegro con spirito - Cadenza - Tempo 1",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Piano Concerto No. 1 in B-flat minor, Op. 23: I. Allegro non troppo e molto maestoso – Allegro con spirito",
+      "sort_name": "Piano Concerto No. 1 in B-flat minor, Op. 23: I. Allegro non troppo e molto maestoso – Allegro con spirito",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Piano Concerto No. 1 in B-flat minor, Op. 23: I. Allegro non troppo e molto maestoso – Allegro con spirito",
+      "sort_name": "Piano Concerto No. 1 in B-flat minor, Op. 23: I. Allegro non troppo e molto maestoso – Allegro con spirito",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Piano Concerto No. 1 in B-flat minor, Op. 23: I. Allegro non troppo e molto maestoso – Allegro con spirito",
+      "sort_name": "Piano Concerto No. 1 in B-flat minor, Op. 23: I. Allegro non troppo e molto maestoso – Allegro con spirito",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Piano Concerto No. 1 in B-flat minor, Op. 23: I. Andante non troppo e molto maestoso – Allegro con spirito",
+      "sort_name": "Piano Concerto No. 1 in B-flat minor, Op. 23: I. Andante non troppo e molto maestoso – Allegro con spirito",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Piano Concerto No. 1 in B-flat minor, Op. 23: Movement 1",
+      "sort_name": "Piano Concerto No. 1 in B-flat minor, Op. 23: Movement 1",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Piano Concerto No. 1 in B-flat minor, Op. 23: Opening",
+      "sort_name": "Piano Concerto No. 1 in B-flat minor, Op. 23: Opening",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Piano Concerto No. 1 in B-flat minor, Op. 23: opening",
+      "sort_name": "Piano Concerto No. 1 in B-flat minor, Op. 23: opening",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Piano Concerto No. 1, Op. 23: I. Allegro non troppo e molto maestoso",
+      "sort_name": "Piano Concerto No. 1, Op. 23: I. Allegro non troppo e molto maestoso",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Piano Concerto No. 1, Op. 23: I. Allegro non troppo e molto maestoso - Allegro con spirito",
+      "sort_name": "Piano Concerto No. 1, Op. 23: I. Allegro non troppo e molto maestoso - Allegro con spirito",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Pianoconcert Nr. 1 in bes mineur, Op. 23: I. Allegro non troppo e molto maestoso",
+      "sort_name": "Pianoconcert Nr. 1 in bes mineur, Op. 23: I. Allegro non troppo e molto maestoso",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Pianokonsertto nro 1 b-molli, Op. 23: I. Allegro non troppo e molto maestoso - Allegro con spirito",
+      "sort_name": "Pianokonsertto nro 1 b-molli, Op. 23: I. Allegro non troppo e molto maestoso - Allegro con spirito",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Theme from Piano Concerto No. 1 in B-flat minor, Op. 23",
+      "sort_name": "Theme from Piano Concerto No. 1 in B-flat minor, Op. 23",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "for Piano and Orchestra No. 1 in B-flat minor, Op. 23: I. Allegro non troppo",
+      "sort_name": "for Piano and Orchestra No. 1 in B-flat minor, Op. 23: I. Allegro non troppo",
+      "primary": false,
+      "ended": false
+    }
+  ],
+  "relationships": [
+    {
+      "type": "arrangement",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "eb1f57f2-5839-4a79-ae21-90355575def5",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "arrangement",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "fc18c3fd-41f0-4f41-9705-1c11b230eaa7",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "based on",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "23ee5496-4791-4723-b3d4-43de592f3946",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "based on",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "5aed38a7-0376-30d9-93ae-6eb1086d4e6e",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "based on",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "64e734bd-845c-497a-933c-5903f7edb491",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "based on",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "e9b0fd52-1e02-4089-99d8-bfe85983c0fd",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "composer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "9ddd7abc-9e1b-471d-8031-583bc6bc8be9",
+      "attributes": [],
+      "begin": "1874-11",
+      "end": "1875-02",
+      "ended": true
+    },
+    {
+      "type": "medley",
+      "direction": "backward",
+      "target_type": "work",
+      "target": "2121742c-96cb-44e8-b068-1205ee813423",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "parts",
+      "direction": "backward",
+      "target_type": "work",
+      "target": "03c670e9-d1fb-4874-bb51-022c689328cd",
+      "attributes": [
+        {
+          "name": "movement"
+        }
+      ],
+      "ended": false,
+      "link_order": 1
+    },
+    {
+      "type": "revision of",
+      "direction": "backward",
+      "target_type": "work",
+      "target": "9bb53bd2-2d68-4e2b-8fbe-192e724efcf3",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "revision of",
+      "direction": "backward",
+      "target_type": "work",
+      "target": "9d8ff0ad-82e6-4aa7-9b29-e1fc0ab54c10",
+      "attributes": [],
+      "ended": false
+    }
+  ]
+}

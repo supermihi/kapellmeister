@@ -1,0 +1,218 @@
+{
+  "mbid": "e3e7c7e4-ec65-35af-a42d-b698daadcc01",
+  "name": "Concerto for Piano and Orchestra no. 1 in E minor, op. 11: III. Rondo. Vivace",
+  "languages": [
+    "zxx"
+  ],
+  "attributes": [],
+  "iswcs": [],
+  "aliases": [
+    {
+      "name": "Klavierkonzert Nr. 1 e-Moll, op. 11, BI. 53: III. Rondo. Vivace",
+      "sort_name": "Klavierkonzert Nr. 1 e-Moll, op. 11, BI. 53: III. Rondo. Vivace",
+      "locale": "de",
+      "primary": true,
+      "type": "Work name",
+      "ended": false
+    },
+    {
+      "name": "Concerto No. 1 for Piano & Orchestra in E minor, Op. 11: III. Rondo: Vivace",
+      "sort_name": "Concerto No. 1 for Piano & Orchestra in E minor, Op. 11: III. Rondo: Vivace",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Concerto No. 1 for Piano & Orchestra, Op. 11: III. Rondo: Vivace",
+      "sort_name": "Concerto No. 1 for Piano & Orchestra, Op. 11: III. Rondo: Vivace",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Concerto for Piano and Orchestra No. 1 in E minor, Op. 11: III. Rondo - Vivace",
+      "sort_name": "Concerto for Piano and Orchestra No. 1 in E minor, Op. 11: III. Rondo - Vivace",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Concerto for Piano and Orchestra No. 1 in E minor, Op. 11: III. Rondo vivace",
+      "sort_name": "Concerto for Piano and Orchestra No. 1 in E minor, Op. 11: III. Rondo vivace",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Concerto for Piano and Orchestra No. 1 in E minor, Op. 11: III. Rondò. Vivace",
+      "sort_name": "Concerto for Piano and Orchestra No. 1 in E minor, Op. 11: III. Rondò. Vivace",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Concerto para Piano e Orquestra No. 1 em Mi menor op. 11: III. Rondó. Vivace",
+      "sort_name": "Concerto para Piano e Orquestra No. 1 em Mi menor op. 11: III. Rondó. Vivace",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Concerto para piano e orquestra No. 1 em mi menor, Op. 11: III. Rondo: Vivace",
+      "sort_name": "Concerto para piano e orquestra No. 1 em mi menor, Op. 11: III. Rondo: Vivace",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Concerto per pianoforte e orchestra in mi minore No. 1, Op. 11: Rondò. Vivace",
+      "sort_name": "Concerto per pianoforte e orchestra in mi minore No. 1, Op. 11: Rondò. Vivace",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Concerto pour piano N 1 : Rondo",
+      "sort_name": "Concerto pour piano N 1 : Rondo",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Concerto pour piano et orchestre No. 1 en Mi mineur, Op. 11: III. Rondo - Vivace",
+      "sort_name": "Concerto pour piano et orchestre No. 1 en Mi mineur, Op. 11: III. Rondo - Vivace",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Concerto pour piano et orchestre No. 1 en mi mineur, Op. 11: III. Rondo. Vivace",
+      "sort_name": "Concerto pour piano et orchestre No. 1 en mi mineur, Op. 11: III. Rondo. Vivace",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Klavierkonzert Nr. 1: Rondo vivace",
+      "sort_name": "Klavierkonzert Nr. 1: Rondo vivace",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Konzert für Klavier und Orchester No. 1 in E-moll, Op. 11: III. Rondo vivace",
+      "sort_name": "Konzert für Klavier und Orchester No. 1 in E-moll, Op. 11: III. Rondo vivace",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Piano Concerto No. 1 in E minor, Op. 11: III. Rondo",
+      "sort_name": "Piano Concerto No. 1 in E minor, Op. 11: III. Rondo",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Piano Concerto No. 1 in E minor, Op. 11: III. Rondo",
+      "sort_name": "Piano Concerto No. 1 in E minor, Op. 11: III. Rondo",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Piano Concerto No. 1 in E minor, Op. 11: III. Rondo (Vivace)",
+      "sort_name": "Piano Concerto No. 1 in E minor, Op. 11: III. Rondo (Vivace)",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Piano Concerto No. 1 in E minor, Op. 11: III. Rondo - Vivace",
+      "sort_name": "Piano Concerto No. 1 in E minor, Op. 11: III. Rondo - Vivace",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Piano Concerto No. 1 in E minor, Op. 11: III. Rondo, Vivace",
+      "sort_name": "Piano Concerto No. 1 in E minor, Op. 11: III. Rondo, Vivace",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Piano Concerto No. 1 in E minor, Op. 11: III. Rondo. Vivace",
+      "sort_name": "Piano Concerto No. 1 in E minor, Op. 11: III. Rondo. Vivace",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Piano Concerto No. 1 in E minor, Op. 11: III. Rondo: Vivace",
+      "sort_name": "Piano Concerto No. 1 in E minor, Op. 11: III. Rondo: Vivace",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Piano Concerto No. 1, Op. 11: III. Rondo (Vivace)",
+      "sort_name": "Piano Concerto No. 1, Op. 11: III. Rondo (Vivace)",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Piano Concerto No. 1, Op. 11: III. Rondo - Vivace",
+      "sort_name": "Piano Concerto No. 1, Op. 11: III. Rondo - Vivace",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Piano Concerto No. 1, Op. 11: III. Rondo. Vivace",
+      "sort_name": "Piano Concerto No. 1, Op. 11: III. Rondo. Vivace",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Piano Concerto No. 1, Op. 11: III. Vivace",
+      "sort_name": "Piano Concerto No. 1, Op. 11: III. Vivace",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Piano concerto N°1 - MI mineur, op.11 / 3ème mouvement",
+      "sort_name": "Piano concerto N°1 - MI mineur, op.11 / 3ème mouvement",
+      "primary": false,
+      "ended": false
+    }
+  ],
+  "relationships": [
+    {
+      "type": "arrangement",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "20a7cf53-c2e4-4ba3-a6c4-e08982094105",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "arrangement",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "364ac845-c1ec-45a5-832f-35757fcdb5b0",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "arrangement",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "38c19c13-ca63-47fc-ac61-146c42cbab1b",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "composer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "09ff1fe8-d61c-4b98-bb82-18487c74d7b7",
+      "attributes": [],
+      "begin": "1830-04",
+      "end": "1830-09",
+      "ended": true
+    },
+    {
+      "type": "parts",
+      "direction": "backward",
+      "target_type": "work",
+      "target": "5f7ded0a-9869-38e5-a9fd-8612919f1a94",
+      "attributes": [
+        {
+          "name": "movement"
+        }
+      ],
+      "ended": false,
+      "link_order": 3
+    }
+  ]
+}

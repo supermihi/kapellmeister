@@ -1,0 +1,181 @@
+{
+  "mbid": "b97caa46-b381-36e8-9482-0c9c6d6ea030",
+  "name": "Carry That Weight",
+  "type": "Song",
+  "languages": [
+    "eng"
+  ],
+  "attributes": [
+    {
+      "type": "ACAM ID",
+      "value": "4044056"
+    },
+    {
+      "type": "AGADU ID",
+      "value": "6212216"
+    },
+    {
+      "type": "AKM ID",
+      "value": "17762001"
+    },
+    {
+      "type": "APA ID",
+      "value": "5868870"
+    },
+    {
+      "type": "APDAYC ID",
+      "value": "3260379"
+    },
+    {
+      "type": "APRA ID",
+      "value": "GW02872990"
+    },
+    {
+      "type": "ASCAP ID",
+      "value": "330174280"
+    },
+    {
+      "type": "BMI ID",
+      "value": "187794"
+    },
+    {
+      "type": "BUMA/STEMRA ID",
+      "value": "W-000014256"
+    },
+    {
+      "type": "COMPASS ID",
+      "value": "6966756"
+    },
+    {
+      "type": "ECAD ID",
+      "value": "75369"
+    },
+    {
+      "type": "GEMA ID",
+      "value": "633191-001"
+    },
+    {
+      "type": "JASRAC ID",
+      "value": "0C2-2140-7"
+    },
+    {
+      "type": "PRS tune code",
+      "value": "30425Q"
+    },
+    {
+      "type": "SABAM ID",
+      "value": "001138700"
+    },
+    {
+      "type": "SACEM ID",
+      "value": "61 418 595 11"
+    },
+    {
+      "type": "SACM ID",
+      "value": "017061123"
+    },
+    {
+      "type": "SACVEN ID",
+      "value": "3966186"
+    },
+    {
+      "type": "SADAIC ID",
+      "value": "220222"
+    },
+    {
+      "type": "SAYCE ID",
+      "value": "1358010"
+    },
+    {
+      "type": "SAYCO ID",
+      "value": "1358010"
+    },
+    {
+      "type": "SGAE ID",
+      "value": "50.663"
+    },
+    {
+      "type": "SIAE ID",
+      "value": "75200052200"
+    },
+    {
+      "type": "SOCAN ID",
+      "value": "12063089"
+    },
+    {
+      "type": "SPA ID",
+      "value": "1987"
+    },
+    {
+      "type": "SUISA ID",
+      "value": "000015 174 37"
+    }
+  ],
+  "iswcs": [
+    "T-010.435.909-2"
+  ],
+  "aliases": [],
+  "relationships": [
+    {
+      "type": "medley",
+      "direction": "backward",
+      "target_type": "work",
+      "target": "4106027d-a6d8-4c09-895c-9725726a2252",
+      "attributes": [],
+      "ended": false,
+      "link_order": 6
+    },
+    {
+      "type": "other version",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "4106027d-a6d8-4c09-895c-9725726a2252",
+      "attributes": [
+        {
+          "name": "translated"
+        }
+      ],
+      "ended": false
+    },
+    {
+      "type": "other version",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "5494219d-0992-45b7-8c62-71269ab9024f",
+      "attributes": [
+        {
+          "name": "translated"
+        }
+      ],
+      "ended": false
+    },
+    {
+      "type": "other version",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "f8b41e8f-5001-49b1-a934-24632d1c9310",
+      "attributes": [
+        {
+          "name": "translated"
+        }
+      ],
+      "ended": false
+    },
+    {
+      "type": "writer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "4d5447d7-c61c-4120-ba1b-d7f471d385b9",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "writer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "ba550d0e-adac-4864-b88b-407cab5e76af",
+      "attributes": [],
+      "ended": false
+    }
+  ]
+}

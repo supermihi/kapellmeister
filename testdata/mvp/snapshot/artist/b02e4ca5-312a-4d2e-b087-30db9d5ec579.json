@@ -1,0 +1,39 @@
+{
+  "mbid": "b02e4ca5-312a-4d2e-b087-30db9d5ec579",
+  "name": "Barry Gibb",
+  "sort_name": "Gibb, Barry",
+  "type": "Person",
+  "gender": "Male",
+  "area": "Australia",
+  "begin": "1946-09-01",
+  "ended": false,
+  "aliases": [
+    {
+      "name": "B Gibb",
+      "sort_name": "Gibb, B",
+      "locale": "en",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "B. Gibb",
+      "sort_name": "B. Gibb",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Barry Alan Crompton Gibb",
+      "sort_name": "Gibb, Barry Alan Crompton",
+      "primary": false,
+      "type": "Legal name",
+      "ended": false
+    },
+    {
+      "name": "Barry Alan Gibb",
+      "sort_name": "Barry Alan Gibb",
+      "primary": false,
+      "type": "Search hint",
+      "ended": false
+    }
+  ]
+}

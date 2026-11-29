@@ -1,0 +1,104 @@
+{
+  "mbid": "156d62b0-be01-38ab-ada4-fd459feb9fba",
+  "name": "Sonata for Piano no. 3 in B minor, op. 58: I. Allegro maestoso",
+  "languages": [
+    "zxx"
+  ],
+  "attributes": [],
+  "iswcs": [],
+  "aliases": [
+    {
+      "name": "3e Sonate en si mineur, op. 58 : Allegro maestoso",
+      "sort_name": "3e Sonate en si mineur, op. 58 : Allegro maestoso",
+      "primary": false,
+      "type": "Work name",
+      "ended": false
+    },
+    {
+      "name": "Piano Sonata No. 3 in B minor, Op. 58: I. Allegro",
+      "sort_name": "Piano Sonata No. 3 in B minor, Op. 58: I. Allegro",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Piano Sonata No. 3 in B minor, Op. 58: I. Allegro maestoso",
+      "sort_name": "Piano Sonata No. 3 in B minor, Op. 58: I. Allegro maestoso",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Piano Sonata No. 3, Op. 58: I. Allegro maestoso",
+      "sort_name": "Piano Sonata No. 3, Op. 58: I. Allegro maestoso",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Sonata No. 3 in B minor, Op. 58: I. Allegro maestoso",
+      "sort_name": "Sonata No. 3 in B minor, Op. 58: I. Allegro maestoso",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Sonata No. 3, Op. 58: I. Allegro maestoso",
+      "sort_name": "Sonata No. 3, Op. 58: I. Allegro maestoso",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Sonata h-moll, Op. 58 nr 3: I. Allegro maestoso",
+      "sort_name": "Sonata h-moll, Op. 58 nr 3: I. Allegro maestoso",
+      "primary": false,
+      "type": "Work name",
+      "ended": false
+    },
+    {
+      "name": "Sonate no. 3 en si mineur, op. 58: Allegro maestoso",
+      "sort_name": "Sonate no. 3 en si mineur, op. 58: Allegro maestoso",
+      "primary": false,
+      "type": "Work name",
+      "ended": false
+    },
+    {
+      "name": "Sonate n° 3 en si mineur, op. 58 : I. Allegro maestoso",
+      "sort_name": "Sonate n° 3 en si mineur, op. 58 : I. Allegro maestoso",
+      "primary": false,
+      "type": "Work name",
+      "ended": false
+    },
+    {
+      "name": "Sonate n°3 en si mineur Op.58, Allegro maestoso",
+      "sort_name": "Sonate n°3 en si mineur Op.58, Allegro maestoso",
+      "primary": false,
+      "type": "Work name",
+      "ended": false
+    },
+    {
+      "name": "Sónata í h-moll, óp. 58: Allegro maestoso",
+      "sort_name": "Sónata í h-moll, óp. 58: Allegro maestoso",
+      "primary": false,
+      "type": "Work name",
+      "ended": false
+    }
+  ],
+  "relationships": [
+    {
+      "type": "composer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "09ff1fe8-d61c-4b98-bb82-18487c74d7b7",
+      "attributes": [],
+      "begin": "1844",
+      "end": "1844",
+      "ended": true
+    },
+    {
+      "type": "parts",
+      "direction": "backward",
+      "target_type": "work",
+      "target": "2eeca1e5-6ef5-4725-af55-fba234f34528",
+      "attributes": [],
+      "ended": false,
+      "link_order": 1
+    }
+  ]
+}

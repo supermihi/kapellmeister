@@ -1,0 +1,69 @@
+{
+  "mbid": "66dd99d1-7b15-40c4-8873-c16182e18b64",
+  "name": "Symphony no. 5 in C minor, S. 464 no. 5: IV. Allegro",
+  "comment": "for piano solo, Liszt",
+  "languages": [
+    "zxx"
+  ],
+  "attributes": [],
+  "iswcs": [],
+  "aliases": [
+    {
+      "name": "Symphony no. 5 in C minor, op. 67, S. 464 no. 5: IV. Allegro - Tempo I (Scherzo) - Allegro - Presto",
+      "sort_name": "Symphony no. 5 in C minor, op. 67, S. 464 no. 5: IV. Allegro - Tempo I (Scherzo) - Allegro - Presto",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Transcription Symphonie Nr. 5 Ludwig van Bethoven c-moll, op. 67: IV. Allegro",
+      "sort_name": "Transcription Symphonie Nr. 5 Ludwig van Bethoven c-moll, op. 67: IV. Allegro",
+      "primary": false,
+      "ended": false
+    }
+  ],
+  "relationships": [
+    {
+      "type": "arrangement",
+      "direction": "backward",
+      "target_type": "work",
+      "target": "7eacabfd-c702-3eb6-8738-322555d6a521",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "composer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "1f9df192-a621-4f54-8850-2c5373b7eac9",
+      "attributes": [],
+      "begin": "1804",
+      "end": "1808",
+      "ended": true
+    },
+    {
+      "type": "instrument arranger",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "2cd475bb-1abd-40c4-9904-6d4b691c752c",
+      "attributes": [
+        {
+          "name": "piano"
+        }
+      ],
+      "ended": false
+    },
+    {
+      "type": "parts",
+      "direction": "backward",
+      "target_type": "work",
+      "target": "f47df2ea-0671-4466-88f8-38a9d936989b",
+      "attributes": [
+        {
+          "name": "movement"
+        }
+      ],
+      "ended": false,
+      "link_order": 4
+    }
+  ]
+}

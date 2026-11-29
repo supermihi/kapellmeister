@@ -1,0 +1,32 @@
+{
+  "mbid": "9bea300f-ad94-4c0b-b0e2-f41776b53af0",
+  "name": "Glyn Johns",
+  "sort_name": "Johns, Glyn",
+  "type": "Person",
+  "gender": "Male",
+  "area": "United Kingdom",
+  "begin": "1942-02-15",
+  "ended": false,
+  "aliases": [
+    {
+      "name": "Glyn Jones",
+      "sort_name": "Jones, Glyn",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Glyn Thomas Johns",
+      "sort_name": "Johns, Glyn Thomas",
+      "primary": false,
+      "type": "Legal name",
+      "ended": false
+    },
+    {
+      "name": "Glynt Johns",
+      "sort_name": "Glynt Johns",
+      "primary": false,
+      "type": "Search hint",
+      "ended": false
+    }
+  ]
+}

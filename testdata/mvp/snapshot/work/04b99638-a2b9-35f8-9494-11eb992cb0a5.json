@@ -1,0 +1,98 @@
+{
+  "mbid": "04b99638-a2b9-35f8-9494-11eb992cb0a5",
+  "name": "33 Variations for Piano in C major on a Waltz by Anton Diabelli, op. 120: Var. VIII. Poco vivace",
+  "languages": [
+    "zxx"
+  ],
+  "attributes": [],
+  "iswcs": [],
+  "aliases": [
+    {
+      "name": "33 Variations for Piano in C major on a Waltz by Anton Diabelli, Op. 120: Var. 8. Poco vivace",
+      "sort_name": "33 Variations for Piano in C major on a Waltz by Anton Diabelli, Op. 120: Var. 8. Poco vivace",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "33 Variations in C on a Waltz by Anton Diabelli, Op. 120: Var. VIII. Poco vivace",
+      "sort_name": "33 Variations in C on a Waltz by Anton Diabelli, Op. 120: Var. VIII. Poco vivace",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "33 Variations on a Waltz by Anton Diabelli in C major, Op. 120: Variation VIII. Poco vivace",
+      "sort_name": "33 Variations on a Waltz by Anton Diabelli in C major, Op. 120: Variation VIII. Poco vivace",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "33 Variations on a Waltz by Diabelli, Op. 120: Variation 8: Poco vivace",
+      "sort_name": "33 Variations on a Waltz by Diabelli, Op. 120: Variation 8: Poco vivace",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Diabelli Variations, Op. 120 No. 8: Poco Vivace (Artur Schnabel)",
+      "sort_name": "Diabelli Variations, Op. 120 No. 8: Poco Vivace (Artur Schnabel)",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Diabelli Variations, Op. 120 No. 8: Poco Vivace (Maria Yudina)",
+      "sort_name": "Diabelli Variations, Op. 120 No. 8: Poco Vivace (Maria Yudina)",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Diabelli Variations, Op. 120: VIII. Poco vivace",
+      "sort_name": "Diabelli Variations, Op. 120: VIII. Poco vivace",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Piano Variations in C on a Waltz by Anton Diabelli, Op. 120: Variation VIII, Poco Vivace",
+      "sort_name": "Piano Variations in C on a Waltz by Anton Diabelli, Op. 120: Variation VIII, Poco Vivace",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Thirty-Three Variations on a Waltz by Anton Diabelli in C major, Op. 120: Variation 8: Poco vivace",
+      "sort_name": "Thirty-Three Variations on a Waltz by Anton Diabelli in C major, Op. 120: Variation 8: Poco vivace",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Variation VIII: Poco vivace",
+      "sort_name": "Variation VIII: Poco vivace",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Variations Diabelli, Op. 120: IX. Var. VIII",
+      "sort_name": "Variations Diabelli, Op. 120: IX. Var. VIII",
+      "primary": false,
+      "ended": false
+    }
+  ],
+  "relationships": [
+    {
+      "type": "composer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "1f9df192-a621-4f54-8850-2c5373b7eac9",
+      "attributes": [],
+      "begin": "1819",
+      "end": "1823",
+      "ended": true
+    },
+    {
+      "type": "parts",
+      "direction": "backward",
+      "target_type": "work",
+      "target": "1c9f6dbc-ea30-4a2c-b775-db345d277d96",
+      "attributes": [],
+      "ended": false,
+      "link_order": 9
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "mbid": "0c98bbba-98aa-4e50-b898-97604e0c9195",
+  "name": "What the World Needs Now Is Love",
+  "length_ms": 186426,
+  "video": false,
+  "artist_credit": [
+    {
+      "artist": "e002853b-7843-449b-a46a-c35fe6b8bed5",
+      "name": "Cilla Black",
+      "join_phrase": ""
+    }
+  ],
+  "relationships": [
+    {
+      "type": "performance",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "0d3307b4-3150-3969-bb87-3fe68413229f",
+      "attributes": [
+        {
+          "name": "cover"
+        }
+      ],
+      "ended": false
+    }
+  ]
+}

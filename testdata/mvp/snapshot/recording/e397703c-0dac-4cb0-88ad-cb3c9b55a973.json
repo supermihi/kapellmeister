@@ -1,0 +1,89 @@
+{
+  "mbid": "e397703c-0dac-4cb0-88ad-cb3c9b55a973",
+  "name": "Ballade in D major, op. 10 no. 2. Andante",
+  "length_ms": 514560,
+  "video": false,
+  "artist_credit": [
+    {
+      "artist": "7002bf88-1269-4965-a772-4ba1e7a91eaa",
+      "name": "Glenn Gould",
+      "join_phrase": ""
+    }
+  ],
+  "relationships": [
+    {
+      "type": "engineer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "082fd7cf-537a-4d97-a0ab-6996b2ec7bc8",
+      "target_credit": "Stanley Tonkel",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "engineer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "40704fda-9da0-4d46-b912-9cbc98a633e6",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "engineer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "67f1b856-f0ce-4239-89de-98ea4884fd3b",
+      "target_credit": "Ray Moore",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "engineer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "8a946750-129c-4e62-94a1-267d941a15c1",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "instrument",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "7002bf88-1269-4965-a772-4ba1e7a91eaa",
+      "attributes": [
+        {
+          "name": "piano"
+        }
+      ],
+      "begin": "1982-02-08",
+      "end": "1982-02-10",
+      "ended": true
+    },
+    {
+      "type": "performance",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "6bb5f446-974b-368a-b69d-a8de10a0f26a",
+      "attributes": [],
+      "begin": "1982-02-08",
+      "end": "1982-02-10",
+      "ended": true
+    },
+    {
+      "type": "producer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "7002bf88-1269-4965-a772-4ba1e7a91eaa",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "producer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "a793eda0-7fd0-4bfb-b416-57c44d2b7a4d",
+      "attributes": [],
+      "ended": false
+    }
+  ]
+}

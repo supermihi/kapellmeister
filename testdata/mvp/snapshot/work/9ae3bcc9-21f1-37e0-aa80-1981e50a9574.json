@@ -1,0 +1,86 @@
+{
+  "mbid": "9ae3bcc9-21f1-37e0-aa80-1981e50a9574",
+  "name": "Kreisleriana, op. 16: VI. Sehr langsam",
+  "languages": [
+    "zxx"
+  ],
+  "attributes": [],
+  "iswcs": [],
+  "aliases": [
+    {
+      "name": "Kreisleriana (Sehr langsam - Sehr lebhaft)",
+      "sort_name": "Kreisleriana (Sehr langsam - Sehr lebhaft)",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Kreisleriana, Op. 16 No. 6: Sehr langsam",
+      "sort_name": "Kreisleriana, Op. 16 No. 6: Sehr langsam",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Kreisleriana, Op. 16 No. 6: Sehr langsam. Lento assai",
+      "sort_name": "Kreisleriana, Op. 16 No. 6: Sehr langsam. Lento assai",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Kreisleriana, Op. 16 Nr. 6: Sehr langsam",
+      "sort_name": "Kreisleriana, Op. 16 Nr. 6: Sehr langsam",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Kreisleriana, Op. 16: VI. Lento assai",
+      "sort_name": "Kreisleriana, Op. 16: VI. Lento assai",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Kreisleriana, Op. 16: VI. Sehr Langsam - Etwas Bewegter - Erstes Tempo",
+      "sort_name": "Kreisleriana, Op. 16: VI. Sehr Langsam - Etwas Bewegter - Erstes Tempo",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Kreisleriana, Op. 16: VI. Sehr langsam (Lento Assai)",
+      "sort_name": "Kreisleriana, Op. 16: VI. Sehr langsam (Lento Assai)",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Kreisleriana, Op. 16: VI. Sehr langsam. Lento assai",
+      "sort_name": "Kreisleriana, Op. 16: VI. Sehr langsam. Lento assai",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Kreisleriana, Op. 16: VI. Très lent",
+      "sort_name": "Kreisleriana, Op. 16: VI. Très lent",
+      "primary": false,
+      "ended": false
+    }
+  ],
+  "relationships": [
+    {
+      "type": "composer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "3cd3882c-00f8-4362-a0c2-ad89ed248533",
+      "attributes": [],
+      "begin": "1838-04",
+      "end": "1838-04",
+      "ended": true
+    },
+    {
+      "type": "parts",
+      "direction": "backward",
+      "target_type": "work",
+      "target": "103b79e5-1115-464b-9d71-834aee584633",
+      "attributes": [],
+      "ended": false,
+      "link_order": 6
+    }
+  ]
+}

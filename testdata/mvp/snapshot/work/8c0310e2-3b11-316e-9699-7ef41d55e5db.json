@@ -1,0 +1,114 @@
+{
+  "mbid": "8c0310e2-3b11-316e-9699-7ef41d55e5db",
+  "name": "Sonata for Piano no. 27 in E minor, op. 90: I. Mit Lebhaftigkeit und durchaus mit Empfindung und Ausdruck",
+  "languages": [
+    "zxx"
+  ],
+  "attributes": [],
+  "iswcs": [],
+  "aliases": [
+    {
+      "name": "Klaviersonate No. 27 in e-Moll, Op. 90: I. Mit Lebhaftigkeit und durchaus mit Empfindung und Ausdruck",
+      "sort_name": "Klaviersonate No. 27 in e-Moll, Op. 90: I. Mit Lebhaftigkeit und durchaus mit Empfindung und Ausdruck",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Klaviersonate Nr. 27 e-Moll, Op. 90: I. Mit Lebhaftigkeit und durchaus mit Empfindung und Ausdruck",
+      "sort_name": "Klaviersonate Nr. 27 e-Moll, Op. 90: I. Mit Lebhaftigkeit und durchaus mit Empfindung und Ausdruck",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Piano Sonata No. 27 E-moll, Op. 90: I. Mit Lebhaftigkeit und durchaus mit Empfindung und Ausdruck",
+      "sort_name": "Piano Sonata No. 27 E-moll, Op. 90: I. Mit Lebhaftigkeit und durchaus mit Empfindung und Ausdruck",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Piano Sonata No. 27 in E minor, Op. 90: I. Con vivacita e sempre con sentimento ed espressione",
+      "sort_name": "Piano Sonata No. 27 in E minor, Op. 90: I. Con vivacita e sempre con sentimento ed espressione",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Piano Sonata No. 27 in E minor, Op. 90: I. Mit Lebhaftigkeit",
+      "sort_name": "Piano Sonata No. 27 in E minor, Op. 90: I. Mit Lebhaftigkeit",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Piano Sonata No. 27 in E minor, Op. 90: I. Mit Lebhaftigkeit und durchaus mit Empfindung und Ausdruck",
+      "sort_name": "Piano Sonata No. 27 in E minor, Op. 90: I. Mit Lebhaftigkeit und durchaus mit Empfindung und Ausdruck",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Piano Sonata No. 27 in E minor, Op. 90: I. Mit Lebhaftigkeit und durchaus mit Empfindung und Ausdruck (Con vivacità e sempre con sentimento ed espressione)",
+      "sort_name": "Piano Sonata No. 27 in E minor, Op. 90: I. Mit Lebhaftigkeit und durchaus mit Empfindung und Ausdruck (Con vivacità e sempre con sentimento ed espressione)",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Sonata No. 27 in E minor, Op. 90: I. Allegro. Mit Lebhaftigkeit und durchaus mit Empfindung und Ausdruck",
+      "sort_name": "Sonata No. 27 in E minor, Op. 90: I. Allegro. Mit Lebhaftigkeit und durchaus mit Empfindung und Ausdruck",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Sonata No. 27 in E minor, Op. 90: I. Con vivacita, ma sempre con sentimento ed espressione",
+      "sort_name": "Sonata No. 27 in E minor, Op. 90: I. Con vivacita, ma sempre con sentimento ed espressione",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Sonata No. 27 in E minor, Op. 90: I. Mit Lebhaftigkeit",
+      "sort_name": "Sonata No. 27 in E minor, Op. 90: I. Mit Lebhaftigkeit",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Sonata No. 27 in E minor, Op. 90: I. Mit Lebhaftigkeit und durchaus mit Empfindung und Ausdruck",
+      "sort_name": "Sonata No. 27 in E minor, Op. 90: I. Mit Lebhaftigkeit und durchaus mit Empfindung und Ausdruck",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Sonata No. 27, Op. 90: I. Mit Lebhaftigkeit und durchaus mit Empfindung und Ausdruck",
+      "sort_name": "Sonata No. 27, Op. 90: I. Mit Lebhaftigkeit und durchaus mit Empfindung und Ausdruck",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Sonate für Klavier Nr. 27 e-Moll, Op. 90: I. Mit Lebhaftigkeit und durchaus mit Empfindung und Ausdruck",
+      "sort_name": "Sonate für Klavier Nr. 27 e-Moll, Op. 90: I. Mit Lebhaftigkeit und durchaus mit Empfindung und Ausdruck",
+      "primary": false,
+      "ended": false
+    }
+  ],
+  "relationships": [
+    {
+      "type": "composer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "1f9df192-a621-4f54-8850-2c5373b7eac9",
+      "attributes": [],
+      "begin": "1814",
+      "end": "1814",
+      "ended": true
+    },
+    {
+      "type": "parts",
+      "direction": "backward",
+      "target_type": "work",
+      "target": "fabb904b-bf7f-3698-8c1b-ce2923850e09",
+      "attributes": [
+        {
+          "name": "movement"
+        }
+      ],
+      "ended": false,
+      "link_order": 1
+    }
+  ]
+}

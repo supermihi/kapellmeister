@@ -1,0 +1,204 @@
+{
+  "mbid": "46e4d18b-1fc4-324e-b045-c586f5f0d4dc",
+  "name": "Polonaise in A‐flat major, op. 53 “Heroique”",
+  "languages": [
+    "zxx"
+  ],
+  "attributes": [
+    {
+      "type": "Key",
+      "value": "A-flat major"
+    }
+  ],
+  "iswcs": [],
+  "aliases": [
+    {
+      "name": "Chopin, Polonaise \"Héroïque\" n° 6 op. 53",
+      "sort_name": "Chopin, Polonaise \"Héroïque\" n° 6 op. 53",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Heroic Palomaise, Op. 53",
+      "sort_name": "Heroic Palomaise, Op. 53",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Heroic Polonaise in A flat Op. 53",
+      "sort_name": "Heroic Polonaise in A flat Op. 53",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Polanaise in A-flat major Op. 53",
+      "sort_name": "Polanaise in A-flat major Op. 53",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Polonaise No. 6 \"Heroique\" in A Flat Major Op. 53",
+      "sort_name": "Polonaise No. 6 \"Heroique\" in A Flat Major Op. 53",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Polonaise No. 6 in A flat major \"Héroique\", Op. 53",
+      "sort_name": "Polonaise No. 6 in A flat major \"Héroique\", Op. 53",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Polonaise No. 6 in A flat major, Héroique, Op. 53",
+      "sort_name": "Polonaise No. 6 in A flat major, Héroique, Op. 53",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Polonaise No. 6 in A-flat major, Op. 53",
+      "sort_name": "Polonaise No. 6 in A-flat major, Op. 53",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Polonaise No. 6 in A-flat major, Op. 53 \"Heroic\"",
+      "sort_name": "Polonaise No. 6 in A-flat major, Op. 53 \"Heroic\"",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Polonaise No. 6 in A-flat major, Op. 53: Agitato",
+      "sort_name": "Polonaise No. 6 in A-flat major, Op. 53: Agitato",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Polonaise Nr. 6 in A-flat major, Op. 53 \"Héroïc\"",
+      "sort_name": "Polonaise Nr. 6 in A-flat major, Op. 53 \"Héroïc\"",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Polonaise for Piano in A-flat major, B 147/Op. 53 \"Heroic\"",
+      "sort_name": "Polonaise for Piano in A-flat major, B 147/Op. 53 \"Heroic\"",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Polonaise for piano No. 6 in A flat major ('Héroique'), Op. 53, CT. 155",
+      "sort_name": "Polonaise for piano No. 6 in A flat major ('Héroique'), Op. 53, CT. 155",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Polonaise in A-flat Major, Op. 53",
+      "sort_name": "Polonaise in A-flat Major, Op. 53",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Polonaise in A-flat major, Op. 53",
+      "sort_name": "Polonaise in A-flat major, Op. 53",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Polonaise in A-flat major, Op. 53 \"Heroic\"",
+      "sort_name": "Polonaise in A-flat major, Op. 53 \"Heroic\"",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Polonaise in A-flat major, Op. 53 \"Héroique\"",
+      "sort_name": "Polonaise in A-flat major, Op. 53 \"Héroique\"",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Polonaise in A-flat major, Op. 53: Maestoso",
+      "sort_name": "Polonaise in A-flat major, Op. 53: Maestoso",
+      "primary": false,
+      "ended": false
+    }
+  ],
+  "relationships": [
+    {
+      "type": "arrangement",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "2e787d09-064e-4de1-9012-0f7fa48fb1a2",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "arrangement",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "4959b4fb-bb72-4644-b7a2-3f56797292e5",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "arrangement",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "9ffa2793-8c0a-4597-a801-2470571167d6",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "based on",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "3913b1bf-145c-48fb-8303-b4b38ce96462",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "based on",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "8baf80b5-346f-47e7-a0e9-d58617fac6eb",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "based on",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "ab97989c-c6ea-4a89-b92a-f89287331b7e",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "composer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "09ff1fe8-d61c-4b98-bb82-18487c74d7b7",
+      "attributes": [],
+      "begin": "1842",
+      "end": "1842",
+      "ended": true
+    },
+    {
+      "type": "dedication",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "01066768-bf0a-46ee-8c89-1207adcdcdd8",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "other version",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "27ba642a-abb7-3a14-ac7c-8b452cd2cf81",
+      "attributes": [
+        {
+          "name": "parody"
+        }
+      ],
+      "ended": false
+    }
+  ]
+}

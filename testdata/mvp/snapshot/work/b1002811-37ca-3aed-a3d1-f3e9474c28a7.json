@@ -1,0 +1,161 @@
+{
+  "mbid": "b1002811-37ca-3aed-a3d1-f3e9474c28a7",
+  "name": "Because",
+  "type": "Song",
+  "languages": [
+    "eng"
+  ],
+  "attributes": [
+    {
+      "type": "ACUM ID",
+      "value": "2020094"
+    },
+    {
+      "type": "AGADU ID",
+      "value": "6066888"
+    },
+    {
+      "type": "AKM ID",
+      "value": "17761901"
+    },
+    {
+      "type": "APA ID",
+      "value": "5243795"
+    },
+    {
+      "type": "APDAYC ID",
+      "value": "9348486"
+    },
+    {
+      "type": "APRA ID",
+      "value": "GW02485002"
+    },
+    {
+      "type": "ASCAP ID",
+      "value": "320160287"
+    },
+    {
+      "type": "BMI ID",
+      "value": "97181"
+    },
+    {
+      "type": "BUMA/STEMRA ID",
+      "value": "W-000008423"
+    },
+    {
+      "type": "COMPASS ID",
+      "value": "1974805"
+    },
+    {
+      "type": "ECAD ID",
+      "value": "14614"
+    },
+    {
+      "type": "GEMA ID",
+      "value": "632112-001"
+    },
+    {
+      "type": "JASRAC ID",
+      "value": "0B0-1029-1"
+    },
+    {
+      "type": "PRS tune code",
+      "value": "37563T"
+    },
+    {
+      "type": "SABAM ID",
+      "value": "001000800"
+    },
+    {
+      "type": "SACEM ID",
+      "value": "60 903 970 11"
+    },
+    {
+      "type": "SACM ID",
+      "value": "017061025"
+    },
+    {
+      "type": "SACVEN ID",
+      "value": "3999199"
+    },
+    {
+      "type": "SADAIC ID",
+      "value": "1975021"
+    },
+    {
+      "type": "SADAIC ID",
+      "value": "220213"
+    },
+    {
+      "type": "SAYCE ID",
+      "value": "1358009"
+    },
+    {
+      "type": "SAYCO ID",
+      "value": "1358009"
+    },
+    {
+      "type": "SGAE ID",
+      "value": "43.987"
+    },
+    {
+      "type": "SIAE ID",
+      "value": "78200053100"
+    },
+    {
+      "type": "SOCAN ID",
+      "value": "12031689"
+    },
+    {
+      "type": "SPA ID",
+      "value": "1179"
+    },
+    {
+      "type": "SUISA ID",
+      "value": "000015 169 30"
+    }
+  ],
+  "iswcs": [
+    "T-010.436.614-4"
+  ],
+  "aliases": [],
+  "relationships": [
+    {
+      "type": "medley",
+      "direction": "backward",
+      "target_type": "work",
+      "target": "8e22f7fb-0f3d-4e8c-a862-18f5a1f61122",
+      "attributes": [],
+      "ended": false,
+      "link_order": 1
+    },
+    {
+      "type": "other version",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "5606dcf6-3ecd-4f24-a364-769232c39da8",
+      "attributes": [
+        {
+          "name": "translated"
+        }
+      ],
+      "ended": false
+    },
+    {
+      "type": "writer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "4d5447d7-c61c-4120-ba1b-d7f471d385b9",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "writer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "ba550d0e-adac-4864-b88b-407cab5e76af",
+      "attributes": [],
+      "ended": false
+    }
+  ]
+}

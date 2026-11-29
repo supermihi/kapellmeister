@@ -1,0 +1,53 @@
+{
+  "mbid": "ed698584-b46b-490e-a54c-a9ebc2e24d88",
+  "name": "Sonata no. 31 in A-flat major, op. 110: I. Moderato cantabile, molto espressivo",
+  "length_ms": 426000,
+  "video": false,
+  "artist_credit": [
+    {
+      "artist": "06b6282e-812f-48b6-b14e-4a75de493fc9",
+      "name": "Solomon",
+      "join_phrase": ""
+    }
+  ],
+  "relationships": [
+    {
+      "type": "instrument",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "06b6282e-812f-48b6-b14e-4a75de493fc9",
+      "attributes": [
+        {
+          "name": "piano"
+        }
+      ],
+      "begin": "1956-08-23",
+      "end": "1956-08-23",
+      "ended": true
+    },
+    {
+      "type": "instrument",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "06b6282e-812f-48b6-b14e-4a75de493fc9",
+      "attributes": [
+        {
+          "name": "piano"
+        }
+      ],
+      "begin": "1956-08-20",
+      "end": "1956-08-21",
+      "ended": true
+    },
+    {
+      "type": "performance",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "5102b059-2457-30a8-8013-d45acf9ed266",
+      "attributes": [],
+      "begin": "1956-08-12",
+      "end": "1956-08-12",
+      "ended": true
+    }
+  ]
+}

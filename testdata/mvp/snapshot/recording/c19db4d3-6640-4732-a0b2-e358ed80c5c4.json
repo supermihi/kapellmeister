@@ -1,0 +1,212 @@
+{
+  "mbid": "c19db4d3-6640-4732-a0b2-e358ed80c5c4",
+  "name": "She Came In Through the Bathroom Window",
+  "comment": "original studio mix",
+  "length_ms": 118000,
+  "video": false,
+  "artist_credit": [
+    {
+      "artist": "b10bbbfc-cf9e-42e0-be17-e2c3e1d2600d",
+      "name": "The Beatles",
+      "join_phrase": ""
+    }
+  ],
+  "relationships": [
+    {
+      "type": "engineer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "3ff7a3d9-a800-4de4-94a6-41a35c96c0ae",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "engineer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "91e7ebdb-07b3-4819-b269-08dab097e0ba",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "instrument",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "300c4c73-33ac-4255-9d57-4e32627f5e13",
+      "attributes": [
+        {
+          "name": "drums (drum set)"
+        }
+      ],
+      "begin": "1969-07-25",
+      "end": "1969-07-25",
+      "ended": true
+    },
+    {
+      "type": "instrument",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "300c4c73-33ac-4255-9d57-4e32627f5e13",
+      "attributes": [
+        {
+          "name": "percussion"
+        }
+      ],
+      "begin": "1969-07-30",
+      "end": "1969-07-30",
+      "ended": true
+    },
+    {
+      "type": "instrument",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "300c4c73-33ac-4255-9d57-4e32627f5e13",
+      "attributes": [
+        {
+          "name": "maracas"
+        }
+      ],
+      "begin": "1969-07-30",
+      "end": "1969-07-30",
+      "ended": true
+    },
+    {
+      "type": "instrument",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "300c4c73-33ac-4255-9d57-4e32627f5e13",
+      "attributes": [
+        {
+          "name": "tambourine"
+        }
+      ],
+      "begin": "1969-07-30",
+      "end": "1969-07-30",
+      "ended": true
+    },
+    {
+      "type": "instrument",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "42a8f507-8412-4611-854f-926571049fa0",
+      "attributes": [
+        {
+          "name": "electric guitar"
+        }
+      ],
+      "begin": "1969-07-25",
+      "end": "1969-07-25",
+      "ended": true
+    },
+    {
+      "type": "instrument",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "4d5447d7-c61c-4120-ba1b-d7f471d385b9",
+      "attributes": [
+        {
+          "name": "12 string guitar"
+        }
+      ],
+      "begin": "1969-07-25",
+      "end": "1969-07-25",
+      "ended": true
+    },
+    {
+      "type": "instrument",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "ba550d0e-adac-4864-b88b-407cab5e76af",
+      "attributes": [
+        {
+          "name": "electric bass guitar"
+        }
+      ],
+      "begin": "1969-07-25",
+      "end": "1969-07-25",
+      "ended": true
+    },
+    {
+      "type": "performance",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "ddce89a2-7ead-344c-b879-56ffbe88b202",
+      "attributes": [],
+      "begin": "1969-07-25",
+      "end": "1969-07-30",
+      "ended": true
+    },
+    {
+      "type": "performance",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "ddce89a2-7ead-344c-b879-56ffbe88b202",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "producer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "26fa8b67-6c7f-406c-ad64-a1d070092df2",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "vocal",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "42a8f507-8412-4611-854f-926571049fa0",
+      "attributes": [
+        {
+          "name": "background vocals"
+        }
+      ],
+      "begin": "1969-07-30",
+      "end": "1969-07-30",
+      "ended": true
+    },
+    {
+      "type": "vocal",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "4d5447d7-c61c-4120-ba1b-d7f471d385b9",
+      "attributes": [
+        {
+          "name": "background vocals"
+        }
+      ],
+      "begin": "1969-07-30",
+      "end": "1969-07-30",
+      "ended": true
+    },
+    {
+      "type": "vocal",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "ba550d0e-adac-4864-b88b-407cab5e76af",
+      "attributes": [
+        {
+          "name": "background vocals"
+        }
+      ],
+      "begin": "1969-07-30",
+      "end": "1969-07-30",
+      "ended": true
+    },
+    {
+      "type": "vocal",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "ba550d0e-adac-4864-b88b-407cab5e76af",
+      "attributes": [
+        {
+          "name": "lead vocals"
+        }
+      ],
+      "begin": "1969-07-25",
+      "end": "1969-07-25",
+      "ended": true
+    }
+  ]
+}

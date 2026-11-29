@@ -1,0 +1,109 @@
+{
+  "mbid": "391c0980-a704-30d0-81a3-24f4d9b6c655",
+  "name": "3 intermezzi, op. 117: Nr. 1 in Es‐Dur. Andante moderato",
+  "languages": [
+    "zxx"
+  ],
+  "attributes": [
+    {
+      "type": "Key",
+      "value": "E-flat major"
+    }
+  ],
+  "iswcs": [],
+  "aliases": [
+    {
+      "name": "3 Intermezzi, op. 117: No. 1 in E-flat major. Andante moderato",
+      "sort_name": "3 Intermezzi, op. 117: No. 1 in E-flat major. Andante moderato",
+      "locale": "en",
+      "primary": true,
+      "ended": false
+    },
+    {
+      "name": "Intermezzo in E-flat major, Op. 117 Nr. 1: Andante moderato",
+      "sort_name": "Intermezzo in E-flat major, Op. 117 Nr. 1: Andante moderato",
+      "locale": "en",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Drei Intermezzi, Op. 117: I. Andante modrato",
+      "sort_name": "Drei Intermezzi, Op. 117: I. Andante modrato",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Intermezzo No. 1 in E-flat major, Op. 117: Andante moderato",
+      "sort_name": "Intermezzo No. 1 in E-flat major, Op. 117: Andante moderato",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Intermezzo Op. 117, No. 1 in E-flat major",
+      "sort_name": "Intermezzo Op. 117, No. 1 in E-flat major",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Intermezzo in E-flat major, Op. 117 No. 1",
+      "sort_name": "Intermezzo in E-flat major, Op. 117 No. 1",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Intermezzo in E-flat major, Op. 117 No. 1: Andante",
+      "sort_name": "Intermezzo in E-flat major, Op. 117 No. 1: Andante",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Intermezzo in E-flat major, Op. 117 No. 1: I. Andante moderato",
+      "sort_name": "Intermezzo in E-flat major, Op. 117 No. 1: I. Andante moderato",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Intermezzo in E-flat major, Op. 117, No. 1: Andante moderato",
+      "sort_name": "Intermezzo in E-flat major, Op. 117, No. 1: Andante moderato",
+      "primary": false,
+      "ended": false
+    }
+  ],
+  "relationships": [
+    {
+      "type": "arrangement",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "8ed9c625-e14d-43f1-b2ba-080814b64b29",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "based on",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "24cb5f60-705d-405c-90a3-aaa2ce3a2260",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "composer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "c70d12a2-24fe-4f83-a6e6-57d84f8efb51",
+      "attributes": [],
+      "begin": "1892",
+      "end": "1892",
+      "ended": true
+    },
+    {
+      "type": "parts",
+      "direction": "backward",
+      "target_type": "work",
+      "target": "915d1a6f-4817-48ae-91fa-c56bbff0c0e7",
+      "attributes": [],
+      "ended": false,
+      "link_order": 1
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "mbid": "91e7ebdb-07b3-4819-b269-08dab097e0ba",
+  "name": "Phil McDonald",
+  "sort_name": "McDonald, Phil",
+  "comment": "engineer and producer",
+  "type": "Person",
+  "gender": "Male",
+  "area": "United Kingdom",
+  "ended": false,
+  "aliases": [
+    {
+      "name": "Фил МакДональд",
+      "sort_name": "МакДональд, Фил",
+      "locale": "ru",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Phil MacDonald",
+      "sort_name": "Phil MacDonald",
+      "primary": false,
+      "type": "Search hint",
+      "ended": false
+    }
+  ]
+}

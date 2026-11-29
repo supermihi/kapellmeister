@@ -1,0 +1,152 @@
+{
+  "mbid": "256d5abe-eb18-3ec2-ab92-ed3f8359e226",
+  "name": "Love You To",
+  "type": "Song",
+  "languages": [
+    "eng"
+  ],
+  "attributes": [
+    {
+      "type": "AGADU ID",
+      "value": "6353313"
+    },
+    {
+      "type": "AKM ID",
+      "value": "43777001"
+    },
+    {
+      "type": "AKM ID",
+      "value": "546562201"
+    },
+    {
+      "type": "APDAYC ID",
+      "value": "9628659"
+    },
+    {
+      "type": "APRA ID",
+      "value": "GW02012752"
+    },
+    {
+      "type": "ASCAP ID",
+      "value": "420134527"
+    },
+    {
+      "type": "BUMA/STEMRA ID",
+      "value": "W-000069602"
+    },
+    {
+      "type": "COMPASS ID",
+      "value": "10608510"
+    },
+    {
+      "type": "COMPASS ID",
+      "value": "3628640"
+    },
+    {
+      "type": "ECAD ID",
+      "value": "58855"
+    },
+    {
+      "type": "GEMA ID",
+      "value": "528457-001"
+    },
+    {
+      "type": "JASRAC ID",
+      "value": "0L1-5810-1"
+    },
+    {
+      "type": "PRS tune code",
+      "value": "1710DQ"
+    },
+    {
+      "type": "PRS tune code",
+      "value": "42013X"
+    },
+    {
+      "type": "SABAM ID",
+      "value": "014434900"
+    },
+    {
+      "type": "SACEM ID",
+      "value": "65 173 652 11"
+    },
+    {
+      "type": "SACM ID",
+      "value": "009886156"
+    },
+    {
+      "type": "SACVEN ID",
+      "value": "4005323"
+    },
+    {
+      "type": "SADAIC ID",
+      "value": "215015"
+    },
+    {
+      "type": "SAYCE ID",
+      "value": "1346009"
+    },
+    {
+      "type": "SAYCO ID",
+      "value": "1346009"
+    },
+    {
+      "type": "SGAE ID",
+      "value": "62.398"
+    },
+    {
+      "type": "SIAE ID",
+      "value": "75101250200"
+    },
+    {
+      "type": "SOCAN ID",
+      "value": "12297226"
+    },
+    {
+      "type": "SPA ID",
+      "value": "6634"
+    },
+    {
+      "type": "SUISA ID",
+      "value": "000047 436 05"
+    }
+  ],
+  "iswcs": [
+    "T-010.158.855-9"
+  ],
+  "aliases": [],
+  "relationships": [
+    {
+      "type": "composer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "42a8f507-8412-4611-854f-926571049fa0",
+      "attributes": [],
+      "begin": "1966",
+      "end": "1966",
+      "ended": true
+    },
+    {
+      "type": "lyricist",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "42a8f507-8412-4611-854f-926571049fa0",
+      "attributes": [],
+      "begin": "1966",
+      "end": "1966",
+      "ended": true
+    },
+    {
+      "type": "other version",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "3d352aa5-96ed-3703-9c99-41c1370f28da",
+      "attributes": [
+        {
+          "name": "parody"
+        }
+      ],
+      "ended": false
+    }
+  ]
+}

@@ -1,0 +1,132 @@
+{
+  "mbid": "78445e3c-d460-3c8e-90c3-2bd5c26c8c2a",
+  "name": "Doctor Robert",
+  "type": "Song",
+  "languages": [
+    "eng"
+  ],
+  "attributes": [
+    {
+      "type": "AGADU ID",
+      "value": "6352787"
+    },
+    {
+      "type": "AKM ID",
+      "value": "9651601"
+    },
+    {
+      "type": "APA ID",
+      "value": "5243509"
+    },
+    {
+      "type": "APDAYC ID",
+      "value": "9334506"
+    },
+    {
+      "type": "APRA ID",
+      "value": "GW02696221"
+    },
+    {
+      "type": "ASCAP ID",
+      "value": "340112710"
+    },
+    {
+      "type": "BMI ID",
+      "value": "313638"
+    },
+    {
+      "type": "BUMA/STEMRA ID",
+      "value": "W-000023293"
+    },
+    {
+      "type": "COMPASS ID",
+      "value": "10617892"
+    },
+    {
+      "type": "COMPASS ID",
+      "value": "6965841"
+    },
+    {
+      "type": "ECAD ID",
+      "value": "73315"
+    },
+    {
+      "type": "GEMA ID",
+      "value": "633345-001"
+    },
+    {
+      "type": "PRS tune code",
+      "value": "32623Z"
+    },
+    {
+      "type": "SABAM ID",
+      "value": "014374800"
+    },
+    {
+      "type": "SACEM ID",
+      "value": "62 723 131 11"
+    },
+    {
+      "type": "SACM ID",
+      "value": "009874754"
+    },
+    {
+      "type": "SACVEN ID",
+      "value": "3975449"
+    },
+    {
+      "type": "SADAIC ID",
+      "value": "214726"
+    },
+    {
+      "type": "SAYCE ID",
+      "value": "1357920"
+    },
+    {
+      "type": "SAYCO ID",
+      "value": "1357920"
+    },
+    {
+      "type": "SGAE ID",
+      "value": "60.575"
+    },
+    {
+      "type": "SIAE ID",
+      "value": "75100098100"
+    },
+    {
+      "type": "SOCAN ID",
+      "value": "12104161"
+    },
+    {
+      "type": "SPA ID",
+      "value": "3357"
+    },
+    {
+      "type": "SUISA ID",
+      "value": "000087 224 97"
+    }
+  ],
+  "iswcs": [
+    "T-010.436.104-7"
+  ],
+  "aliases": [],
+  "relationships": [
+    {
+      "type": "writer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "4d5447d7-c61c-4120-ba1b-d7f471d385b9",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "writer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "ba550d0e-adac-4864-b88b-407cab5e76af",
+      "attributes": [],
+      "ended": false
+    }
+  ]
+}

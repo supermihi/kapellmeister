@@ -1,0 +1,45 @@
+{
+  "mbid": "6bebd2c3-0f42-3c00-a77f-fe1fa6bbd07d",
+  "name": "Lied ohne Worte A-Dur, op. 38 Nr. 4",
+  "languages": [
+    "zxx"
+  ],
+  "attributes": [],
+  "iswcs": [],
+  "aliases": [
+    {
+      "name": "Song Without Words in A major, Op. 38 No. 4",
+      "sort_name": "Song Without Words in A major, Op. 38 No. 4",
+      "locale": "en",
+      "primary": true,
+      "ended": false
+    },
+    {
+      "name": "Song Without Words Book Three, op. 38: No. 4 in A major - Andante",
+      "sort_name": "Song Without Words Book Three, op. 38: No. 4 in A major - Andante",
+      "primary": false,
+      "ended": false
+    }
+  ],
+  "relationships": [
+    {
+      "type": "composer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "0e85eb79-1c05-44ba-827c-7b259a3d941a",
+      "attributes": [],
+      "begin": "1836",
+      "end": "1837",
+      "ended": true
+    },
+    {
+      "type": "parts",
+      "direction": "backward",
+      "target_type": "work",
+      "target": "04254138-1984-4cee-a085-7440a527aab2",
+      "attributes": [],
+      "ended": false,
+      "link_order": 4
+    }
+  ]
+}

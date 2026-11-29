@@ -1,0 +1,39 @@
+{
+  "mbid": "18640970-593d-4ec0-a199-c393a833eb55",
+  "name": "Sonate für Klavier no. 62 in Es-dur, Hob. XVI:52: I. Allegro",
+  "length_ms": 499000,
+  "video": false,
+  "artist_credit": [
+    {
+      "artist": "4a37c64f-4151-4c4b-ab69-a58450f9967e",
+      "name": "Alfred Brendel",
+      "join_phrase": ""
+    }
+  ],
+  "relationships": [
+    {
+      "type": "instrument",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "4a37c64f-4151-4c4b-ab69-a58450f9967e",
+      "attributes": [
+        {
+          "name": "piano"
+        }
+      ],
+      "begin": "1985-07",
+      "end": "1985-07",
+      "ended": true
+    },
+    {
+      "type": "performance",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "93c156bf-3832-39ae-b6b0-99600fc79523",
+      "attributes": [],
+      "begin": "1985-07",
+      "end": "1985-07",
+      "ended": true
+    }
+  ]
+}

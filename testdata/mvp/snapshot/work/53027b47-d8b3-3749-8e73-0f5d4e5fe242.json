@@ -1,0 +1,196 @@
+{
+  "mbid": "53027b47-d8b3-3749-8e73-0f5d4e5fe242",
+  "name": "Oh! Darling",
+  "type": "Song",
+  "languages": [
+    "eng"
+  ],
+  "attributes": [
+    {
+      "type": "AGADU ID",
+      "value": "6143575"
+    },
+    {
+      "type": "AKM ID",
+      "value": "17761501"
+    },
+    {
+      "type": "APDAYC ID",
+      "value": "2899760"
+    },
+    {
+      "type": "APRA ID",
+      "value": "GW02872568"
+    },
+    {
+      "type": "ASCAP ID",
+      "value": "450092052"
+    },
+    {
+      "type": "BMI ID",
+      "value": "1100964"
+    },
+    {
+      "type": "BUMA/STEMRA ID",
+      "value": "W-000083700"
+    },
+    {
+      "type": "COMPASS ID",
+      "value": "1973483"
+    },
+    {
+      "type": "ECAD ID",
+      "value": "7736"
+    },
+    {
+      "type": "GEMA ID",
+      "value": "635336-001"
+    },
+    {
+      "type": "JASRAC ID",
+      "value": "0O0-9120-2"
+    },
+    {
+      "type": "PRS tune code",
+      "value": "33389X"
+    },
+    {
+      "type": "SABAM ID",
+      "value": "001570600"
+    },
+    {
+      "type": "SACEM ID",
+      "value": "66 449 540 11"
+    },
+    {
+      "type": "SACM ID",
+      "value": "017153116"
+    },
+    {
+      "type": "SACVEN ID",
+      "value": "3269482"
+    },
+    {
+      "type": "SADAIC ID",
+      "value": "220310"
+    },
+    {
+      "type": "SAYCE ID",
+      "value": "3876739"
+    },
+    {
+      "type": "SAYCO ID",
+      "value": "3876739"
+    },
+    {
+      "type": "SGAE ID",
+      "value": "58.764"
+    },
+    {
+      "type": "SIAE ID",
+      "value": "76200388600"
+    },
+    {
+      "type": "SOCAN ID",
+      "value": "10528109"
+    },
+    {
+      "type": "SPA ID",
+      "value": "33248"
+    },
+    {
+      "type": "SUISA ID",
+      "value": "000015 244 42"
+    }
+  ],
+  "iswcs": [
+    "T-010.436.180-9"
+  ],
+  "aliases": [],
+  "relationships": [
+    {
+      "type": "musical quotation",
+      "direction": "backward",
+      "target_type": "work",
+      "target": "30dddc19-7229-4271-9e51-41112beaca9d",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "other version",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "47427bb4-cbe1-4595-8d48-3c7032153698",
+      "attributes": [
+        {
+          "name": "translated"
+        }
+      ],
+      "ended": false
+    },
+    {
+      "type": "other version",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "4d3fce26-055f-4e09-a65a-fa40fa2ef5c3",
+      "attributes": [
+        {
+          "name": "translated"
+        }
+      ],
+      "ended": false
+    },
+    {
+      "type": "other version",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "506ba062-23d5-4644-a84f-88106367584f",
+      "attributes": [
+        {
+          "name": "translated"
+        }
+      ],
+      "ended": false
+    },
+    {
+      "type": "other version",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "821aff9d-b28b-4c98-9baa-a3f035b58987",
+      "attributes": [
+        {
+          "name": "translated"
+        }
+      ],
+      "ended": false
+    },
+    {
+      "type": "other version",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "fc4dbd3f-64c4-4628-ad2c-3856ca27ef4b",
+      "attributes": [
+        {
+          "name": "translated"
+        }
+      ],
+      "ended": false
+    },
+    {
+      "type": "writer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "4d5447d7-c61c-4120-ba1b-d7f471d385b9",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "writer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "ba550d0e-adac-4864-b88b-407cab5e76af",
+      "attributes": [],
+      "ended": false
+    }
+  ]
+}

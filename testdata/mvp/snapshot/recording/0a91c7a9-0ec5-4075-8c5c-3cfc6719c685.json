@@ -1,0 +1,40 @@
+{
+  "mbid": "0a91c7a9-0ec5-4075-8c5c-3cfc6719c685",
+  "name": "Pictures at an Exhibition: V. Promenade",
+  "length_ms": 32000,
+  "video": false,
+  "artist_credit": [
+    {
+      "artist": "81269a28-c616-4e87-8942-a6f8e59b68e4",
+      "name": "Vladimir Horowitz",
+      "join_phrase": ""
+    }
+  ],
+  "relationships": [
+    {
+      "type": "instrument",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "81269a28-c616-4e87-8942-a6f8e59b68e4",
+      "target_credit": "Vladimir Horowitz",
+      "attributes": [
+        {
+          "name": "piano"
+        }
+      ],
+      "begin": "1947-11-07",
+      "end": "1947-12-22",
+      "ended": true
+    },
+    {
+      "type": "performance",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "83e50808-48ca-40d6-b5fa-d5050e082b7f",
+      "attributes": [],
+      "begin": "1947-11-07",
+      "end": "1947-12-22",
+      "ended": true
+    }
+  ]
+}

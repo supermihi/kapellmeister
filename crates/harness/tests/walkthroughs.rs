@@ -1,0 +1,158 @@
+//! The MVP walkthroughs (docs/mvp.md §5) as acceptance tests against the
+//! `mvp` test instance.
+//!
+//! Assert only what the walkthrough guarantees and what should survive
+//! changes to the data and noise ("Rachmaninov is among the suggestions"),
+//! never exact lists or formatting.
+
+use std::path::PathBuf;
+use std::sync::OnceLock;
+
+use harness::{Instance, workspace_root};
+use kapellmeister::query::{Engine, PerformanceRow, Pill, Query, ResultType, Row};
+
+const RACHMANINOV: &str = "44b16e44-da77-4580-b851-0d765904573e";
+const RACH_PC3: &str = "21b5596b-5b70-320c-bf3f-c7285f770783";
+const RACH_PC2: &str = "aca4167a-b927-41f5-a839-99cf9ad476cc";
+const PROKOFIEV_PC3: &str = "7598a5f7-825a-42ee-8641-3ed34fcf08fc";
+const BEATLES: &str = "b10bbbfc-cf9e-42e0-be17-e2c3e1d2600d";
+
+/// Build the database once per test run, from the committed snapshot.
+fn engine() -> Engine {
+    static DB: OnceLock<PathBuf> = OnceLock::new();
+    let db = DB.get_or_init(|| {
+        let db = workspace_root().join("target/instances/mvp-test/km.sqlite");
+        Instance::new("mvp").rebuild(&db).expect("rebuilding the mvp instance");
+        db
+    });
+    Engine::open(db).unwrap()
+}
+
+fn query(types: &[ResultType], pills: &[Pill]) -> Query {
+    Query { result_types: types.to_vec(), pills: pills.to_vec(), text: None }
+}
+
+fn artist(id: &str) -> Pill {
+    Pill::Artist(id.into())
+}
+
+fn work(id: &str) -> Pill {
+    Pill::Work(id.into())
+}
+
+fn suggested(e: &Engine, q: &Query, text: &str) -> Vec<Pill> {
+    e.suggest(q, text).unwrap().into_iter().map(|s| s.pill).collect()
+}
+
+fn performances(rows: Vec<Row>) -> Vec<PerformanceRow> {
+    rows.into_iter()
+        .map(|r| match r {
+            Row::Performance(p) => p,
+            other => panic!("expected only performance rows, got {other:?}"),
+        })
+        .collect()
+}
+
+// --- WP-ALL -----------------------------------------------------------------
+
+#[test]
+fn wp_all_typing_rachma_suggests_rachmaninov() {
+    let e = engine();
+    let s = suggested(&e, &query(&[ResultType::Performance], &[]), "rachma");
+    assert!(s.contains(&artist(RACHMANINOV)), "suggestions: {s:?}");
+}
+
+#[test]
+fn wp_all_concerto_after_rachmaninov_pill_suggests_only_his_concertos() {
+    let e = engine();
+    let s = suggested(&e, &query(&[ResultType::Performance], &[artist(RACHMANINOV)]), "concerto");
+    assert!(s.contains(&work(RACH_PC3)), "suggestions: {s:?}");
+    assert!(s.contains(&work(RACH_PC2)), "suggestions: {s:?}");
+    assert!(!s.contains(&work(PROKOFIEV_PC3)), "Prokofiev must be excluded by the pill: {s:?}");
+}
+
+#[test]
+fn wp_all_rach3_has_the_two_owned_performances() {
+    let e = engine();
+    let rows = performances(
+        e.results(&query(&[ResultType::Performance], &[artist(RACHMANINOV), work(RACH_PC3)]))
+            .unwrap(),
+    );
+    assert_eq!(rows.len(), 2, "one row per performance: {rows:#?}");
+
+    let find = |name: &str| {
+        rows.iter()
+            .find(|r| r.performers.iter().any(|p| p.contains(name)))
+            .unwrap_or_else(|| panic!("no performance with {name}: {rows:#?}"))
+    };
+    let argerich = find("Argerich");
+    assert_eq!(argerich.year, Some(1982));
+    assert_eq!(argerich.owned_on.len(), 2, "owned on the Philips CD and the Klavier Kaiser box");
+    assert!(argerich.performers.iter().any(|p| p.contains("Chailly")));
+
+    let gilels = find("Gilels");
+    assert_eq!(gilels.year, Some(1949));
+    assert_eq!(gilels.owned_on.len(), 1);
+    assert!(gilels.performers.iter().any(|p| p.contains("Kondrashin")));
+}
+
+#[test]
+fn wp_all_expanding_argerich_shows_three_movements_on_two_albums() {
+    let e = engine();
+    let rows = performances(
+        e.results(&query(&[ResultType::Performance], &[artist(RACHMANINOV), work(RACH_PC3)]))
+            .unwrap(),
+    );
+    let argerich = rows
+        .iter()
+        .find(|r| r.performers.iter().any(|p| p.contains("Argerich")))
+        .expect("Argerich row");
+    let x = e.expand(&argerich.id).unwrap();
+    let albums: std::collections::BTreeSet<_> = x.tracks.iter().map(|t| t.album.clone()).collect();
+    assert_eq!(albums.len(), 2, "{x:#?}");
+    assert_eq!(x.tracks.len(), 6, "3 movements × 2 albums: {x:#?}");
+}
+
+// --- POP-ALB ----------------------------------------------------------------
+
+#[test]
+fn pop_alb_typing_beat_suggests_the_beatles() {
+    let e = engine();
+    let s = suggested(&e, &query(&[ResultType::Album], &[]), "beat");
+    assert!(s.contains(&artist(BEATLES)), "suggestions: {s:?}");
+}
+
+#[test]
+fn pop_alb_beatles_albums_each_once_without_compilations() {
+    let e = engine();
+    let rows = e.results(&query(&[ResultType::Album], &[artist(BEATLES)])).unwrap();
+    let titles: Vec<String> = rows
+        .iter()
+        .map(|r| match r {
+            Row::Album(a) => a.title.clone(),
+            other => panic!("expected only album rows, got {other:?}"),
+        })
+        .collect();
+    for t in ["Abbey Road", "Revolver"] {
+        assert_eq!(titles.iter().filter(|x| *x == t).count(), 1, "{t} exactly once: {titles:?}");
+    }
+    assert!(
+        !titles.iter().any(|t| t.contains("Change Our World")),
+        "VA compilation with one Beatles track must not appear: {titles:?}"
+    );
+}
+
+#[test]
+fn pop_alb_expanding_abbey_road_shows_its_tracks() {
+    let e = engine();
+    let rows = e.results(&query(&[ResultType::Album], &[artist(BEATLES)])).unwrap();
+    let abbey = rows
+        .iter()
+        .find_map(|r| match r {
+            Row::Album(a) if a.title == "Abbey Road" => Some(a),
+            _ => None,
+        })
+        .expect("Abbey Road row");
+    let x = e.expand(&abbey.id).unwrap();
+    assert_eq!(x.tracks.len(), 17, "{x:#?}");
+}

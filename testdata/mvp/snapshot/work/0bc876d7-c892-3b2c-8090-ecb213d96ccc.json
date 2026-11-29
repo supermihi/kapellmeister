@@ -1,0 +1,110 @@
+{
+  "mbid": "0bc876d7-c892-3b2c-8090-ecb213d96ccc",
+  "name": "Kreisleriana, op. 16: II. Sehr innig und nicht zu rasch",
+  "languages": [
+    "zxx"
+  ],
+  "attributes": [],
+  "iswcs": [],
+  "aliases": [
+    {
+      "name": "Kreisleriana, Op. 16 No. 2: Sehr innig und nicht zu rasch",
+      "sort_name": "Kreisleriana, Op. 16 No. 2: Sehr innig und nicht zu rasch",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Kreisleriana, Op. 16 No. 2: Sehr innig und nicht zu rasch - Intermezzo I (Sehr lebhaft) - Tempo I - Intermezzo II (Etwas bewegter) - Tempo I",
+      "sort_name": "Kreisleriana, Op. 16 No. 2: Sehr innig und nicht zu rasch - Intermezzo I (Sehr lebhaft) - Tempo I - Intermezzo II (Etwas bewegter) - Tempo I",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Kreisleriana, Op. 16 Nr. 2: Sehr innig und nicht zu rasch - Intermezzo I und II",
+      "sort_name": "Kreisleriana, Op. 16 Nr. 2: Sehr innig und nicht zu rasch - Intermezzo I und II",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Kreisleriana, Op. 16: II. Con molta espressione, non troppo presto",
+      "sort_name": "Kreisleriana, Op. 16: II. Con molta espressione, non troppo presto",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Kreisleriana, Op. 16: II. Intermezzo I (Molto vivace)",
+      "sort_name": "Kreisleriana, Op. 16: II. Intermezzo I (Molto vivace)",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Kreisleriana, Op. 16: II. Intermezzo II (Poco piu mosso)",
+      "sort_name": "Kreisleriana, Op. 16: II. Intermezzo II (Poco piu mosso)",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Kreisleriana, Op. 16: II. Sehr Innig Und Nicht Zu Rasch...",
+      "sort_name": "Kreisleriana, Op. 16: II. Sehr Innig Und Nicht Zu Rasch...",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Kreisleriana, Op. 16: II. Sehr innig und nicht zu rasch (Con Molta Espressione, Non TroppoPresto)",
+      "sort_name": "Kreisleriana, Op. 16: II. Sehr innig und nicht zu rasch (Con Molta Espressione, Non TroppoPresto)",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Kreisleriana, Op. 16: II. Sehr innig und nicht zu rasch. Con molta espressione, non troppo presto - Intermezzo I. Sehr lebhaft. Molto vivace - Intermezzo II. Etwas bewegter. Poco più mosso - Langsamer (Tempo I). Più lento",
+      "sort_name": "Kreisleriana, Op. 16: II. Sehr innig und nicht zu rasch. Con molta espressione, non troppo presto - Intermezzo I. Sehr lebhaft. Molto vivace - Intermezzo II. Etwas bewegter. Poco più mosso - Langsamer (Tempo I). Più lento",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Kreisleriana, Op. 16: II. Tempo I",
+      "sort_name": "Kreisleriana, Op. 16: II. Tempo I",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Kreisleriana, Op. 16: II. Très intime et pas trop rapide",
+      "sort_name": "Kreisleriana, Op. 16: II. Très intime et pas trop rapide",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Kreisleriana, Op. 16: Sehr innig und nicht zu rasch",
+      "sort_name": "Kreisleriana, Op. 16: Sehr innig und nicht zu rasch",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Kristallikukkia, Op. 16 nro 2",
+      "sort_name": "Kristallikukkia, Op. 16 nro 2",
+      "primary": false,
+      "ended": false
+    }
+  ],
+  "relationships": [
+    {
+      "type": "composer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "3cd3882c-00f8-4362-a0c2-ad89ed248533",
+      "attributes": [],
+      "begin": "1838-04",
+      "end": "1838-04",
+      "ended": true
+    },
+    {
+      "type": "parts",
+      "direction": "backward",
+      "target_type": "work",
+      "target": "103b79e5-1115-464b-9d71-834aee584633",
+      "attributes": [],
+      "ended": false,
+      "link_order": 2
+    }
+  ]
+}

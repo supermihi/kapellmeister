@@ -1,0 +1,49 @@
+{
+  "mbid": "0cf0583a-fcfd-4f07-b573-95273ec4bdb5",
+  "name": "Eddy Grant",
+  "sort_name": "Grant, Eddy",
+  "type": "Person",
+  "gender": "Male",
+  "area": "United Kingdom",
+  "begin": "1948-03-05",
+  "ended": false,
+  "aliases": [
+    {
+      "name": "E. Grant",
+      "sort_name": "E. Grant",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Eddie Grant",
+      "sort_name": "Eddie Grant",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Eddy Grand",
+      "sort_name": "Eddy Grand",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Edmond Montague Grant",
+      "sort_name": "Grant, Edmond Montague",
+      "primary": false,
+      "type": "Legal name",
+      "ended": false
+    },
+    {
+      "name": "Edmund Grant",
+      "sort_name": "Grant, Edmund",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Grant, Eddy",
+      "sort_name": "Grant, Eddy",
+      "primary": false,
+      "ended": false
+    }
+  ]
+}

@@ -1,0 +1,259 @@
+{
+  "mbid": "8549de8e-f65b-3e64-b8a2-08c90cc5fdd1",
+  "name": "Here Comes the Sun",
+  "type": "Song",
+  "languages": [
+    "eng"
+  ],
+  "attributes": [
+    {
+      "type": "AGADU ID",
+      "value": "4765220"
+    },
+    {
+      "type": "AGADU ID",
+      "value": "6137735"
+    },
+    {
+      "type": "AKM ID",
+      "value": "19149001"
+    },
+    {
+      "type": "APA ID",
+      "value": "3925915"
+    },
+    {
+      "type": "APDAYC ID",
+      "value": "8936608"
+    },
+    {
+      "type": "APRA ID",
+      "value": "GW02786173"
+    },
+    {
+      "type": "ASCAP ID",
+      "value": "380141908"
+    },
+    {
+      "type": "BUMA/STEMRA ID",
+      "value": "W-000042638"
+    },
+    {
+      "type": "COMPASS ID",
+      "value": "2450193"
+    },
+    {
+      "type": "COMPASS ID",
+      "value": "317257"
+    },
+    {
+      "type": "COMPASS ID",
+      "value": "317258"
+    },
+    {
+      "type": "ECAD ID",
+      "value": "1172869"
+    },
+    {
+      "type": "ECAD ID",
+      "value": "24528588"
+    },
+    {
+      "type": "GEMA ID",
+      "value": "528080-001"
+    },
+    {
+      "type": "JASRAC ID",
+      "value": "0H0-1169-9"
+    },
+    {
+      "type": "OSA ID",
+      "value": "I002.43.18.03"
+    },
+    {
+      "type": "PRS tune code",
+      "value": "3022DQ"
+    },
+    {
+      "type": "SABAM ID",
+      "value": "000981400"
+    },
+    {
+      "type": "SACEM ID",
+      "value": "63 988 042 11"
+    },
+    {
+      "type": "SACM ID",
+      "value": "013990390"
+    },
+    {
+      "type": "SACVEN ID",
+      "value": "3250476"
+    },
+    {
+      "type": "SADAIC ID",
+      "value": "225962"
+    },
+    {
+      "type": "SADAIC ID",
+      "value": "281390"
+    },
+    {
+      "type": "SAYCE ID",
+      "value": "695532"
+    },
+    {
+      "type": "SAYCO ID",
+      "value": "695532"
+    },
+    {
+      "type": "SGAE ID",
+      "value": "2.072.034"
+    },
+    {
+      "type": "SIAE ID",
+      "value": "79103661600"
+    },
+    {
+      "type": "SOCAN ID",
+      "value": "12182585"
+    },
+    {
+      "type": "SPA ID",
+      "value": "5045"
+    },
+    {
+      "type": "SUISA ID",
+      "value": "000147 879 65"
+    }
+  ],
+  "iswcs": [
+    "T-010.098.636-4"
+  ],
+  "aliases": [],
+  "relationships": [
+    {
+      "type": "arrangement",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "07b12531-33fa-41c9-87bd-fb7d29656534",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "based on",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "71abd8f4-7fc6-4321-85e4-afe7095e7d6d",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "based on",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "8a177ff4-765e-40d2-bd33-f9eb1d27de9b",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "based on",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "a496a50f-66af-4e9e-b465-1f9883d46bf4",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "composer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "42a8f507-8412-4611-854f-926571049fa0",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "lyricist",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "42a8f507-8412-4611-854f-926571049fa0",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "medley",
+      "direction": "backward",
+      "target_type": "work",
+      "target": "45b0694c-8461-452a-af1b-f0fe960f18a7",
+      "attributes": [],
+      "ended": false,
+      "link_order": 23
+    },
+    {
+      "type": "medley",
+      "direction": "backward",
+      "target_type": "work",
+      "target": "ea6254f7-4c50-4e74-9255-25ebcc460cf0",
+      "attributes": [],
+      "ended": false,
+      "link_order": 1
+    },
+    {
+      "type": "other version",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "0b8d8fc5-7f4c-4562-aef1-83dfd0cf0f3e",
+      "attributes": [
+        {
+          "name": "translated"
+        }
+      ],
+      "ended": false
+    },
+    {
+      "type": "other version",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "21eeff41-2233-4aec-a926-f2ae6abab1b0",
+      "attributes": [
+        {
+          "name": "translated"
+        }
+      ],
+      "ended": false
+    },
+    {
+      "type": "other version",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "94269a2d-f153-4cef-9a01-0707acf9d355",
+      "attributes": [
+        {
+          "name": "translated"
+        }
+      ],
+      "ended": false
+    },
+    {
+      "type": "other version",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "a7031148-75e3-4126-a4c9-4d260654d50a",
+      "attributes": [
+        {
+          "name": "translated"
+        }
+      ],
+      "ended": false
+    },
+    {
+      "type": "parts",
+      "direction": "backward",
+      "target_type": "work",
+      "target": "ae83951b-8820-4060-9387-9f051dfd672c",
+      "attributes": [],
+      "ended": false,
+      "link_order": 3
+    }
+  ]
+}

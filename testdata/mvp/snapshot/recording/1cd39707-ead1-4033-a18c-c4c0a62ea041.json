@@ -1,0 +1,40 @@
+{
+  "mbid": "1cd39707-ead1-4033-a18c-c4c0a62ea041",
+  "name": "Prelude in C minor, op. 23 no. 7: Allegro",
+  "length_ms": 144000,
+  "video": false,
+  "artist_credit": [
+    {
+      "artist": "2014bfbb-c65d-45dc-9973-35bead3833fa",
+      "name": "Святослав Теофилович Рихтер",
+      "join_phrase": ""
+    }
+  ],
+  "relationships": [
+    {
+      "type": "instrument",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "2014bfbb-c65d-45dc-9973-35bead3833fa",
+      "target_credit": "Sviatoslav Richter",
+      "attributes": [
+        {
+          "name": "piano"
+        }
+      ],
+      "begin": "1959-04-28",
+      "end": "1959-05-02",
+      "ended": true
+    },
+    {
+      "type": "performance",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "ded94a27-cb28-328f-8f86-8d872f868b12",
+      "attributes": [],
+      "begin": "1959-04-28",
+      "end": "1959-05-02",
+      "ended": true
+    }
+  ]
+}

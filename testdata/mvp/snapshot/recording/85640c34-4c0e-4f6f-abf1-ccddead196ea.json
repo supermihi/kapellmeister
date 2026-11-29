@@ -1,0 +1,55 @@
+{
+  "mbid": "85640c34-4c0e-4f6f-abf1-ccddead196ea",
+  "name": "Kreisleriana, op. 16: IV. Sehr langsam",
+  "length_ms": 220000,
+  "video": false,
+  "artist_credit": [
+    {
+      "artist": "095311b3-786f-4905-af19-03ae6b242a57",
+      "name": "Wilhelm Kempff",
+      "join_phrase": ""
+    }
+  ],
+  "relationships": [
+    {
+      "type": "balance",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "b424c64e-7ec7-42cd-bd0d-d70ac18c9409",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "instrument",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "095311b3-786f-4905-af19-03ae6b242a57",
+      "attributes": [
+        {
+          "name": "piano"
+        }
+      ],
+      "begin": "1956-05-03",
+      "end": "1956-05-03",
+      "ended": true
+    },
+    {
+      "type": "performance",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "16561d35-49b8-3566-a893-3cc9e653d9e6",
+      "attributes": [],
+      "begin": "1956-05-03",
+      "end": "1956-05-03",
+      "ended": true
+    },
+    {
+      "type": "producer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "6f4de7ee-6dee-4335-a509-6e7714b3f54d",
+      "attributes": [],
+      "ended": false
+    }
+  ]
+}

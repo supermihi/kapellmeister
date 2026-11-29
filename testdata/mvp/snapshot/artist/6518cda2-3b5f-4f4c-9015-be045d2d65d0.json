@@ -1,0 +1,101 @@
+{
+  "mbid": "6518cda2-3b5f-4f4c-9015-be045d2d65d0",
+  "name": "Виктор Гартман",
+  "sort_name": "Hartmann, Viktor",
+  "comment": "Russian architect and painter",
+  "type": "Person",
+  "gender": "Male",
+  "area": "Russia",
+  "begin": "1834-05-05",
+  "end": "1873-08-04",
+  "ended": true,
+  "aliases": [
+    {
+      "name": "Wiktor Alexandrowitsch Hartmann",
+      "sort_name": "Hartmann, Wiktor Alexandrowitsch",
+      "locale": "de",
+      "primary": false,
+      "type": "Legal name",
+      "ended": false
+    },
+    {
+      "name": "Wiktor Hartmann",
+      "sort_name": "Hartmann, Wiktor",
+      "locale": "de",
+      "primary": true,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "Viktor Alexandrovich Hartmann",
+      "sort_name": "Hartmann, Viktor Alexandrovich",
+      "locale": "en",
+      "primary": false,
+      "type": "Legal name",
+      "ended": false
+    },
+    {
+      "name": "Viktor Hartmann",
+      "sort_name": "Hartmann, Viktor",
+      "locale": "en",
+      "primary": true,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "Viktor Alexandrovitch Hartmann",
+      "sort_name": "Hartmann, Viktor Alexandrovitch",
+      "locale": "fr",
+      "primary": false,
+      "type": "Legal name",
+      "ended": false
+    },
+    {
+      "name": "Viktor Hartmann",
+      "sort_name": "Hartmann, Viktor",
+      "locale": "fr",
+      "primary": true,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "Viktor Aleksandrovitsj Hartmann",
+      "sort_name": "Hartmann, Viktor Aleksandrovitsj",
+      "locale": "nl",
+      "primary": false,
+      "type": "Legal name",
+      "ended": false
+    },
+    {
+      "name": "Viktor Hartmann",
+      "sort_name": "Hartmann, Viktor",
+      "locale": "nl",
+      "primary": true,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "Виктор Александрович Гартман",
+      "sort_name": "Гартман, Виктор Александрович",
+      "locale": "ru",
+      "primary": false,
+      "type": "Legal name",
+      "ended": false
+    },
+    {
+      "name": "Виктор Гартман",
+      "sort_name": "Гартман, Виктор",
+      "locale": "ru",
+      "primary": true,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "Viktor Hartmann",
+      "sort_name": "Viktor Hartmann",
+      "primary": false,
+      "type": "Search hint",
+      "ended": false
+    }
+  ]
+}

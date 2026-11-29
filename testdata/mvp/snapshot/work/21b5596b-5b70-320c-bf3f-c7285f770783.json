@@ -1,0 +1,115 @@
+{
+  "mbid": "21b5596b-5b70-320c-bf3f-c7285f770783",
+  "name": "Piano Concerto no. 3 in D minor, op. 30",
+  "type": "Concerto",
+  "languages": [
+    "zxx"
+  ],
+  "attributes": [
+    {
+      "type": "Key",
+      "value": "D minor"
+    }
+  ],
+  "iswcs": [],
+  "aliases": [
+    {
+      "name": "Konzert für Klavier und Orchester Nr. 3 D-Moll, Op. 30",
+      "sort_name": "Konzert für Klavier und Orchester Nr. 3 D-Moll, Op. 30",
+      "locale": "de",
+      "primary": true,
+      "ended": false
+    }
+  ],
+  "relationships": [
+    {
+      "type": "arrangement",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "0f6f790d-5586-476e-8bbe-8ac16147a94f",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "arrangement",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "3d9d27b4-7a8c-45ea-a72c-ee9c48213e3c",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "arrangement",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "562bb322-82f4-4363-a568-b0909c296d0c",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "arrangement",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "fa4795da-2d63-4dad-8482-5bbd7a92357e",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "composer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "44b16e44-da77-4580-b851-0d765904573e",
+      "attributes": [],
+      "begin": "1909",
+      "end": "1909-09-23",
+      "ended": true
+    },
+    {
+      "type": "dedication",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "679d7a73-41ec-4ede-8176-b68b0e9a48fa",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "parts",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "3daf2401-b558-3212-b70e-cb738749e02d",
+      "attributes": [
+        {
+          "name": "movement"
+        }
+      ],
+      "ended": false,
+      "link_order": 2
+    },
+    {
+      "type": "parts",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "6910fb86-7ccd-3152-8edf-42c762f29dd1",
+      "attributes": [
+        {
+          "name": "movement"
+        }
+      ],
+      "ended": false,
+      "link_order": 3
+    },
+    {
+      "type": "parts",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "e55e8d47-c07a-31f5-90e4-404b8e975255",
+      "attributes": [
+        {
+          "name": "movement"
+        }
+      ],
+      "ended": false,
+      "link_order": 1
+    }
+  ]
+}

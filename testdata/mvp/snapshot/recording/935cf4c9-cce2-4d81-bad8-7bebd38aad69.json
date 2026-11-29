@@ -1,0 +1,39 @@
+{
+  "mbid": "935cf4c9-cce2-4d81-bad8-7bebd38aad69",
+  "name": "Polonaise Nr. 6 As-dur, Op. 53",
+  "length_ms": 419000,
+  "video": false,
+  "artist_credit": [
+    {
+      "artist": "7cc89d05-3db5-4d08-bea0-9c328aa56c39",
+      "name": "Arthur Rubinstein",
+      "join_phrase": ""
+    }
+  ],
+  "relationships": [
+    {
+      "type": "instrument",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "7cc89d05-3db5-4d08-bea0-9c328aa56c39",
+      "attributes": [
+        {
+          "name": "piano"
+        }
+      ],
+      "begin": "1964-10-01",
+      "end": "1964-10-01",
+      "ended": true
+    },
+    {
+      "type": "performance",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "46e4d18b-1fc4-324e-b045-c586f5f0d4dc",
+      "attributes": [],
+      "begin": "1964-10-01",
+      "end": "1964-10-01",
+      "ended": true
+    }
+  ]
+}

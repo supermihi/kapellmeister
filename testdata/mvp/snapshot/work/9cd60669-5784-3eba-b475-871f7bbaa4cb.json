@@ -1,0 +1,135 @@
+{
+  "mbid": "9cd60669-5784-3eba-b475-871f7bbaa4cb",
+  "name": "Piano Concerto in G major, M. 83: II. Adagio assai",
+  "languages": [
+    "zxx"
+  ],
+  "attributes": [
+    {
+      "type": "Key",
+      "value": "E major"
+    }
+  ],
+  "iswcs": [],
+  "aliases": [
+    {
+      "name": "'Piano Concerto in G major' Adagio assai",
+      "sort_name": "'Piano Concerto in G major' Adagio assai",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Concerto en Sol majeur: II. Adagio assai",
+      "sort_name": "Concerto en Sol majeur: II. Adagio assai",
+      "primary": false,
+      "type": "Work name",
+      "ended": false
+    },
+    {
+      "name": "Concerto en sol majeur pour piano et orchestre : II. Adagio assai",
+      "sort_name": "Concerto en sol majeur pour piano et orchestre : II. Adagio assai",
+      "primary": false,
+      "type": "Work name",
+      "ended": false
+    },
+    {
+      "name": "Concerto en sol: II. Adagio assai",
+      "sort_name": "Concerto en sol: II. Adagio assai",
+      "primary": false,
+      "type": "Work name",
+      "ended": false
+    },
+    {
+      "name": "Concerto for Piano and Orchestra in G Major: II. Adagio assai",
+      "sort_name": "Concerto for Piano and Orchestra in G Major: II. Adagio assai",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Concerto for Piano and Orchestra in G major: Adagio assai",
+      "sort_name": "Concerto for Piano and Orchestra in G major: Adagio assai",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Concerto for Piano and Orchestra in G major: II. Adagio assai",
+      "sort_name": "Concerto for Piano and Orchestra in G major: II. Adagio assai",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Concerto pour piano et orchestre en sol majeur : II. Adagio assai",
+      "sort_name": "Concerto pour piano et orchestre en sol majeur : II. Adagio assai",
+      "primary": false,
+      "type": "Work name",
+      "ended": false
+    },
+    {
+      "name": "Klavierkonzert G-Dur / Piano Concerto in G: Adagio assai",
+      "sort_name": "Klavierkonzert G-Dur / Piano Concerto in G: Adagio assai",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Klavierkonzert in G-Dur: Adagio assai",
+      "sort_name": "Klavierkonzert in G-Dur: Adagio assai",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Piano Concerto in G major: Adagio assai",
+      "sort_name": "Piano Concerto in G major: Adagio assai",
+      "primary": false,
+      "ended": false
+    }
+  ],
+  "relationships": [
+    {
+      "type": "arrangement",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "9de2d4a2-7f69-4a24-8e50-842145483f23",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "arrangement",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "c56bb15b-a257-46a6-802b-e922cbccb1de",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "arrangement",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "ede60d80-2c69-4d06-bcfc-c2545b59769b",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "composer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "6fdd3b3e-1ea6-4da9-8d6f-8f8de01c133a",
+      "attributes": [],
+      "begin": "1929",
+      "end": "1931",
+      "ended": true
+    },
+    {
+      "type": "parts",
+      "direction": "backward",
+      "target_type": "work",
+      "target": "191c0821-e4da-4333-afa5-e5ebe2497308",
+      "attributes": [
+        {
+          "name": "movement"
+        }
+      ],
+      "ended": false,
+      "link_order": 2
+    }
+  ]
+}

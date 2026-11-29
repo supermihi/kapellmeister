@@ -1,0 +1,83 @@
+{
+  "mbid": "04254138-1984-4cee-a085-7440a527aab2",
+  "name": "Lieder ohne Worte, op. 38",
+  "languages": [
+    "zxx"
+  ],
+  "attributes": [],
+  "iswcs": [],
+  "aliases": [
+    {
+      "name": "Songs Without Words, op. 38",
+      "sort_name": "Songs Without Words, op. 38",
+      "locale": "en",
+      "primary": true,
+      "type": "Work name",
+      "ended": false
+    }
+  ],
+  "relationships": [
+    {
+      "type": "composer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "0e85eb79-1c05-44ba-827c-7b259a3d941a",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "parts",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "09cf64cb-975b-3285-9d9d-9fb2f58a133c",
+      "attributes": [],
+      "ended": false,
+      "link_order": 1
+    },
+    {
+      "type": "parts",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "40357729-3638-34ea-8fe3-c10ec0ea5866",
+      "attributes": [],
+      "ended": false,
+      "link_order": 3
+    },
+    {
+      "type": "parts",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "4d081638-f53e-33a2-8f9d-2ff2f5a056c1",
+      "attributes": [],
+      "ended": false,
+      "link_order": 5
+    },
+    {
+      "type": "parts",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "50cb441e-0734-382a-a8b1-5c948ec7aafd",
+      "attributes": [],
+      "ended": false,
+      "link_order": 2
+    },
+    {
+      "type": "parts",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "6bebd2c3-0f42-3c00-a77f-fe1fa6bbd07d",
+      "attributes": [],
+      "ended": false,
+      "link_order": 4
+    },
+    {
+      "type": "parts",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "d6512c4c-c6d2-33ad-af2e-02961ef6b42a",
+      "attributes": [],
+      "ended": false,
+      "link_order": 6
+    }
+  ]
+}

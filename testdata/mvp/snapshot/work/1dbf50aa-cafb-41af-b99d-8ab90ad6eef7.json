@@ -1,0 +1,292 @@
+{
+  "mbid": "1dbf50aa-cafb-41af-b99d-8ab90ad6eef7",
+  "name": "Pictures at an Exhibition: No. 8 “Catacombæ” (Sepulcrum romanum) and “Cum mortuis in lingua mortua”",
+  "comment": "original piano version",
+  "languages": [
+    "zxx"
+  ],
+  "attributes": [],
+  "iswcs": [],
+  "aliases": [
+    {
+      "name": "Bilder einer Ausstellung: \"Die Katakomben\" (römische Gruft) und \"Mit den Toten in einer toten Sprache\"",
+      "sort_name": "Bilder einer Ausstellung: \"Die Katakomben\" (römische Gruft) und \"Mit den Toten in einer toten Sprache\"",
+      "locale": "de",
+      "primary": true,
+      "type": "Work name",
+      "ended": false
+    },
+    {
+      "name": "Bilder einer Ausstellung: Con mortius in lingua mortua",
+      "sort_name": "Bilder einer Ausstellung: Con mortius in lingua mortua",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Bilder einer Ausstellung: XII. Catacombae",
+      "sort_name": "Bilder einer Ausstellung: XII. Catacombae",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Bilder einer Ausstellung: XII. Catacombae: Sepulchrum Romanum",
+      "sort_name": "Bilder einer Ausstellung: XII. Catacombae: Sepulchrum Romanum",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Bilder einer Ausstellung: XIII. Com mortuis in lingua mortua",
+      "sort_name": "Bilder einer Ausstellung: XIII. Com mortuis in lingua mortua",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Catacombs",
+      "sort_name": "Catacombs",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Pictures at an Exhibition: Catacombs (Sepulchrum romanum)",
+      "sort_name": "Pictures at an Exhibition: Catacombs (Sepulchrum romanum)",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Pictures at an Exhibition: Con mortuis in lingua mortua",
+      "sort_name": "Pictures at an Exhibition: Con mortuis in lingua mortua",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Pictures at an Exhibition: Cum mortuis in lingua mortua",
+      "sort_name": "Pictures at an Exhibition: Cum mortuis in lingua mortua",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Pictures at an Exhibition: VII. Catacombs of Roma",
+      "sort_name": "Pictures at an Exhibition: VII. Catacombs of Roma",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Pictures at an Exhibition: VIII. Cum mortuis in lingua mortua",
+      "sort_name": "Pictures at an Exhibition: VIII. Cum mortuis in lingua mortua",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Pictures at an Exhibition: XII. Catacombs: Sepulchrum romanum",
+      "sort_name": "Pictures at an Exhibition: XII. Catacombs: Sepulchrum romanum",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Pictures at an Exhibition: XIII. 8. Catacombae. Sepulchrum Romanum",
+      "sort_name": "Pictures at an Exhibition: XIII. 8. Catacombae. Sepulchrum Romanum",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Pictures at an Exhibition: XIII. The catacombs (Sepulchrum romanum), largo",
+      "sort_name": "Pictures at an Exhibition: XIII. The catacombs (Sepulchrum romanum), largo",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Pictures at an Exhibition: XIIIa. No. 8 \"Catacombae\"",
+      "sort_name": "Pictures at an Exhibition: XIIIa. No. 8 \"Catacombae\"",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Pictures at an Exhibition: XIIIb. No. 8 \"Cum mortuis in lingua mortua\"",
+      "sort_name": "Pictures at an Exhibition: XIIIb. No. 8 \"Cum mortuis in lingua mortua\"",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Pictures at an Exhibition: XIV. Con mortuis in lingua mortua, andante non troppo, con lamento",
+      "sort_name": "Pictures at an Exhibition: XIV. Con mortuis in lingua mortua, andante non troppo, con lamento",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Pictures at an Exhibition: XIV. Cum mortuis in lingua mortua",
+      "sort_name": "Pictures at an Exhibition: XIV. Cum mortuis in lingua mortua",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Tableaux d'une Exposition: Catacombæ. Sepulcrum romanum",
+      "sort_name": "Tableaux d'une Exposition: Catacombæ. Sepulcrum romanum",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Tableaux d'une Exposition: Cum mortius in lingua mortua",
+      "sort_name": "Tableaux d'une Exposition: Cum mortius in lingua mortua",
+      "primary": false,
+      "ended": false
+    }
+  ],
+  "relationships": [
+    {
+      "type": "arrangement",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "048760a0-5aca-4950-bd83-d2d138084311",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "arrangement",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "15065449-cee3-4ab5-b231-e78f3eda11af",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "arrangement",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "27e04b13-2533-4b5e-b441-d2a05fd32e82",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "arrangement",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "74e0c744-affb-4e7f-8582-8e9414944565",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "arrangement",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "7755cfb3-b722-3409-8c03-941fed653b35",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "arrangement",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "cc02b7d0-d86b-4da5-9e76-0aca3ebc7498",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "arrangement",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "cfa3bb28-ff4d-468e-94d7-b2ca1cc4b88c",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "arrangement",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "e8bbbd23-6dff-476d-971c-7f38b39990a2",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "composer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "c1380b12-3909-47d8-a5fd-d20e76123310",
+      "attributes": [],
+      "begin": "1874-06-02",
+      "end": "1874-06-22",
+      "ended": true
+    },
+    {
+      "type": "dedication",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "6518cda2-3b5f-4f4c-9015-be045d2d65d0",
+      "target_credit": "Viktor Hartmann",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "orchestration",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "26eb8ca6-ce63-49da-84cf-325bb426d4fa",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "orchestration",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "355993c4-8c57-482c-866f-0c2965d3ad3d",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "orchestration",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "47655457-8ebe-3d4d-bc7b-096fc4e27ecc",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "orchestration",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "7d1be850-d02d-4891-8d70-407d0cf0273c",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "orchestration",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "ae81d53e-c8a9-4e24-a454-d22891e58ed9",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "orchestration",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "afcc60b1-923c-3f4d-9cb0-c327fb04f157",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "orchestration",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "d1af43e9-fd4c-46e1-b8ca-eaea018eae86",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "other version",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "8162c1af-8807-4338-91c9-6d33e6be700a",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "parts",
+      "direction": "backward",
+      "target_type": "work",
+      "target": "fef21cee-269d-45cb-b41e-f90980979aca",
+      "attributes": [],
+      "ended": false,
+      "link_order": 13
+    }
+  ]
+}

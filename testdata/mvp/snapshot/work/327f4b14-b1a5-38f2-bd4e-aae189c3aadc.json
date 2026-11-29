@@ -1,0 +1,86 @@
+{
+  "mbid": "327f4b14-b1a5-38f2-bd4e-aae189c3aadc",
+  "name": "33 Variations for Piano in C major on a Waltz by Anton Diabelli, op. 120: Var. III. L’istesso tempo",
+  "languages": [
+    "zxx"
+  ],
+  "attributes": [],
+  "iswcs": [],
+  "aliases": [
+    {
+      "name": "33 Variations for Piano in C major on a Waltz by Anton Diabelli, Op. 120: Var. 3. L'istesso tempo",
+      "sort_name": "33 Variations for Piano in C major on a Waltz by Anton Diabelli, Op. 120: Var. 3. L'istesso tempo",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "33 Variations in C on a Waltz by Anton Diabelli, Op. 120: Var. III. L'istesso tempo",
+      "sort_name": "33 Variations in C on a Waltz by Anton Diabelli, Op. 120: Var. III. L'istesso tempo",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "33 Variations on a Waltz by Anton Diabelli in C major, Op. 120: Variation III. L'istesso tempo",
+      "sort_name": "33 Variations on a Waltz by Anton Diabelli in C major, Op. 120: Variation III. L'istesso tempo",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "33 Variations on a Waltz by Diabelli, Op. 120: Variation 3: L'istesso tempo",
+      "sort_name": "33 Variations on a Waltz by Diabelli, Op. 120: Variation 3: L'istesso tempo",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Diabelli Variations, Op. 120: III. L'istesso tempo",
+      "sort_name": "Diabelli Variations, Op. 120: III. L'istesso tempo",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Piano Variations in C on a Waltz by Anton Diabelli, Op. 120: Variation III, L'istesso tempo",
+      "sort_name": "Piano Variations in C on a Waltz by Anton Diabelli, Op. 120: Variation III, L'istesso tempo",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Thirty-Three Variations on a Waltz by Anton Diabelli in C major, Op. 120: Variation 3: L'istesso tempo",
+      "sort_name": "Thirty-Three Variations on a Waltz by Anton Diabelli in C major, Op. 120: Variation 3: L'istesso tempo",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Variation III: L'istesso tempo",
+      "sort_name": "Variation III: L'istesso tempo",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Variations Diabelli, Op. 120: IV. Var. III",
+      "sort_name": "Variations Diabelli, Op. 120: IV. Var. III",
+      "primary": false,
+      "ended": false
+    }
+  ],
+  "relationships": [
+    {
+      "type": "composer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "1f9df192-a621-4f54-8850-2c5373b7eac9",
+      "attributes": [],
+      "begin": "1819",
+      "end": "1823",
+      "ended": true
+    },
+    {
+      "type": "parts",
+      "direction": "backward",
+      "target_type": "work",
+      "target": "1c9f6dbc-ea30-4a2c-b775-db345d277d96",
+      "attributes": [],
+      "ended": false,
+      "link_order": 4
+    }
+  ]
+}

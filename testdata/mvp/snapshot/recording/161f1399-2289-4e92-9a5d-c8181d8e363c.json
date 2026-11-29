@@ -1,0 +1,55 @@
+{
+  "mbid": "161f1399-2289-4e92-9a5d-c8181d8e363c",
+  "name": "Piano Sonata no. 3 in B minor, op. 58: II. Scherzo (Molto vivace)",
+  "length_ms": 150000,
+  "video": false,
+  "artist_credit": [
+    {
+      "artist": "dff7bf31-661a-4c7e-962b-4b75eea6fdeb",
+      "name": "Dinu Lipatti",
+      "join_phrase": ""
+    }
+  ],
+  "relationships": [
+    {
+      "type": "engineer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "6ae8c698-d55c-4765-9ae0-3af41c4bbdf3",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "instrument",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "dff7bf31-661a-4c7e-962b-4b75eea6fdeb",
+      "attributes": [
+        {
+          "name": "piano"
+        }
+      ],
+      "begin": "1947-03-01",
+      "end": "1947-03-04",
+      "ended": true
+    },
+    {
+      "type": "performance",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "030cc835-f320-3385-8fb3-2a16c86ee31c",
+      "attributes": [],
+      "begin": "1947-03-01",
+      "end": "1947-03-04",
+      "ended": true
+    },
+    {
+      "type": "producer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "08cdbe82-ba81-491b-93a6-00b19af7b557",
+      "attributes": [],
+      "ended": false
+    }
+  ]
+}

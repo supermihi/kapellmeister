@@ -1,0 +1,48 @@
+{
+  "mbid": "2882ffa3-dec9-4055-a842-a950728bcb02",
+  "name": "Burt Bacharach",
+  "sort_name": "Bacharach, Burt",
+  "type": "Person",
+  "gender": "Male",
+  "area": "United States",
+  "begin": "1928-05-12",
+  "end": "2023-02-08",
+  "ended": true,
+  "aliases": [
+    {
+      "name": "Burt Bacharach",
+      "sort_name": "Bacharach, Burt",
+      "locale": "en",
+      "primary": true,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "バート・バカラック",
+      "sort_name": "バート・バカラック",
+      "locale": "ja",
+      "primary": true,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "Burt Bacarach",
+      "sort_name": "Burt Bacarach",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Burt F. Bacharach",
+      "sort_name": "Bacharach, Burt F.",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Burt Freeman Bacharach",
+      "sort_name": "Bacharach, Burt Freeman",
+      "primary": false,
+      "type": "Legal name",
+      "ended": false
+    }
+  ]
+}

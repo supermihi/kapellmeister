@@ -1,0 +1,49 @@
+{
+  "mbid": "d2ced2f1-6b58-47cf-ae87-5943e2ab6d99",
+  "name": "Herbert von Karajan",
+  "sort_name": "Karajan, Herbert von",
+  "comment": "conductor",
+  "type": "Person",
+  "gender": "Male",
+  "area": "Austria",
+  "begin": "1908-04-05",
+  "end": "1989-07-16",
+  "ended": true,
+  "aliases": [
+    {
+      "name": "Herbert von Karajan",
+      "sort_name": "Karajan, Herbert von",
+      "locale": "de",
+      "primary": true,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "Herbert von Karajan",
+      "sort_name": "Karajan, Herbert von",
+      "locale": "en",
+      "primary": true,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "ヘルベルト・フォン・カラヤン",
+      "sort_name": "ヘルベルト・フォン・カラヤン",
+      "locale": "ja",
+      "primary": true,
+      "ended": false
+    },
+    {
+      "name": "Heribert Ritter von Karajan",
+      "sort_name": "Heribert Ritter von Karajan",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Karajan, Herbert von",
+      "sort_name": "Karajan, Herbert von",
+      "primary": false,
+      "ended": false
+    }
+  ]
+}

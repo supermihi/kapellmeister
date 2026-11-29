@@ -1,0 +1,44 @@
+{
+  "mbid": "ce3ebfca-e705-4865-bff4-2fffe38a60fa",
+  "name": "Humoreske in B-flat, op. 20: Intermezzo",
+  "length_ms": 163800,
+  "video": false,
+  "artist_credit": [
+    {
+      "artist": "81269a28-c616-4e87-8942-a6f8e59b68e4",
+      "name": "Vladimir Horowitz",
+      "join_phrase": ""
+    }
+  ],
+  "relationships": [
+    {
+      "type": "instrument",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "81269a28-c616-4e87-8942-a6f8e59b68e4",
+      "target_credit": "Vladimir Horowitz",
+      "attributes": [
+        {
+          "name": "piano"
+        }
+      ],
+      "begin": "1979-04-08",
+      "end": "1979-04-22",
+      "ended": true
+    },
+    {
+      "type": "performance",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "0d66d14b-e957-3d4b-8393-a6140ca83b97",
+      "attributes": [
+        {
+          "name": "live"
+        }
+      ],
+      "begin": "1979-04-08",
+      "end": "1979-04-22",
+      "ended": true
+    }
+  ]
+}

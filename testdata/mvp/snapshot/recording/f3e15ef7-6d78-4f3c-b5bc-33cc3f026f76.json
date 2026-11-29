@@ -1,0 +1,39 @@
+{
+  "mbid": "f3e15ef7-6d78-4f3c-b5bc-33cc3f026f76",
+  "name": "Lieder ohne Worte Auswahl aus Op. 30: Nr. 6 fis-moll",
+  "length_ms": 175000,
+  "video": false,
+  "artist_credit": [
+    {
+      "artist": "fac566b2-7a0e-4977-ad92-533f43420975",
+      "name": "Daniel Barenboim",
+      "join_phrase": ""
+    }
+  ],
+  "relationships": [
+    {
+      "type": "instrument",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "fac566b2-7a0e-4977-ad92-533f43420975",
+      "attributes": [
+        {
+          "name": "piano"
+        }
+      ],
+      "begin": "1974",
+      "end": "1974",
+      "ended": true
+    },
+    {
+      "type": "performance",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "7665af43-a9f8-3876-bb06-93ad18581ea2",
+      "attributes": [],
+      "begin": "1974",
+      "end": "1974",
+      "ended": true
+    }
+  ]
+}

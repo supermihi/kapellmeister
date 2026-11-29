@@ -1,0 +1,27 @@
+{
+  "mbid": "91b62cfd-1eb0-47a6-b081-2bce3ca2c547",
+  "name": "Rough Rider",
+  "length_ms": 292600,
+  "video": false,
+  "artist_credit": [
+    {
+      "artist": "9727e632-c228-47f8-a7ae-398df94f00c7",
+      "name": "The Beat",
+      "join_phrase": ""
+    }
+  ],
+  "relationships": [
+    {
+      "type": "performance",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "2e135f5d-e8f7-478e-94b5-e43cb0a30b4e",
+      "attributes": [
+        {
+          "name": "cover"
+        }
+      ],
+      "ended": false
+    }
+  ]
+}

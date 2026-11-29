@@ -1,0 +1,4068 @@
+{
+  "mbid": "b3203db0-659b-47ca-a463-d4101029f1eb",
+  "name": "Klavier Kaiser: 14 große Pianisten",
+  "status": "Official",
+  "artist_credit": [
+    {
+      "artist": "89ad4ac3-39f7-470e-963a-56509c546377",
+      "name": "Various Artists",
+      "join_phrase": ""
+    }
+  ],
+  "release_group": {
+    "mbid": "def5d65f-5601-3bf0-8f0a-cb274f147350",
+    "name": "Klavier Kaiser: 14 große Pianisten",
+    "primary_type": "Album",
+    "secondary_types": [
+      "Compilation"
+    ],
+    "first_release_date": "2004-10-15",
+    "artist_credit": [
+      {
+        "artist": "89ad4ac3-39f7-470e-963a-56509c546377",
+        "name": "Various Artists",
+        "join_phrase": ""
+      }
+    ]
+  },
+  "events": [
+    {
+      "date": "2004",
+      "country": "Germany"
+    }
+  ],
+  "labels": [
+    {
+      "label": "Süddeutsche Zeitung"
+    }
+  ],
+  "medium_count": 20,
+  "relationships": [],
+  "media": [
+    {
+      "position": 1,
+      "name": "Arthur Rubinstein spielt Chopin",
+      "format": "CD",
+      "tracks": [
+        {
+          "mbid": "4a5929af-6ce3-491a-98f2-38de958eeb76",
+          "position": 1,
+          "number": "1",
+          "name": "Polonaise Nr. 5 Fis-moll, Op. 44",
+          "length_ms": 642000,
+          "artist_credit": [
+            {
+              "artist": "09ff1fe8-d61c-4b98-bb82-18487c74d7b7",
+              "name": "Frédéric Chopin",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "0e621bc6-991d-480a-af5b-dd47733378e2"
+        },
+        {
+          "mbid": "3abe5101-5273-4af6-88ef-060b8482a77c",
+          "position": 2,
+          "number": "2",
+          "name": "Impromptu Nr. 3 Ges-dur, Op. 51",
+          "length_ms": 310000,
+          "artist_credit": [
+            {
+              "artist": "09ff1fe8-d61c-4b98-bb82-18487c74d7b7",
+              "name": "Frédéric Chopin",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "f31eb5cb-818a-444d-8a6c-133cffe5b58f"
+        },
+        {
+          "mbid": "f94e00d0-ad19-49ad-974d-e3525819b368",
+          "position": 3,
+          "number": "3",
+          "name": "Nocturne Nr. 8 Des-dur, Op. 27 Nr. 2",
+          "length_ms": 357000,
+          "artist_credit": [
+            {
+              "artist": "09ff1fe8-d61c-4b98-bb82-18487c74d7b7",
+              "name": "Frédéric Chopin",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "94567112-f060-451f-b596-2a650a9cd60e"
+        },
+        {
+          "mbid": "21b21997-9bea-429a-92be-088e1e55395c",
+          "position": 4,
+          "number": "4",
+          "name": "Klaviersonate Nr. 2 B-moll, Op. 35: I. Grave - Doppio movimento",
+          "length_ms": 317000,
+          "artist_credit": [
+            {
+              "artist": "09ff1fe8-d61c-4b98-bb82-18487c74d7b7",
+              "name": "Frédéric Chopin",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "628b0343-7e40-48e5-ba8d-26b8e8580949"
+        },
+        {
+          "mbid": "6168402c-1d41-4eea-936f-d7387a71cba0",
+          "position": 5,
+          "number": "5",
+          "name": "Klaviersonate Nr. 2 B-moll, Op. 35: II. Scherzo",
+          "length_ms": 364000,
+          "artist_credit": [
+            {
+              "artist": "09ff1fe8-d61c-4b98-bb82-18487c74d7b7",
+              "name": "Frédéric Chopin",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "d4eacdb8-6c15-45f5-b53e-0e08594dc51a"
+        },
+        {
+          "mbid": "9b5c0e0c-5206-4d39-b75d-8c98c2723f37",
+          "position": 6,
+          "number": "6",
+          "name": "Klaviersonate Nr. 2 B-moll, Op. 35: III. Marche funèbre: Lento",
+          "length_ms": 498000,
+          "artist_credit": [
+            {
+              "artist": "09ff1fe8-d61c-4b98-bb82-18487c74d7b7",
+              "name": "Frédéric Chopin",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "afdc0083-cc1f-4335-875e-c211cb32489a"
+        },
+        {
+          "mbid": "0f57a6ca-4357-4ce2-85c8-519cf7c95c24",
+          "position": 7,
+          "number": "7",
+          "name": "Klaviersonate Nr. 2 B-moll, Op. 35: IV. Finale: Presto",
+          "length_ms": 93000,
+          "artist_credit": [
+            {
+              "artist": "09ff1fe8-d61c-4b98-bb82-18487c74d7b7",
+              "name": "Frédéric Chopin",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "9d624e78-ca7d-4ccb-b05c-f82f731420bb"
+        },
+        {
+          "mbid": "ac070be5-322d-4fa1-aaa0-175170906add",
+          "position": 8,
+          "number": "8",
+          "name": "Barcarolle Fis-dur, Op. 60",
+          "length_ms": 555000,
+          "artist_credit": [
+            {
+              "artist": "09ff1fe8-d61c-4b98-bb82-18487c74d7b7",
+              "name": "Frédéric Chopin",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "d275be75-b08f-4f2e-a246-c3252f314bf7"
+        },
+        {
+          "mbid": "0156ab19-358e-413d-be07-8633e3c56859",
+          "position": 9,
+          "number": "9",
+          "name": "Etüde in As-dur, Op. 25 Nr. 1",
+          "length_ms": 149000,
+          "artist_credit": [
+            {
+              "artist": "09ff1fe8-d61c-4b98-bb82-18487c74d7b7",
+              "name": "Frédéric Chopin",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "644d0859-2da8-4f7f-b257-823141895a07"
+        },
+        {
+          "mbid": "7a13873c-07f5-44e5-81f3-b734278c4407",
+          "position": 10,
+          "number": "10",
+          "name": "Etüde in Ges-dur, Op. 10 Nr. 5",
+          "length_ms": 96000,
+          "artist_credit": [
+            {
+              "artist": "09ff1fe8-d61c-4b98-bb82-18487c74d7b7",
+              "name": "Frédéric Chopin",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "858c5a47-807e-477a-9327-a0b98195c684"
+        },
+        {
+          "mbid": "0d4df9ca-532e-4f21-a0fe-c9a69b05d174",
+          "position": 11,
+          "number": "11",
+          "name": "Etüde in E-moll, Op. 25 Nr. 5",
+          "length_ms": 181000,
+          "artist_credit": [
+            {
+              "artist": "09ff1fe8-d61c-4b98-bb82-18487c74d7b7",
+              "name": "Frédéric Chopin",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "77d21c9a-aae3-4b85-a67f-2a55d0fa7e1d"
+        },
+        {
+          "mbid": "f65b7712-9d27-4d86-a296-1b18a8ad0419",
+          "position": 12,
+          "number": "12",
+          "name": "Etüde in Cis-moll, Op. 10 Nr. 4",
+          "length_ms": 123000,
+          "artist_credit": [
+            {
+              "artist": "09ff1fe8-d61c-4b98-bb82-18487c74d7b7",
+              "name": "Frédéric Chopin",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "8708a342-f2d3-417a-a578-a79733d5d7c8"
+        },
+        {
+          "mbid": "96ef550d-212f-445e-817a-9b24dfce1687",
+          "position": 13,
+          "number": "13",
+          "name": "Walzer nr. 3 A-moll, Op. 34 Nr. 2",
+          "length_ms": 320000,
+          "artist_credit": [
+            {
+              "artist": "09ff1fe8-d61c-4b98-bb82-18487c74d7b7",
+              "name": "Frédéric Chopin",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "f1afbeb2-94d9-4716-8db4-4c45459ad38a"
+        },
+        {
+          "mbid": "c3ea0b02-8e7b-4867-b7e4-3f37da10a8d8",
+          "position": 14,
+          "number": "14",
+          "name": "Polonaise Nr. 6 As-dur, Op. 53",
+          "length_ms": 419000,
+          "artist_credit": [
+            {
+              "artist": "09ff1fe8-d61c-4b98-bb82-18487c74d7b7",
+              "name": "Frédéric Chopin",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "935cf4c9-cce2-4d81-bad8-7bebd38aad69"
+        },
+        {
+          "mbid": "9bd2c7fd-1b94-4b18-8de5-91ddcabf3611",
+          "position": 15,
+          "number": "15",
+          "name": "Walzer Nr. 2 As-dur, Op. 34 Nr. 1",
+          "length_ms": 267000,
+          "artist_credit": [
+            {
+              "artist": "09ff1fe8-d61c-4b98-bb82-18487c74d7b7",
+              "name": "Frédéric Chopin",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "7544caf1-3edd-4655-92f5-011b67755899"
+        }
+      ]
+    },
+    {
+      "position": 2,
+      "name": "Arthur Rubinstein spielt Brahms, Mozart",
+      "format": "CD",
+      "tracks": [
+        {
+          "mbid": "f0239b3a-16cd-44ed-b23b-5dce9bd5678a",
+          "position": 1,
+          "number": "1",
+          "name": "Klavierkonzert Nr. 1 D-moll, Op. 15: I. Maestoso",
+          "length_ms": 1312000,
+          "artist_credit": [
+            {
+              "artist": "c70d12a2-24fe-4f83-a6e6-57d84f8efb51",
+              "name": "Johannes Brahms",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "26bd6990-025b-452a-8233-e07946bd4a41"
+        },
+        {
+          "mbid": "20cc758b-e88e-4176-bf25-4d30f1f5bf58",
+          "position": 2,
+          "number": "2",
+          "name": "Klavierkonzert Nr. 1 D-moll, Op. 15: II. Adagio",
+          "length_ms": 807000,
+          "artist_credit": [
+            {
+              "artist": "c70d12a2-24fe-4f83-a6e6-57d84f8efb51",
+              "name": "Johannes Brahms",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "2ff924ee-c163-4c60-972d-81fa5c5584d2"
+        },
+        {
+          "mbid": "e680b0cc-cc76-4b6f-802d-9621f79fb954",
+          "position": 3,
+          "number": "3",
+          "name": "Klavierkonzert Nr. 1 D-moll, Op. 15: III. Rondo: Allegro non troppo",
+          "length_ms": 704000,
+          "artist_credit": [
+            {
+              "artist": "c70d12a2-24fe-4f83-a6e6-57d84f8efb51",
+              "name": "Johannes Brahms",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "1eaf77ba-3a96-40b1-9144-5ce20141bcef"
+        },
+        {
+          "mbid": "a2fbdcf1-d474-40aa-a935-6b0ec2cae860",
+          "position": 4,
+          "number": "4",
+          "name": "Rondo A-moll, KV. 511",
+          "length_ms": 616000,
+          "artist_credit": [
+            {
+              "artist": "b972f589-fb0e-474e-b64a-803b0364fa75",
+              "name": "Wolfgang Amadeus Mozart",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "990f7835-ea09-4d92-946e-5fdac3e34a24"
+        },
+        {
+          "mbid": "9c6b0001-2b78-44a4-8a75-bfc5f769e3ad",
+          "position": 5,
+          "number": "5",
+          "name": "Erläuterungen von Joachim Kaiser mit Musikbeispielen (zu Arthur Rubinstein)",
+          "length_ms": 771000,
+          "artist_credit": [
+            {
+              "artist": "828bbb36-6458-4d3a-9c10-d067175aea72",
+              "name": "Joachim Kaiser",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "938d84a3-d318-4687-b567-0e7753d7df9a"
+        }
+      ]
+    },
+    {
+      "position": 3,
+      "name": "Edwin Fischer spielt Schubert, Bach",
+      "format": "CD",
+      "tracks": [
+        {
+          "mbid": "fc63d10b-ddb5-48ee-9d61-e7427023a228",
+          "position": 1,
+          "number": "1",
+          "name": "4 Impromptus D. 899 Nr. 1 C-moll",
+          "length_ms": 511373,
+          "artist_credit": [
+            {
+              "artist": "f91e3a88-24ee-4563-8963-fab73d2765ed",
+              "name": "Franz Schubert",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "dd207270-6242-44b0-8f96-3137c57e4c17"
+        },
+        {
+          "mbid": "386ccb9d-eaf0-41e7-a48d-5063417aa524",
+          "position": 2,
+          "number": "2",
+          "name": "4 Impromptus D. 899 Nr. 2 Es-dur",
+          "length_ms": 260813,
+          "artist_credit": [
+            {
+              "artist": "f91e3a88-24ee-4563-8963-fab73d2765ed",
+              "name": "Franz Schubert",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "a79c3f79-dfb1-409a-949d-45e6f82681f0"
+        },
+        {
+          "mbid": "7aa6e4f9-98fd-4301-ba3e-0fe212b861b4",
+          "position": 3,
+          "number": "3",
+          "name": "4 Impromptus D. 899 Nr. 3 Ges-dur",
+          "length_ms": 305146,
+          "artist_credit": [
+            {
+              "artist": "f91e3a88-24ee-4563-8963-fab73d2765ed",
+              "name": "Franz Schubert",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "6bba50af-b4be-4067-bbee-3d8af26fddea"
+        },
+        {
+          "mbid": "b76fa680-576a-4d6d-8cc7-163eef10bb73",
+          "position": 4,
+          "number": "4",
+          "name": "4 Impromptus D. 899 Nr. 4 As-dur",
+          "length_ms": 455786,
+          "artist_credit": [
+            {
+              "artist": "f91e3a88-24ee-4563-8963-fab73d2765ed",
+              "name": "Franz Schubert",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "bf5b65e3-7fb9-4817-a0b2-394aa0ac0335"
+        },
+        {
+          "mbid": "11420a33-fdb9-4397-848e-6bc22ce76fb4",
+          "position": 5,
+          "number": "5",
+          "name": "4 Impromptus D. 935 Nr. 1 F-moll",
+          "length_ms": 522293,
+          "artist_credit": [
+            {
+              "artist": "f91e3a88-24ee-4563-8963-fab73d2765ed",
+              "name": "Franz Schubert",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "0a000881-7508-450a-8ca3-1798c6a04bcc"
+        },
+        {
+          "mbid": "f09e90e4-41d5-476e-bbf7-56e0ccf3879f",
+          "position": 6,
+          "number": "6",
+          "name": "4 Impromptus D. 935 Nr. 2 As-dur",
+          "length_ms": 287453,
+          "artist_credit": [
+            {
+              "artist": "f91e3a88-24ee-4563-8963-fab73d2765ed",
+              "name": "Franz Schubert",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "883e7250-86c4-4438-825e-82fbf9a40da8"
+        },
+        {
+          "mbid": "d32fcd95-09f8-4261-a701-3f8d280529bf",
+          "position": 7,
+          "number": "7",
+          "name": "4 Impromptus D. 935 Nr. 3 B-dur",
+          "length_ms": 574786,
+          "artist_credit": [
+            {
+              "artist": "f91e3a88-24ee-4563-8963-fab73d2765ed",
+              "name": "Franz Schubert",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "d97dc331-4e79-4132-8b9b-f1d16a9f16b2"
+        },
+        {
+          "mbid": "e479c699-a1cd-4bfd-afc9-578462bc0b02",
+          "position": 8,
+          "number": "8",
+          "name": "4 Impromptus D. 935 Nr. 4 F-moll",
+          "length_ms": 304253,
+          "artist_credit": [
+            {
+              "artist": "f91e3a88-24ee-4563-8963-fab73d2765ed",
+              "name": "Franz Schubert",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "0d74666f-001d-42ad-b0b5-b7be71595152"
+        },
+        {
+          "mbid": "c88cd877-c730-4cf8-a340-f242c7cbf93e",
+          "position": 9,
+          "number": "9",
+          "name": "Chromatische Fantasie und Fuge D-moll, BWV. 903",
+          "length_ms": 723333,
+          "artist_credit": [
+            {
+              "artist": "24f1766e-9635-4d58-a4d4-9413f9f98a4c",
+              "name": "Johann Sebastian Bach",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "d0741096-ffb7-4042-b4e0-bfc441bd8d16"
+        }
+      ]
+    },
+    {
+      "position": 4,
+      "name": "Edwin Fischer spielt Beethoven, Mozart",
+      "format": "CD",
+      "tracks": [
+        {
+          "mbid": "78719ebf-6676-4e34-a492-fec882203af8",
+          "position": 1,
+          "number": "1",
+          "name": "Klavierkonzert Nr. 5 Es-dur, Op. 73: I. Allegro",
+          "length_ms": 1239960,
+          "artist_credit": [
+            {
+              "artist": "1f9df192-a621-4f54-8850-2c5373b7eac9",
+              "name": "Ludwig van Beethoven",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "e3b222d5-2abb-4f29-b4aa-394640315c8e"
+        },
+        {
+          "mbid": "b127315c-2fa1-4ef1-aa78-c5966ccceb85",
+          "position": 2,
+          "number": "2",
+          "name": "Klavierkonzert Nr. 5 Es-dur, Op. 73: II. Adagio un poco mosso",
+          "length_ms": 470666,
+          "artist_credit": [
+            {
+              "artist": "1f9df192-a621-4f54-8850-2c5373b7eac9",
+              "name": "Ludwig van Beethoven",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "f102d49c-c9e6-4a74-9bcf-63f04dfcb6e6"
+        },
+        {
+          "mbid": "ad8257c2-affb-44ca-a2c3-effc4fb03a22",
+          "position": 3,
+          "number": "3",
+          "name": "Klavierkonzert Nr. 5 Es-dur, Op. 73: III. Rondo: Allegro",
+          "length_ms": 625466,
+          "artist_credit": [
+            {
+              "artist": "1f9df192-a621-4f54-8850-2c5373b7eac9",
+              "name": "Ludwig van Beethoven",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "aac6a79d-3f02-405a-9592-4652825092ce"
+        },
+        {
+          "mbid": "3c9f0d8a-e8f6-47f2-96c3-5271139352f7",
+          "position": 4,
+          "number": "4",
+          "name": "Fantasie C-moll, KV. 475",
+          "length_ms": 660786,
+          "artist_credit": [
+            {
+              "artist": "b972f589-fb0e-474e-b64a-803b0364fa75",
+              "name": "Wolfgang Amadeus Mozart",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "4a90a30c-57f1-4bec-9448-2625c91e8629"
+        },
+        {
+          "mbid": "9f870a95-363b-4327-b68d-b9a23e89349d",
+          "position": 5,
+          "number": "5",
+          "name": "Erläuterungen von Joachim Kaiser mit Musikbeispielen (zu Edwin Fischer)",
+          "length_ms": 769160,
+          "artist_credit": [
+            {
+              "artist": "828bbb36-6458-4d3a-9c10-d067175aea72",
+              "name": "Joachim Kaiser",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "b756b16b-7e7b-41ed-95af-555c55f78f7d"
+        }
+      ]
+    },
+    {
+      "position": 5,
+      "name": "Martha Argerich spielt Chopin, Rachmaninoff, Prokofieff",
+      "format": "CD",
+      "tracks": [
+        {
+          "mbid": "f7a5c799-f326-4df7-bbab-f9f752c6c4d2",
+          "position": 1,
+          "number": "1",
+          "name": "Scherzo Nr. 3 in cis-moll, Op. 39",
+          "length_ms": 396000,
+          "artist_credit": [
+            {
+              "artist": "09ff1fe8-d61c-4b98-bb82-18487c74d7b7",
+              "name": "Frédéric Chopin",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "17721f18-c6bf-4ce4-a87e-6bd1711a0cea"
+        },
+        {
+          "mbid": "5fb443ba-8f60-4da0-96f4-0a8276994b91",
+          "position": 2,
+          "number": "2",
+          "name": "Klavierkonzert Nr. 3 in d-moll, Op. 30: I. Allegro ma non tanto",
+          "length_ms": 935000,
+          "artist_credit": [
+            {
+              "artist": "44b16e44-da77-4580-b851-0d765904573e",
+              "name": "Sergei Rachmaninoff",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "c2f6529a-bb42-41e6-b98a-a0431c19f24a"
+        },
+        {
+          "mbid": "ef687153-73e0-4a18-b483-5bf46d56bdc4",
+          "position": 3,
+          "number": "3",
+          "name": "Klavierkonzert Nr. 3 in d-moll, Op. 30: II. Intermezzo: Adagio",
+          "length_ms": 660000,
+          "artist_credit": [
+            {
+              "artist": "44b16e44-da77-4580-b851-0d765904573e",
+              "name": "Sergei Rachmaninoff",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "dfefbce4-009c-481a-9aa9-9003caf0472e"
+        },
+        {
+          "mbid": "6f17481a-3060-4ad4-84e4-fddb4fe45e7b",
+          "position": 4,
+          "number": "4",
+          "name": "Klavierkonzert Nr. 3 in d-moll, Op. 30: III. Finale: Alla breve",
+          "length_ms": 843000,
+          "artist_credit": [
+            {
+              "artist": "44b16e44-da77-4580-b851-0d765904573e",
+              "name": "Sergei Rachmaninoff",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "3389fda9-b86b-4247-8cf0-9f1f47e9132f"
+        },
+        {
+          "mbid": "fdea2ae1-29e4-4f4a-a4c7-eb9e50a6dad8",
+          "position": 5,
+          "number": "5",
+          "name": "Klaviersonata Nr. 7 in B-dur, Op. 83: I. Allegro inquieto - Andantino",
+          "length_ms": 425000,
+          "artist_credit": [
+            {
+              "artist": "0e43fe9d-c472-4b62-be9e-55f971a023e1",
+              "name": "Sergei Prokofieff",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "bba653d6-a6cf-4844-b7e3-5c846ea14fcf"
+        },
+        {
+          "mbid": "2877b2c2-82d2-4e11-bf01-f6989affdf4b",
+          "position": 6,
+          "number": "6",
+          "name": "Klaviersonata Nr. 7 in B-dur, Op. 83: II. Andante caloroso",
+          "length_ms": 319000,
+          "artist_credit": [
+            {
+              "artist": "0e43fe9d-c472-4b62-be9e-55f971a023e1",
+              "name": "Sergei Prokofieff",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "0c69ea6e-2db0-4add-a0a2-f9bd89a43a5c"
+        },
+        {
+          "mbid": "a9c00dac-7f6d-404c-9e24-fc7307d284d0",
+          "position": 7,
+          "number": "7",
+          "name": "Klaviersonata Nr. 7 in B-dur, Op. 83: III. Precipitato",
+          "length_ms": 220000,
+          "artist_credit": [
+            {
+              "artist": "0e43fe9d-c472-4b62-be9e-55f971a023e1",
+              "name": "Sergei Prokofieff",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "0136d8e4-0353-4adc-9afe-76c22404a1c4"
+        },
+        {
+          "mbid": "169be423-3e2e-4f07-8efb-fca86a3f88fd",
+          "position": 8,
+          "number": "8",
+          "name": "Erläuterungen von Joachim Kaiser mit Musikbeispielen (zu Martha Argerich)",
+          "length_ms": 692000,
+          "artist_credit": [
+            {
+              "artist": "828bbb36-6458-4d3a-9c10-d067175aea72",
+              "name": "Joachim Kaiser",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "135f39b7-a10d-45a9-b36c-9624d4a0431e"
+        }
+      ]
+    },
+    {
+      "position": 6,
+      "name": "Artur Schnabel spielt Beethoven, Schubert",
+      "format": "CD",
+      "tracks": [
+        {
+          "mbid": "ab04477a-5914-4c1a-9919-5c4df967c9e2",
+          "position": 1,
+          "number": "1",
+          "name": "Klaviersonate Nr. 23 f-moll, Op. 57 \"Appassionata\": I. Allegro assai",
+          "length_ms": 537000,
+          "artist_credit": [
+            {
+              "artist": "1f9df192-a621-4f54-8850-2c5373b7eac9",
+              "name": "Ludwig van Beethoven",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "ada61da4-e880-4d8a-9cd4-2e519431c872"
+        },
+        {
+          "mbid": "1065b304-82c5-4d00-b5f8-04fe7ec0e0ca",
+          "position": 2,
+          "number": "2",
+          "name": "Klaviersonate Nr. 23 f-moll, Op. 57 \"Appassionata\": II. Andante con moto",
+          "length_ms": 359000,
+          "artist_credit": [
+            {
+              "artist": "1f9df192-a621-4f54-8850-2c5373b7eac9",
+              "name": "Ludwig van Beethoven",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "ee444169-3529-4464-a568-582e48f4ab4f"
+        },
+        {
+          "mbid": "6f4a1f73-b7e8-4539-8283-768ff42ba13e",
+          "position": 3,
+          "number": "3",
+          "name": "Klaviersonate Nr. 23 f-moll, Op. 57 \"Appassionata\": III. Allegro ma non troppo - Presto",
+          "length_ms": 424000,
+          "artist_credit": [
+            {
+              "artist": "1f9df192-a621-4f54-8850-2c5373b7eac9",
+              "name": "Ludwig van Beethoven",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "7db98294-f3c3-4a9c-bb08-3538bca1a603"
+        },
+        {
+          "mbid": "82e54994-8d11-43e4-b6f9-0230db064ad5",
+          "position": 4,
+          "number": "4",
+          "name": "Klaviersonate Nr. 21 B-dur, D. 960: I. Molto moderato",
+          "length_ms": 834000,
+          "artist_credit": [
+            {
+              "artist": "f91e3a88-24ee-4563-8963-fab73d2765ed",
+              "name": "Franz Schubert",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "7156dafa-d665-4827-8517-7a26d98550cd"
+        },
+        {
+          "mbid": "4d3e7b33-c167-4240-89b5-106feb94aab0",
+          "position": 5,
+          "number": "5",
+          "name": "Klaviersonate Nr. 21 B-dur, D. 960: II. Andante sostenuto",
+          "length_ms": 676000,
+          "artist_credit": [
+            {
+              "artist": "f91e3a88-24ee-4563-8963-fab73d2765ed",
+              "name": "Franz Schubert",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "d9b0b493-b696-4d20-880a-ae1e8c361ac3"
+        },
+        {
+          "mbid": "ee839a04-d2c5-4fb2-a7cd-c23a5c0e89a0",
+          "position": 6,
+          "number": "6",
+          "name": "Klaviersonate Nr. 21 B-dur, D. 960: III. Scherzo: Allegro vivace con delicatezza & Trio",
+          "length_ms": 251000,
+          "artist_credit": [
+            {
+              "artist": "f91e3a88-24ee-4563-8963-fab73d2765ed",
+              "name": "Franz Schubert",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "8fd5be2e-212c-47fd-bd15-b60c0ebb7686"
+        },
+        {
+          "mbid": "298be15a-ff6c-4256-95f6-66ca4be28370",
+          "position": 7,
+          "number": "7",
+          "name": "Klaviersonate Nr. 21 B-dur, D. 960: IV. Allegro, ma non troppo - Presto",
+          "length_ms": 431000,
+          "artist_credit": [
+            {
+              "artist": "f91e3a88-24ee-4563-8963-fab73d2765ed",
+              "name": "Franz Schubert",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "374d5d4d-6f26-473c-9437-f95ea499e64f"
+        },
+        {
+          "mbid": "a834ba77-cc0f-4ac3-b44f-b7e80ac3eb8e",
+          "position": 8,
+          "number": "8",
+          "name": "Erläuterungen von Joachim Kaiser mit Musikbeispielen (zu Artur Schnabel)",
+          "length_ms": 769000,
+          "artist_credit": [
+            {
+              "artist": "828bbb36-6458-4d3a-9c10-d067175aea72",
+              "name": "Joachim Kaiser",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "20d4efd5-1aaa-4e7f-908f-971e7b708ddd"
+        }
+      ]
+    },
+    {
+      "position": 7,
+      "name": "Maurizio Pollini spielt Chopin, Schönberg",
+      "format": "CD",
+      "tracks": [
+        {
+          "mbid": "1e6062ff-0bdd-463b-804f-a28816fd6525",
+          "position": 1,
+          "number": "1",
+          "name": "Konzert für Klavier und Orchester nr. 1 e-moll: I. Allegro maestoso",
+          "length_ms": 970000,
+          "artist_credit": [
+            {
+              "artist": "09ff1fe8-d61c-4b98-bb82-18487c74d7b7",
+              "name": "Frédéric Chopin",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "ed9c7884-c243-4301-b24b-191e2575e2ba"
+        },
+        {
+          "mbid": "7783874d-4994-47a2-975e-2c6efdf11826",
+          "position": 2,
+          "number": "2",
+          "name": "Konzert für Klavier und Orchester nr. 1 e-moll: II. Romance: Larghetto",
+          "length_ms": 584000,
+          "artist_credit": [
+            {
+              "artist": "09ff1fe8-d61c-4b98-bb82-18487c74d7b7",
+              "name": "Frédéric Chopin",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "d96dd5df-9d62-4b35-907f-263636a22d30"
+        },
+        {
+          "mbid": "e44e8fd4-8365-4c74-9f2b-1df753cd6739",
+          "position": 3,
+          "number": "3",
+          "name": "Konzert für Klavier und Orchester nr. 1 e-moll: III. Rondo: Vivace",
+          "length_ms": 570000,
+          "artist_credit": [
+            {
+              "artist": "09ff1fe8-d61c-4b98-bb82-18487c74d7b7",
+              "name": "Frédéric Chopin",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "3e70ceca-f47c-4000-99de-d2e9f57d26b1"
+        },
+        {
+          "mbid": "1f8af541-05a5-4a35-a640-b2a184c55e3e",
+          "position": 4,
+          "number": "4",
+          "name": "Konzert für Klavier und Orchester, op. 42: I. Andante",
+          "length_ms": 274000,
+          "artist_credit": [
+            {
+              "artist": "9b490b96-ad82-4d7b-9055-f0a196ad64cc",
+              "name": "Arnold Schönberg",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "46140fe1-e553-4ae0-ad20-230b3899db02"
+        },
+        {
+          "mbid": "e1e2bcc4-1307-4f18-b807-7a0eec329da4",
+          "position": 5,
+          "number": "5",
+          "name": "Konzert für Klavier und Orchester, op. 42: II. Molto allegro",
+          "length_ms": 151000,
+          "artist_credit": [
+            {
+              "artist": "9b490b96-ad82-4d7b-9055-f0a196ad64cc",
+              "name": "Arnold Schönberg",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "27af60e1-5d70-45ba-ac12-97fa18dad918"
+        },
+        {
+          "mbid": "f197e4b0-52e9-42b2-995f-2dd0e6738750",
+          "position": 6,
+          "number": "6",
+          "name": "Konzert für Klavier und Orchester, op. 42: III. Adagio",
+          "length_ms": 362000,
+          "artist_credit": [
+            {
+              "artist": "9b490b96-ad82-4d7b-9055-f0a196ad64cc",
+              "name": "Arnold Schönberg",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "1ba2e5fb-739f-4489-a43d-9672fdf64fe4"
+        },
+        {
+          "mbid": "f35b4a99-ea52-4f4d-aec8-7c23c4d2083f",
+          "position": 7,
+          "number": "7",
+          "name": "Konzert für Klavier und Orchester, op. 42: IV. Giocoso (Moderato) - Stretto",
+          "length_ms": 362000,
+          "artist_credit": [
+            {
+              "artist": "9b490b96-ad82-4d7b-9055-f0a196ad64cc",
+              "name": "Arnold Schönberg",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "3c2482ec-61a4-45b6-b4b7-2fb3b79a6c23"
+        }
+      ]
+    },
+    {
+      "position": 8,
+      "name": "Maurizio Pollini spielt Beethoven",
+      "format": "CD",
+      "tracks": [
+        {
+          "mbid": "557e3ec7-34bb-46ef-941f-f0f33918e49a",
+          "position": 1,
+          "number": "1",
+          "name": "33 Variationen über einen Walzer von Diabelli op. 120: Tema. Vivace",
+          "length_ms": 47933,
+          "artist_credit": [
+            {
+              "artist": "1f9df192-a621-4f54-8850-2c5373b7eac9",
+              "name": "Ludwig van Beethoven",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "912277aa-2aa6-4682-b02d-2da644569a56"
+        },
+        {
+          "mbid": "593ae328-a511-47e6-b290-8ea42ba98d33",
+          "position": 2,
+          "number": "2",
+          "name": "33 Variationen über einen Walzer von Diabelli op. 120: Var. 1 Alla Marcia maestoso",
+          "length_ms": 100200,
+          "artist_credit": [
+            {
+              "artist": "1f9df192-a621-4f54-8850-2c5373b7eac9",
+              "name": "Ludwig van Beethoven",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "5a02c098-7021-4400-b87c-c795814c4056"
+        },
+        {
+          "mbid": "32d8b38e-2fd6-4cf5-9853-e8407bcd2027",
+          "position": 3,
+          "number": "3",
+          "name": "33 Variationen über einen Walzer von Diabelli op. 120: Var. 2 Poco allegro",
+          "length_ms": 51306,
+          "artist_credit": [
+            {
+              "artist": "1f9df192-a621-4f54-8850-2c5373b7eac9",
+              "name": "Ludwig van Beethoven",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "db05131e-962a-4941-b5c2-18205a523afb"
+        },
+        {
+          "mbid": "cb68f5c0-91b5-40b6-b2b2-7b8e2ddf1d44",
+          "position": 4,
+          "number": "4",
+          "name": "33 Variationen über einen Walzer von Diabelli op. 120: Var. 3 L`istesso tempo",
+          "length_ms": 72160,
+          "artist_credit": [
+            {
+              "artist": "1f9df192-a621-4f54-8850-2c5373b7eac9",
+              "name": "Ludwig van Beethoven",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "86b90c2c-e6b9-4674-83e0-6a79aa9d03cd"
+        },
+        {
+          "mbid": "571abe8f-b9cc-47b1-ad06-27d7497352e5",
+          "position": 5,
+          "number": "5",
+          "name": "33 Variationen über einen Walzer von Diabelli op. 120: Var. 4 Un poco più vivace",
+          "length_ms": 58826,
+          "artist_credit": [
+            {
+              "artist": "1f9df192-a621-4f54-8850-2c5373b7eac9",
+              "name": "Ludwig van Beethoven",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "744aa0b1-7bf3-43d0-9915-ad404ec842e2"
+        },
+        {
+          "mbid": "e74e8b51-bc12-4ebe-8ef6-0d885a341866",
+          "position": 6,
+          "number": "6",
+          "name": "33 Variationen über einen Walzer von Diabelli op. 120: Var. 5 Allegro vivace",
+          "length_ms": 49946,
+          "artist_credit": [
+            {
+              "artist": "1f9df192-a621-4f54-8850-2c5373b7eac9",
+              "name": "Ludwig van Beethoven",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "83bca3fc-3d56-4831-8ffa-a3a26319784c"
+        },
+        {
+          "mbid": "f11a37e6-7842-472c-9be2-9e10cf7084ba",
+          "position": 7,
+          "number": "7",
+          "name": "33 Variationen über einen Walzer von Diabelli op. 120: Var. 6 Allegro ma non troppo e serioso",
+          "length_ms": 92320,
+          "artist_credit": [
+            {
+              "artist": "1f9df192-a621-4f54-8850-2c5373b7eac9",
+              "name": "Ludwig van Beethoven",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "c31e9ce5-368b-454a-a666-78df697d382f"
+        },
+        {
+          "mbid": "309f2e44-edbd-4528-b836-8ad983980c34",
+          "position": 8,
+          "number": "8",
+          "name": "33 Variationen über einen Walzer von Diabelli op. 120: Var. 7 Un poco più allegro",
+          "length_ms": 75120,
+          "artist_credit": [
+            {
+              "artist": "1f9df192-a621-4f54-8850-2c5373b7eac9",
+              "name": "Ludwig van Beethoven",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "676e6679-d11d-4666-aa11-a31c06920b38"
+        },
+        {
+          "mbid": "c7ec5217-f484-47c5-bb4d-b883a4f2ee44",
+          "position": 9,
+          "number": "9",
+          "name": "33 Variationen über einen Walzer von Diabelli op. 120: Var. 8 Poco vivace",
+          "length_ms": 83946,
+          "artist_credit": [
+            {
+              "artist": "1f9df192-a621-4f54-8850-2c5373b7eac9",
+              "name": "Ludwig van Beethoven",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "e83f457d-a1dc-459a-b3f2-8cf7cfddd3d2"
+        },
+        {
+          "mbid": "7d48b051-9973-4efa-90d9-1432a3b980a0",
+          "position": 10,
+          "number": "10",
+          "name": "33 Variationen über einen Walzer von Diabelli op. 120: Var. 9 Allegro pesante e risoluto",
+          "length_ms": 118280,
+          "artist_credit": [
+            {
+              "artist": "1f9df192-a621-4f54-8850-2c5373b7eac9",
+              "name": "Ludwig van Beethoven",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "71b356c4-44f1-4582-bd57-04543e0445a6"
+        },
+        {
+          "mbid": "825e47c9-858d-4f91-8863-cffd2785ef8b",
+          "position": 11,
+          "number": "11",
+          "name": "33 Variationen über einen Walzer von Diabelli op. 120: Var. 10 Presto",
+          "length_ms": 37373,
+          "artist_credit": [
+            {
+              "artist": "1f9df192-a621-4f54-8850-2c5373b7eac9",
+              "name": "Ludwig van Beethoven",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "67188dd5-3be8-4619-85b7-612db6e4212f"
+        },
+        {
+          "mbid": "f6e80eae-b424-4009-99e4-ea2a485176e7",
+          "position": 12,
+          "number": "12",
+          "name": "33 Variationen über einen Walzer von Diabelli op. 120: Var. 11 Allegretto",
+          "length_ms": 62706,
+          "artist_credit": [
+            {
+              "artist": "1f9df192-a621-4f54-8850-2c5373b7eac9",
+              "name": "Ludwig van Beethoven",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "a4dd616d-ae38-44ef-bd50-b9039ecfd6ac"
+        },
+        {
+          "mbid": "ba2a6de4-f2c1-44ed-9676-cbb0e5f58980",
+          "position": 13,
+          "number": "13",
+          "name": "33 Variationen über einen Walzer von Diabelli op. 120: Var. 12 Un poco più moto",
+          "length_ms": 50093,
+          "artist_credit": [
+            {
+              "artist": "1f9df192-a621-4f54-8850-2c5373b7eac9",
+              "name": "Ludwig van Beethoven",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "99886594-036a-416a-8231-c968253c7a4c"
+        },
+        {
+          "mbid": "5705fa5c-9114-4582-b9c8-15c69c5c6623",
+          "position": 14,
+          "number": "14",
+          "name": "33 Variationen über einen Walzer von Diabelli op. 120: Var. 13 Vivace",
+          "length_ms": 54960,
+          "artist_credit": [
+            {
+              "artist": "1f9df192-a621-4f54-8850-2c5373b7eac9",
+              "name": "Ludwig van Beethoven",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "b080ae49-85fb-40b6-8c22-461b22be7453"
+        },
+        {
+          "mbid": "f1f5a052-0b37-4565-a93b-5c1041a5f397",
+          "position": 15,
+          "number": "15",
+          "name": "33 Variationen über einen Walzer von Diabelli op. 120: Var. 14 Grave e maestoso",
+          "length_ms": 206146,
+          "artist_credit": [
+            {
+              "artist": "1f9df192-a621-4f54-8850-2c5373b7eac9",
+              "name": "Ludwig van Beethoven",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "208c9c54-da50-4d69-85f9-788a2fc536b7"
+        },
+        {
+          "mbid": "8ce4755a-1736-4b5f-99c5-19a9d2cafa94",
+          "position": 16,
+          "number": "16",
+          "name": "33 Variationen über einen Walzer von Diabelli op. 120: Var. 15 Presto scherzando",
+          "length_ms": 35480,
+          "artist_credit": [
+            {
+              "artist": "1f9df192-a621-4f54-8850-2c5373b7eac9",
+              "name": "Ludwig van Beethoven",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "2367f368-e6e2-42e3-9622-063c9a7dc259"
+        },
+        {
+          "mbid": "c32df18b-8a62-4454-84b4-b1ca05779751",
+          "position": 17,
+          "number": "17",
+          "name": "33 Variationen über einen Walzer von Diabelli op. 120: Var. 16 Allegro",
+          "length_ms": 56426,
+          "artist_credit": [
+            {
+              "artist": "1f9df192-a621-4f54-8850-2c5373b7eac9",
+              "name": "Ludwig van Beethoven",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "b33ef674-7da7-4891-ba03-0936c5c47b21"
+        },
+        {
+          "mbid": "c512e50f-23e9-41e1-9b73-e170650f5982",
+          "position": 18,
+          "number": "18",
+          "name": "33 Variationen über einen Walzer von Diabelli op. 120: Var. 17",
+          "length_ms": 58773,
+          "artist_credit": [
+            {
+              "artist": "1f9df192-a621-4f54-8850-2c5373b7eac9",
+              "name": "Ludwig van Beethoven",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "5ff46564-929d-4846-b931-b3f8e1e6a52a"
+        },
+        {
+          "mbid": "e4c810aa-a627-458a-bf8d-2d06f6a2b313",
+          "position": 19,
+          "number": "19",
+          "name": "33 Variationen über einen Walzer von Diabelli op. 120: Var. 18 Poco moderato",
+          "length_ms": 83800,
+          "artist_credit": [
+            {
+              "artist": "1f9df192-a621-4f54-8850-2c5373b7eac9",
+              "name": "Ludwig van Beethoven",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "e7cefa82-debe-42be-89f7-d08d06531ccb"
+        },
+        {
+          "mbid": "95d3eb06-7b34-4f9b-b7d3-37e344cd1e7b",
+          "position": 20,
+          "number": "20",
+          "name": "33 Variationen über einen Walzer von Diabelli op. 120: Var. 19 Presto",
+          "length_ms": 49906,
+          "artist_credit": [
+            {
+              "artist": "1f9df192-a621-4f54-8850-2c5373b7eac9",
+              "name": "Ludwig van Beethoven",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "82ae49ae-d04a-4ba9-8254-75af33fee4e5"
+        },
+        {
+          "mbid": "ea68e2ea-ea62-4746-bb17-ec905492424c",
+          "position": 21,
+          "number": "21",
+          "name": "33 Variationen über einen Walzer von Diabelli op. 120: Var. 20 Andante",
+          "length_ms": 125506,
+          "artist_credit": [
+            {
+              "artist": "1f9df192-a621-4f54-8850-2c5373b7eac9",
+              "name": "Ludwig van Beethoven",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "bf72e47a-f912-437d-b58d-b748200b5100"
+        },
+        {
+          "mbid": "9f6b2029-f392-4c08-bca3-90dba58f504e",
+          "position": 22,
+          "number": "22",
+          "name": "33 Variationen über einen Walzer von Diabelli op. 120: Var. 21 Allegro con brio - Meno allegro",
+          "length_ms": 69186,
+          "artist_credit": [
+            {
+              "artist": "1f9df192-a621-4f54-8850-2c5373b7eac9",
+              "name": "Ludwig van Beethoven",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "5d6a26fc-5e56-4ed1-9f36-6933c494fb7a"
+        },
+        {
+          "mbid": "f06d379d-15f6-43d7-b624-313f425dd8c2",
+          "position": 23,
+          "number": "23",
+          "name": "33 Variationen über einen Walzer von Diabelli op. 120: Var. 22 Allegro molto (alla \"Notte e giorno faticar\" di Mozart)",
+          "length_ms": 50773,
+          "artist_credit": [
+            {
+              "artist": "1f9df192-a621-4f54-8850-2c5373b7eac9",
+              "name": "Ludwig van Beethoven",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "e99053e3-ac30-42ff-b0e0-f02f09738e85"
+        },
+        {
+          "mbid": "40226da9-02f9-4132-b5a7-eff4cecf9629",
+          "position": 24,
+          "number": "24",
+          "name": "33 Variationen über einen Walzer von Diabelli op. 120: Var. 23 Allegro assai",
+          "length_ms": 53853,
+          "artist_credit": [
+            {
+              "artist": "1f9df192-a621-4f54-8850-2c5373b7eac9",
+              "name": "Ludwig van Beethoven",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "b5ef13f8-cac7-4723-ad58-1ab85e435b60"
+        },
+        {
+          "mbid": "59392cb8-fb20-47a0-9a88-5a6c9ebc58ae",
+          "position": 25,
+          "number": "25",
+          "name": "33 Variationen über einen Walzer von Diabelli op. 120: Var. 24 Fughetta. Andante",
+          "length_ms": 168800,
+          "artist_credit": [
+            {
+              "artist": "1f9df192-a621-4f54-8850-2c5373b7eac9",
+              "name": "Ludwig van Beethoven",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "3196dd17-81b6-4f41-92db-9a4606f8594e"
+        },
+        {
+          "mbid": "f20336d7-c281-49d0-be56-ca7409c08aa0",
+          "position": 26,
+          "number": "26",
+          "name": "33 Variationen über einen Walzer von Diabelli op. 120: Var. 25 Allegro",
+          "length_ms": 47186,
+          "artist_credit": [
+            {
+              "artist": "1f9df192-a621-4f54-8850-2c5373b7eac9",
+              "name": "Ludwig van Beethoven",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "dff87a5d-5ede-472f-b834-ca3474aa1cb9"
+        },
+        {
+          "mbid": "657c642c-79d6-48ce-8846-4716c7bd3dcc",
+          "position": 27,
+          "number": "27",
+          "name": "33 Variationen über einen Walzer von Diabelli op. 120: Var. 26",
+          "length_ms": 57440,
+          "artist_credit": [
+            {
+              "artist": "1f9df192-a621-4f54-8850-2c5373b7eac9",
+              "name": "Ludwig van Beethoven",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "64ef8234-aa4f-4fa7-9b33-fc438cbe2277"
+        },
+        {
+          "mbid": "8c09a01a-745f-4b9e-a342-429f9f8abcb1",
+          "position": 28,
+          "number": "28",
+          "name": "33 Variationen über einen Walzer von Diabelli op. 120: Var. 27 Vivace",
+          "length_ms": 54346,
+          "artist_credit": [
+            {
+              "artist": "1f9df192-a621-4f54-8850-2c5373b7eac9",
+              "name": "Ludwig van Beethoven",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "0f29ee08-18a8-4434-a44e-96bfb3e65634"
+        },
+        {
+          "mbid": "c4241616-ea3b-45bc-982a-ffa846581d2c",
+          "position": 29,
+          "number": "29",
+          "name": "33 Variationen über einen Walzer von Diabelli op. 120: Var. 28 Allegro",
+          "length_ms": 59253,
+          "artist_credit": [
+            {
+              "artist": "1f9df192-a621-4f54-8850-2c5373b7eac9",
+              "name": "Ludwig van Beethoven",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "3a9de13b-62b8-4d40-a203-e3564bba1d35"
+        },
+        {
+          "mbid": "9fdc510a-9fd8-4323-b5bb-be591d70c160",
+          "position": 30,
+          "number": "30",
+          "name": "33 Variationen über einen Walzer von Diabelli op. 120: Var. 29 Adagio ma non troppo",
+          "length_ms": 67133,
+          "artist_credit": [
+            {
+              "artist": "1f9df192-a621-4f54-8850-2c5373b7eac9",
+              "name": "Ludwig van Beethoven",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "2b9f02f8-8117-4852-af97-4648ea570304"
+        },
+        {
+          "mbid": "b1b7e40f-8d21-4e89-aab1-0f4d5092ca3c",
+          "position": 31,
+          "number": "31",
+          "name": "33 Variationen über einen Walzer von Diabelli op. 120: Var. 30 Andante, sempre cantabile",
+          "length_ms": 106533,
+          "artist_credit": [
+            {
+              "artist": "1f9df192-a621-4f54-8850-2c5373b7eac9",
+              "name": "Ludwig van Beethoven",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "9d48c8d7-a338-491c-8f02-0546622a7ef2"
+        },
+        {
+          "mbid": "1c05d5f2-6eca-4b60-b049-0e059415c468",
+          "position": 32,
+          "number": "32",
+          "name": "33 Variationen über einen Walzer von Diabelli op. 120: Var. 31 Largo, molto espressivo",
+          "length_ms": 288933,
+          "artist_credit": [
+            {
+              "artist": "1f9df192-a621-4f54-8850-2c5373b7eac9",
+              "name": "Ludwig van Beethoven",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "c682ddc7-0e59-4a65-bd98-4e85d8d9c4fd"
+        },
+        {
+          "mbid": "7e4bb9fa-633a-4ffc-ab9d-59ac3676997e",
+          "position": 33,
+          "number": "33",
+          "name": "33 Variationen über einen Walzer von Diabelli op. 120: Var. 32 Fuga. Allegro",
+          "length_ms": 174426,
+          "artist_credit": [
+            {
+              "artist": "1f9df192-a621-4f54-8850-2c5373b7eac9",
+              "name": "Ludwig van Beethoven",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "209337c2-db3f-4d71-b238-76ee44fc7081"
+        },
+        {
+          "mbid": "0c8f847f-d702-4eb8-941f-43d664cc0fa1",
+          "position": 34,
+          "number": "34",
+          "name": "33 Variationen über einen Walzer von Diabelli op. 120: Var. 33 Tempo di Menuetto, moderato (ma non tirarsi dietro)",
+          "length_ms": 244386,
+          "artist_credit": [
+            {
+              "artist": "1f9df192-a621-4f54-8850-2c5373b7eac9",
+              "name": "Ludwig van Beethoven",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "17c010c7-57d3-4d0e-9b57-fa73cac82313"
+        },
+        {
+          "mbid": "1c2a94a5-0983-4463-a343-d1a53d54d754",
+          "position": 35,
+          "number": "35",
+          "name": "Erläuterungen von Joachim Kaiser mit Musikbeispielen (zu Maurizio Pollini)",
+          "length_ms": 837720,
+          "artist_credit": [
+            {
+              "artist": "1f9df192-a621-4f54-8850-2c5373b7eac9",
+              "name": "Ludwig van Beethoven",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "5f183767-37fb-41e6-a0f8-c1bfc510d063"
+        }
+      ]
+    },
+    {
+      "position": 9,
+      "name": "Wilhelm Kempff spielt Schumann, Brahms",
+      "format": "CD",
+      "tracks": [
+        {
+          "mbid": "01b0fb78-0ed5-403a-944a-80fb6e377c46",
+          "position": 1,
+          "number": "1",
+          "name": "Kreisleriana Op. 16: 1. Äußerst bewegt",
+          "length_ms": 150000,
+          "artist_credit": [
+            {
+              "artist": "3cd3882c-00f8-4362-a0c2-ad89ed248533",
+              "name": "Robert Schumann",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "43b611ed-525c-4111-962c-29451668a043"
+        },
+        {
+          "mbid": "0607030a-6691-4e09-8b20-94f062023497",
+          "position": 2,
+          "number": "2",
+          "name": "Kreisleriana Op. 16: 2. Sehr innig und nicht zu rasch - Intermezzo I: Sehr lebhaft - Intermezzo II: Etwas bewegter - Langsamer (erstes Tempo)",
+          "length_ms": 419000,
+          "artist_credit": [
+            {
+              "artist": "3cd3882c-00f8-4362-a0c2-ad89ed248533",
+              "name": "Robert Schumann",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "4296c0a4-331f-4ca7-bb0c-4eebf5e6bb75"
+        },
+        {
+          "mbid": "06676663-8801-478c-864b-61469e13c859",
+          "position": 3,
+          "number": "3",
+          "name": "Kreisleriana Op. 16: 3. Sehr aufgeregt",
+          "length_ms": 205000,
+          "artist_credit": [
+            {
+              "artist": "3cd3882c-00f8-4362-a0c2-ad89ed248533",
+              "name": "Robert Schumann",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "0d864676-ddca-4141-9a25-0b6a644c055d"
+        },
+        {
+          "mbid": "3deba34c-5da4-444e-ae36-eb4d9d414783",
+          "position": 4,
+          "number": "4",
+          "name": "Kreisleriana Op. 16: 4. Sehr langsam",
+          "length_ms": 220000,
+          "artist_credit": [
+            {
+              "artist": "3cd3882c-00f8-4362-a0c2-ad89ed248533",
+              "name": "Robert Schumann",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "85640c34-4c0e-4f6f-abf1-ccddead196ea"
+        },
+        {
+          "mbid": "1b40398a-d68d-4c54-81ba-f0802f702264",
+          "position": 5,
+          "number": "5",
+          "name": "Kreisleriana Op. 16: 5. Sehr lebhaft",
+          "length_ms": 184000,
+          "artist_credit": [
+            {
+              "artist": "3cd3882c-00f8-4362-a0c2-ad89ed248533",
+              "name": "Robert Schumann",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "cc92b747-add4-409d-9678-aa4a8d293d9b"
+        },
+        {
+          "mbid": "408bbc0d-86f5-45cf-a365-68f410b511fa",
+          "position": 6,
+          "number": "6",
+          "name": "Kreisleriana Op. 16: 6. Sehr langsam",
+          "length_ms": 251000,
+          "artist_credit": [
+            {
+              "artist": "3cd3882c-00f8-4362-a0c2-ad89ed248533",
+              "name": "Robert Schumann",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "925f4016-2254-42f4-8cf0-5128d7508767"
+        },
+        {
+          "mbid": "41c36f07-933d-402f-a261-76047faa4377",
+          "position": 7,
+          "number": "7",
+          "name": "Kreisleriana Op. 16: 7. Sehr rasch",
+          "length_ms": 136000,
+          "artist_credit": [
+            {
+              "artist": "3cd3882c-00f8-4362-a0c2-ad89ed248533",
+              "name": "Robert Schumann",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "0e12b9db-1082-4235-a8ef-99cf064d16b2"
+        },
+        {
+          "mbid": "e48a711f-a090-4756-a4ea-5ec08e9caaed",
+          "position": 8,
+          "number": "8",
+          "name": "Kreisleriana Op. 16: 8. Schnell und spielend",
+          "length_ms": 181000,
+          "artist_credit": [
+            {
+              "artist": "3cd3882c-00f8-4362-a0c2-ad89ed248533",
+              "name": "Robert Schumann",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "651e2b1d-5576-4884-91a9-1e312f669ad9"
+        },
+        {
+          "mbid": "d80bb118-6938-4d2d-b7c5-caf5f10347b2",
+          "position": 9,
+          "number": "9",
+          "name": "Variationen und Fuge über ein Thema von Händel B-dur, Op. 24",
+          "length_ms": 1465000,
+          "artist_credit": [
+            {
+              "artist": "c70d12a2-24fe-4f83-a6e6-57d84f8efb51",
+              "name": "Johannes Brahms",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "2121957d-0038-4a48-aba6-6afce7a56679"
+        },
+        {
+          "mbid": "e6336c66-dcfc-4282-9142-b5a84f3534f6",
+          "position": 10,
+          "number": "10",
+          "name": "Intermezzi Op. 117: Nr. 1 Andante moderato Es-dur",
+          "length_ms": 302000,
+          "artist_credit": [
+            {
+              "artist": "c70d12a2-24fe-4f83-a6e6-57d84f8efb51",
+              "name": "Johannes Brahms",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "799c470b-1a35-4afb-a039-69f61a78c8a2"
+        },
+        {
+          "mbid": "bad5c019-5485-4af3-81d0-7257bd1be8fc",
+          "position": 11,
+          "number": "11",
+          "name": "Intermezzi Op. 117: Nr. 2 Andante non troppo e con molto espressione b-moll",
+          "length_ms": 257000,
+          "artist_credit": [
+            {
+              "artist": "c70d12a2-24fe-4f83-a6e6-57d84f8efb51",
+              "name": "Johannes Brahms",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "530a676f-b615-4d8c-a1c5-24001916f688"
+        },
+        {
+          "mbid": "ec6bb334-daf2-459f-bdf1-5bb2eee5aa42",
+          "position": 12,
+          "number": "12",
+          "name": "Intermezzi Op. 117: Nr. 3 Andante con moto cis-moll",
+          "length_ms": 304000,
+          "artist_credit": [
+            {
+              "artist": "c70d12a2-24fe-4f83-a6e6-57d84f8efb51",
+              "name": "Johannes Brahms",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "4ce43f11-a4ac-4c75-a82b-e5d67ad90eed"
+        },
+        {
+          "mbid": "d7213ff4-d77a-4d1c-b675-e8fd89d1168d",
+          "position": 13,
+          "number": "13",
+          "name": "Erläuterungen von Joachim Kaiser mit Musikbeispielen (zu Wilhelm Kempff)",
+          "length_ms": 714000,
+          "artist_credit": [
+            {
+              "artist": "828bbb36-6458-4d3a-9c10-d067175aea72",
+              "name": "Joachim Kaiser",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "792fad56-c84e-49f3-9bb9-b1e4733c4472"
+        }
+      ]
+    },
+    {
+      "position": 10,
+      "name": "Vladimir Horowitz spielt Scarlatti, Schumann, Mussorgsky",
+      "format": "CD",
+      "tracks": [
+        {
+          "mbid": "9534581f-5349-4b41-9301-801026109543",
+          "position": 1,
+          "number": "1",
+          "name": "Klaviersonate As-dur, L. 186: Allegro",
+          "length_ms": 174000,
+          "artist_credit": [
+            {
+              "artist": "95c7a1d1-5cfd-41d5-99f9-0611262de8e1",
+              "name": "Domenico Scarlatti",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "d884d540-77b0-4366-9edc-8890806f0787"
+        },
+        {
+          "mbid": "68d83068-e97b-4081-8312-5788814a6395",
+          "position": 2,
+          "number": "2",
+          "name": "Klaviersonate f-moll, L. 118: Andante moderato",
+          "length_ms": 209000,
+          "artist_credit": [
+            {
+              "artist": "95c7a1d1-5cfd-41d5-99f9-0611262de8e1",
+              "name": "Domenico Scarlatti",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "275176ce-33ed-4368-b5df-b14c1e008939"
+        },
+        {
+          "mbid": "19c0e8da-0ac6-4e20-9894-5b93563c0f97",
+          "position": 3,
+          "number": "3",
+          "name": "Klaviersonate f-moll, L. 189: Allegro",
+          "length_ms": 124000,
+          "artist_credit": [
+            {
+              "artist": "95c7a1d1-5cfd-41d5-99f9-0611262de8e1",
+              "name": "Domenico Scarlatti",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "54ecc9c4-eb9f-400a-b2ae-b02bdf0e92be"
+        },
+        {
+          "mbid": "f46683b2-808d-4558-9193-1c5d34815c79",
+          "position": 4,
+          "number": "4",
+          "name": "Klaviersonate A-dur, L. 494: Allegro",
+          "length_ms": 141000,
+          "artist_credit": [
+            {
+              "artist": "95c7a1d1-5cfd-41d5-99f9-0611262de8e1",
+              "name": "Domenico Scarlatti",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "9f769f09-fced-4182-b9e3-3dafe90b02f1"
+        },
+        {
+          "mbid": "664a0eaf-474a-4551-b6ab-c2b44dfcd4b9",
+          "position": 5,
+          "number": "5",
+          "name": "Klaviersonate h-moll, L. 33: Andante mosso",
+          "length_ms": 168000,
+          "artist_credit": [
+            {
+              "artist": "95c7a1d1-5cfd-41d5-99f9-0611262de8e1",
+              "name": "Domenico Scarlatti",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "76329d92-21d0-40bd-9967-c5070de095f5"
+        },
+        {
+          "mbid": "508789c6-2598-4bfd-aa99-aaafcc538d33",
+          "position": 6,
+          "number": "6",
+          "name": "Klaviersonate E-dur, L. 224: Allegro molto",
+          "length_ms": 124000,
+          "artist_credit": [
+            {
+              "artist": "95c7a1d1-5cfd-41d5-99f9-0611262de8e1",
+              "name": "Domenico Scarlatti",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "9192f793-b6a1-4f84-bd75-a4dfa2b6261b"
+        },
+        {
+          "mbid": "c86363ee-5c71-422e-b36a-6c5c8690283c",
+          "position": 7,
+          "number": "7",
+          "name": "Humoreske Op. 20: Einfach",
+          "length_ms": 118000,
+          "artist_credit": [
+            {
+              "artist": "3cd3882c-00f8-4362-a0c2-ad89ed248533",
+              "name": "Robert Schumann",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "4a4e94d7-cc1c-4782-88fa-2939702805e2"
+        },
+        {
+          "mbid": "0de8e5d6-5a43-4909-bb04-590fefd3c8e4",
+          "position": 8,
+          "number": "8",
+          "name": "Humoreske Op. 20: Sehr rasch und leicht",
+          "length_ms": 54000,
+          "artist_credit": [
+            {
+              "artist": "3cd3882c-00f8-4362-a0c2-ad89ed248533",
+              "name": "Robert Schumann",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "1d902d01-b335-484c-bd63-7f2ed9eec5c2"
+        },
+        {
+          "mbid": "50cfe74c-0c84-42dc-9581-e113989fe417",
+          "position": 9,
+          "number": "9",
+          "name": "Humoreske Op. 20: Noch rascher",
+          "length_ms": 182000,
+          "artist_credit": [
+            {
+              "artist": "3cd3882c-00f8-4362-a0c2-ad89ed248533",
+              "name": "Robert Schumann",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "b28218ce-f9e8-49f6-93f0-bcc4021f5f47"
+        },
+        {
+          "mbid": "12926205-1351-4018-b532-59558e70a88a",
+          "position": 10,
+          "number": "10",
+          "name": "Humoreske Op. 20: Hastig",
+          "length_ms": 103000,
+          "artist_credit": [
+            {
+              "artist": "3cd3882c-00f8-4362-a0c2-ad89ed248533",
+              "name": "Robert Schumann",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "cd907710-cbd8-4a03-9d7f-9d383b2a092f"
+        },
+        {
+          "mbid": "69460e0f-67a9-46bb-9343-eb03b4c7deda",
+          "position": 11,
+          "number": "11",
+          "name": "Humoreske Op. 20: Nach und nach immer lebhafter und stärker",
+          "length_ms": 128000,
+          "artist_credit": [
+            {
+              "artist": "3cd3882c-00f8-4362-a0c2-ad89ed248533",
+              "name": "Robert Schumann",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "04e47174-76da-47e3-963a-373733e16ca8"
+        },
+        {
+          "mbid": "5240c32e-1d48-4eb6-b0de-624f8224a852",
+          "position": 12,
+          "number": "12",
+          "name": "Humoreske Op. 20: Einfach und zart",
+          "length_ms": 111000,
+          "artist_credit": [
+            {
+              "artist": "3cd3882c-00f8-4362-a0c2-ad89ed248533",
+              "name": "Robert Schumann",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "182669a0-2e6b-447a-8a78-c7f0e748dc0c"
+        },
+        {
+          "mbid": "60285d63-ec91-468d-a8fd-fb91a176102f",
+          "position": 13,
+          "number": "13",
+          "name": "Humoreske Op. 20: Intermezzo",
+          "length_ms": 163000,
+          "artist_credit": [
+            {
+              "artist": "3cd3882c-00f8-4362-a0c2-ad89ed248533",
+              "name": "Robert Schumann",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "ce3ebfca-e705-4865-bff4-2fffe38a60fa"
+        },
+        {
+          "mbid": "cfcfe94e-104f-4f8e-95f3-a3d02dd565c9",
+          "position": 14,
+          "number": "14",
+          "name": "Humoreske Op. 20: Innig",
+          "length_ms": 158000,
+          "artist_credit": [
+            {
+              "artist": "3cd3882c-00f8-4362-a0c2-ad89ed248533",
+              "name": "Robert Schumann",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "9b6c3333-b133-4dd5-a4d1-2adcbfeb3e66"
+        },
+        {
+          "mbid": "021de321-d80a-42b7-8357-24d489f4909f",
+          "position": 15,
+          "number": "15",
+          "name": "Humoreske Op. 20: Sehr lebhaft",
+          "length_ms": 111000,
+          "artist_credit": [
+            {
+              "artist": "3cd3882c-00f8-4362-a0c2-ad89ed248533",
+              "name": "Robert Schumann",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "1d6f0398-d999-47e8-a9e3-c4bba873a79a"
+        },
+        {
+          "mbid": "9bcd7c42-7ea3-4921-bd67-e42d2c7bd095",
+          "position": 16,
+          "number": "16",
+          "name": "Humoreske Op. 20: Mit einigem Pomp",
+          "length_ms": 87000,
+          "artist_credit": [
+            {
+              "artist": "3cd3882c-00f8-4362-a0c2-ad89ed248533",
+              "name": "Robert Schumann",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "b48e6c95-5db8-4304-b688-a35e7d6b0956"
+        },
+        {
+          "mbid": "aea62c79-b951-427b-9e01-1dad37cae85e",
+          "position": 17,
+          "number": "17",
+          "name": "Humoreske Op. 20: Zum Beschluß",
+          "length_ms": 310000,
+          "artist_credit": [
+            {
+              "artist": "3cd3882c-00f8-4362-a0c2-ad89ed248533",
+              "name": "Robert Schumann",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "4f65d860-a581-41d4-8ae7-f69b944be932"
+        },
+        {
+          "mbid": "467b79fe-4f48-4656-a47b-139f9f2c288d",
+          "position": 18,
+          "number": "18",
+          "name": "Bilder einer Ausstellung: Promenade",
+          "length_ms": 90000,
+          "artist_credit": [
+            {
+              "artist": "c1380b12-3909-47d8-a5fd-d20e76123310",
+              "name": "Модест Петрович Мусоргский",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "5dc8a21a-4d24-451f-8bc4-53fd00c794b6"
+        },
+        {
+          "mbid": "0672266f-7416-451e-8993-6b430be5b286",
+          "position": 19,
+          "number": "19",
+          "name": "Bilder einer Ausstellung: Gnomus (Der Gnom)",
+          "length_ms": 150000,
+          "artist_credit": [
+            {
+              "artist": "c1380b12-3909-47d8-a5fd-d20e76123310",
+              "name": "Модест Петрович Мусоргский",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "55bb5d98-8af5-4b03-a7f2-65e944c8f21d"
+        },
+        {
+          "mbid": "12f49917-5939-446f-a03c-ae3a69bc9058",
+          "position": 20,
+          "number": "20",
+          "name": "Bilder einer Ausstellung: Promenade",
+          "length_ms": 50000,
+          "artist_credit": [
+            {
+              "artist": "c1380b12-3909-47d8-a5fd-d20e76123310",
+              "name": "Модест Петрович Мусоргский",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "5bbeea3b-f409-4291-b6da-3b75e908ecf6"
+        },
+        {
+          "mbid": "4ff7823c-7ba7-4682-be5a-15b58d80e3ce",
+          "position": 21,
+          "number": "21",
+          "name": "Bilder einer Ausstellung: Il vecchio castello (Das alte Schloß)",
+          "length_ms": 220000,
+          "artist_credit": [
+            {
+              "artist": "c1380b12-3909-47d8-a5fd-d20e76123310",
+              "name": "Модест Петрович Мусоргский",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "44328c09-09b8-4ded-8503-f5920b7e417c"
+        },
+        {
+          "mbid": "05db90c7-b923-4147-b814-b2afdc6c2d0d",
+          "position": 22,
+          "number": "22",
+          "name": "Bilder einer Ausstellung: Promenade",
+          "length_ms": 32000,
+          "artist_credit": [
+            {
+              "artist": "c1380b12-3909-47d8-a5fd-d20e76123310",
+              "name": "Модест Петрович Мусоргский",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "0a91c7a9-0ec5-4075-8c5c-3cfc6719c685"
+        },
+        {
+          "mbid": "e82ce68e-3265-4e58-8931-c60e98980058",
+          "position": 23,
+          "number": "23",
+          "name": "Bilder einer Ausstellung: Tuileries (Tuilerien)",
+          "length_ms": 63000,
+          "artist_credit": [
+            {
+              "artist": "c1380b12-3909-47d8-a5fd-d20e76123310",
+              "name": "Модест Петрович Мусоргский",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "cbd11ac9-2133-448b-ba6e-5fd8cd7f466a"
+        },
+        {
+          "mbid": "65bd3395-8892-417b-940f-50219960ab26",
+          "position": 24,
+          "number": "24",
+          "name": "Bilder einer Ausstellung: Bydlo",
+          "length_ms": 160000,
+          "artist_credit": [
+            {
+              "artist": "c1380b12-3909-47d8-a5fd-d20e76123310",
+              "name": "Модест Петрович Мусоргский",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "677c49f5-c333-4982-9874-8dd98fe5d213"
+        },
+        {
+          "mbid": "8bc3e019-c54a-4d86-aada-1317621b8e7f",
+          "position": 25,
+          "number": "25",
+          "name": "Bilder einer Ausstellung: Promenade",
+          "length_ms": 35000,
+          "artist_credit": [
+            {
+              "artist": "c1380b12-3909-47d8-a5fd-d20e76123310",
+              "name": "Модест Петрович Мусоргский",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "9a215fa7-980b-4460-b893-b55f7ac80d04"
+        },
+        {
+          "mbid": "2f5d1adf-c20e-4474-b673-872bc5ad7890",
+          "position": 26,
+          "number": "26",
+          "name": "Bilder einer Ausstellung: Ballet des Pouissins dans leur coques (Balett der Küchlein in ihren Eierschalen)",
+          "length_ms": 79000,
+          "artist_credit": [
+            {
+              "artist": "c1380b12-3909-47d8-a5fd-d20e76123310",
+              "name": "Модест Петрович Мусоргский",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "48b3452f-a96b-4738-909f-f3c983fbf241"
+        },
+        {
+          "mbid": "fa2a4693-e085-4597-ac45-38b0167f683e",
+          "position": 27,
+          "number": "27",
+          "name": "Bilder einer Ausstellung: Samuel Goldenberg et Schmuyle",
+          "length_ms": 133000,
+          "artist_credit": [
+            {
+              "artist": "c1380b12-3909-47d8-a5fd-d20e76123310",
+              "name": "Модест Петрович Мусоргский",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "3573332c-71a9-489e-bd8f-b58c9e23eca1"
+        },
+        {
+          "mbid": "2c5fda25-7487-482e-8fda-908238731935",
+          "position": 28,
+          "number": "28",
+          "name": "Bilder einer Ausstellung: Limoges. Le marché (Der Marktplatz von Limoges)",
+          "length_ms": 81000,
+          "artist_credit": [
+            {
+              "artist": "c1380b12-3909-47d8-a5fd-d20e76123310",
+              "name": "Модест Петрович Мусоргский",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "3437aae6-43f3-4a05-986c-708e4aad3f42"
+        },
+        {
+          "mbid": "e0bc9370-b5c1-4faa-bb6c-052a94df19f1",
+          "position": 29,
+          "number": "29",
+          "name": "Bilder einer Ausstellung: Catacombae. Sepulcrum Romanum (Römisches Grab in den Katakomben)",
+          "length_ms": 75000,
+          "artist_credit": [
+            {
+              "artist": "c1380b12-3909-47d8-a5fd-d20e76123310",
+              "name": "Модест Петрович Мусоргский",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "6854bea5-79a7-47aa-89bc-4075ececcc61"
+        },
+        {
+          "mbid": "868d6d17-db71-487b-a19a-2e9bd2fb07fd",
+          "position": 30,
+          "number": "30",
+          "name": "Bilder einer Ausstellung: Com mortuis in lingua mortua (Mit den Toten in der Sprache der Toten)",
+          "length_ms": 143000,
+          "artist_credit": [
+            {
+              "artist": "c1380b12-3909-47d8-a5fd-d20e76123310",
+              "name": "Модест Петрович Мусоргский",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "36ed8ba1-3b7c-48d4-a4fe-2dbdcfc1f96d"
+        },
+        {
+          "mbid": "fbed99a0-9d8d-47f1-928b-f105a37494cd",
+          "position": 31,
+          "number": "31",
+          "name": "Bilder einer Ausstellung: La cabane sur des pattes de poule (Die Hütte auf Hühnerkrallen)",
+          "length_ms": 203000,
+          "artist_credit": [
+            {
+              "artist": "c1380b12-3909-47d8-a5fd-d20e76123310",
+              "name": "Модест Петрович Мусоргский",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "52cb63ba-6da3-47be-9f41-b300edaadb75"
+        },
+        {
+          "mbid": "31b9d791-23a7-4ce9-b364-3637c3b2cd5c",
+          "position": 32,
+          "number": "32",
+          "name": "Bilder einer Ausstellung: La grande porte de Kiev (Das große Tor von Kiew)",
+          "length_ms": 253000,
+          "artist_credit": [
+            {
+              "artist": "c1380b12-3909-47d8-a5fd-d20e76123310",
+              "name": "Модест Петрович Мусоргский",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "5c5b76ed-ddf2-4619-b4ab-e75202eafd91"
+        }
+      ]
+    },
+    {
+      "position": 11,
+      "name": "Vladimir Horowitz spielt Tchaikovsky, Liszt",
+      "format": "CD",
+      "tracks": [
+        {
+          "mbid": "3d87b2e9-c3c0-42f1-aec1-a3b84cb37495",
+          "position": 1,
+          "number": "1",
+          "name": "Klavierkonzert Nr. 1 b-moll, Op. 23: Allegro non troppo e molto maestoso",
+          "length_ms": 1058000,
+          "artist_credit": [
+            {
+              "artist": "9ddd7abc-9e1b-471d-8031-583bc6bc8be9",
+              "name": "Пётр Ильич Чайковский",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "31186a0b-68c9-4f5c-b6d0-6be808b13cba"
+        },
+        {
+          "mbid": "d753f665-c46d-4ae4-9e6a-e6081bf36b65",
+          "position": 2,
+          "number": "2",
+          "name": "Klavierkonzert Nr. 1 b-moll, Op. 23: Andantino semplice",
+          "length_ms": 349000,
+          "artist_credit": [
+            {
+              "artist": "9ddd7abc-9e1b-471d-8031-583bc6bc8be9",
+              "name": "Пётр Ильич Чайковский",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "b309e88e-99f9-4e23-9e15-97004be54af8"
+        },
+        {
+          "mbid": "44608489-ed4d-4d31-8980-4075a07351a3",
+          "position": 3,
+          "number": "3",
+          "name": "Klavierkonzert Nr. 1 b-moll, Op. 23: Allegro con fuoco",
+          "length_ms": 368000,
+          "artist_credit": [
+            {
+              "artist": "9ddd7abc-9e1b-471d-8031-583bc6bc8be9",
+              "name": "Пётр Ильич Чайковский",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "9da47e1f-0445-4c5d-a83e-a0ec276953e9"
+        },
+        {
+          "mbid": "51a76e52-e34f-4743-b78a-55b9773a114c",
+          "position": 4,
+          "number": "4",
+          "name": "Ungarische Rhapsodie Nr. 2",
+          "length_ms": 541000,
+          "artist_credit": [
+            {
+              "artist": "2cd475bb-1abd-40c4-9904-6d4b691c752c",
+              "name": "Franz Liszt",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "7b196690-b77f-43ee-85cf-22e9e63a99a8"
+        },
+        {
+          "mbid": "df7caba1-873d-433b-8938-fe8503ba42b0",
+          "position": 5,
+          "number": "5",
+          "name": "Au bord d`une source (Nr. 4 aus: Années de pèlerinage, Première anné: Suisse)",
+          "length_ms": 207000,
+          "artist_credit": [
+            {
+              "artist": "2cd475bb-1abd-40c4-9904-6d4b691c752c",
+              "name": "Franz Liszt",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "1ff2b75d-bc67-4602-99b4-5cb73c6c9353"
+        },
+        {
+          "mbid": "c9368b1e-3dba-419c-a4e3-026c03180b70",
+          "position": 6,
+          "number": "6",
+          "name": "Erläuterungen von Joachim Kaiser mit Musikbeispielen (zu Vladimir Horowitz)",
+          "length_ms": 619000,
+          "artist_credit": [
+            {
+              "artist": "828bbb36-6458-4d3a-9c10-d067175aea72",
+              "name": "Joachim Kaiser",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "091a34f4-a63e-423a-824e-045b2b998e20"
+        }
+      ]
+    },
+    {
+      "position": 12,
+      "name": "Daniel Barenboim spielt Beethoven, Mendelssohn",
+      "format": "CD",
+      "tracks": [
+        {
+          "mbid": "a7be56aa-a5ec-4b1e-8848-8c81aa593af8",
+          "position": 1,
+          "number": "1",
+          "name": "Klaviersonate Nr. 27 e-moll, Op. 90: I. Mit Lebhaftigkeit und durchaus mit Empfindung und Ausdruck",
+          "length_ms": 372000,
+          "artist_credit": [
+            {
+              "artist": "1f9df192-a621-4f54-8850-2c5373b7eac9",
+              "name": "Ludwig van Beethoven",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "48858819-a534-4969-a8f7-3c514efe8cf5"
+        },
+        {
+          "mbid": "edd6a565-d5db-412a-a448-6e40fb0e8f01",
+          "position": 2,
+          "number": "2",
+          "name": "Klaviersonate Nr. 27 e-moll, Op. 90: II. Nicht zu geschwind und sehr singbar vorzutragen",
+          "length_ms": 486000,
+          "artist_credit": [
+            {
+              "artist": "1f9df192-a621-4f54-8850-2c5373b7eac9",
+              "name": "Ludwig van Beethoven",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "b331ce18-1df3-4bd2-a19e-b03b88a8f4dc"
+        },
+        {
+          "mbid": "bb61bb6d-006d-4024-a0ab-db017439c307",
+          "position": 3,
+          "number": "3",
+          "name": "Lieder ohne Worte Auswahl aus Op. 19: Nr. 1 E-dur",
+          "length_ms": 184000,
+          "artist_credit": [
+            {
+              "artist": "0e85eb79-1c05-44ba-827c-7b259a3d941a",
+              "name": "Felix Mendelssohn",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "8caa39b7-c25a-446d-8660-09b10d63a418"
+        },
+        {
+          "mbid": "e98fb8bb-e749-4154-8747-10343c1a3cb5",
+          "position": 4,
+          "number": "4",
+          "name": "Lieder ohne Worte Auswahl aus Op. 19: Nr. 2 a-moll",
+          "length_ms": 139000,
+          "artist_credit": [
+            {
+              "artist": "0e85eb79-1c05-44ba-827c-7b259a3d941a",
+              "name": "Felix Mendelssohn",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "840c3594-b47f-481f-bbc2-6a2e43b3dfcb"
+        },
+        {
+          "mbid": "889e3523-710d-43f1-9ccd-32c35dcdec95",
+          "position": 5,
+          "number": "5",
+          "name": "Lieder ohne Worte Auswahl aus Op. 19: Nr. 3 A-dur \"Jägerlied\"",
+          "length_ms": 129000,
+          "artist_credit": [
+            {
+              "artist": "0e85eb79-1c05-44ba-827c-7b259a3d941a",
+              "name": "Felix Mendelssohn",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "65dacd6f-e385-4c17-a8f1-5d45ca08ea7f"
+        },
+        {
+          "mbid": "19139969-fcd4-4394-8795-a748dd102a06",
+          "position": 6,
+          "number": "6",
+          "name": "Lieder ohne Worte Auswahl aus Op. 19: Nr. 4 A-dur",
+          "length_ms": 122000,
+          "artist_credit": [
+            {
+              "artist": "0e85eb79-1c05-44ba-827c-7b259a3d941a",
+              "name": "Felix Mendelssohn",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "39f562a0-2087-430d-a5a8-59072dd6dd3d"
+        },
+        {
+          "mbid": "f3d15aa1-463f-46cd-a03e-ff46c63f4870",
+          "position": 7,
+          "number": "7",
+          "name": "Lieder ohne Worte Auswahl aus Op. 19: Nr. 5 fis-moll",
+          "length_ms": 181000,
+          "artist_credit": [
+            {
+              "artist": "0e85eb79-1c05-44ba-827c-7b259a3d941a",
+              "name": "Felix Mendelssohn",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "440f7a2f-7d08-4560-afa9-85e70d1bbbc2"
+        },
+        {
+          "mbid": "4ceb33ff-b8cf-43db-974d-2cd3e9277410",
+          "position": 8,
+          "number": "8",
+          "name": "Lieder ohne Worte Auswahl aus Op. 30: Nr. 2 b-moll",
+          "length_ms": 115000,
+          "artist_credit": [
+            {
+              "artist": "0e85eb79-1c05-44ba-827c-7b259a3d941a",
+              "name": "Felix Mendelssohn",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "08ecf867-fa3a-4ec3-9acf-7e66563ac276"
+        },
+        {
+          "mbid": "6e8f0646-add8-4c81-852c-76fbe804fc65",
+          "position": 9,
+          "number": "9",
+          "name": "Lieder ohne Worte Auswahl aus Op. 30: Nr. 6 fis-moll",
+          "length_ms": 175000,
+          "artist_credit": [
+            {
+              "artist": "0e85eb79-1c05-44ba-827c-7b259a3d941a",
+              "name": "Felix Mendelssohn",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "f3e15ef7-6d78-4f3c-b5bc-33cc3f026f76"
+        },
+        {
+          "mbid": "7f637d93-f66c-476e-be49-2b0814a9d9b5",
+          "position": 10,
+          "number": "10",
+          "name": "Lieder ohne Worte Auswahl aus Op. 38: Nr. 2 c-moll",
+          "length_ms": 111000,
+          "artist_credit": [
+            {
+              "artist": "0e85eb79-1c05-44ba-827c-7b259a3d941a",
+              "name": "Felix Mendelssohn",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "48e5c795-bc99-4239-b07d-7d144673aec7"
+        },
+        {
+          "mbid": "7b402c00-3af8-4edf-9371-9d8a4c48739d",
+          "position": 11,
+          "number": "11",
+          "name": "Lieder ohne Worte Auswahl aus Op. 38: Nr. 4 A-dur",
+          "length_ms": 145000,
+          "artist_credit": [
+            {
+              "artist": "0e85eb79-1c05-44ba-827c-7b259a3d941a",
+              "name": "Felix Mendelssohn",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "e4450913-7c55-4aad-a79d-965dcd56f77b"
+        },
+        {
+          "mbid": "fe4d4c55-8036-4c92-a7f2-7a621837172e",
+          "position": 12,
+          "number": "12",
+          "name": "Lieder ohne Worte Auswahl aus Op. 38: Nr. 5 a-moll",
+          "length_ms": 135000,
+          "artist_credit": [
+            {
+              "artist": "0e85eb79-1c05-44ba-827c-7b259a3d941a",
+              "name": "Felix Mendelssohn",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "7b732cb8-6bad-4bb3-8a01-d52d56e7dd26"
+        },
+        {
+          "mbid": "5bfec069-8c3f-4789-abaa-567f1fec72ae",
+          "position": 13,
+          "number": "13",
+          "name": "Lieder ohne Worte Auswahl aus Op. 38: Nr. 6 As-dur \"Duetto\"",
+          "length_ms": 133000,
+          "artist_credit": [
+            {
+              "artist": "0e85eb79-1c05-44ba-827c-7b259a3d941a",
+              "name": "Felix Mendelssohn",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "6bae442a-c392-4e5d-b738-5aebbbaa793b"
+        },
+        {
+          "mbid": "5136bb7f-0645-4bbb-8f23-1f7da31dffce",
+          "position": 14,
+          "number": "14",
+          "name": "Lieder ohne Worte Auswahl aus Op. 53: Nr. 5 a-moll \"Volkslied\"",
+          "length_ms": 164000,
+          "artist_credit": [
+            {
+              "artist": "0e85eb79-1c05-44ba-827c-7b259a3d941a",
+              "name": "Felix Mendelssohn",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "5b0f7c62-2079-4386-8aba-ed607bc55d2e"
+        },
+        {
+          "mbid": "5ce06f8d-b7ba-4ede-93a6-f57d520d458d",
+          "position": 15,
+          "number": "15",
+          "name": "Lieder ohne Worte Auswahl aus Op. 62: Nr. 1 G-dur",
+          "length_ms": 119000,
+          "artist_credit": [
+            {
+              "artist": "0e85eb79-1c05-44ba-827c-7b259a3d941a",
+              "name": "Felix Mendelssohn",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "ff427b7b-fc30-42dd-b832-146285496b7b"
+        },
+        {
+          "mbid": "a1e7a129-7253-46b1-824f-978b04d1103b",
+          "position": 16,
+          "number": "16",
+          "name": "Lieder ohne Worte Auswahl aus Op. 62: Nr. 2 B-dur",
+          "length_ms": 96000,
+          "artist_credit": [
+            {
+              "artist": "0e85eb79-1c05-44ba-827c-7b259a3d941a",
+              "name": "Felix Mendelssohn",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "c20fc6fe-8abd-4f72-906e-069220e729f9"
+        },
+        {
+          "mbid": "90080976-bd6b-481f-ab48-c76f9fa97ec5",
+          "position": 17,
+          "number": "17",
+          "name": "Lieder ohne Worte Auswahl aus Op. 62: Nr. 3 e-moll \"Trauermarsch\"",
+          "length_ms": 168000,
+          "artist_credit": [
+            {
+              "artist": "0e85eb79-1c05-44ba-827c-7b259a3d941a",
+              "name": "Felix Mendelssohn",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "d465bc98-92f5-4ad6-a7d0-740a5d8c9ac3"
+        },
+        {
+          "mbid": "d8981ad7-f690-481d-8fa7-010ac66725bb",
+          "position": 18,
+          "number": "18",
+          "name": "Lieder ohne Worte Auswahl aus Op. 62: Nr. 4 G-dur",
+          "length_ms": 85000,
+          "artist_credit": [
+            {
+              "artist": "0e85eb79-1c05-44ba-827c-7b259a3d941a",
+              "name": "Felix Mendelssohn",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "6ea04116-1cd2-41fe-a2d3-55c8148330ab"
+        },
+        {
+          "mbid": "0857f54d-ca10-454d-91c2-172fabc78500",
+          "position": 19,
+          "number": "19",
+          "name": "Lieder ohne Worte Auswahl aus Op. 62: Nr. 5 a-moll \"Venezianisches Gondellied\"",
+          "length_ms": 169000,
+          "artist_credit": [
+            {
+              "artist": "0e85eb79-1c05-44ba-827c-7b259a3d941a",
+              "name": "Felix Mendelssohn",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "776dcf86-1c56-44e9-9426-38c7d593b48b"
+        },
+        {
+          "mbid": "d5bb8a7a-ef89-4c40-a261-a3a569f119ae",
+          "position": 20,
+          "number": "20",
+          "name": "Lieder ohne Worte Auswahl aus Op. 62: Nr. 6 A-dur \"Frühlingslied\"",
+          "length_ms": 126000,
+          "artist_credit": [
+            {
+              "artist": "0e85eb79-1c05-44ba-827c-7b259a3d941a",
+              "name": "Felix Mendelssohn",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "2ef42957-22b9-4acc-a61b-3c372606446d"
+        },
+        {
+          "mbid": "e4c76aaf-1d53-47ac-8cb5-e59cec6517ba",
+          "position": 21,
+          "number": "21",
+          "name": "Lieder ohne Worte Auswahl aus Op. 67: Nr. 1 Es-dur",
+          "length_ms": 144000,
+          "artist_credit": [
+            {
+              "artist": "0e85eb79-1c05-44ba-827c-7b259a3d941a",
+              "name": "Felix Mendelssohn",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "fa71d475-fb70-4af2-825c-a92ab386a3dc"
+        },
+        {
+          "mbid": "54fc1b1b-83e7-428e-a2e3-b501ce9e7ae3",
+          "position": 22,
+          "number": "22",
+          "name": "Lieder ohne Worte Auswahl aus Op. 67: Nr. 2 fis-moll",
+          "length_ms": 128000,
+          "artist_credit": [
+            {
+              "artist": "0e85eb79-1c05-44ba-827c-7b259a3d941a",
+              "name": "Felix Mendelssohn",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "01a1ad5b-1dc2-46ea-8765-c8f5aa7a9957"
+        },
+        {
+          "mbid": "fb060a35-b4cb-4167-af01-717efd20f8a1",
+          "position": 23,
+          "number": "23",
+          "name": "Lieder ohne Worte Auswahl aus Op. 67: Nr. 3 B-dur",
+          "length_ms": 161000,
+          "artist_credit": [
+            {
+              "artist": "0e85eb79-1c05-44ba-827c-7b259a3d941a",
+              "name": "Felix Mendelssohn",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "caff8118-d5d6-45f8-a758-d53479cab779"
+        },
+        {
+          "mbid": "1b34634f-c80e-4bb2-a070-6528ddc9622a",
+          "position": 24,
+          "number": "24",
+          "name": "Lieder ohne Worte Auswahl aus Op. 67: Nr. 4 C-dur \"Spinnerlied\"",
+          "length_ms": 114000,
+          "artist_credit": [
+            {
+              "artist": "0e85eb79-1c05-44ba-827c-7b259a3d941a",
+              "name": "Felix Mendelssohn",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "28b915fe-8ae7-4728-9b0a-7ee228c5b46c"
+        },
+        {
+          "mbid": "df635b2b-8808-42e6-8013-cb672ac9b945",
+          "position": 25,
+          "number": "25",
+          "name": "Erläuterungen von Joachim Kaiser mit Musikbeispielen (zu Daniel Barenboim)",
+          "length_ms": 819000,
+          "artist_credit": [
+            {
+              "artist": "828bbb36-6458-4d3a-9c10-d067175aea72",
+              "name": "Joachim Kaiser",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "c9fb1a92-fb9b-43d8-b225-83472756b1f6"
+        }
+      ]
+    },
+    {
+      "position": 13,
+      "name": "Arturo Benedetti Michelangeli spielt Chopin, Brahms, Debussy, Ravel",
+      "format": "CD",
+      "tracks": [
+        {
+          "mbid": "15e964e5-ddc0-41c5-a5c3-a08641741ccf",
+          "position": 1,
+          "number": "1",
+          "name": "Mazurka f-moll, Op. 68 Nr. 4",
+          "length_ms": 222000,
+          "artist_credit": [
+            {
+              "artist": "09ff1fe8-d61c-4b98-bb82-18487c74d7b7",
+              "name": "Frédéric Chopin",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "12564a5d-54fc-4629-98d4-b36a8b295110"
+        },
+        {
+          "mbid": "049d6d1d-6fe9-4484-bb4f-40082fb9c384",
+          "position": 2,
+          "number": "2",
+          "name": "Paganini-Variationen Op. 35",
+          "length_ms": 997000,
+          "artist_credit": [
+            {
+              "artist": "c70d12a2-24fe-4f83-a6e6-57d84f8efb51",
+              "name": "Johannes Brahms",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "dea86d0e-798f-4456-a5f2-c9a776baeda2"
+        },
+        {
+          "mbid": "bf034c0f-1bd0-41dd-845d-a57a37c584b3",
+          "position": 3,
+          "number": "3",
+          "name": "Images Heft 1: Reflets dans l`eau (Andantino molto)",
+          "length_ms": 293000,
+          "artist_credit": [
+            {
+              "artist": "be50643c-0377-4968-b48c-47e06b2e2a3b",
+              "name": "Claude Debussy",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "23f2acec-a6b2-4a68-a054-66a95fcefa5c"
+        },
+        {
+          "mbid": "0646dd81-40c1-4c53-ba9d-36b858744e58",
+          "position": 4,
+          "number": "4",
+          "name": "Images Heft 1: Hommage à Rameau (Lent et grave)",
+          "length_ms": 391000,
+          "artist_credit": [
+            {
+              "artist": "be50643c-0377-4968-b48c-47e06b2e2a3b",
+              "name": "Claude Debussy",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "7babdb8a-cb46-4f59-a37a-48f81432dd15"
+        },
+        {
+          "mbid": "abd16661-1035-446a-9f9c-be79f6e29432",
+          "position": 5,
+          "number": "5",
+          "name": "Images Heft 1: Mouvement (Animé)",
+          "length_ms": 218000,
+          "artist_credit": [
+            {
+              "artist": "be50643c-0377-4968-b48c-47e06b2e2a3b",
+              "name": "Claude Debussy",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "fc760d3e-105b-4dd2-a399-a5cab23ef896"
+        },
+        {
+          "mbid": "3aded155-abe0-43c6-9f1d-4240e0861cde",
+          "position": 6,
+          "number": "6",
+          "name": "Images Heft 2: Cloches à travers les feuilles (Lent)",
+          "length_ms": 262000,
+          "artist_credit": [
+            {
+              "artist": "be50643c-0377-4968-b48c-47e06b2e2a3b",
+              "name": "Claude Debussy",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "3b342aed-5984-4fd0-9a7e-bdc957a33f0c"
+        },
+        {
+          "mbid": "f509eefa-4505-423a-b45b-8bd714500ab7",
+          "position": 7,
+          "number": "7",
+          "name": "Images Heft 2: Et la lune descend sur le temple qui fut (Lent)",
+          "length_ms": 311000,
+          "artist_credit": [
+            {
+              "artist": "be50643c-0377-4968-b48c-47e06b2e2a3b",
+              "name": "Claude Debussy",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "78f0b3b8-14a6-46f0-a8ca-974b35d0ae01"
+        },
+        {
+          "mbid": "ac4078fe-2374-4b58-9bee-d009723907a8",
+          "position": 8,
+          "number": "8",
+          "name": "Images Heft 2: Poissons d`or (Animé)",
+          "length_ms": 240000,
+          "artist_credit": [
+            {
+              "artist": "be50643c-0377-4968-b48c-47e06b2e2a3b",
+              "name": "Claude Debussy",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "780b3d57-3458-4940-a1e2-3743cadf014e"
+        },
+        {
+          "mbid": "1a0e6de0-b385-4c56-ad39-d7349bb877d9",
+          "position": 9,
+          "number": "9",
+          "name": "Klavierkonzert G-dur: I. Allegramente",
+          "length_ms": 512000,
+          "artist_credit": [
+            {
+              "artist": "6fdd3b3e-1ea6-4da9-8d6f-8f8de01c133a",
+              "name": "Maurice Ravel",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "a1808a48-4e2a-4df5-a627-28b5ae1932d3"
+        },
+        {
+          "mbid": "7c5f0a34-ae4e-49cf-8e46-23a693c5f106",
+          "position": 10,
+          "number": "10",
+          "name": "Klavierkonzert G-dur: II. Adagio assai",
+          "length_ms": 565000,
+          "artist_credit": [
+            {
+              "artist": "6fdd3b3e-1ea6-4da9-8d6f-8f8de01c133a",
+              "name": "Maurice Ravel",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "cdc23c4a-9c60-4f4e-a0e9-abe424c55890"
+        },
+        {
+          "mbid": "5d18bca7-6c5a-4bab-8341-b0f022337e45",
+          "position": 11,
+          "number": "11",
+          "name": "Klavierkonzert G-dur: III. Presto",
+          "length_ms": 230000,
+          "artist_credit": [
+            {
+              "artist": "6fdd3b3e-1ea6-4da9-8d6f-8f8de01c133a",
+              "name": "Maurice Ravel",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "d22e3e7f-3786-4a13-b2f0-86ca70d0d098"
+        },
+        {
+          "mbid": "bcb3eb76-6882-4484-bebb-634c928c411c",
+          "position": 12,
+          "number": "12",
+          "name": "Erläuterungen von Joachim Kaiser mit Musikbeispielen (zu Arturo Benedetti Michelangeli)",
+          "length_ms": 384000,
+          "artist_credit": [
+            {
+              "artist": "828bbb36-6458-4d3a-9c10-d067175aea72",
+              "name": "Joachim Kaiser",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "ab2c7e4c-f214-4eea-9bdd-f9966f3dd3cc"
+        }
+      ]
+    },
+    {
+      "position": 14,
+      "name": "Alfred Brendel spielt Haydn, Mozart",
+      "format": "CD",
+      "tracks": [
+        {
+          "mbid": "5f674aa1-55e3-493d-b584-ce58c811ddf3",
+          "position": 1,
+          "number": "1",
+          "name": "Klaviersonate Es-dur, Hob. XVI: 52: I. Allegro",
+          "length_ms": 498000,
+          "artist_credit": [
+            {
+              "artist": "c130b0fb-5dce-449d-9f40-1437f889f7fe",
+              "name": "Joseph Haydn",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "18640970-593d-4ec0-a199-c393a833eb55"
+        },
+        {
+          "mbid": "eda902f2-b6c0-4912-8778-a74b3f9b1a83",
+          "position": 2,
+          "number": "2",
+          "name": "Klaviersonate Es-dur, Hob. XVI: 52: II. Adagio",
+          "length_ms": 461000,
+          "artist_credit": [
+            {
+              "artist": "c130b0fb-5dce-449d-9f40-1437f889f7fe",
+              "name": "Joseph Haydn",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "400ed7f0-561b-40be-ae22-aeee412bc503"
+        },
+        {
+          "mbid": "d10d45b5-a71f-4358-8d5b-2a0d1af39f7c",
+          "position": 3,
+          "number": "3",
+          "name": "Klaviersonate Es-dur, Hob. XVI: 52: III. Finale: Presto",
+          "length_ms": 313000,
+          "artist_credit": [
+            {
+              "artist": "c130b0fb-5dce-449d-9f40-1437f889f7fe",
+              "name": "Joseph Haydn",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "499ccf2d-afc3-4f8f-9a06-b956b3691c63"
+        },
+        {
+          "mbid": "b841e0b3-6fbc-4bdd-9cc8-a4cac7d46707",
+          "position": 4,
+          "number": "4",
+          "name": "Klaviersonate Es-dur, Hob. XVI: 37: I. Allegro con brio",
+          "length_ms": 307000,
+          "artist_credit": [
+            {
+              "artist": "c130b0fb-5dce-449d-9f40-1437f889f7fe",
+              "name": "Joseph Haydn",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "4c33975f-14ba-499f-82d9-77b8b146e218"
+        },
+        {
+          "mbid": "e8f0f3e7-f742-4286-8df2-f658dec0bcfb",
+          "position": 5,
+          "number": "5",
+          "name": "Klaviersonate Es-dur, Hob. XVI: 37: II. Largo e sostenuto",
+          "length_ms": 150000,
+          "artist_credit": [
+            {
+              "artist": "c130b0fb-5dce-449d-9f40-1437f889f7fe",
+              "name": "Joseph Haydn",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "969f2803-cebf-4e38-8aca-113c0d278478"
+        },
+        {
+          "mbid": "a6c3abc6-254b-4e2f-94c1-97b8b0301c29",
+          "position": 6,
+          "number": "6",
+          "name": "Klaviersonate Es-dur, Hob. XVI: 37: III. Finale: Presto, ma non troppo",
+          "length_ms": 174000,
+          "artist_credit": [
+            {
+              "artist": "c130b0fb-5dce-449d-9f40-1437f889f7fe",
+              "name": "Joseph Haydn",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "9de1c0e7-c0f2-482c-8498-5c1cb037d26e"
+        },
+        {
+          "mbid": "0dac1dfe-1b87-481c-83b0-35707fc3b987",
+          "position": 7,
+          "number": "7",
+          "name": "Konzert für Klavier und Orchester Nr. 9 Es-dur \"Jeunehomme\", KV. 271: I. Allegro",
+          "length_ms": 638000,
+          "artist_credit": [
+            {
+              "artist": "b972f589-fb0e-474e-b64a-803b0364fa75",
+              "name": "Wolfgang Amadeus Mozart",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "5f7fc222-b46f-403d-9c10-5029bdca6220"
+        },
+        {
+          "mbid": "50262bbe-6708-4b78-9b37-49f3379bd95f",
+          "position": 8,
+          "number": "8",
+          "name": "Konzert für Klavier und Orchester Nr. 9 Es-dur \"Jeunehomme\", KV. 271: II. Andantino",
+          "length_ms": 780000,
+          "artist_credit": [
+            {
+              "artist": "b972f589-fb0e-474e-b64a-803b0364fa75",
+              "name": "Wolfgang Amadeus Mozart",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "0ff494cc-e4a2-478f-ab7a-b6f6518fa5f5"
+        },
+        {
+          "mbid": "e24e5ac7-3906-4052-ac52-4872a426707c",
+          "position": 9,
+          "number": "9",
+          "name": "Konzert für Klavier und Orchester Nr. 9 Es-dur \"Jeunehomme\", KV. 271: III. Rondo: Presto",
+          "length_ms": 635000,
+          "artist_credit": [
+            {
+              "artist": "b972f589-fb0e-474e-b64a-803b0364fa75",
+              "name": "Wolfgang Amadeus Mozart",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "2025fafb-c2eb-47c3-8a3b-0db84cdd6a7d"
+        }
+      ]
+    },
+    {
+      "position": 15,
+      "name": "Alfred Brendel spielt Beethoven, Schubert",
+      "format": "CD",
+      "tracks": [
+        {
+          "mbid": "65da4178-b32d-49a2-b5d8-a7069b172460",
+          "position": 1,
+          "number": "1",
+          "name": "Klavierkonzert Nr. 4 G-dur, Op. 58: I. Allegro moderato",
+          "length_ms": 1069000,
+          "artist_credit": [
+            {
+              "artist": "1f9df192-a621-4f54-8850-2c5373b7eac9",
+              "name": "Ludwig van Beethoven",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "82247ab1-c057-4bbc-9356-efe4143a3090"
+        },
+        {
+          "mbid": "2b1bf655-1251-4d25-bb08-8ed78234befb",
+          "position": 2,
+          "number": "2",
+          "name": "Klavierkonzert Nr. 4 G-dur, Op. 58: II. Andante con moto",
+          "length_ms": 302000,
+          "artist_credit": [
+            {
+              "artist": "1f9df192-a621-4f54-8850-2c5373b7eac9",
+              "name": "Ludwig van Beethoven",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "d86341be-882c-48ee-9564-0e0911213af9"
+        },
+        {
+          "mbid": "a98d5ab0-498f-47c9-9aec-55e7070ac9c7",
+          "position": 3,
+          "number": "3",
+          "name": "Klavierkonzert Nr. 4 G-dur, Op. 58: III. Rondo: Vivace",
+          "length_ms": 613000,
+          "artist_credit": [
+            {
+              "artist": "1f9df192-a621-4f54-8850-2c5373b7eac9",
+              "name": "Ludwig van Beethoven",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "06a4073c-b7a3-46fc-aac4-e2617dc3be84"
+        },
+        {
+          "mbid": "0cfea58e-6862-43d3-9bae-d34524bba998",
+          "position": 4,
+          "number": "4",
+          "name": "Klaviersonate c-moll, D. 958: I. Allegro",
+          "length_ms": 624000,
+          "artist_credit": [
+            {
+              "artist": "f91e3a88-24ee-4563-8963-fab73d2765ed",
+              "name": "Franz Schubert",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "5b2e142a-10f2-43be-8ff6-29a6648abb13"
+        },
+        {
+          "mbid": "a76de794-a273-4448-9e1f-5691de0248fd",
+          "position": 5,
+          "number": "5",
+          "name": "Klaviersonate c-moll, D. 958: II. Adagio",
+          "length_ms": 492000,
+          "artist_credit": [
+            {
+              "artist": "f91e3a88-24ee-4563-8963-fab73d2765ed",
+              "name": "Franz Schubert",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "23b822db-80d4-47bd-a962-7f39cec8a169"
+        },
+        {
+          "mbid": "9cb3cb3a-bc0f-4f66-adb2-eee48f902471",
+          "position": 6,
+          "number": "6",
+          "name": "Klaviersonate c-moll, D. 958: III. Menuetto: Allegro",
+          "length_ms": 193000,
+          "artist_credit": [
+            {
+              "artist": "f91e3a88-24ee-4563-8963-fab73d2765ed",
+              "name": "Franz Schubert",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "842bc3d6-af14-4dfa-9114-df849a1d9a1c"
+        },
+        {
+          "mbid": "168bd300-d86c-4080-8941-5143bfabc064",
+          "position": 7,
+          "number": "7",
+          "name": "Klaviersonate c-moll, D. 958: IV. Allegro",
+          "length_ms": 546000,
+          "artist_credit": [
+            {
+              "artist": "f91e3a88-24ee-4563-8963-fab73d2765ed",
+              "name": "Franz Schubert",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "087f5390-cb5a-4cfa-be79-31d27cf344ec"
+        },
+        {
+          "mbid": "4bd14f58-c8cc-4c29-881e-d554b18d7528",
+          "position": 8,
+          "number": "8",
+          "name": "Erläuterungen von Joachim Kaiser mit Musikbeispielen (zu Alfred Brendel)",
+          "length_ms": 693000,
+          "artist_credit": [
+            {
+              "artist": "828bbb36-6458-4d3a-9c10-d067175aea72",
+              "name": "Joachim Kaiser",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "113f4546-55d4-4294-ba43-6f398567131f"
+        }
+      ]
+    },
+    {
+      "position": 16,
+      "name": "Dinu Lipatti spielt Mozart, Schumann, Chopin, Bach",
+      "format": "CD",
+      "tracks": [
+        {
+          "mbid": "1b50167b-65f4-4b30-9903-ace62e71159d",
+          "position": 1,
+          "number": "1",
+          "name": "Klaversonate Nr. 8 a-moll, KV. 310: I. Allegro maestoso",
+          "length_ms": 250000,
+          "artist_credit": [
+            {
+              "artist": "b972f589-fb0e-474e-b64a-803b0364fa75",
+              "name": "Wolfgang Amadeus Mozart",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "5df5c94a-a0a7-4deb-8123-95ca4ed7166f"
+        },
+        {
+          "mbid": "734df2d5-295c-471e-8018-24e3ec2371b0",
+          "position": 2,
+          "number": "2",
+          "name": "Klaversonate Nr. 8 a-moll, KV. 310: II. Andante cantabile con espressione",
+          "length_ms": 385000,
+          "artist_credit": [
+            {
+              "artist": "b972f589-fb0e-474e-b64a-803b0364fa75",
+              "name": "Wolfgang Amadeus Mozart",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "2511ee4a-104d-44b6-8645-988fc852cc85"
+        },
+        {
+          "mbid": "e8d915c1-1257-41d4-b6a1-dbbd991e066a",
+          "position": 3,
+          "number": "3",
+          "name": "Klaversonate Nr. 8 a-moll, KV. 310: III. Presto",
+          "length_ms": 176000,
+          "artist_credit": [
+            {
+              "artist": "b972f589-fb0e-474e-b64a-803b0364fa75",
+              "name": "Wolfgang Amadeus Mozart",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "677488ad-bd7a-4592-bebb-408adb3786c2"
+        },
+        {
+          "mbid": "0f177337-f99b-454d-ab5d-e559abfcfc8c",
+          "position": 4,
+          "number": "4",
+          "name": "Klavierkonzert a-moll, op. 54: I. Allegro affettuoso - Andante espressivo - Allegro molto",
+          "length_ms": 867000,
+          "artist_credit": [
+            {
+              "artist": "3cd3882c-00f8-4362-a0c2-ad89ed248533",
+              "name": "Robert Schumann",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "3250430b-c224-496c-ad70-f3b0c94c73e1"
+        },
+        {
+          "mbid": "250a996d-8d5b-4312-9491-0643b5f433a3",
+          "position": 5,
+          "number": "5",
+          "name": "Klavierkonzert a-moll, op. 54: II. Intermezzo: Andantino grazioso",
+          "length_ms": 326000,
+          "artist_credit": [
+            {
+              "artist": "3cd3882c-00f8-4362-a0c2-ad89ed248533",
+              "name": "Robert Schumann",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "71e1f57c-8d64-4e4e-a73d-94a41478dd03"
+        },
+        {
+          "mbid": "93a066d4-8ca2-4eda-b494-916055d57985",
+          "position": 6,
+          "number": "6",
+          "name": "Klavierkonzert a-moll, op. 54: III. Allegro vivace",
+          "length_ms": 597000,
+          "artist_credit": [
+            {
+              "artist": "3cd3882c-00f8-4362-a0c2-ad89ed248533",
+              "name": "Robert Schumann",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "1a156d23-157b-481f-b203-bb11b61f4417"
+        },
+        {
+          "mbid": "e9cf3c98-e10a-4919-8b46-d8a6668cbb45",
+          "position": 7,
+          "number": "7",
+          "name": "Klaversonate Nr. 3 h-moll, op. 58: I. Allegro maestoso",
+          "length_ms": 528000,
+          "artist_credit": [
+            {
+              "artist": "09ff1fe8-d61c-4b98-bb82-18487c74d7b7",
+              "name": "Frédéric Chopin",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "81e537de-bec6-48de-b25c-a0d690ccf56f"
+        },
+        {
+          "mbid": "d863c61c-278f-4eec-9dc0-f5960668984f",
+          "position": 8,
+          "number": "8",
+          "name": "Klaversonate Nr. 3 h-moll, op. 58: II. Scherzo: Molto vivace",
+          "length_ms": 149000,
+          "artist_credit": [
+            {
+              "artist": "09ff1fe8-d61c-4b98-bb82-18487c74d7b7",
+              "name": "Frédéric Chopin",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "161f1399-2289-4e92-9a5d-c8181d8e363c"
+        },
+        {
+          "mbid": "838f96c8-80dd-4d9d-a8fd-ee993f65403f",
+          "position": 9,
+          "number": "9",
+          "name": "Klaversonate Nr. 3 h-moll, op. 58: III. Largo",
+          "length_ms": 527000,
+          "artist_credit": [
+            {
+              "artist": "09ff1fe8-d61c-4b98-bb82-18487c74d7b7",
+              "name": "Frédéric Chopin",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "f529b587-9775-48d4-a066-0d00b5604f6b"
+        },
+        {
+          "mbid": "1f388f0f-60ed-4048-8a5d-aef4581bdadb",
+          "position": 10,
+          "number": "10",
+          "name": "Klaversonate Nr. 3 h-moll, op. 58: IV. Finale: Presto non tanto",
+          "length_ms": 287000,
+          "artist_credit": [
+            {
+              "artist": "09ff1fe8-d61c-4b98-bb82-18487c74d7b7",
+              "name": "Frédéric Chopin",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "00be6e83-dabf-4f3f-a283-8b26c6606082"
+        },
+        {
+          "mbid": "123b99d5-307b-4f7d-9768-61e9a7d5dfa3",
+          "position": 11,
+          "number": "11",
+          "name": "Kantate BWV. 147: Choral “Jesu bleibet meine Freude” (arr. Hess)",
+          "length_ms": 205000,
+          "artist_credit": [
+            {
+              "artist": "24f1766e-9635-4d58-a4d4-9413f9f98a4c",
+              "name": "Johann Sebastian Bach",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "6654aaf3-55c5-4fc4-a4b0-82c1a85fe115"
+        },
+        {
+          "mbid": "36486d6a-9916-4dfb-95f0-497a6f6613eb",
+          "position": 12,
+          "number": "12",
+          "name": "Erläuterungen von Joachim Kaiser mit Musikbeispielen (zu Dinu Lipatti)",
+          "length_ms": 415000,
+          "artist_credit": [
+            {
+              "artist": "828bbb36-6458-4d3a-9c10-d067175aea72",
+              "name": "Joachim Kaiser",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "30d71d6b-00da-4de5-9096-a753872299de"
+        }
+      ]
+    },
+    {
+      "position": 17,
+      "name": "Claudio Arrau spielt Schubert, Schumann",
+      "format": "CD",
+      "tracks": [
+        {
+          "mbid": "6321849d-e40b-4aec-a4e6-90349aa7abf7",
+          "position": 1,
+          "number": "1",
+          "name": "Klaviersonate A-dur, D. 959: I. Allegro",
+          "length_ms": 938000,
+          "artist_credit": [
+            {
+              "artist": "f91e3a88-24ee-4563-8963-fab73d2765ed",
+              "name": "Franz Schubert",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "4b54c3f5-a9d0-4b6f-bc97-66d4a0467910"
+        },
+        {
+          "mbid": "682cb0b7-2f68-4425-9600-ef65a5817f6e",
+          "position": 2,
+          "number": "2",
+          "name": "Klaviersonate A-dur, D. 959: II. Andantino",
+          "length_ms": 536000,
+          "artist_credit": [
+            {
+              "artist": "f91e3a88-24ee-4563-8963-fab73d2765ed",
+              "name": "Franz Schubert",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "e4161258-1716-4534-9c17-813c372d0b6f"
+        },
+        {
+          "mbid": "750dba5d-ddb0-43af-b537-4853d4b32a48",
+          "position": 3,
+          "number": "3",
+          "name": "Klaviersonate A-dur, D. 959: III. Scherzo: Allegro vivace",
+          "length_ms": 349000,
+          "artist_credit": [
+            {
+              "artist": "f91e3a88-24ee-4563-8963-fab73d2765ed",
+              "name": "Franz Schubert",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "9496e1e2-593d-4a11-a336-0efa7d74fd88"
+        },
+        {
+          "mbid": "94197b45-f8bf-4836-ad51-e5f462cdf140",
+          "position": 4,
+          "number": "4",
+          "name": "Klaviersonate A-dur, D. 959: IV. Rondo: Allegretto",
+          "length_ms": 705000,
+          "artist_credit": [
+            {
+              "artist": "f91e3a88-24ee-4563-8963-fab73d2765ed",
+              "name": "Franz Schubert",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "aaa3619a-dd18-4294-a982-82d88de2c5a5"
+        },
+        {
+          "mbid": "5d0585fc-f805-4114-b9a1-689d59e61b41",
+          "position": 5,
+          "number": "5",
+          "name": "Carnaval Op. 9: Préambule",
+          "length_ms": 142000,
+          "artist_credit": [
+            {
+              "artist": "3cd3882c-00f8-4362-a0c2-ad89ed248533",
+              "name": "Robert Schumann",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "976efee3-e013-4bf2-99b2-a76f30ceec35"
+        },
+        {
+          "mbid": "f14dbc1a-62b4-4e1d-acbe-2fd1196106fe",
+          "position": 6,
+          "number": "6",
+          "name": "Carnaval Op. 9: Pierrot",
+          "length_ms": 102000,
+          "artist_credit": [
+            {
+              "artist": "3cd3882c-00f8-4362-a0c2-ad89ed248533",
+              "name": "Robert Schumann",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "19ad1e88-e819-4f22-af3b-b67943f7d148"
+        },
+        {
+          "mbid": "26fe5ac0-e6da-4487-9001-a15a67fc964b",
+          "position": 7,
+          "number": "7",
+          "name": "Carnaval Op. 9: Arlequin",
+          "length_ms": 63000,
+          "artist_credit": [
+            {
+              "artist": "3cd3882c-00f8-4362-a0c2-ad89ed248533",
+              "name": "Robert Schumann",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "db112e75-be5a-451e-9821-38de397072a5"
+        },
+        {
+          "mbid": "c85bc9e3-6582-447e-acd1-258853e5e31b",
+          "position": 8,
+          "number": "8",
+          "name": "Carnaval Op. 9: Valse noble",
+          "length_ms": 117000,
+          "artist_credit": [
+            {
+              "artist": "3cd3882c-00f8-4362-a0c2-ad89ed248533",
+              "name": "Robert Schumann",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "081a8eda-c6ab-4ea2-a51f-948c864a6e1c"
+        },
+        {
+          "mbid": "d6bb0d75-766a-49d4-b60f-ded2051f03a1",
+          "position": 9,
+          "number": "9",
+          "name": "Carnaval Op. 9: Eusebius",
+          "length_ms": 113000,
+          "artist_credit": [
+            {
+              "artist": "3cd3882c-00f8-4362-a0c2-ad89ed248533",
+              "name": "Robert Schumann",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "ea0d0f97-985c-4c49-90bf-dd6d0fa3dd92"
+        },
+        {
+          "mbid": "4a17c53a-8d17-491a-bfe8-f53dca14e090",
+          "position": 10,
+          "number": "10",
+          "name": "Carnaval Op. 9: Florestan",
+          "length_ms": 61000,
+          "artist_credit": [
+            {
+              "artist": "3cd3882c-00f8-4362-a0c2-ad89ed248533",
+              "name": "Robert Schumann",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "8fc10f51-090c-4a56-a695-81c580351d2b"
+        },
+        {
+          "mbid": "e7e6f968-3391-4e8b-aabe-ae02e6973b04",
+          "position": 11,
+          "number": "11",
+          "name": "Carnaval Op. 9: Coquette",
+          "length_ms": 97000,
+          "artist_credit": [
+            {
+              "artist": "3cd3882c-00f8-4362-a0c2-ad89ed248533",
+              "name": "Robert Schumann",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "5c55a790-c7b7-428e-86d9-5c2ffe6c6cec"
+        },
+        {
+          "mbid": "fef674ab-d277-4840-a2af-468f6323ec38",
+          "position": 12,
+          "number": "12",
+          "name": "Carnaval Op. 9: Réplique (Sphinxes)",
+          "length_ms": 52000,
+          "artist_credit": [
+            {
+              "artist": "3cd3882c-00f8-4362-a0c2-ad89ed248533",
+              "name": "Robert Schumann",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "c67b8fbf-7d1a-4ce5-922c-f5a7bc09efc1"
+        },
+        {
+          "mbid": "db2dc23a-9178-4b5a-a371-3415845c037d",
+          "position": 13,
+          "number": "13",
+          "name": "Carnaval Op. 9: Papillons",
+          "length_ms": 46000,
+          "artist_credit": [
+            {
+              "artist": "3cd3882c-00f8-4362-a0c2-ad89ed248533",
+              "name": "Robert Schumann",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "72d3deee-1b63-483d-b1c1-09ca8908f47b"
+        },
+        {
+          "mbid": "8471f0bc-0eb2-492a-bda8-9e68f4214eb4",
+          "position": 14,
+          "number": "14",
+          "name": "Carnaval Op. 9: A.S.C.H.-S.C.H.A (Lettres dansantes)",
+          "length_ms": 66000,
+          "artist_credit": [
+            {
+              "artist": "3cd3882c-00f8-4362-a0c2-ad89ed248533",
+              "name": "Robert Schumann",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "226e2fd5-8000-4193-9fc7-63328f895172"
+        },
+        {
+          "mbid": "6090feb0-2b7b-4b8f-a5b1-65f9a872da55",
+          "position": 15,
+          "number": "15",
+          "name": "Carnaval Op. 9: Chiarina",
+          "length_ms": 82000,
+          "artist_credit": [
+            {
+              "artist": "3cd3882c-00f8-4362-a0c2-ad89ed248533",
+              "name": "Robert Schumann",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "d1e02a78-1ebc-4ac7-990b-feffa8c1446b"
+        },
+        {
+          "mbid": "9d1ce10d-4d46-4898-b846-f518c99865e4",
+          "position": 16,
+          "number": "16",
+          "name": "Carnaval Op. 9: Chopin",
+          "length_ms": 86000,
+          "artist_credit": [
+            {
+              "artist": "3cd3882c-00f8-4362-a0c2-ad89ed248533",
+              "name": "Robert Schumann",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "f8cae407-0058-4000-a48c-7051fd81b559"
+        },
+        {
+          "mbid": "aa2ef29a-2693-49b3-a190-15a830eebaa0",
+          "position": 17,
+          "number": "17",
+          "name": "Carnaval Op. 9: Estrella",
+          "length_ms": 42000,
+          "artist_credit": [
+            {
+              "artist": "3cd3882c-00f8-4362-a0c2-ad89ed248533",
+              "name": "Robert Schumann",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "98e4471e-a477-4f13-a7bd-7e65876f4740"
+        },
+        {
+          "mbid": "3d80697b-c528-4b30-a384-8eb016a99f40",
+          "position": 18,
+          "number": "18",
+          "name": "Carnaval Op. 9: Reconnaissance",
+          "length_ms": 122000,
+          "artist_credit": [
+            {
+              "artist": "3cd3882c-00f8-4362-a0c2-ad89ed248533",
+              "name": "Robert Schumann",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "4fccf0f6-0d97-4319-ad8e-14c48fecde6a"
+        },
+        {
+          "mbid": "ecffe8e8-48a0-45b9-a0e8-f9e31eb83709",
+          "position": 19,
+          "number": "19",
+          "name": "Carnaval Op. 9: Pantalon et Colombine",
+          "length_ms": 58000,
+          "artist_credit": [
+            {
+              "artist": "3cd3882c-00f8-4362-a0c2-ad89ed248533",
+              "name": "Robert Schumann",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "2bdbcd96-c8ae-4693-b9db-d37a1c9a5fd0"
+        },
+        {
+          "mbid": "fcc18822-dc32-4247-be89-1211cb0b24fa",
+          "position": 20,
+          "number": "20",
+          "name": "Carnaval Op. 9: Valse Allemande Paganini (Intermezzo)",
+          "length_ms": 131000,
+          "artist_credit": [
+            {
+              "artist": "3cd3882c-00f8-4362-a0c2-ad89ed248533",
+              "name": "Robert Schumann",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "6cb826f6-6550-48f7-bd3f-947daae3a539"
+        },
+        {
+          "mbid": "cf589dda-57e4-46e1-b8a0-d41be2cb1d86",
+          "position": 21,
+          "number": "21",
+          "name": "Carnaval Op. 9: Aveu",
+          "length_ms": 71000,
+          "artist_credit": [
+            {
+              "artist": "3cd3882c-00f8-4362-a0c2-ad89ed248533",
+              "name": "Robert Schumann",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "902c98c2-cfdb-4a7f-941f-c343e4ddd40d"
+        },
+        {
+          "mbid": "9ea09db1-e5f7-42bf-b205-a5efbafa8784",
+          "position": 22,
+          "number": "22",
+          "name": "Carnaval Op. 9: Promenade",
+          "length_ms": 154000,
+          "artist_credit": [
+            {
+              "artist": "3cd3882c-00f8-4362-a0c2-ad89ed248533",
+              "name": "Robert Schumann",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "3b0771b4-b6c4-4f73-84a3-9ba91828e551"
+        },
+        {
+          "mbid": "a613b406-26b4-40e8-991f-05c4892b0f6b",
+          "position": 23,
+          "number": "23",
+          "name": "Carnaval Op. 9: Pause",
+          "length_ms": 19000,
+          "artist_credit": [
+            {
+              "artist": "3cd3882c-00f8-4362-a0c2-ad89ed248533",
+              "name": "Robert Schumann",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "5d57bfb1-8f0e-49a0-87a0-6c58ef4e9c80"
+        },
+        {
+          "mbid": "0cc704d7-49da-4fa8-9dec-9d760e0269df",
+          "position": 24,
+          "number": "24",
+          "name": "Carnaval Op. 9: Marche des „Davidsbündler“ contre les Philistins",
+          "length_ms": 235000,
+          "artist_credit": [
+            {
+              "artist": "3cd3882c-00f8-4362-a0c2-ad89ed248533",
+              "name": "Robert Schumann",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "81b32d1b-b10c-403c-8be3-71c5c94e4626"
+        },
+        {
+          "mbid": "13440099-4f0e-41b8-9d1f-3b008d6a0631",
+          "position": 25,
+          "number": "25",
+          "name": "Erläuterungen von Joachim Kaiser mit Musikbeispielen (zu Claudio Arrau)",
+          "length_ms": 407000,
+          "artist_credit": [
+            {
+              "artist": "828bbb36-6458-4d3a-9c10-d067175aea72",
+              "name": "Joachim Kaiser",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "75b80ff2-6a66-4929-9e2b-2cec0a7721d7"
+        }
+      ]
+    },
+    {
+      "position": 18,
+      "name": "Solomon spielt Beethoven, Liszt",
+      "format": "CD",
+      "tracks": [
+        {
+          "mbid": "261ba242-fd5a-438a-a8b2-35bce3f9e399",
+          "position": 1,
+          "number": "1",
+          "name": "Klaviersonate Nr. 31 As-dur, Op. 110: I. Moderato cantabile molto espressivo",
+          "length_ms": 426000,
+          "artist_credit": [
+            {
+              "artist": "1f9df192-a621-4f54-8850-2c5373b7eac9",
+              "name": "Ludwig van Beethoven",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "ed698584-b46b-490e-a54c-a9ebc2e24d88"
+        },
+        {
+          "mbid": "2fe7894a-f8f3-45b5-969d-e28f442b5828",
+          "position": 2,
+          "number": "2",
+          "name": "Klaviersonate Nr. 31 As-dur, Op. 110: II. Allegro molto",
+          "length_ms": 117000,
+          "artist_credit": [
+            {
+              "artist": "1f9df192-a621-4f54-8850-2c5373b7eac9",
+              "name": "Ludwig van Beethoven",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "af3fc537-5b29-47ae-b1a6-d4e4ce195857"
+        },
+        {
+          "mbid": "3117b886-8a9e-4b87-9a5a-bd05425b288e",
+          "position": 3,
+          "number": "3",
+          "name": "Klaviersonate Nr. 31 As-dur, Op. 110: III. Adagio ma non troppo - Fuga: Allegro ma non troppo",
+          "length_ms": 646000,
+          "artist_credit": [
+            {
+              "artist": "1f9df192-a621-4f54-8850-2c5373b7eac9",
+              "name": "Ludwig van Beethoven",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "ed927fe5-ecb9-4994-b24d-db578878f157"
+        },
+        {
+          "mbid": "759e4df6-59c4-4a6d-868c-863aa812a8b1",
+          "position": 4,
+          "number": "4",
+          "name": "Klaviersonate Nr. 29 B-dur, Op. 106 „Grosse Sonate für das Hammerklavier“: I. Allegro",
+          "length_ms": 606000,
+          "artist_credit": [
+            {
+              "artist": "1f9df192-a621-4f54-8850-2c5373b7eac9",
+              "name": "Ludwig van Beethoven",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "b6966068-9517-43ea-96c4-646d23b5f847"
+        },
+        {
+          "mbid": "bb0c72b4-4fb4-4fd9-aa0c-4d3635a1bd7f",
+          "position": 5,
+          "number": "5",
+          "name": "Klaviersonate Nr. 29 B-dur, Op. 106 „Grosse Sonate für das Hammerklavier“: II. Scherzo: Assai vivace",
+          "length_ms": 150000,
+          "artist_credit": [
+            {
+              "artist": "1f9df192-a621-4f54-8850-2c5373b7eac9",
+              "name": "Ludwig van Beethoven",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "71e8505f-4531-49db-a8f7-a16dc7808ac4"
+        },
+        {
+          "mbid": "a41477c6-32ac-4e22-b1fb-bf2089c73d95",
+          "position": 6,
+          "number": "6",
+          "name": "Klaviersonate Nr. 29 B-dur, Op. 106 „Grosse Sonate für das Hammerklavier“: III. Adagio sostenuto",
+          "length_ms": 1340000,
+          "artist_credit": [
+            {
+              "artist": "1f9df192-a621-4f54-8850-2c5373b7eac9",
+              "name": "Ludwig van Beethoven",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "1f8377e7-9b27-4fbf-ae45-3c5b2c47d18a"
+        },
+        {
+          "mbid": "a2dd703f-a18f-426a-92c8-e6ef8e93759d",
+          "position": 7,
+          "number": "7",
+          "name": "Klaviersonate Nr. 29 B-dur, Op. 106 „Grosse Sonate für das Hammerklavier“: IV. Largo - Allegro risoluto",
+          "length_ms": 756000,
+          "artist_credit": [
+            {
+              "artist": "1f9df192-a621-4f54-8850-2c5373b7eac9",
+              "name": "Ludwig van Beethoven",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "e3a6e56a-a244-4aaf-8f68-cb1aef1a8e29"
+        },
+        {
+          "mbid": "9779c756-bf75-4f42-8483-384feeb1dc19",
+          "position": 8,
+          "number": "8",
+          "name": "Trois Études de Concert Nr. 2 „La leggierezza“",
+          "length_ms": 269000,
+          "artist_credit": [
+            {
+              "artist": "2cd475bb-1abd-40c4-9904-6d4b691c752c",
+              "name": "Franz Liszt",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "09258cee-f2d2-4fa6-a03e-effecd1d9794"
+        },
+        {
+          "mbid": "e041467d-6ec9-45ab-9030-b18091ce4e07",
+          "position": 9,
+          "number": "9",
+          "name": "Erläuterungen von Joachim Kaiser mit Musikbeispielen (zu Solomon)",
+          "length_ms": 430000,
+          "artist_credit": [
+            {
+              "artist": "828bbb36-6458-4d3a-9c10-d067175aea72",
+              "name": "Joachim Kaiser",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "65fa1a83-cb11-4da2-b9dd-3d92d0464c1d"
+        }
+      ]
+    },
+    {
+      "position": 19,
+      "name": "Glenn Gould spielt Bach, Liszt",
+      "format": "CD",
+      "tracks": [
+        {
+          "mbid": "9e0a25d1-8f6e-4808-900c-ac4878c8be3a",
+          "position": 1,
+          "number": "1",
+          "name": "Italienisches Konzert F-dur, BWV. 971: I. ohne Satzbezeichnung",
+          "length_ms": 250000,
+          "artist_credit": [
+            {
+              "artist": "24f1766e-9635-4d58-a4d4-9413f9f98a4c",
+              "name": "Johann Sebastian Bach",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "0f04cd03-48ea-4298-ba36-e12a68e959ba"
+        },
+        {
+          "mbid": "a8716cd4-4a19-45d3-8516-fc32f37be569",
+          "position": 2,
+          "number": "2",
+          "name": "Italienisches Konzert F-dur, BWV. 971: II. Andante",
+          "length_ms": 356000,
+          "artist_credit": [
+            {
+              "artist": "24f1766e-9635-4d58-a4d4-9413f9f98a4c",
+              "name": "Johann Sebastian Bach",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "2778792a-3f05-4fe9-ae64-c3e5df4b0056"
+        },
+        {
+          "mbid": "39ee0a89-541c-4f95-99fb-0752f434a0f7",
+          "position": 3,
+          "number": "3",
+          "name": "Italienisches Konzert F-dur, BWV. 971: III. Presto",
+          "length_ms": 180000,
+          "artist_credit": [
+            {
+              "artist": "24f1766e-9635-4d58-a4d4-9413f9f98a4c",
+              "name": "Johann Sebastian Bach",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "85161c98-b36c-4623-970c-c75284f6231f"
+        },
+        {
+          "mbid": "7c30ef0c-ba2d-4226-b36c-44da769b0569",
+          "position": 4,
+          "number": "4",
+          "name": "Transcription Symphonie Nr. 5 Ludwig van Bethoven c-moll, Op. 67: I. Allegro con brio",
+          "length_ms": 359000,
+          "artist_credit": [
+            {
+              "artist": "2cd475bb-1abd-40c4-9904-6d4b691c752c",
+              "name": "Franz Liszt",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "2657b74f-b6ea-4f3f-bad5-bca5a2dda95c"
+        },
+        {
+          "mbid": "2b04b47d-532e-4f55-b798-5ee796e0f704",
+          "position": 5,
+          "number": "5",
+          "name": "Transcription Symphonie Nr. 5 Ludwig van Bethoven c-moll, Op. 67: II. Andante con moto",
+          "length_ms": 872000,
+          "artist_credit": [
+            {
+              "artist": "2cd475bb-1abd-40c4-9904-6d4b691c752c",
+              "name": "Franz Liszt",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "632f1625-20a5-4d9b-b0c7-43a89693af2a"
+        },
+        {
+          "mbid": "f2db9154-40b7-47c3-b638-ac298fee2c17",
+          "position": 6,
+          "number": "6",
+          "name": "Transcription Symphonie Nr. 5 Ludwig van Bethoven c-moll, Op. 67: III. Allegro",
+          "length_ms": 420000,
+          "artist_credit": [
+            {
+              "artist": "2cd475bb-1abd-40c4-9904-6d4b691c752c",
+              "name": "Franz Liszt",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "89a66bb6-1bbb-4378-b2a3-77f697b62e79"
+        },
+        {
+          "mbid": "258704f6-3628-48cd-acf8-ae666e011cc3",
+          "position": 7,
+          "number": "7",
+          "name": "Transcription Symphonie Nr. 5 Ludwig van Bethoven c-moll, Op. 67: IV. Allegro",
+          "length_ms": 693000,
+          "artist_credit": [
+            {
+              "artist": "2cd475bb-1abd-40c4-9904-6d4b691c752c",
+              "name": "Franz Liszt",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "d9ffcef1-d6bf-4306-8099-abb1e892bf31"
+        }
+      ]
+    },
+    {
+      "position": 20,
+      "name": "Glenn Gould spielt Brahms, Skrjabin",
+      "format": "CD",
+      "tracks": [
+        {
+          "mbid": "02ad3c90-d6d0-45d7-b03f-6cec1e3482e6",
+          "position": 1,
+          "number": "1",
+          "name": "Vier Balladen, Op. 10 Nr. 1 d-moll „Edward-Ballade“: Andante",
+          "length_ms": 408000,
+          "artist_credit": [
+            {
+              "artist": "c70d12a2-24fe-4f83-a6e6-57d84f8efb51",
+              "name": "Johannes Brahms",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "f23cf1e4-3548-470e-b0fd-55fa90d171ed"
+        },
+        {
+          "mbid": "cda5f78e-3eed-47ca-a6b6-6dc2d9a3aed3",
+          "position": 2,
+          "number": "2",
+          "name": "Vier Balladen, Op. 10 Nr. 2 D-dur: Andante",
+          "length_ms": 514000,
+          "artist_credit": [
+            {
+              "artist": "c70d12a2-24fe-4f83-a6e6-57d84f8efb51",
+              "name": "Johannes Brahms",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "e397703c-0dac-4cb0-88ad-cb3c9b55a973"
+        },
+        {
+          "mbid": "023dcdb1-f532-4721-8bb6-3a3e907836d1",
+          "position": 3,
+          "number": "3",
+          "name": "Vier Balladen, Op. 10 Nr. 3 „Intermezzo“ h-moll: Allegro",
+          "length_ms": 278000,
+          "artist_credit": [
+            {
+              "artist": "c70d12a2-24fe-4f83-a6e6-57d84f8efb51",
+              "name": "Johannes Brahms",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "4ddaf00e-2091-4051-a644-970475f13d45"
+        },
+        {
+          "mbid": "a8d0a950-291e-4e0d-be5d-7b0a93b18b5a",
+          "position": 4,
+          "number": "4",
+          "name": "Vier Balladen, Op. 10 Nr. 4 H-dur: Andante con moto",
+          "length_ms": 578000,
+          "artist_credit": [
+            {
+              "artist": "c70d12a2-24fe-4f83-a6e6-57d84f8efb51",
+              "name": "Johannes Brahms",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "e37ccfa3-fdae-4f6a-a46a-c70d4f7d499e"
+        },
+        {
+          "mbid": "abab3d7b-46f1-4fd5-b843-0223cf1e175b",
+          "position": 5,
+          "number": "5",
+          "name": "Klaviersonate Nr. 3 fis-moll, Op. 23: I. Drammatico",
+          "length_ms": 484000,
+          "artist_credit": [
+            {
+              "artist": "a4eba7b5-aceb-4acf-b297-3c0a3cd42757",
+              "name": "Александр Николаевич Скрябин",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "693e90ac-ce07-4608-9437-f5205a6d3d3e"
+        },
+        {
+          "mbid": "6c7c3601-0f40-412c-81c7-606a78b5671d",
+          "position": 6,
+          "number": "6",
+          "name": "Klaviersonate Nr. 3 fis-moll, Op. 23: II. Allegretto",
+          "length_ms": 167000,
+          "artist_credit": [
+            {
+              "artist": "a4eba7b5-aceb-4acf-b297-3c0a3cd42757",
+              "name": "Александр Николаевич Скрябин",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "853511de-349a-4c7b-b665-eed88a5125d0"
+        },
+        {
+          "mbid": "f078bc25-0c54-4472-84dd-9762c72eaa60",
+          "position": 7,
+          "number": "7",
+          "name": "Klaviersonate Nr. 3 fis-moll, Op. 23: III. Andante - Attacca",
+          "length_ms": 313000,
+          "artist_credit": [
+            {
+              "artist": "a4eba7b5-aceb-4acf-b297-3c0a3cd42757",
+              "name": "Александр Николаевич Скрябин",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "1dd01783-ff91-4cb2-b5ca-80ab3bd1082b"
+        },
+        {
+          "mbid": "b59ac214-4b6a-46e3-8888-e280903d5760",
+          "position": 8,
+          "number": "8",
+          "name": "Klaviersonate Nr. 3 fis-moll, Op. 23: IV. Presto con fuoco - Maestoso",
+          "length_ms": 427000,
+          "artist_credit": [
+            {
+              "artist": "a4eba7b5-aceb-4acf-b297-3c0a3cd42757",
+              "name": "Александр Николаевич Скрябин",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "0dca6a0f-ed67-4dbd-95f2-0898c7ea8f46"
+        },
+        {
+          "mbid": "4a6ded9c-6a20-4d23-b47d-ca3035cfb616",
+          "position": 9,
+          "number": "9",
+          "name": "Erläuterungen von Joachim Kaiser mit Musikbeispielen (zu Glenn Gould)",
+          "length_ms": 784000,
+          "artist_credit": [
+            {
+              "artist": "828bbb36-6458-4d3a-9c10-d067175aea72",
+              "name": "Joachim Kaiser",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "60a55e63-0bb7-4862-a360-b505dc4a3eed"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "mbid": "fa71d475-fb70-4af2-825c-a92ab386a3dc",
+  "name": "Lieder ohne Worte Auswahl aus Op. 67: Nr. 1 Es-dur",
+  "length_ms": 144000,
+  "video": false,
+  "artist_credit": [
+    {
+      "artist": "fac566b2-7a0e-4977-ad92-533f43420975",
+      "name": "Daniel Barenboim",
+      "join_phrase": ""
+    }
+  ],
+  "relationships": [
+    {
+      "type": "instrument",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "fac566b2-7a0e-4977-ad92-533f43420975",
+      "attributes": [
+        {
+          "name": "piano"
+        }
+      ],
+      "begin": "1974",
+      "end": "1974",
+      "ended": true
+    },
+    {
+      "type": "performance",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "81474831-10ae-32a5-b3d0-633a92182d05",
+      "attributes": [],
+      "begin": "1974",
+      "end": "1974",
+      "ended": true
+    }
+  ]
+}

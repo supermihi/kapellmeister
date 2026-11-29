@@ -1,0 +1,121 @@
+{
+  "mbid": "2c3023bb-cb98-3550-8e93-d67f25602059",
+  "name": "Sonata for Piano no. 3 in B minor, op. 58: III. Largo",
+  "languages": [
+    "zxx"
+  ],
+  "attributes": [],
+  "iswcs": [],
+  "aliases": [
+    {
+      "name": "Klaviersonate No. 3 Op. 58 in H-Moll: III. Largo",
+      "sort_name": "Klaviersonate No. 3 Op. 58 in H-Moll: III. Largo",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Piano Sonata No. 3 in B minor, Op. 58: III. Largo",
+      "sort_name": "Piano Sonata No. 3 in B minor, Op. 58: III. Largo",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Piano Sonata No. 3, Op. 58: III. Largo",
+      "sort_name": "Piano Sonata No. 3, Op. 58: III. Largo",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Piano Sonata h-moll, op. 58: III. Largo",
+      "sort_name": "Piano Sonata h-moll, op. 58: III. Largo",
+      "primary": false,
+      "type": "Work name",
+      "ended": false
+    },
+    {
+      "name": "Sonata No. 3 in B minor, Op. 58: III. Largo",
+      "sort_name": "Sonata No. 3 in B minor, Op. 58: III. Largo",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Sonata No. 3, Op. 58: III. Largo",
+      "sort_name": "Sonata No. 3, Op. 58: III. Largo",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Sonate für Klavier nr. 3 H-moll, Op. 58: III. Largo",
+      "sort_name": "Sonate für Klavier nr. 3 H-moll, Op. 58: III. Largo",
+      "primary": false,
+      "type": "Work name",
+      "ended": false
+    },
+    {
+      "name": "Sonate no. 3 en si mineur, op. 58: Largo",
+      "sort_name": "Sonate no. 3 en si mineur, op. 58: Largo",
+      "primary": false,
+      "type": "Work name",
+      "ended": false
+    },
+    {
+      "name": "Sonate n° 3 en si mineur, op. 58 : III. Largo",
+      "sort_name": "Sonate n° 3 en si mineur, op. 58 : III. Largo",
+      "primary": false,
+      "type": "Work name",
+      "ended": false
+    },
+    {
+      "name": "Sónata í h-moll, óp. 58: Largo",
+      "sort_name": "Sónata í h-moll, óp. 58: Largo",
+      "primary": false,
+      "type": "Work name",
+      "ended": false
+    }
+  ],
+  "relationships": [
+    {
+      "type": "based on",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "b8e5fb0a-8f63-4503-9296-6151e1280bf5",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "based on",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "d9aabca8-7240-4183-b394-81960e2d30a4",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "based on",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "e87f0072-bfff-4d1d-a54c-30772e351b81",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "composer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "09ff1fe8-d61c-4b98-bb82-18487c74d7b7",
+      "attributes": [],
+      "begin": "1844",
+      "end": "1844",
+      "ended": true
+    },
+    {
+      "type": "parts",
+      "direction": "backward",
+      "target_type": "work",
+      "target": "2eeca1e5-6ef5-4725-af55-fba234f34528",
+      "attributes": [],
+      "ended": false,
+      "link_order": 3
+    }
+  ]
+}

@@ -1,0 +1,108 @@
+{
+  "mbid": "88a8eaa9-d07b-3b9b-b284-72289e2eeb43",
+  "name": "Sonata for Piano no. 23 in F minor, op. 57 “Appassionata”",
+  "type": "Sonata",
+  "languages": [
+    "zxx"
+  ],
+  "attributes": [
+    {
+      "type": "Key",
+      "value": "F minor"
+    }
+  ],
+  "iswcs": [],
+  "aliases": [
+    {
+      "name": "Piano Sonata No. 23 in F minor, Op. 57 \"Appassionata\"",
+      "sort_name": "Piano Sonata No. 23 in F minor, Op. 57 \"Appassionata\"",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Piano Sonata no. 23 in F minor, op. 57 \"Appassionata\"",
+      "sort_name": "Piano Sonata no. 23 in F minor, op. 57 \"Appassionata\"",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Piano Sonata no. 23 in F minor, op. 57 \"Appassionata\", Ed Returns Home",
+      "sort_name": "Piano Sonata no. 23 in F minor, op. 57 \"Appassionata\", Ed Returns Home",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Sonata, Op. 57 \"Appassionata\" (excerpt)",
+      "sort_name": "Sonata, Op. 57 \"Appassionata\" (excerpt)",
+      "primary": false,
+      "ended": false
+    }
+  ],
+  "relationships": [
+    {
+      "type": "arrangement",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "241f2780-00ad-4658-a4a8-d628301d33d7",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "composer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "1f9df192-a621-4f54-8850-2c5373b7eac9",
+      "attributes": [],
+      "begin": "1804",
+      "end": "1806",
+      "ended": true
+    },
+    {
+      "type": "dedication",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "cb3b89f0-f9d2-4f84-8fae-93978d5b4fde",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "parts",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "810e6450-7e87-329d-9739-687406e80dba",
+      "attributes": [
+        {
+          "name": "movement"
+        }
+      ],
+      "ended": false,
+      "link_order": 3
+    },
+    {
+      "type": "parts",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "8f061e0c-fd76-36ff-8ea0-5c6671e0a183",
+      "attributes": [
+        {
+          "name": "movement"
+        }
+      ],
+      "ended": false,
+      "link_order": 2
+    },
+    {
+      "type": "parts",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "c813b9f9-97c5-3e21-8f99-265c0ecef0b8",
+      "attributes": [
+        {
+          "name": "movement"
+        }
+      ],
+      "ended": false,
+      "link_order": 1
+    }
+  ]
+}

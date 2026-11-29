@@ -1,0 +1,43 @@
+{
+  "mbid": "275176ce-33ed-4368-b5df-b14c1e008939",
+  "name": "Klaviersonate f-moll, L. 118: Andante moderato",
+  "length_ms": 209000,
+  "video": false,
+  "artist_credit": [
+    {
+      "artist": "81269a28-c616-4e87-8942-a6f8e59b68e4",
+      "name": "Vladimir Horowitz",
+      "join_phrase": ""
+    }
+  ],
+  "relationships": [
+    {
+      "type": "instrument",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "81269a28-c616-4e87-8942-a6f8e59b68e4",
+      "attributes": [
+        {
+          "name": "piano"
+        }
+      ],
+      "begin": "1981",
+      "end": "1981",
+      "ended": true
+    },
+    {
+      "type": "performance",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "afc3fc5f-b245-312e-8a5f-5f38d51a6c59",
+      "attributes": [
+        {
+          "name": "live"
+        }
+      ],
+      "begin": "1981",
+      "end": "1981",
+      "ended": true
+    }
+  ]
+}

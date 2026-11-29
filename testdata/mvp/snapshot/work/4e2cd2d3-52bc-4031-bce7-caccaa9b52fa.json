@@ -1,0 +1,138 @@
+{
+  "mbid": "4e2cd2d3-52bc-4031-bce7-caccaa9b52fa",
+  "name": "Études, op. 25",
+  "languages": [
+    "zxx"
+  ],
+  "attributes": [],
+  "iswcs": [],
+  "aliases": [],
+  "relationships": [
+    {
+      "type": "composer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "09ff1fe8-d61c-4b98-bb82-18487c74d7b7",
+      "attributes": [],
+      "begin": "1832",
+      "end": "1836",
+      "ended": true
+    },
+    {
+      "type": "dedication",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "46ec0fca-fd71-4597-ac79-e11adc69da3e",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "parts",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "0a957e8a-0b86-30c5-bfa9-ad095ee43be8",
+      "attributes": [],
+      "ended": false,
+      "link_order": 9
+    },
+    {
+      "type": "parts",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "198affaf-7475-3ea3-adde-0b46f15b2b3d",
+      "attributes": [],
+      "ended": false,
+      "link_order": 1
+    },
+    {
+      "type": "parts",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "299558f7-e25b-3ada-a0d9-b50b1268d326",
+      "attributes": [],
+      "ended": false,
+      "link_order": 10
+    },
+    {
+      "type": "parts",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "33b30b84-b5a7-3a41-9b48-6a1177928dbc",
+      "attributes": [],
+      "ended": false,
+      "link_order": 2
+    },
+    {
+      "type": "parts",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "3420d060-dbe3-33f1-aa57-b342608f94a5",
+      "attributes": [],
+      "ended": false,
+      "link_order": 5
+    },
+    {
+      "type": "parts",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "3946dfe0-7b1e-3bcf-bdab-80193dba31c5",
+      "attributes": [],
+      "ended": false,
+      "link_order": 6
+    },
+    {
+      "type": "parts",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "498da548-4b62-3f3c-9113-03397d9a53df",
+      "attributes": [],
+      "ended": false,
+      "link_order": 3
+    },
+    {
+      "type": "parts",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "551b5d69-11a0-38f3-9b77-944a151500a3",
+      "attributes": [],
+      "ended": false,
+      "link_order": 11
+    },
+    {
+      "type": "parts",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "5867e3c8-4ba7-3349-b8d2-cbab143f59bf",
+      "attributes": [],
+      "ended": false,
+      "link_order": 8
+    },
+    {
+      "type": "parts",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "5b2ad9b8-a992-393f-856a-a06d8b987d17",
+      "attributes": [],
+      "ended": false,
+      "link_order": 7
+    },
+    {
+      "type": "parts",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "5c0a978b-e978-3e04-9cd3-b15bfe3322b6",
+      "attributes": [],
+      "ended": false,
+      "link_order": 4
+    },
+    {
+      "type": "parts",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "bdaa998e-7f20-3b63-9c94-4967645affa7",
+      "attributes": [],
+      "ended": false,
+      "link_order": 12
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "mbid": "68823baf-2729-3057-8972-bbe948ddc585",
+  "name": "Twist & Crawl",
+  "languages": [],
+  "attributes": [],
+  "iswcs": [],
+  "aliases": [
+    {
+      "name": "Twist and Crawl",
+      "sort_name": "Twist and Crawl",
+      "primary": false,
+      "ended": false
+    }
+  ],
+  "relationships": [
+    {
+      "type": "writer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "9727e632-c228-47f8-a7ae-398df94f00c7",
+      "attributes": [],
+      "ended": false
+    }
+  ]
+}

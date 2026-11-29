@@ -1,0 +1,55 @@
+{
+  "mbid": "00be6e83-dabf-4f3f-a283-8b26c6606082",
+  "name": "Piano Sonata no. 3 in B minor, op. 58: IV. Finale (Presto non tanto)",
+  "length_ms": 291000,
+  "video": false,
+  "artist_credit": [
+    {
+      "artist": "dff7bf31-661a-4c7e-962b-4b75eea6fdeb",
+      "name": "Dinu Lipatti",
+      "join_phrase": ""
+    }
+  ],
+  "relationships": [
+    {
+      "type": "engineer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "6ae8c698-d55c-4765-9ae0-3af41c4bbdf3",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "instrument",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "dff7bf31-661a-4c7e-962b-4b75eea6fdeb",
+      "attributes": [
+        {
+          "name": "piano"
+        }
+      ],
+      "begin": "1947-03-01",
+      "end": "1947-03-04",
+      "ended": true
+    },
+    {
+      "type": "performance",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "29ca5ba8-1b59-38ba-9f1a-d6d1ec94bc57",
+      "attributes": [],
+      "begin": "1947-03-01",
+      "end": "1947-03-04",
+      "ended": true
+    },
+    {
+      "type": "producer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "08cdbe82-ba81-491b-93a6-00b19af7b557",
+      "attributes": [],
+      "ended": false
+    }
+  ]
+}

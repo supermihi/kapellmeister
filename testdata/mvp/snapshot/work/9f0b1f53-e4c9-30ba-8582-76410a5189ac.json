@@ -1,0 +1,127 @@
+{
+  "mbid": "9f0b1f53-e4c9-30ba-8582-76410a5189ac",
+  "name": "Impromptu in A‐flat major, op. 90, D. 899: No. 4. Allegretto",
+  "languages": [
+    "zxx"
+  ],
+  "attributes": [
+    {
+      "type": "Key",
+      "value": "A-flat major"
+    }
+  ],
+  "iswcs": [],
+  "aliases": [
+    {
+      "name": "4 Impromptus for Piano, D 899/Op. 90 No. 4 in A-flat major: Allegretto",
+      "sort_name": "4 Impromptus for Piano, D 899/Op. 90 No. 4 in A-flat major: Allegretto",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "4 Impromptus, D 899 No. 4 in A flat major",
+      "sort_name": "4 Impromptus, D 899 No. 4 in A flat major",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Impromptu No. 4 en la bémol majeur, D. 899, Op. 90",
+      "sort_name": "Impromptu No. 4 en la bémol majeur, D. 899, Op. 90",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Impromptu No. 4 in A-flat major, Op. 90 D. 899: Allegreto",
+      "sort_name": "Impromptu No. 4 in A-flat major, Op. 90 D. 899: Allegreto",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Impromptu in A flat major, D 899 No. 4",
+      "sort_name": "Impromptu in A flat major, D 899 No. 4",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Impromptu in A-flat major, D. 899 No. 4",
+      "sort_name": "Impromptu in A-flat major, D. 899 No. 4",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Impromptu in A-flat major, Op. 90 No. 4",
+      "sort_name": "Impromptu in A-flat major, Op. 90 No. 4",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Impromptu in A-flat, Op. 90 No. 4: Allegro",
+      "sort_name": "Impromptu in A-flat, Op. 90 No. 4: Allegro",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Impromptus No. 4 in A-flat major, D.899",
+      "sort_name": "Impromptus No. 4 in A-flat major, D.899",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Impromptus Nr. 4 in As-Dur, D 899: Allegro",
+      "sort_name": "Impromptus Nr. 4 in As-Dur, D 899: Allegro",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Impromptus für Klavier in As-Dur, D 899 Nr. 4: Allegretto",
+      "sort_name": "Impromptus für Klavier in As-Dur, D 899 Nr. 4: Allegretto",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Impromptus in Op. 90, D. 899-4 A-flat major",
+      "sort_name": "Impromptus in Op. 90, D. 899-4 A-flat major",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Impromptus, D 899 No. 4 As-dur: Allegretto - Trio",
+      "sort_name": "Impromptus, D 899 No. 4 As-dur: Allegretto - Trio",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Impromptus, D 899: No. 4 In A-Flat major",
+      "sort_name": "Impromptus, D 899: No. 4 In A-Flat major",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Impromptus, Op. 90 D. 899: No. 4 in A-flat major",
+      "sort_name": "Impromptus, Op. 90 D. 899: No. 4 in A-flat major",
+      "primary": false,
+      "ended": false
+    }
+  ],
+  "relationships": [
+    {
+      "type": "composer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "f91e3a88-24ee-4563-8963-fab73d2765ed",
+      "attributes": [],
+      "begin": "1827",
+      "end": "1827",
+      "ended": true
+    },
+    {
+      "type": "parts",
+      "direction": "backward",
+      "target_type": "work",
+      "target": "9d1fcbf9-9bd2-427b-9abb-e550c24052f8",
+      "attributes": [],
+      "ended": false,
+      "link_order": 4
+    }
+  ]
+}

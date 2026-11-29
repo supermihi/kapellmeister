@@ -1,0 +1,34 @@
+{
+  "mbid": "5fa00411-288d-36da-b1f5-f6ed08d64b5a",
+  "name": "Trois études de concert, S. 144: II. \"La leggierezza\" in F minor",
+  "languages": [
+    "zxx"
+  ],
+  "attributes": [
+    {
+      "type": "Key",
+      "value": "F minor"
+    }
+  ],
+  "iswcs": [],
+  "aliases": [],
+  "relationships": [
+    {
+      "type": "composer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "2cd475bb-1abd-40c4-9904-6d4b691c752c",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "parts",
+      "direction": "backward",
+      "target_type": "work",
+      "target": "f9527e1b-13d9-4ef5-8d99-5af2e7f6f895",
+      "attributes": [],
+      "ended": false,
+      "link_order": 2
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "mbid": "fe7245e7-d734-4ca1-8e26-691883f58201",
+  "name": "Miles Davis Quintet",
+  "sort_name": "Davis, Miles, Quintet",
+  "comment": "US jazz group, active 1955–58 and 1964-1970",
+  "type": "Group",
+  "area": "United States",
+  "begin": "1955",
+  "end": "1970",
+  "ended": true,
+  "aliases": [
+    {
+      "name": "Miles Davis Quintets",
+      "sort_name": "Miles Davis Quintet",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Miles Davis Quintett",
+      "sort_name": "Miles Davis Quintett",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Miles Davis Quintette",
+      "sort_name": "Miles Davis Quintette",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Miles Davis quintet 1965-'68",
+      "sort_name": "Miles Davis quintet 1965-'68",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Miles Dvis Quintet",
+      "sort_name": "Miles Dvis Quintet",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "The Miles Davis Quintet",
+      "sort_name": "The Miles Davis Quintet",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "The New Miles Davis Quintet",
+      "sort_name": "The New Miles Davis Quintet",
+      "primary": false,
+      "ended": false
+    }
+  ]
+}

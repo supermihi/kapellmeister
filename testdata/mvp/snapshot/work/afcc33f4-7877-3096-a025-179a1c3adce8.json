@@ -1,0 +1,286 @@
+{
+  "mbid": "afcc33f4-7877-3096-a025-179a1c3adce8",
+  "name": "Here, There and Everywhere",
+  "type": "Song",
+  "languages": [
+    "eng"
+  ],
+  "attributes": [
+    {
+      "type": "ACUM ID",
+      "value": "2004888001"
+    },
+    {
+      "type": "AGADU ID",
+      "value": "6211059"
+    },
+    {
+      "type": "AKM ID",
+      "value": "9763701"
+    },
+    {
+      "type": "APA ID",
+      "value": "5243515"
+    },
+    {
+      "type": "APDAYC ID",
+      "value": "3307235"
+    },
+    {
+      "type": "APRA ID",
+      "value": "GW02891334"
+    },
+    {
+      "type": "ASCAP ID",
+      "value": "380119308"
+    },
+    {
+      "type": "BMI ID",
+      "value": "559348"
+    },
+    {
+      "type": "BUMA/STEMRA ID",
+      "value": "W-000042708"
+    },
+    {
+      "type": "CASH ID",
+      "value": "C-1005743402"
+    },
+    {
+      "type": "COMPASS ID",
+      "value": "12529096"
+    },
+    {
+      "type": "COMPASS ID",
+      "value": "1974275"
+    },
+    {
+      "type": "ECAD ID",
+      "value": "21390"
+    },
+    {
+      "type": "GEMA ID",
+      "value": "634083-001"
+    },
+    {
+      "type": "OSA ID",
+      "value": "I000.29.95.01"
+    },
+    {
+      "type": "PRS tune code",
+      "value": "01527N"
+    },
+    {
+      "type": "SABAM ID",
+      "value": "000408300"
+    },
+    {
+      "type": "SACEM ID",
+      "value": "62 675 100 11"
+    },
+    {
+      "type": "SACM ID",
+      "value": "009886450"
+    },
+    {
+      "type": "SACVEN ID",
+      "value": "2112412"
+    },
+    {
+      "type": "SADAIC ID",
+      "value": "214898"
+    },
+    {
+      "type": "SAYCE ID",
+      "value": "1366460"
+    },
+    {
+      "type": "SAYCO ID",
+      "value": "1366460"
+    },
+    {
+      "type": "SGAE ID",
+      "value": "47.056"
+    },
+    {
+      "type": "SIAE ID",
+      "value": "79103731900"
+    },
+    {
+      "type": "SOCAN ID",
+      "value": "12183057"
+    },
+    {
+      "type": "SUISA ID",
+      "value": "000015 205 52"
+    }
+  ],
+  "iswcs": [
+    "T-010.433.456-6",
+    "T-900.304.355-8"
+  ],
+  "aliases": [
+    {
+      "name": "Here, There, and Everywhere",
+      "sort_name": "Here, There, and Everywhere",
+      "primary": false,
+      "ended": false
+    }
+  ],
+  "relationships": [
+    {
+      "type": "arrangement",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "47c275be-a613-466d-a08b-4968b3399fc7",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "arrangement",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "84a977ec-195a-4707-ae48-f9cd9d90123f",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "lyrical quotation",
+      "direction": "backward",
+      "target_type": "work",
+      "target": "30f3dc78-e17d-422f-894d-de3e78f1516c",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "medley",
+      "direction": "backward",
+      "target_type": "work",
+      "target": "2a0fd0fc-7a33-48d4-89d1-e198d3de5de7",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "medley",
+      "direction": "backward",
+      "target_type": "work",
+      "target": "4106027d-a6d8-4c09-895c-9725726a2252",
+      "attributes": [],
+      "ended": false,
+      "link_order": 5
+    },
+    {
+      "type": "medley",
+      "direction": "backward",
+      "target_type": "work",
+      "target": "78ede928-a08c-4007-a2e1-25afeb01e198",
+      "attributes": [],
+      "ended": false,
+      "link_order": 9
+    },
+    {
+      "type": "other version",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "2dbdc112-2ab3-400c-90d2-26fca83e7e26",
+      "attributes": [
+        {
+          "name": "translated"
+        }
+      ],
+      "ended": false
+    },
+    {
+      "type": "other version",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "4106027d-a6d8-4c09-895c-9725726a2252",
+      "attributes": [
+        {
+          "name": "translated"
+        }
+      ],
+      "ended": false
+    },
+    {
+      "type": "other version",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "45a870f9-7e26-426c-b970-baf46c7fbb2c",
+      "attributes": [
+        {
+          "name": "translated"
+        }
+      ],
+      "ended": false
+    },
+    {
+      "type": "other version",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "57ca28bd-d195-4f17-96a8-0d4823cfdb4e",
+      "attributes": [
+        {
+          "name": "translated"
+        }
+      ],
+      "ended": false
+    },
+    {
+      "type": "other version",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "8b7041f1-07d7-3b77-acb2-0cfa68284635",
+      "attributes": [
+        {
+          "name": "translated"
+        }
+      ],
+      "ended": false
+    },
+    {
+      "type": "other version",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "95225f37-e662-42db-a078-ae4d6320748f",
+      "attributes": [
+        {
+          "name": "translated"
+        }
+      ],
+      "ended": false
+    },
+    {
+      "type": "other version",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "ff859387-bdc4-4a13-88c4-6159421446b5",
+      "attributes": [
+        {
+          "name": "translated"
+        }
+      ],
+      "ended": false
+    },
+    {
+      "type": "writer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "4d5447d7-c61c-4120-ba1b-d7f471d385b9",
+      "attributes": [],
+      "begin": "1966-06",
+      "end": "1966-06",
+      "ended": true
+    },
+    {
+      "type": "writer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "ba550d0e-adac-4864-b88b-407cab5e76af",
+      "attributes": [],
+      "begin": "1966-06",
+      "end": "1966-06",
+      "ended": true
+    }
+  ]
+}

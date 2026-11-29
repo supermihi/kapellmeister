@@ -1,0 +1,55 @@
+{
+  "mbid": "0e12b9db-1082-4235-a8ef-99cf064d16b2",
+  "name": "Kreisleriana, op. 16: VII. Sehr rasch",
+  "length_ms": 136000,
+  "video": false,
+  "artist_credit": [
+    {
+      "artist": "095311b3-786f-4905-af19-03ae6b242a57",
+      "name": "Wilhelm Kempff",
+      "join_phrase": ""
+    }
+  ],
+  "relationships": [
+    {
+      "type": "balance",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "b424c64e-7ec7-42cd-bd0d-d70ac18c9409",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "instrument",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "095311b3-786f-4905-af19-03ae6b242a57",
+      "attributes": [
+        {
+          "name": "piano"
+        }
+      ],
+      "begin": "1956-05-03",
+      "end": "1956-05-03",
+      "ended": true
+    },
+    {
+      "type": "performance",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "e62c1cae-c32d-3266-b16d-980edbfc4d86",
+      "attributes": [],
+      "begin": "1956-05-03",
+      "end": "1956-05-03",
+      "ended": true
+    },
+    {
+      "type": "producer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "6f4de7ee-6dee-4335-a509-6e7714b3f54d",
+      "attributes": [],
+      "ended": false
+    }
+  ]
+}

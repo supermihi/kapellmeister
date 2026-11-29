@@ -1,0 +1,39 @@
+{
+  "mbid": "990f7835-ea09-4d92-946e-5fdac3e34a24",
+  "name": "Rondo A-moll, KV. 511",
+  "length_ms": 616000,
+  "video": false,
+  "artist_credit": [
+    {
+      "artist": "7cc89d05-3db5-4d08-bea0-9c328aa56c39",
+      "name": "Arthur Rubinstein",
+      "join_phrase": ""
+    }
+  ],
+  "relationships": [
+    {
+      "type": "instrument",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "7cc89d05-3db5-4d08-bea0-9c328aa56c39",
+      "attributes": [
+        {
+          "name": "piano"
+        }
+      ],
+      "begin": "1959",
+      "end": "1959",
+      "ended": true
+    },
+    {
+      "type": "performance",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "672de28e-4930-3701-9afc-7227b1cd9a25",
+      "attributes": [],
+      "begin": "1959",
+      "end": "1959",
+      "ended": true
+    }
+  ]
+}

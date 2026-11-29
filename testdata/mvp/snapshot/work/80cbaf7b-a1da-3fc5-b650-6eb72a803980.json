@@ -1,0 +1,98 @@
+{
+  "mbid": "80cbaf7b-a1da-3fc5-b650-6eb72a803980",
+  "name": "Sonata for Piano no. 29 in B-flat major, op. 106 \"Hammer-Klavier\": I. Allegro",
+  "languages": [
+    "zxx"
+  ],
+  "attributes": [],
+  "iswcs": [],
+  "aliases": [
+    {
+      "name": "Piano Sonata No. 29 B-dur, Op. 106 \"Große Sonate für das Hammerklavier\": I. Allegro",
+      "sort_name": "Piano Sonata No. 29 B-dur, Op. 106 \"Große Sonate für das Hammerklavier\": I. Allegro",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Piano Sonata No. 29 in B-flat major, Op. 106 \"Hammerklavier\": I. Allegro",
+      "sort_name": "Piano Sonata No. 29 in B-flat major, Op. 106 \"Hammerklavier\": I. Allegro",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Sonata No. 29 in B-flat major, Op. 106 \"Große Sonate für das Hammerklavier\": I. Allegro",
+      "sort_name": "Sonata No. 29 in B-flat major, Op. 106 \"Große Sonate für das Hammerklavier\": I. Allegro",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Sonata No. 29 in B-flat major, Op. 106 \"Hammerklavier\": I. Allegro",
+      "sort_name": "Sonata No. 29 in B-flat major, Op. 106 \"Hammerklavier\": I. Allegro",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Sonata No. 29 in B-flat major, Op. 106: I. Allegro",
+      "sort_name": "Sonata No. 29 in B-flat major, Op. 106: I. Allegro",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Sonata for Piano No. 29 in B-flat major, Op. 106 \"Hammerklavier\": I. Allegro",
+      "sort_name": "Sonata for Piano No. 29 in B-flat major, Op. 106 \"Hammerklavier\": I. Allegro",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Sonate Nr. 29 B-Dur, Op. 106 \"Hammerklavier\": I. Allegro",
+      "sort_name": "Sonate Nr. 29 B-Dur, Op. 106 \"Hammerklavier\": I. Allegro",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Sonate Nr. 29 B-dur, Op. 106: I. Allegro",
+      "sort_name": "Sonate Nr. 29 B-dur, Op. 106: I. Allegro",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Sonate für Klavier No. 29 B-Dur, Op. 106 \"Hammer-Klavier\": I. Allegro",
+      "sort_name": "Sonate für Klavier No. 29 B-Dur, Op. 106 \"Hammer-Klavier\": I. Allegro",
+      "primary": false,
+      "ended": false
+    }
+  ],
+  "relationships": [
+    {
+      "type": "composer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "1f9df192-a621-4f54-8850-2c5373b7eac9",
+      "attributes": [],
+      "begin": "1817",
+      "end": "1818",
+      "ended": true
+    },
+    {
+      "type": "orchestration",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "e3947475-8cbd-49e3-aaf4-07d6e020d131",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "parts",
+      "direction": "backward",
+      "target_type": "work",
+      "target": "4a622b0d-b0c0-405e-b49e-05b70c108284",
+      "attributes": [
+        {
+          "name": "movement"
+        }
+      ],
+      "ended": false,
+      "link_order": 1
+    }
+  ]
+}

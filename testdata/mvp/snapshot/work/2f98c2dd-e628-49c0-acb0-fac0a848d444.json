@@ -1,0 +1,23 @@
+{
+  "mbid": "2f98c2dd-e628-49c0-acb0-fac0a848d444",
+  "name": "Best Friend",
+  "type": "Song",
+  "languages": [
+    "eng"
+  ],
+  "attributes": [],
+  "iswcs": [
+    "T-070.258.201-1"
+  ],
+  "aliases": [],
+  "relationships": [
+    {
+      "type": "writer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "9727e632-c228-47f8-a7ae-398df94f00c7",
+      "attributes": [],
+      "ended": false
+    }
+  ]
+}

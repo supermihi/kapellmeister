@@ -1,0 +1,89 @@
+{
+  "mbid": "c782e7e9-23c8-49e0-a5c9-9eed3696bdb8",
+  "name": "Sonata for Piano no. 20 in A major, D. 959",
+  "type": "Sonata",
+  "languages": [
+    "zxx"
+  ],
+  "attributes": [
+    {
+      "type": "Key",
+      "value": "A major"
+    }
+  ],
+  "iswcs": [],
+  "aliases": [
+    {
+      "name": "Sonate pour piano nº 20 en la majeur, D. 959",
+      "sort_name": "Sonate pour piano nº 20 en la majeur, D. 959",
+      "locale": "fr",
+      "primary": true,
+      "type": "Work name",
+      "ended": false
+    }
+  ],
+  "relationships": [
+    {
+      "type": "composer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "f91e3a88-24ee-4563-8963-fab73d2765ed",
+      "attributes": [],
+      "begin": "1828-09",
+      "end": "1828-09",
+      "ended": true
+    },
+    {
+      "type": "parts",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "05a4f097-474d-31b8-9123-23e445713736",
+      "attributes": [
+        {
+          "name": "movement"
+        }
+      ],
+      "ended": false,
+      "link_order": 2
+    },
+    {
+      "type": "parts",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "a9e55d80-2a2b-3432-9fc7-d503aa21e490",
+      "attributes": [
+        {
+          "name": "movement"
+        }
+      ],
+      "ended": false,
+      "link_order": 3
+    },
+    {
+      "type": "parts",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "cfb4b93f-a9e9-37cb-8f5c-541137baae10",
+      "attributes": [
+        {
+          "name": "movement"
+        }
+      ],
+      "ended": false,
+      "link_order": 1
+    },
+    {
+      "type": "parts",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "d262764f-6879-3f3b-9070-e9f2a7011184",
+      "attributes": [
+        {
+          "name": "movement"
+        }
+      ],
+      "ended": false,
+      "link_order": 4
+    }
+  ]
+}

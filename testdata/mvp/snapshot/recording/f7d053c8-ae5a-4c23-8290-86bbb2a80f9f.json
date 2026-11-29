@@ -1,0 +1,76 @@
+{
+  "mbid": "f7d053c8-ae5a-4c23-8290-86bbb2a80f9f",
+  "name": "Piano Concerto No. 3 in D minor, Op. 30: II. Intermezzo",
+  "length_ms": 619413,
+  "video": false,
+  "artist_credit": [
+    {
+      "artist": "88b4ad33-63ba-4923-947e-26a720631156",
+      "name": "Emil Gilels",
+      "join_phrase": ", "
+    },
+    {
+      "artist": "67e5938c-3953-4dfe-9d63-860bef0d8475",
+      "name": "USSR State Symphony Orchestra",
+      "join_phrase": ", "
+    },
+    {
+      "artist": "ca668bdc-b289-4ca9-b4d2-5a20ff057fb5",
+      "name": "Kyrill Kondrashin",
+      "join_phrase": ""
+    }
+  ],
+  "relationships": [
+    {
+      "type": "conductor",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "ca668bdc-b289-4ca9-b4d2-5a20ff057fb5",
+      "target_credit": "Kyrill Kondrashin",
+      "attributes": [],
+      "begin": "1949-03",
+      "end": "1949-03",
+      "ended": true
+    },
+    {
+      "type": "instrument",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "88b4ad33-63ba-4923-947e-26a720631156",
+      "target_credit": "Emil Gilels",
+      "attributes": [
+        {
+          "name": "piano"
+        }
+      ],
+      "begin": "1949-03",
+      "end": "1949-03",
+      "ended": true
+    },
+    {
+      "type": "performance",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "3daf2401-b558-3212-b70e-cb738749e02d",
+      "attributes": [
+        {
+          "name": "live"
+        }
+      ],
+      "begin": "1949-03",
+      "end": "1949-03",
+      "ended": true
+    },
+    {
+      "type": "performing orchestra",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "67e5938c-3953-4dfe-9d63-860bef0d8475",
+      "target_credit": "USSR State Symphony Orchestra",
+      "attributes": [],
+      "begin": "1949-03",
+      "end": "1949-03",
+      "ended": true
+    }
+  ]
+}

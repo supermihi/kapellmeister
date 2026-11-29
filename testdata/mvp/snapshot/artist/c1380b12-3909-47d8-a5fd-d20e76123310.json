@@ -1,0 +1,211 @@
+{
+  "mbid": "c1380b12-3909-47d8-a5fd-d20e76123310",
+  "name": "Модест Петрович Мусоргский",
+  "sort_name": "Mussorgsky, Modest Petrovich",
+  "comment": "composer",
+  "type": "Person",
+  "gender": "Male",
+  "area": "Russia",
+  "begin": "1839-03-21",
+  "end": "1881-03-28",
+  "ended": true,
+  "aliases": [
+    {
+      "name": "Modest Mussorgski",
+      "sort_name": "Mussorgski, Modest",
+      "locale": "de",
+      "primary": true,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "Modest Petrowitsch Mussorgski",
+      "sort_name": "Mussorgski, Modest Petrowitsch",
+      "locale": "de",
+      "primary": false,
+      "type": "Legal name",
+      "ended": false
+    },
+    {
+      "name": "Modest Mussorgsky",
+      "sort_name": "Mussorgsky, Modest",
+      "locale": "en",
+      "primary": true,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "Modest Petrovich Mussorgsky",
+      "sort_name": "Mussorgsky, Modest Petrovich",
+      "locale": "en",
+      "primary": false,
+      "type": "Legal name",
+      "ended": false
+    },
+    {
+      "name": "Modeste Moussorgsky",
+      "sort_name": "Moussorgsky, Modeste",
+      "locale": "fr",
+      "primary": true,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "Modest Moessorgski",
+      "sort_name": "Moessorgski, Modest",
+      "locale": "nl",
+      "primary": true,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "Модест Мусоргский",
+      "sort_name": "Мусоргский, Модест",
+      "locale": "ru",
+      "primary": true,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "Модест Петрович Мусоргский",
+      "sort_name": "Мусоргский, Модест Петрович",
+      "locale": "ru",
+      "primary": false,
+      "type": "Legal name",
+      "ended": false
+    },
+    {
+      "name": "Modest Musorgskij",
+      "sort_name": "Musorgskij, Modest",
+      "locale": "sv",
+      "primary": true,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "Modest Petrovitj Musorgskij",
+      "sort_name": "Musorgskij, Modest Petrovitj",
+      "locale": "sv",
+      "primary": false,
+      "type": "Legal name",
+      "ended": false
+    },
+    {
+      "name": "M Mussorgsky",
+      "sort_name": "M Mussorgsky",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Modest Moessorgski",
+      "sort_name": "Moessorgski, Modest",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Modest Moussorgsky",
+      "sort_name": "Moussorgsky, Modest",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Modest Musorgsky",
+      "sort_name": "Modest Musorgsky",
+      "primary": false,
+      "type": "Search hint",
+      "ended": false
+    },
+    {
+      "name": "Modest Mussogorsky",
+      "sort_name": "Modest Mussogorsky",
+      "primary": false,
+      "type": "Search hint",
+      "ended": false
+    },
+    {
+      "name": "Modest Mussorsky",
+      "sort_name": "Mussorsky, Modest",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Modest P. Mussorgsky",
+      "sort_name": "Mussorgsky, Modest P.",
+      "primary": false,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "Modeste Moussogorski",
+      "sort_name": "Modeste Moussogorski",
+      "primary": false,
+      "type": "Search hint",
+      "ended": false
+    },
+    {
+      "name": "Modeste Moussorgski",
+      "sort_name": "Moussorgski, Modeste",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Modeste Mussorgsky",
+      "sort_name": "Mussorgsky, Modeste",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Moussorgsky",
+      "sort_name": "Moussorgsky",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Musogorski",
+      "sort_name": "Musogorski",
+      "primary": false,
+      "type": "Search hint",
+      "ended": false
+    },
+    {
+      "name": "Mussogorsky",
+      "sort_name": "Mussogorsky",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Mussogrsky",
+      "sort_name": "Mussogrsky",
+      "primary": false,
+      "type": "Search hint",
+      "ended": false
+    },
+    {
+      "name": "Mussorgski",
+      "sort_name": "Mussorgski",
+      "primary": false,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "Mussorgsky",
+      "sort_name": "Mussorgsky",
+      "primary": false,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "Mussorgsky Modeste Petrovich",
+      "sort_name": "Mussorgsky Modeste Petrovich",
+      "primary": false,
+      "type": "Search hint",
+      "ended": false
+    },
+    {
+      "name": "ムソルグスキー",
+      "sort_name": "ムソルグスキー",
+      "primary": false,
+      "ended": false
+    }
+  ]
+}

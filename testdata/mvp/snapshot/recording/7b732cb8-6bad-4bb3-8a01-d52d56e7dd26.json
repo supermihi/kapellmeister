@@ -1,0 +1,39 @@
+{
+  "mbid": "7b732cb8-6bad-4bb3-8a01-d52d56e7dd26",
+  "name": "Lieder ohne Worte Auswahl aus Op. 38: Nr. 5 a-moll",
+  "length_ms": 135000,
+  "video": false,
+  "artist_credit": [
+    {
+      "artist": "fac566b2-7a0e-4977-ad92-533f43420975",
+      "name": "Daniel Barenboim",
+      "join_phrase": ""
+    }
+  ],
+  "relationships": [
+    {
+      "type": "instrument",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "fac566b2-7a0e-4977-ad92-533f43420975",
+      "attributes": [
+        {
+          "name": "piano"
+        }
+      ],
+      "begin": "1974",
+      "end": "1974",
+      "ended": true
+    },
+    {
+      "type": "performance",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "4d081638-f53e-33a2-8f9d-2ff2f5a056c1",
+      "attributes": [],
+      "begin": "1974",
+      "end": "1974",
+      "ended": true
+    }
+  ]
+}

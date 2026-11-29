@@ -1,0 +1,39 @@
+{
+  "mbid": "12564a5d-54fc-4629-98d4-b36a8b295110",
+  "name": "Mazurka, op. 68 no. 4: Andantino",
+  "length_ms": 223000,
+  "video": false,
+  "artist_credit": [
+    {
+      "artist": "f0eca52a-cece-4844-9902-46c55f82aa5a",
+      "name": "Arturo Benedetti Michelangeli",
+      "join_phrase": ""
+    }
+  ],
+  "relationships": [
+    {
+      "type": "instrument",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "f0eca52a-cece-4844-9902-46c55f82aa5a",
+      "attributes": [
+        {
+          "name": "piano"
+        }
+      ],
+      "begin": "1971-10",
+      "end": "1971-10",
+      "ended": true
+    },
+    {
+      "type": "performance",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "873125f1-57a9-3427-8d12-11daf2faa55e",
+      "attributes": [],
+      "begin": "1971-10",
+      "end": "1971-10",
+      "ended": true
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "mbid": "ed9c7884-c243-4301-b24b-191e2575e2ba",
+  "name": "Konzert für Klavier und Orchester nr. 1 e-moll: I. Allegro maestoso",
+  "length_ms": 970000,
+  "video": false,
+  "artist_credit": [
+    {
+      "artist": "afdfd1f3-e3c2-47e7-b861-465678a3dbc2",
+      "name": "Maurizio Pollini",
+      "join_phrase": ", "
+    },
+    {
+      "artist": "093c5e3b-2c96-485c-a345-237a5ed53ac7",
+      "name": "Orkiestra Symfoniczna Filharmonii Narodowej",
+      "join_phrase": ", "
+    },
+    {
+      "artist": "b3f29671-9c7b-44cb-8a88-5cf68cb28123",
+      "name": "Jerzy Katlewicz",
+      "join_phrase": ""
+    }
+  ],
+  "relationships": [
+    {
+      "type": "conductor",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "b3f29671-9c7b-44cb-8a88-5cf68cb28123",
+      "attributes": [],
+      "begin": "1960",
+      "end": "1960",
+      "ended": true
+    },
+    {
+      "type": "instrument",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "afdfd1f3-e3c2-47e7-b861-465678a3dbc2",
+      "attributes": [
+        {
+          "name": "piano"
+        }
+      ],
+      "begin": "1960",
+      "end": "1960",
+      "ended": true
+    },
+    {
+      "type": "performance",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "d969c022-6d25-3dbb-8102-95a3d9d3de83",
+      "attributes": [],
+      "begin": "1960",
+      "end": "1960",
+      "ended": true
+    },
+    {
+      "type": "performing orchestra",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "093c5e3b-2c96-485c-a345-237a5ed53ac7",
+      "attributes": [],
+      "begin": "1960",
+      "end": "1960",
+      "ended": true
+    }
+  ]
+}

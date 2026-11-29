@@ -1,0 +1,69 @@
+{
+  "mbid": "4ce43f11-a4ac-4c75-a82b-e5d67ad90eed",
+  "name": "Intermezzi, op. 117: No. 3 in C sharp minor",
+  "length_ms": 304853,
+  "video": false,
+  "artist_credit": [
+    {
+      "artist": "095311b3-786f-4905-af19-03ae6b242a57",
+      "name": "Wilhelm Kempff",
+      "join_phrase": ""
+    }
+  ],
+  "relationships": [
+    {
+      "type": "balance",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "125ec42a-7229-4250-afc5-e057484327fe",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "instrument",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "095311b3-786f-4905-af19-03ae6b242a57",
+      "attributes": [
+        {
+          "name": "piano"
+        }
+      ],
+      "begin": "1953-11-23",
+      "end": "1953-11-23",
+      "ended": true
+    },
+    {
+      "type": "instrument",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "095311b3-786f-4905-af19-03ae6b242a57",
+      "attributes": [
+        {
+          "name": "piano"
+        }
+      ],
+      "begin": "1953-11-26",
+      "end": "1953-11-26",
+      "ended": true
+    },
+    {
+      "type": "performance",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "fd07e878-2d9c-3d2d-9111-ca65c7c0de74",
+      "attributes": [],
+      "begin": "1953-11-23",
+      "end": "1953-11-26",
+      "ended": true
+    },
+    {
+      "type": "producer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "65f72307-0725-4b77-ab59-aabaf1f5ad06",
+      "attributes": [],
+      "ended": false
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "mbid": "00ef990b-098d-4bf6-897b-708e35638854",
+  "name": "Maurice Gibb",
+  "sort_name": "Gibb, Maurice",
+  "type": "Person",
+  "gender": "Male",
+  "area": "United Kingdom",
+  "begin": "1949-12-22",
+  "end": "2003-01-12",
+  "ended": true,
+  "aliases": [
+    {
+      "name": "M. Gibb",
+      "sort_name": "M. Gibb",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Maurice Ernest Gibb",
+      "sort_name": "Gibb, Maurice Ernest",
+      "primary": false,
+      "type": "Legal name",
+      "ended": false
+    }
+  ]
+}

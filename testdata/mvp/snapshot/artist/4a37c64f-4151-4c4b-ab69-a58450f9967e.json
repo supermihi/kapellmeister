@@ -1,0 +1,22 @@
+{
+  "mbid": "4a37c64f-4151-4c4b-ab69-a58450f9967e",
+  "name": "Alfred Brendel",
+  "sort_name": "Brendel, Alfred",
+  "comment": "Austrian pianist",
+  "type": "Person",
+  "gender": "Male",
+  "area": "Austria",
+  "begin": "1931-01-05",
+  "end": "2025-06-17",
+  "ended": true,
+  "aliases": [
+    {
+      "name": "アルフレート・ブレンデル",
+      "sort_name": "アルフレート・ブレンデル",
+      "locale": "ja",
+      "primary": false,
+      "type": "Artist name",
+      "ended": false
+    }
+  ]
+}

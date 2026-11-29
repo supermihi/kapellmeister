@@ -1,0 +1,77 @@
+{
+  "mbid": "556b2cff-c431-3052-a5c1-91da91162e09",
+  "name": "Italienisches Konzert F-Dur, BWV 971: I. [Allegro]",
+  "languages": [
+    "zxx"
+  ],
+  "attributes": [
+    {
+      "type": "Key",
+      "value": "F major"
+    }
+  ],
+  "iswcs": [],
+  "aliases": [
+    {
+      "name": "Italian Concerto in F major, BWV 971: I. [Allegro]",
+      "sort_name": "Italian Concerto in F major, BWV 971: I. [Allegro]",
+      "locale": "en",
+      "primary": true,
+      "type": "Work name",
+      "ended": false
+    },
+    {
+      "name": "Italian Concerto in F major, BWV 971: I. [ ]",
+      "sort_name": "Italian Concerto in F major, BWV 971: I. [ ]",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Italienisches Konzert F-dur, BWV 971: Allegro",
+      "sort_name": "Italienisches Konzert F-dur, BWV 971: Allegro",
+      "primary": false,
+      "ended": false
+    }
+  ],
+  "relationships": [
+    {
+      "type": "arrangement",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "d799ad06-9f2f-4e18-95ec-037ba664be36",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "composer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "24f1766e-9635-4d58-a4d4-9413f9f98a4c",
+      "attributes": [],
+      "begin": "1735",
+      "end": "1735",
+      "ended": true
+    },
+    {
+      "type": "orchestration",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "ea265913-b190-4555-bcfc-0d782794611c",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "parts",
+      "direction": "backward",
+      "target_type": "work",
+      "target": "97a2c256-65d3-4da7-a633-6624261a7cf4",
+      "attributes": [
+        {
+          "name": "movement"
+        }
+      ],
+      "ended": false,
+      "link_order": 1
+    }
+  ]
+}

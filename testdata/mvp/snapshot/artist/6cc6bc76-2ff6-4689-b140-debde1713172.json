@@ -1,0 +1,44 @@
+{
+  "mbid": "6cc6bc76-2ff6-4689-b140-debde1713172",
+  "name": "Brian Bennett",
+  "sort_name": "Bennett, Brian",
+  "comment": "Shadows drummer/library music composer",
+  "type": "Person",
+  "gender": "Male",
+  "area": "United Kingdom",
+  "begin": "1940-02-09",
+  "ended": false,
+  "aliases": [
+    {
+      "name": "B. Bennett",
+      "sort_name": "B. Bennett",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Brain Bennett",
+      "sort_name": "Brain Bennett",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Brian Benett",
+      "sort_name": "Benett, Brian",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Brian Bennet",
+      "sort_name": "Brian Bennet",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Brian Laurence Bennett",
+      "sort_name": "Bennett, Brian Laurence",
+      "primary": false,
+      "type": "Legal name",
+      "ended": false
+    }
+  ]
+}

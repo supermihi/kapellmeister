@@ -1,0 +1,101 @@
+{
+  "mbid": "2cbd8f6f-ee73-31d7-a91c-4100587d14d5",
+  "name": "Lied ohne Worte a-Moll, op. 62 Nr. 5",
+  "comment": "Venetianisches Gondellied",
+  "type": "Song",
+  "languages": [
+    "zxx"
+  ],
+  "attributes": [
+    {
+      "type": "Key",
+      "value": "A minor"
+    }
+  ],
+  "iswcs": [],
+  "aliases": [
+    {
+      "name": "Song Without Words in A minor, Op. 62 No. 5",
+      "sort_name": "Song Without Words in A minor, Op. 62 No. 5",
+      "locale": "en",
+      "primary": true,
+      "ended": false
+    },
+    {
+      "name": "Song Without Words Book Five, Op. 62: No. 5 in A minor - Andante con moto \"Venetian Gondola Song\"",
+      "sort_name": "Song Without Words Book Five, Op. 62: No. 5 in A minor - Andante con moto \"Venetian Gondola Song\"",
+      "primary": false,
+      "type": "Work name",
+      "ended": false
+    },
+    {
+      "name": "Song Without Words Book Five, op. 62: No. 5 in A minor - Andante con moto \"Venetian Gondola Song\"",
+      "sort_name": "Song Without Words Book Five, op. 62: No. 5 in A minor - Andante con moto \"Venetian Gondola Song\"",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Songs Without Words: Book 5, Op.62: No. 5 in A minor-Andante (Venetian Gondola Song)",
+      "sort_name": "Songs Without Words: Book 5, Op.62: No. 5 in A minor-Andante (Venetian Gondola Song)",
+      "primary": false,
+      "type": "Work name",
+      "ended": false
+    },
+    {
+      "name": "Songs without Words in A minor, Op. 62 No. 5 \"Venetian Gondola Song\": Andante",
+      "sort_name": "Songs without Words in A minor, Op. 62 No. 5 \"Venetian Gondola Song\": Andante",
+      "primary": false,
+      "type": "Work name",
+      "ended": false
+    },
+    {
+      "name": "Venetianisches Gondellied Op.62, 5, A minor",
+      "sort_name": "Venetianisches Gondellied Op.62, 5, A minor",
+      "primary": false,
+      "type": "Work name",
+      "ended": false
+    },
+    {
+      "name": "op. 62 Nr. 5 a-Moll \"Venezianisches Gondellied\"",
+      "sort_name": "op. 62 Nr. 5 a-Moll \"Venezianisches Gondellied\"",
+      "primary": false,
+      "type": "Work name",
+      "ended": false
+    },
+    {
+      "name": "op. 62/5 \"Venetianisches Godellied\". Andante con moto",
+      "sort_name": "op. 62/5 \"Venetianisches Godellied\". Andante con moto",
+      "primary": false,
+      "ended": false
+    }
+  ],
+  "relationships": [
+    {
+      "type": "arrangement",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "a50541d6-2fc5-4331-ad2e-1ddcf9be3c2d",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "composer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "0e85eb79-1c05-44ba-827c-7b259a3d941a",
+      "attributes": [],
+      "begin": "1842",
+      "end": "1844",
+      "ended": true
+    },
+    {
+      "type": "parts",
+      "direction": "backward",
+      "target_type": "work",
+      "target": "fe2e9ed4-1a06-4dee-9b5d-7cade7072c93",
+      "attributes": [],
+      "ended": false,
+      "link_order": 5
+    }
+  ]
+}

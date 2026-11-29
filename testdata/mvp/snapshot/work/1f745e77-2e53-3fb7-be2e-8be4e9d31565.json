@@ -1,0 +1,92 @@
+{
+  "mbid": "1f745e77-2e53-3fb7-be2e-8be4e9d31565",
+  "name": "33 Variations for Piano in C major on a Waltz by Anton Diabelli, op. 120: Var. II. Poco allegro",
+  "languages": [
+    "zxx"
+  ],
+  "attributes": [],
+  "iswcs": [],
+  "aliases": [
+    {
+      "name": "33 Variations for Piano in C major on a Waltz by Anton Diabelli, Op. 120: Var. 2. Poco allegro",
+      "sort_name": "33 Variations for Piano in C major on a Waltz by Anton Diabelli, Op. 120: Var. 2. Poco allegro",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "33 Variations for Piano in C major on a Waltz by Anton Diabelli, Op. 120: Var. II. Poco Allegro",
+      "sort_name": "33 Variations for Piano in C major on a Waltz by Anton Diabelli, Op. 120: Var. II. Poco Allegro",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "33 Variations in C on a Waltz by Anton Diabelli, Op. 120: Var. II. Poco allegro",
+      "sort_name": "33 Variations in C on a Waltz by Anton Diabelli, Op. 120: Var. II. Poco allegro",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "33 Variations on a Waltz by Anton Diabelli in C major, Op. 120: Variation II. Poco allegro",
+      "sort_name": "33 Variations on a Waltz by Anton Diabelli in C major, Op. 120: Variation II. Poco allegro",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "33 Variations on a Waltz by Diabelli, Op. 120: Variation 2: Poco allegro",
+      "sort_name": "33 Variations on a Waltz by Diabelli, Op. 120: Variation 2: Poco allegro",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Diabelli Variations, Op. 120: II. Poco allegro",
+      "sort_name": "Diabelli Variations, Op. 120: II. Poco allegro",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Piano Variations in C on a Waltz by Anton Diabelli, Op. 120: Variation II, Poco allegro",
+      "sort_name": "Piano Variations in C on a Waltz by Anton Diabelli, Op. 120: Variation II, Poco allegro",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Thirty-Three Variations on a Waltz by Anton Diabelli in C major, Op. 120: Variation 2: Poco allegro",
+      "sort_name": "Thirty-Three Variations on a Waltz by Anton Diabelli in C major, Op. 120: Variation 2: Poco allegro",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Variation II: Poco allegro",
+      "sort_name": "Variation II: Poco allegro",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Variations Diabelli, Op. 120: III. Var. II",
+      "sort_name": "Variations Diabelli, Op. 120: III. Var. II",
+      "primary": false,
+      "ended": false
+    }
+  ],
+  "relationships": [
+    {
+      "type": "composer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "1f9df192-a621-4f54-8850-2c5373b7eac9",
+      "attributes": [],
+      "begin": "1819",
+      "end": "1823",
+      "ended": true
+    },
+    {
+      "type": "parts",
+      "direction": "backward",
+      "target_type": "work",
+      "target": "1c9f6dbc-ea30-4a2c-b775-db345d277d96",
+      "attributes": [],
+      "ended": false,
+      "link_order": 3
+    }
+  ]
+}

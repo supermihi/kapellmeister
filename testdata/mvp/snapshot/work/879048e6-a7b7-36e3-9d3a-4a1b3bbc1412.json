@@ -1,0 +1,62 @@
+{
+  "mbid": "879048e6-a7b7-36e3-9d3a-4a1b3bbc1412",
+  "name": "Lied ohne Worte e-Moll, op. 62 Nr. 3",
+  "languages": [
+    "zxx"
+  ],
+  "attributes": [
+    {
+      "type": "Key",
+      "value": "E minor"
+    }
+  ],
+  "iswcs": [],
+  "aliases": [
+    {
+      "name": "Song Without Words in E minor, Op. 62 No. 3",
+      "sort_name": "Song Without Words in E minor, Op. 62 No. 3",
+      "locale": "en",
+      "primary": true,
+      "ended": false
+    },
+    {
+      "name": "Lied ohne Worte, Op. 62 Nr. 3",
+      "sort_name": "Lied ohne Worte, Op. 62 Nr. 3",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Sanaton laulu, Op. 62 nro 3",
+      "sort_name": "Sanaton laulu, Op. 62 nro 3",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Song Without Words Book Five, op. 62: No. 3 in E minor - Andante maestoso \"Funeral March\"",
+      "sort_name": "Song Without Words Book Five, op. 62: No. 3 in E minor - Andante maestoso \"Funeral March\"",
+      "primary": false,
+      "ended": false
+    }
+  ],
+  "relationships": [
+    {
+      "type": "composer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "0e85eb79-1c05-44ba-827c-7b259a3d941a",
+      "attributes": [],
+      "begin": "1842",
+      "end": "1844",
+      "ended": true
+    },
+    {
+      "type": "parts",
+      "direction": "backward",
+      "target_type": "work",
+      "target": "fe2e9ed4-1a06-4dee-9b5d-7cade7072c93",
+      "attributes": [],
+      "ended": false,
+      "link_order": 3
+    }
+  ]
+}

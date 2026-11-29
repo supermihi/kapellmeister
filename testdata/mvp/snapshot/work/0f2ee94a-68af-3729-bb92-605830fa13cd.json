@@ -1,0 +1,48 @@
+{
+  "mbid": "0f2ee94a-68af-3729-bb92-605830fa13cd",
+  "name": "Piano Sonata no. 3 in F-sharp minor, op. 23: I. Drammàtico",
+  "languages": [],
+  "attributes": [],
+  "iswcs": [],
+  "aliases": [
+    {
+      "name": "Piano Sonata No. 3 in F-sharp minor, Op. 23: I. Drammatico",
+      "sort_name": "Piano Sonata No. 3 in F-sharp minor, Op. 23: I. Drammatico",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Piano Sonata No. 3, Op. 23: I. Dramatico",
+      "sort_name": "Piano Sonata No. 3, Op. 23: I. Dramatico",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Sonata No. 3 in F-sharp minor, Op. 23: I. Dramatico",
+      "sort_name": "Sonata No. 3 in F-sharp minor, Op. 23: I. Dramatico",
+      "primary": false,
+      "ended": false
+    }
+  ],
+  "relationships": [
+    {
+      "type": "composer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "a4eba7b5-aceb-4acf-b297-3c0a3cd42757",
+      "attributes": [],
+      "begin": "1897",
+      "end": "1898",
+      "ended": true
+    },
+    {
+      "type": "parts",
+      "direction": "backward",
+      "target_type": "work",
+      "target": "6d14b9eb-e77e-47ba-be2c-9f9efde78b4d",
+      "attributes": [],
+      "ended": false,
+      "link_order": 1
+    }
+  ]
+}

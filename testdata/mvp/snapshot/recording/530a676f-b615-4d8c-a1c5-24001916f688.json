@@ -1,0 +1,69 @@
+{
+  "mbid": "530a676f-b615-4d8c-a1c5-24001916f688",
+  "name": "Intermezzi, op. 117: No. 2 in B-flat minor",
+  "length_ms": 257000,
+  "video": false,
+  "artist_credit": [
+    {
+      "artist": "095311b3-786f-4905-af19-03ae6b242a57",
+      "name": "Wilhelm Kempff",
+      "join_phrase": ""
+    }
+  ],
+  "relationships": [
+    {
+      "type": "balance",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "125ec42a-7229-4250-afc5-e057484327fe",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "instrument",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "095311b3-786f-4905-af19-03ae6b242a57",
+      "attributes": [
+        {
+          "name": "piano"
+        }
+      ],
+      "begin": "1953-11-23",
+      "end": "1953-11-23",
+      "ended": true
+    },
+    {
+      "type": "instrument",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "095311b3-786f-4905-af19-03ae6b242a57",
+      "attributes": [
+        {
+          "name": "piano"
+        }
+      ],
+      "begin": "1953-11-26",
+      "end": "1953-11-26",
+      "ended": true
+    },
+    {
+      "type": "performance",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "22a3877a-4db2-360a-9ce5-2430b49a61c1",
+      "attributes": [],
+      "begin": "1953-11-23",
+      "end": "1953-11-26",
+      "ended": true
+    },
+    {
+      "type": "producer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "65f72307-0725-4b77-ab59-aabaf1f5ad06",
+      "attributes": [],
+      "ended": false
+    }
+  ]
+}

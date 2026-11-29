@@ -1,0 +1,20 @@
+{
+  "mbid": "7aae8e78-ed0e-46ac-a96d-071ab00667c3",
+  "name": "Adolphe Gutmann",
+  "sort_name": "Gutmann, Adolphe",
+  "type": "Person",
+  "gender": "Male",
+  "area": "Germany",
+  "begin": "1819-01-12",
+  "end": "1882-10-22",
+  "ended": true,
+  "aliases": [
+    {
+      "name": "Wilhelm Adolf Gutmann",
+      "sort_name": "Gutmann, Wilhelm Adolf",
+      "primary": false,
+      "type": "Legal name",
+      "ended": false
+    }
+  ]
+}

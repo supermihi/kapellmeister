@@ -1,0 +1,165 @@
+{
+  "mbid": "baf203e7-6383-352e-9d82-50504dd70f3c",
+  "name": "I Want You (She’s So Heavy)",
+  "type": "Song",
+  "languages": [
+    "eng"
+  ],
+  "attributes": [
+    {
+      "type": "AGADU ID",
+      "value": "6083681"
+    },
+    {
+      "type": "AKM ID",
+      "value": "17762501"
+    },
+    {
+      "type": "APA ID",
+      "value": "5243802"
+    },
+    {
+      "type": "APDAYC ID",
+      "value": "9104338"
+    },
+    {
+      "type": "APRA ID",
+      "value": "GW01515171"
+    },
+    {
+      "type": "ASCAP ID",
+      "value": "390241737"
+    },
+    {
+      "type": "BUMA/STEMRA ID",
+      "value": "W-000056337"
+    },
+    {
+      "type": "COMPASS ID",
+      "value": "10032519"
+    },
+    {
+      "type": "COMPASS ID",
+      "value": "7207447"
+    },
+    {
+      "type": "COMPASS ID",
+      "value": "8055277"
+    },
+    {
+      "type": "COMPASS ID",
+      "value": "9097372"
+    },
+    {
+      "type": "ECAD ID",
+      "value": "4280463"
+    },
+    {
+      "type": "GEMA ID",
+      "value": "634723-001"
+    },
+    {
+      "type": "JASRAC ID",
+      "value": "0I0-0918-3"
+    },
+    {
+      "type": "PRS tune code",
+      "value": "39130R"
+    },
+    {
+      "type": "SABAM ID",
+      "value": "004965400"
+    },
+    {
+      "type": "SACEM ID",
+      "value": "64 352 794 11"
+    },
+    {
+      "type": "SACM ID",
+      "value": "015503030"
+    },
+    {
+      "type": "SACM ID",
+      "value": "193519939"
+    },
+    {
+      "type": "SACVEN ID",
+      "value": "3505414"
+    },
+    {
+      "type": "SADAIC ID",
+      "value": "220276"
+    },
+    {
+      "type": "SAYCE ID",
+      "value": "1366488"
+    },
+    {
+      "type": "SAYCO ID",
+      "value": "1366488"
+    },
+    {
+      "type": "SAYCO ID",
+      "value": "9142054"
+    },
+    {
+      "type": "SGAE ID",
+      "value": "54.673"
+    },
+    {
+      "type": "SIAE ID",
+      "value": "75100170300"
+    },
+    {
+      "type": "SIAE ID",
+      "value": "95286094500"
+    },
+    {
+      "type": "SOCAN ID",
+      "value": "12223179"
+    },
+    {
+      "type": "SPA ID",
+      "value": "1469246"
+    },
+    {
+      "type": "SPA ID",
+      "value": "33249"
+    },
+    {
+      "type": "SUISA ID",
+      "value": "000078 585 66"
+    }
+  ],
+  "iswcs": [
+    "T-010.436.764-7"
+  ],
+  "aliases": [],
+  "relationships": [
+    {
+      "type": "medley",
+      "direction": "backward",
+      "target_type": "work",
+      "target": "d249c577-1418-4065-bc57-67230f5c7f6e",
+      "attributes": [],
+      "ended": false,
+      "link_order": 2
+    },
+    {
+      "type": "writer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "4d5447d7-c61c-4120-ba1b-d7f471d385b9",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "writer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "ba550d0e-adac-4864-b88b-407cab5e76af",
+      "attributes": [],
+      "ended": false
+    }
+  ]
+}

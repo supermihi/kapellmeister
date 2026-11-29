@@ -1,0 +1,189 @@
+{
+  "mbid": "f91e3a88-24ee-4563-8963-fab73d2765ed",
+  "name": "Franz Schubert",
+  "sort_name": "Schubert, Franz",
+  "comment": "composer",
+  "type": "Person",
+  "gender": "Male",
+  "area": "Austria",
+  "begin": "1797-01-31",
+  "end": "1828-11-19",
+  "ended": true,
+  "aliases": [
+    {
+      "name": "Franz Peter Schubert",
+      "sort_name": "Schubert, Franz Peter",
+      "locale": "en",
+      "primary": false,
+      "type": "Legal name",
+      "ended": false
+    },
+    {
+      "name": "Franz Schubert",
+      "sort_name": "Schubert, Franz",
+      "locale": "en",
+      "primary": true,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "シューベルト",
+      "sort_name": "シューベルト",
+      "locale": "ja",
+      "primary": false,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "フランツ・シューベルト",
+      "sort_name": "フランツ・シューベルト",
+      "locale": "ja",
+      "primary": true,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "フランツ・ペーター・シューベルト",
+      "sort_name": "フランツ・ペーター・シューベルト",
+      "locale": "ja",
+      "primary": false,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "슈베르트",
+      "sort_name": "슈베르트",
+      "locale": "ko",
+      "primary": false,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "프란츠 슈베르트",
+      "sort_name": "프란츠 슈베르트",
+      "locale": "ko",
+      "primary": true,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "F. Šūberts",
+      "sort_name": "Šūberts, F.",
+      "locale": "lv",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "F.Šūberts",
+      "sort_name": "Šūberts, F.",
+      "locale": "lv",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Francis Šūberts",
+      "sort_name": "Šūberts, Francis",
+      "locale": "lv",
+      "primary": true,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "Франц Шуберт",
+      "sort_name": "Шуберт, Франц",
+      "locale": "ru",
+      "primary": true,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "F. Shubert",
+      "sort_name": "F. Shubert",
+      "primary": false,
+      "type": "Search hint",
+      "ended": false
+    },
+    {
+      "name": "Franz Schubert (1797-1828)",
+      "sort_name": "Franz Schubert (1797-1828)",
+      "primary": false,
+      "type": "Search hint",
+      "ended": false
+    },
+    {
+      "name": "Franz Schubert (Zacharias)",
+      "sort_name": "Franz Schubert (Zacharias)",
+      "primary": false,
+      "type": "Search hint",
+      "ended": false
+    },
+    {
+      "name": "Franz Shubert",
+      "sort_name": "Franz Shubert",
+      "primary": false,
+      "type": "Search hint",
+      "ended": false
+    },
+    {
+      "name": "Franze Schubert",
+      "sort_name": "Schubert, Franze",
+      "primary": false,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "Schhubert",
+      "sort_name": "Schhubert",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Schubert",
+      "sort_name": "Schubert, Franz",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Schubert, F",
+      "sort_name": "Schubert, F",
+      "primary": false,
+      "type": "Search hint",
+      "ended": false
+    },
+    {
+      "name": "Schubert, Franz (1797-1828)",
+      "sort_name": "Schubert, Franz (1797-1828)",
+      "primary": false,
+      "type": "Search hint",
+      "ended": false
+    },
+    {
+      "name": "Shubert",
+      "sort_name": "Shubert",
+      "primary": false,
+      "type": "Search hint",
+      "ended": false
+    },
+    {
+      "name": "f Schubert",
+      "sort_name": "f Schubert",
+      "primary": false,
+      "type": "Search hint",
+      "ended": false
+    },
+    {
+      "name": "f Scubert",
+      "sort_name": "f Scubert",
+      "primary": false,
+      "type": "Search hint",
+      "ended": false
+    },
+    {
+      "name": "scubert",
+      "sort_name": "scubert",
+      "primary": false,
+      "type": "Search hint",
+      "ended": false
+    }
+  ]
+}

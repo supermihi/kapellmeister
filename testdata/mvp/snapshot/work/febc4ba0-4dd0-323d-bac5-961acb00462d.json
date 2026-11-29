@@ -1,0 +1,69 @@
+{
+  "mbid": "febc4ba0-4dd0-323d-bac5-961acb00462d",
+  "name": "Ballades, op. 10: No. 1 in D minor \"Edward\"",
+  "languages": [
+    "zxx"
+  ],
+  "attributes": [
+    {
+      "type": "Key",
+      "value": "D minor"
+    }
+  ],
+  "iswcs": [],
+  "aliases": [
+    {
+      "name": "Ballade in D minor, Op. 10 No. 1 \"Edward Ballade\": Andante",
+      "sort_name": "Ballade in D minor, Op. 10 No. 1 \"Edward Ballade\": Andante",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Balladen op. 10 - Andante - Allegro - Andante",
+      "sort_name": "Balladen op. 10 - Andante - Allegro - Andante",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Ballades, Op. 10 No. 1 \"Edward\": Andante",
+      "sort_name": "Ballades, Op. 10 No. 1 \"Edward\": Andante",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Ballades, Op. 10: I. Andante, from the Scottish ballade \"Edward\"",
+      "sort_name": "Ballades, Op. 10: I. Andante, from the Scottish ballade \"Edward\"",
+      "primary": false,
+      "ended": false
+    }
+  ],
+  "relationships": [
+    {
+      "type": "based on",
+      "direction": "backward",
+      "target_type": "work",
+      "target": "36c3e6bc-1525-4ae3-ac69-f47463aa212f",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "composer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "c70d12a2-24fe-4f83-a6e6-57d84f8efb51",
+      "attributes": [],
+      "begin": "1854",
+      "end": "1854",
+      "ended": true
+    },
+    {
+      "type": "parts",
+      "direction": "backward",
+      "target_type": "work",
+      "target": "168a76c9-0ef7-4e82-ad3b-8d894cb5d8dd",
+      "attributes": [],
+      "ended": false,
+      "link_order": 1
+    }
+  ]
+}

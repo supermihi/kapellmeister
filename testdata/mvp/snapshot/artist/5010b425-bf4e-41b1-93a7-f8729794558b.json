@@ -1,0 +1,107 @@
+{
+  "mbid": "5010b425-bf4e-41b1-93a7-f8729794558b",
+  "name": "Deutsches Symphonie‐Orchester Berlin",
+  "sort_name": "Deutsches Symphonie‐Orchester Berlin",
+  "comment": "aka RIAS‐Symphonie‐Orchester, 1946–1956 / Radio‐Symphonie‐Orchester Berlin, 1956–1993",
+  "type": "Orchestra",
+  "area": "Germany",
+  "begin": "1946",
+  "ended": false,
+  "aliases": [
+    {
+      "name": "Deutsches Symphonie‐Orchester Berlin",
+      "sort_name": "Deutsches Symphonie‐Orchester Berlin",
+      "locale": "de",
+      "primary": false,
+      "type": "Artist name",
+      "begin": "1993",
+      "ended": false
+    },
+    {
+      "name": "RIAS‐Symphonie‐Orchester",
+      "sort_name": "RIAS‐Symphonie‐Orchester",
+      "locale": "de",
+      "primary": false,
+      "type": "Artist name",
+      "begin": "1946",
+      "end": "1956",
+      "ended": true
+    },
+    {
+      "name": "Radio‐Symphonie‐Orchester Berlin",
+      "sort_name": "Radio‐Symphonie‐Orchester Berlin",
+      "locale": "de",
+      "primary": false,
+      "type": "Artist name",
+      "begin": "1956",
+      "end": "1993",
+      "ended": true
+    },
+    {
+      "name": "German Symphony Orchestra Berlin",
+      "sort_name": "German Symphony Orchestra Berlin",
+      "locale": "en",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "RIAS Symphony Orchestra",
+      "sort_name": "RIAS Symphony Orchestra",
+      "locale": "en",
+      "primary": false,
+      "type": "Artist name",
+      "begin": "1946",
+      "end": "1956",
+      "ended": true
+    },
+    {
+      "name": "ベルリン・ドイツ交響楽団",
+      "sort_name": "ベルリン・ドイツこうきょうがくだん",
+      "locale": "ja",
+      "primary": true,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "DSO Berlin",
+      "sort_name": "DSO Berlin",
+      "primary": false,
+      "type": "Artist name",
+      "begin": "1993",
+      "ended": false
+    },
+    {
+      "name": "Orchestre symphonique de Radio Berlin",
+      "sort_name": "Orchestre symphonique de Radio Berlin",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "RIAS Sinfonieorchester",
+      "sort_name": "RIAS Sinfonieorchester",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "RSO Berlin",
+      "sort_name": "RSO Berlin",
+      "primary": false,
+      "type": "Artist name",
+      "begin": "1956",
+      "end": "1993",
+      "ended": true
+    },
+    {
+      "name": "Radio Orchestra Berlin",
+      "sort_name": "Radio Orchestra Berlin",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Radio-Symphonie-Orchester Berlin",
+      "sort_name": "Radio-Symphonie-Orchester Berlin",
+      "primary": false,
+      "ended": false
+    }
+  ]
+}

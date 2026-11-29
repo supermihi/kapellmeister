@@ -1,0 +1,84 @@
+{
+  "mbid": "bf19cc69-eda3-335c-b465-2fbde7ce27a8",
+  "name": "Carnaval, op. 9: XX. Marche des ''Davidsbündler'' contre les Philistins",
+  "languages": [
+    "zxx"
+  ],
+  "attributes": [],
+  "iswcs": [],
+  "aliases": [
+    {
+      "name": "Carnaval, Op. 9: Marche Des 'Davidsbündler' Contre Les Philistins",
+      "sort_name": "Carnaval, Op. 9: Marche Des 'Davidsbündler' Contre Les Philistins",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Carnaval, Op. 9: Marche Des Davidsbundler Contre Les Philistins",
+      "sort_name": "Carnaval, Op. 9: Marche Des Davidsbundler Contre Les Philistins",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Carnaval, Op. 9: Marche Des Davidsbundler Contre Les Philistins (March of the League of David Against the Philistines)",
+      "sort_name": "Carnaval, Op. 9: Marche Des Davidsbundler Contre Les Philistins (March of the League of David Against the Philistines)",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Carnaval, Op. 9: Marche des \"Davidsbündler\" contre les Philistins",
+      "sort_name": "Carnaval, Op. 9: Marche des \"Davidsbündler\" contre les Philistins",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Carnaval, Op. 9: XX. Marche des \"Davidsbundler\" contre les Philistins",
+      "sort_name": "Carnaval, Op. 9: XX. Marche des \"Davidsbundler\" contre les Philistins",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Carnaval, Op. 9: XX. Marche des \"Davidsbündler\" contre les Philistins",
+      "sort_name": "Carnaval, Op. 9: XX. Marche des \"Davidsbündler\" contre les Philistins",
+      "primary": false,
+      "ended": false
+    }
+  ],
+  "relationships": [
+    {
+      "type": "arrangement",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "4a84c685-3727-4e08-8418-bceae458552a",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "composer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "3cd3882c-00f8-4362-a0c2-ad89ed248533",
+      "attributes": [],
+      "begin": "1834",
+      "end": "1835",
+      "ended": true
+    },
+    {
+      "type": "orchestration",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "32fa1e97-b109-4213-b8cb-82df1816736d",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "parts",
+      "direction": "backward",
+      "target_type": "work",
+      "target": "20cb8152-c2ad-3e20-a818-bc32624b1838",
+      "attributes": [],
+      "ended": false,
+      "link_order": 22
+    }
+  ]
+}

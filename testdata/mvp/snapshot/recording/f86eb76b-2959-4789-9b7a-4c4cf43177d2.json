@@ -1,0 +1,41 @@
+{
+  "mbid": "f86eb76b-2959-4789-9b7a-4c4cf43177d2",
+  "name": "Ning Nang Nong",
+  "length_ms": 169000,
+  "video": false,
+  "artist_credit": [
+    {
+      "artist": "a2175670-3804-43e8-8506-d79eea325f15",
+      "name": "Spike Milligan",
+      "join_phrase": ""
+    }
+  ],
+  "relationships": [
+    {
+      "type": "performance",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "59a3ab92-be01-47f3-b7c8-23a392d26ee3",
+      "attributes": [],
+      "begin": "1966-07-14",
+      "end": "1966-07-14",
+      "ended": true
+    },
+    {
+      "type": "producer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "26fa8b67-6c7f-406c-ad64-a1d070092df2",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "vocal",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "a2175670-3804-43e8-8506-d79eea325f15",
+      "attributes": [],
+      "ended": false
+    }
+  ]
+}

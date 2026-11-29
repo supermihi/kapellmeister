@@ -1,0 +1,34 @@
+{
+  "mbid": "8d6ffb8a-30fc-4abd-95d4-2f3049e7bbd9",
+  "name": "Sonata in A major, K 101, L 494: Allegro",
+  "type": "Sonata",
+  "languages": [
+    "zxx"
+  ],
+  "attributes": [
+    {
+      "type": "Key",
+      "value": "A major"
+    }
+  ],
+  "iswcs": [],
+  "aliases": [
+    {
+      "name": "Klaviersonate A-dur, L. 494 (K. 101): Allegro",
+      "sort_name": "Klaviersonate A-dur, L. 494 (K. 101): Allegro",
+      "locale": "de",
+      "primary": true,
+      "ended": false
+    }
+  ],
+  "relationships": [
+    {
+      "type": "composer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "95c7a1d1-5cfd-41d5-99f9-0611262de8e1",
+      "attributes": [],
+      "ended": false
+    }
+  ]
+}

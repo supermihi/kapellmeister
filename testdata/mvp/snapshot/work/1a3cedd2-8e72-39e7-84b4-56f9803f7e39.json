@@ -1,0 +1,91 @@
+{
+  "mbid": "1a3cedd2-8e72-39e7-84b4-56f9803f7e39",
+  "name": "Impromptu in F minor, D. 935 no. 4. Allegro scherzando",
+  "languages": [
+    "zxx"
+  ],
+  "attributes": [
+    {
+      "type": "Key",
+      "value": "F minor"
+    }
+  ],
+  "iswcs": [],
+  "aliases": [
+    {
+      "name": "4 Impromptus for Piano, D 935/Op. 142 No. 4 in F minor: Allegro scherzando",
+      "sort_name": "4 Impromptus for Piano, D 935/Op. 142 No. 4 in F minor: Allegro scherzando",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Impromptu No. 4 en fa mineur, D. 935, Op. 142",
+      "sort_name": "Impromptu No. 4 en fa mineur, D. 935, Op. 142",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Impromptu No. 4 in F minor, Op. 142 D. 935: Allegro scherzando",
+      "sort_name": "Impromptu No. 4 in F minor, Op. 142 D. 935: Allegro scherzando",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Impromptu in F minor, D 935 No. 4",
+      "sort_name": "Impromptu in F minor, D 935 No. 4",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Impromptus Nr. 4 in f-Moll, D 935: Allegro scherzando",
+      "sort_name": "Impromptus Nr. 4 in f-Moll, D 935: Allegro scherzando",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Impromptus, D 935 No. 4 f-moll: Allegro scherzando",
+      "sort_name": "Impromptus, D 935 No. 4 f-moll: Allegro scherzando",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Impromptus, D 935: No. 4 In B-flat major",
+      "sort_name": "Impromptus, D 935: No. 4 In B-flat major",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Impromptus, Op. 142 D. 935: No. 4 in F minor",
+      "sort_name": "Impromptus, Op. 142 D. 935: No. 4 in F minor",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Impromptus, Op. 142, D.935: No. 4 in F minor",
+      "sort_name": "Impromptus, Op. 142, D.935: No. 4 in F minor",
+      "primary": false,
+      "ended": false
+    }
+  ],
+  "relationships": [
+    {
+      "type": "composer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "f91e3a88-24ee-4563-8963-fab73d2765ed",
+      "attributes": [],
+      "begin": "1827",
+      "end": "1827",
+      "ended": true
+    },
+    {
+      "type": "parts",
+      "direction": "backward",
+      "target_type": "work",
+      "target": "b6971a84-e256-4c7c-9803-e06084a54ea0",
+      "attributes": [],
+      "ended": false,
+      "link_order": 4
+    }
+  ]
+}

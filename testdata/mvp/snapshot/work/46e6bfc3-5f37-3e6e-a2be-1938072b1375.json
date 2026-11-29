@@ -1,0 +1,228 @@
+{
+  "mbid": "46e6bfc3-5f37-3e6e-a2be-1938072b1375",
+  "name": "All Blues",
+  "type": "Song",
+  "languages": [
+    "eng"
+  ],
+  "attributes": [
+    {
+      "type": "AACIMH ID",
+      "value": "4053607"
+    },
+    {
+      "type": "ACAM ID",
+      "value": "4053607"
+    },
+    {
+      "type": "ACDAM ID",
+      "value": "1078917"
+    },
+    {
+      "type": "AEI ID",
+      "value": "4053607"
+    },
+    {
+      "type": "AGADU ID",
+      "value": "6353451"
+    },
+    {
+      "type": "AKM ID",
+      "value": "10563001"
+    },
+    {
+      "type": "AMRA ID",
+      "value": "AWK206848"
+    },
+    {
+      "type": "APA ID",
+      "value": "4053607"
+    },
+    {
+      "type": "APDAYC ID",
+      "value": "3314979"
+    },
+    {
+      "type": "APRA ID",
+      "value": "GW00575283"
+    },
+    {
+      "type": "ARTISJUS ID",
+      "value": "4000581456"
+    },
+    {
+      "type": "BMI ID",
+      "value": "20313"
+    },
+    {
+      "type": "BUMA/STEMRA ID",
+      "value": "W-000418705"
+    },
+    {
+      "type": "COMPASS ID",
+      "value": "2620318"
+    },
+    {
+      "type": "ECAD ID",
+      "value": "24219069"
+    },
+    {
+      "type": "ECAD ID",
+      "value": "2586418"
+    },
+    {
+      "type": "GEMA ID",
+      "value": "424815-001"
+    },
+    {
+      "type": "JASRAC ID",
+      "value": "0A0-1320-3"
+    },
+    {
+      "type": "NICAUTOR ID",
+      "value": "4053607"
+    },
+    {
+      "type": "PRS tune code",
+      "value": "28935CS"
+    },
+    {
+      "type": "SABAM ID",
+      "value": "000844700"
+    },
+    {
+      "type": "SACEM ID",
+      "value": "82 189 603 11"
+    },
+    {
+      "type": "SACIM ID",
+      "value": "4053607"
+    },
+    {
+      "type": "SACM ID",
+      "value": "052035517"
+    },
+    {
+      "type": "SACVEN ID",
+      "value": "3248123"
+    },
+    {
+      "type": "SADAIC ID",
+      "value": "297898"
+    },
+    {
+      "type": "SAYCE ID",
+      "value": "4979482"
+    },
+    {
+      "type": "SAYCE ID",
+      "value": "9145501"
+    },
+    {
+      "type": "SAYCO ID",
+      "value": "4979482"
+    },
+    {
+      "type": "SAYCO ID",
+      "value": "9145501"
+    },
+    {
+      "type": "SGACEDOM ID",
+      "value": "4053607"
+    },
+    {
+      "type": "SIAE ID",
+      "value": "74200743700"
+    },
+    {
+      "type": "SOBODAYCOM ID",
+      "value": "4053607"
+    },
+    {
+      "type": "SOCAN ID",
+      "value": "12006646"
+    },
+    {
+      "type": "SPA ID",
+      "value": "167768"
+    },
+    {
+      "type": "SPAC ID",
+      "value": "4053607"
+    },
+    {
+      "type": "SUISA ID",
+      "value": "000116 016 43"
+    }
+  ],
+  "iswcs": [
+    "T-039.266.451-5",
+    "T-073.092.719-1"
+  ],
+  "aliases": [
+    {
+      "name": "All Blues (cut)",
+      "sort_name": "All Blues (cut)",
+      "primary": false,
+      "ended": false
+    }
+  ],
+  "relationships": [
+    {
+      "type": "arrangement",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "84bc8eda-a2b5-47a7-b4a9-23689a4b91a8",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "arrangement",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "931b7d6e-36c5-485c-8cdd-57d52ca8dd78",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "arrangement",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "c149776c-8c93-4253-a7b4-a9fea7851c05",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "based on",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "a38d1858-5b0f-498e-9aeb-50009251e07a",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "composer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "561d854a-6a28-4aa7-8c99-323e6ce46c2a",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "medley",
+      "direction": "backward",
+      "target_type": "work",
+      "target": "660907b1-50e4-4d7e-8516-5bbd2f5ed29e",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "other version",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "e581957a-08dd-4536-8351-1bf732719a27",
+      "attributes": [],
+      "ended": false
+    }
+  ]
+}

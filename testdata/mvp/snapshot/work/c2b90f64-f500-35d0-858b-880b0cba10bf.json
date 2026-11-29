@@ -1,0 +1,46 @@
+{
+  "mbid": "c2b90f64-f500-35d0-858b-880b0cba10bf",
+  "name": "Carnaval, op. 9: XIII. Estrella",
+  "languages": [
+    "zxx"
+  ],
+  "attributes": [],
+  "iswcs": [],
+  "aliases": [
+    {
+      "name": "Carnaval, Op. 9: Estrella",
+      "sort_name": "Carnaval, Op. 9: Estrella",
+      "primary": false,
+      "ended": false
+    }
+  ],
+  "relationships": [
+    {
+      "type": "arrangement",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "0f984eca-9909-4cd9-b9ce-494092bbe09c",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "composer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "3cd3882c-00f8-4362-a0c2-ad89ed248533",
+      "attributes": [],
+      "begin": "1834",
+      "end": "1835",
+      "ended": true
+    },
+    {
+      "type": "parts",
+      "direction": "backward",
+      "target_type": "work",
+      "target": "20cb8152-c2ad-3e20-a818-bc32624b1838",
+      "attributes": [],
+      "ended": false,
+      "link_order": 14
+    }
+  ]
+}

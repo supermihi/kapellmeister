@@ -1,0 +1,83 @@
+{
+  "mbid": "82b881e8-5c78-4399-b4a2-60cb16b70523",
+  "name": "Lieder ohne Worte, op. 67",
+  "languages": [
+    "zxx"
+  ],
+  "attributes": [],
+  "iswcs": [],
+  "aliases": [
+    {
+      "name": "Songs Without Words, op. 67",
+      "sort_name": "Songs Without Words, op. 67",
+      "locale": "en",
+      "primary": true,
+      "type": "Work name",
+      "ended": false
+    }
+  ],
+  "relationships": [
+    {
+      "type": "composer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "0e85eb79-1c05-44ba-827c-7b259a3d941a",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "parts",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "0e760e57-7cfa-36d2-8833-0d5355db328f",
+      "attributes": [],
+      "ended": false,
+      "link_order": 3
+    },
+    {
+      "type": "parts",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "1bdae882-337e-3670-997b-1b14dea74db7",
+      "attributes": [],
+      "ended": false,
+      "link_order": 6
+    },
+    {
+      "type": "parts",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "635a2cf9-37df-3bc8-996e-1e13087635a6",
+      "attributes": [],
+      "ended": false,
+      "link_order": 5
+    },
+    {
+      "type": "parts",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "81474831-10ae-32a5-b3d0-633a92182d05",
+      "attributes": [],
+      "ended": false,
+      "link_order": 1
+    },
+    {
+      "type": "parts",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "a646ba8a-01a3-306b-a4bf-411d8328e848",
+      "attributes": [],
+      "ended": false,
+      "link_order": 2
+    },
+    {
+      "type": "parts",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "fa5ca3e5-9b31-3e0d-b5c9-55b26a0ee28e",
+      "attributes": [],
+      "ended": false,
+      "link_order": 4
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "mbid": "f529b587-9775-48d4-a066-0d00b5604f6b",
+  "name": "Piano Sonata no. 3 in B minor, op. 58: III. Largo",
+  "length_ms": 533106,
+  "video": false,
+  "artist_credit": [
+    {
+      "artist": "dff7bf31-661a-4c7e-962b-4b75eea6fdeb",
+      "name": "Dinu Lipatti",
+      "join_phrase": ""
+    }
+  ],
+  "relationships": [
+    {
+      "type": "engineer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "6ae8c698-d55c-4765-9ae0-3af41c4bbdf3",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "instrument",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "dff7bf31-661a-4c7e-962b-4b75eea6fdeb",
+      "attributes": [
+        {
+          "name": "piano"
+        }
+      ],
+      "begin": "1947-03-01",
+      "end": "1947-03-04",
+      "ended": true
+    },
+    {
+      "type": "performance",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "2c3023bb-cb98-3550-8e93-d67f25602059",
+      "attributes": [],
+      "begin": "1947-03-01",
+      "end": "1947-03-04",
+      "ended": true
+    },
+    {
+      "type": "producer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "08cdbe82-ba81-491b-93a6-00b19af7b557",
+      "attributes": [],
+      "ended": false
+    }
+  ]
+}

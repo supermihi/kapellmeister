@@ -1,0 +1,20 @@
+{
+  "mbid": "1114c306-6ae4-404b-ab8a-98e5e8cfd355",
+  "name": "Karol Józef Lipiński",
+  "sort_name": "Lipiński, Karol Józef",
+  "type": "Person",
+  "gender": "Male",
+  "area": "Poland",
+  "begin": "1790-10-30",
+  "end": "1861-12-16",
+  "ended": true,
+  "aliases": [
+    {
+      "name": "Karol Jozef Lipinski",
+      "sort_name": "Karol Jozef Lipinski",
+      "locale": "en_GB",
+      "primary": true,
+      "ended": false
+    }
+  ]
+}

@@ -1,0 +1,151 @@
+{
+  "mbid": "030cc835-f320-3385-8fb3-2a16c86ee31c",
+  "name": "Sonata for Piano no. 3 in B minor, op. 58: II. Scherzo. Molto vivace",
+  "languages": [
+    "zxx"
+  ],
+  "attributes": [],
+  "iswcs": [],
+  "aliases": [
+    {
+      "name": "Piano Sonata No. 3 in B minor, Op. 58: II. Molto vivace",
+      "sort_name": "Piano Sonata No. 3 in B minor, Op. 58: II. Molto vivace",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Piano Sonata No. 3 in B minor, Op. 58: II. Scherzo",
+      "sort_name": "Piano Sonata No. 3 in B minor, Op. 58: II. Scherzo",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Piano Sonata No. 3 in B minor, Op. 58: II. Scherzo molto vivace",
+      "sort_name": "Piano Sonata No. 3 in B minor, Op. 58: II. Scherzo molto vivace",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Piano Sonata No. 3 in B minor, Op. 58: II. Scherzo, molto vivace",
+      "sort_name": "Piano Sonata No. 3 in B minor, Op. 58: II. Scherzo, molto vivace",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Piano Sonata No. 3 in B minor, Op. 58: II. Scherzo. Molto vivace",
+      "sort_name": "Piano Sonata No. 3 in B minor, Op. 58: II. Scherzo. Molto vivace",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Piano Sonata No. 3 in B minor, Op. 58: II. Scherzo: Molto vivace",
+      "sort_name": "Piano Sonata No. 3 in B minor, Op. 58: II. Scherzo: Molto vivace",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Piano Sonata No. 3, Op. 58: II. Scherzo. Molto vivace",
+      "sort_name": "Piano Sonata No. 3, Op. 58: II. Scherzo. Molto vivace",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Piano Sonata no. 3 in B minor, op. 58: II. Scherzo. Molto vivace",
+      "sort_name": "Piano Sonata no. 3 in B minor, op. 58: II. Scherzo. Molto vivace",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Piano Sonata no. 3 in B minor, op. 58: II. Scherzo: Molto vivace",
+      "sort_name": "Piano Sonata no. 3 in B minor, op. 58: II. Scherzo: Molto vivace",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Scherzo From Sonata No. 3 in B Minor (Stefan Lindgren)",
+      "sort_name": "Scherzo From Sonata No. 3 in B Minor (Stefan Lindgren)",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Scherzo: Molto vivace from B minor Sonata",
+      "sort_name": "Scherzo: Molto vivace from B minor Sonata",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Sonata No. 3 in B minor, Op. 58: II. Scherzo. Molto vivace",
+      "sort_name": "Sonata No. 3 in B minor, Op. 58: II. Scherzo. Molto vivace",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Sonata No. 3 in B minor, Op. 58: II. Scherzo: Molto vivace",
+      "sort_name": "Sonata No. 3 in B minor, Op. 58: II. Scherzo: Molto vivace",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Sonata No. 3, Op. 58: II. Scherzo. Molto vivace",
+      "sort_name": "Sonata No. 3, Op. 58: II. Scherzo. Molto vivace",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Sonata h-moll, Op. 58 nr 3: II. Scherzo. Molto vivace",
+      "sort_name": "Sonata h-moll, Op. 58 nr 3: II. Scherzo. Molto vivace",
+      "primary": false,
+      "type": "Work name",
+      "ended": false
+    },
+    {
+      "name": "Sonate no. 3 en si mineur, op. 58: Scherzo: Molto vivace",
+      "sort_name": "Sonate no. 3 en si mineur, op. 58: Scherzo: Molto vivace",
+      "primary": false,
+      "type": "Work name",
+      "ended": false
+    },
+    {
+      "name": "Sonate n° 3 en si mineur, op. 58 : II. Scherzo: Molto vivace",
+      "sort_name": "Sonate n° 3 en si mineur, op. 58 : II. Scherzo: Molto vivace",
+      "primary": false,
+      "type": "Work name",
+      "ended": false
+    },
+    {
+      "name": "Sonate pour piano N°3 en si mineur, op. 58 : II. Scherzo Molto vivace",
+      "sort_name": "Sonate pour piano N°3 en si mineur, op. 58 : II. Scherzo Molto vivace",
+      "primary": false,
+      "type": "Work name",
+      "ended": false
+    },
+    {
+      "name": "Sónata í h-moll, óp. 58: Scherzo - molto vivace",
+      "sort_name": "Sónata í h-moll, óp. 58: Scherzo - molto vivace",
+      "primary": false,
+      "type": "Work name",
+      "ended": false
+    }
+  ],
+  "relationships": [
+    {
+      "type": "composer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "09ff1fe8-d61c-4b98-bb82-18487c74d7b7",
+      "attributes": [],
+      "begin": "1844",
+      "end": "1844",
+      "ended": true
+    },
+    {
+      "type": "parts",
+      "direction": "backward",
+      "target_type": "work",
+      "target": "2eeca1e5-6ef5-4725-af55-fba234f34528",
+      "attributes": [],
+      "ended": false,
+      "link_order": 2
+    }
+  ]
+}

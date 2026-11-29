@@ -1,0 +1,109 @@
+{
+  "mbid": "e76801c4-2beb-32a9-b38d-5864d03de62f",
+  "name": "Impromptu in C minor, op. 90, D. 899: No. 1. Allegro molto moderato",
+  "languages": [
+    "zxx"
+  ],
+  "attributes": [
+    {
+      "type": "Key",
+      "value": "C minor"
+    }
+  ],
+  "iswcs": [],
+  "aliases": [
+    {
+      "name": "4 Impromptus for Piano, D 899/Op. 90 No. 1 in C minor: Allegro molto moderato",
+      "sort_name": "4 Impromptus for Piano, D 899/Op. 90 No. 1 in C minor: Allegro molto moderato",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "4 Impromptus, D 899 No. 1 in C minor",
+      "sort_name": "4 Impromptus, D 899 No. 1 in C minor",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Impromptu No. 1 en ut mineur, D. 899, Op. 90",
+      "sort_name": "Impromptu No. 1 en ut mineur, D. 899, Op. 90",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Impromptu No. 1 in C minor, Op. 90 D. 899: Allegro molto moderato",
+      "sort_name": "Impromptu No. 1 in C minor, Op. 90 D. 899: Allegro molto moderato",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Impromptu Op. 90 No. 1. Allegro molto moderato",
+      "sort_name": "Impromptu Op. 90 No. 1. Allegro molto moderato",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Impromptu in C minor, D 899 No. 1",
+      "sort_name": "Impromptu in C minor, D 899 No. 1",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Impromptus No. 1 in C minor, D.899",
+      "sort_name": "Impromptus No. 1 in C minor, D.899",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Impromptus Nr. 1 in c-Moll, D 899: Allegro molto moderato",
+      "sort_name": "Impromptus Nr. 1 in c-Moll, D 899: Allegro molto moderato",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Impromptus für Klavier in c-Moll, D 899 Nr. 1: Allegro Molto Moderato",
+      "sort_name": "Impromptus für Klavier in c-Moll, D 899 Nr. 1: Allegro Molto Moderato",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Impromptus, D 899 No. 1 c-moll Allegro molto moderato",
+      "sort_name": "Impromptus, D 899 No. 1 c-moll Allegro molto moderato",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Impromptus, D 899: No. 1 in C minor",
+      "sort_name": "Impromptus, D 899: No. 1 in C minor",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Impromptus, Op. 90 D. 899: No. 1 in C minor",
+      "sort_name": "Impromptus, Op. 90 D. 899: No. 1 in C minor",
+      "primary": false,
+      "ended": false
+    }
+  ],
+  "relationships": [
+    {
+      "type": "composer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "f91e3a88-24ee-4563-8963-fab73d2765ed",
+      "attributes": [],
+      "begin": "1827",
+      "end": "1827",
+      "ended": true
+    },
+    {
+      "type": "parts",
+      "direction": "backward",
+      "target_type": "work",
+      "target": "9d1fcbf9-9bd2-427b-9abb-e550c24052f8",
+      "attributes": [],
+      "ended": false,
+      "link_order": 1
+    }
+  ]
+}

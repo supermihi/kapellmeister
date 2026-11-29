@@ -1,0 +1,108 @@
+{
+  "mbid": "7031bd90-b425-421f-b41d-211a76e56359",
+  "name": "Chromatische Fantasie und Fuge d-Moll, BWV 903",
+  "languages": [
+    "zxx"
+  ],
+  "attributes": [
+    {
+      "type": "Key",
+      "value": "D minor"
+    }
+  ],
+  "iswcs": [],
+  "aliases": [
+    {
+      "name": "Chromatic Fantasia and Fugue, BWV 903",
+      "sort_name": "Chromatic Fantasia and Fugue, BWV 903",
+      "primary": false,
+      "ended": false
+    }
+  ],
+  "relationships": [
+    {
+      "type": "arrangement",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "562e77a9-fb12-4dee-a914-f1c9f6c6bb6c",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "arrangement",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "68a1d041-1bcd-42c2-b7e5-0cf5f1d3b900",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "arrangement",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "99677e91-5440-4870-9a1d-27e32a214377",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "arrangement",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "a04297a9-e619-4687-8238-13385298d254",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "arrangement",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "eb97b1b4-b3b3-465a-ae5a-5fe24342ce0f",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "based on",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "3c8c78a8-cadf-4c63-9e6c-8545e8cf257c",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "based on",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "58cf6a12-6e7a-4012-94b6-2909f53e6ac6",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "composer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "24f1766e-9635-4d58-a4d4-9413f9f98a4c",
+      "attributes": [],
+      "begin": "1717",
+      "end": "1723",
+      "ended": true
+    },
+    {
+      "type": "parts",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "1476eb3c-2947-3831-a63c-4e6459e22f27",
+      "attributes": [],
+      "ended": false,
+      "link_order": 1
+    },
+    {
+      "type": "parts",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "f281fe90-6a4d-3940-8322-2a1e044fa88c",
+      "attributes": [],
+      "ended": false,
+      "link_order": 2
+    }
+  ]
+}

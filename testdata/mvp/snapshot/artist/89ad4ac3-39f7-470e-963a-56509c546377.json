@@ -1,0 +1,1533 @@
+{
+  "mbid": "89ad4ac3-39f7-470e-963a-56509c546377",
+  "name": "Various Artists",
+  "sort_name": "Various Artists",
+  "comment": "add compilations to this artist",
+  "type": "Other",
+  "ended": false,
+  "aliases": [
+    {
+      "name": "مختلف الفنانين",
+      "sort_name": "مختلف الفنانين",
+      "locale": "ar",
+      "primary": true,
+      "ended": false
+    },
+    {
+      "name": "розныя выканаўцы",
+      "sort_name": "розныя выканаўцы",
+      "locale": "be",
+      "primary": true,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "Различни изпълнители",
+      "sort_name": "Различни изпълнители",
+      "locale": "bg",
+      "primary": true,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "Razni Izvođači",
+      "sort_name": "Razni Izvođači",
+      "locale": "bs",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "diversos artistes",
+      "sort_name": "diversos artistes",
+      "locale": "ca",
+      "primary": true,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "Různí interpreti",
+      "sort_name": "Různí interpreti",
+      "locale": "cs",
+      "primary": true,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "Amrywiol",
+      "sort_name": "Amrywiol",
+      "locale": "cy",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Artistiaid Amrywiol",
+      "sort_name": "Artistiaid Amrywiol",
+      "locale": "cy",
+      "primary": true,
+      "ended": false
+    },
+    {
+      "name": "Danske Kunstnere",
+      "sort_name": "Danske Kunstnere",
+      "locale": "da",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Div. kunstnere",
+      "sort_name": "Div. kunstnere",
+      "locale": "da",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Diverse danske artister",
+      "sort_name": "Diverse danske artister",
+      "locale": "da",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Diverse kunstnere",
+      "sort_name": "Diverse kunstnere",
+      "locale": "da",
+      "primary": true,
+      "ended": false
+    },
+    {
+      "name": "Diverse",
+      "sort_name": "Diverse",
+      "locale": "de",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Diverse Interpreten",
+      "sort_name": "Diverse Interpreten",
+      "locale": "de",
+      "primary": true,
+      "ended": false
+    },
+    {
+      "name": "Diversen",
+      "sort_name": "Diversen",
+      "locale": "de",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Verschiedene",
+      "sort_name": "Verschiedene",
+      "locale": "de",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Verschiedene Interpret:innen",
+      "sort_name": "Verschiedene Interpret:innen",
+      "locale": "de",
+      "primary": false,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "Verschiedene Interpreten",
+      "sort_name": "Verschiedene Interpreten",
+      "locale": "de",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "versch. Künstler",
+      "sort_name": "versch. Künstler",
+      "locale": "de",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Διάφοροι Καλλιτέχνες",
+      "sort_name": "Diaforoi Kallitechnes",
+      "locale": "el",
+      "primary": true,
+      "ended": false
+    },
+    {
+      "name": "(Karaoke) Various Artists",
+      "sort_name": "(Karaoke) Various Artists",
+      "locale": "en",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "(various)",
+      "sort_name": "(various)",
+      "locale": "en",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Assorted Artists",
+      "sort_name": "Assorted Artists",
+      "locale": "en",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Assorted Christian Artists",
+      "sort_name": "Assorted Christian Artists",
+      "locale": "en",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Miscellaneous",
+      "sort_name": "Miscellaneous",
+      "locale": "en",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Mixed Artists",
+      "sort_name": "Mixed Artists",
+      "locale": "en",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "More artists",
+      "sort_name": "More artists",
+      "locale": "en",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Multiple Artists",
+      "sort_name": "Multiple Artists",
+      "locale": "en",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Sampler",
+      "sort_name": "Sampler",
+      "locale": "en",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Time Life Music: Various Artists",
+      "sort_name": "Time Life Music: Various Artists",
+      "locale": "en",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "V. Artist",
+      "sort_name": "V. Artist",
+      "locale": "en",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Varied",
+      "sort_name": "Varied",
+      "locale": "en",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Various",
+      "sort_name": "Various",
+      "locale": "en",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Various (not original artists)",
+      "sort_name": "Various (not original artists)",
+      "locale": "en",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Various (original artists)",
+      "sort_name": "Various (original artists)",
+      "locale": "en",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Various Artist - GoGo Wonderful",
+      "sort_name": "Various Artist - GoGo Wonderful",
+      "locale": "en",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Various Artists",
+      "sort_name": "Various Artists",
+      "locale": "en",
+      "primary": true,
+      "ended": false
+    },
+    {
+      "name": "Various Big Bands",
+      "sort_name": "Various Big Bands",
+      "locale": "en",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Various Celtic Artists",
+      "sort_name": "Various Celtic Artists",
+      "locale": "en",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Various Composers",
+      "sort_name": "Various Composers",
+      "locale": "en",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Various DJ's",
+      "sort_name": "Various DJ's",
+      "locale": "en",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Various Items",
+      "sort_name": "Various Items",
+      "locale": "en",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Various Military Bands",
+      "sort_name": "Various Military Bands",
+      "locale": "en",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Various Speakers",
+      "sort_name": "Various Speakers",
+      "locale": "en",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Various Talented Artists",
+      "sort_name": "Various Talented Artists",
+      "locale": "en",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "[Various Artists]",
+      "sort_name": "[Various Artists]",
+      "locale": "en",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Pluraj artistoj",
+      "sort_name": "Pluraj artistoj",
+      "locale": "eo",
+      "primary": true,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "Compilaciones",
+      "sort_name": "Compilaciones",
+      "locale": "es",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Varios",
+      "sort_name": "Varios",
+      "locale": "es",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Varios artistas",
+      "sort_name": "Varios artistas",
+      "locale": "es",
+      "primary": true,
+      "ended": false
+    },
+    {
+      "name": "Erinevad",
+      "sort_name": "Erinevad",
+      "locale": "et",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Erinevad esitajad",
+      "sort_name": "Erinevad esitajad",
+      "locale": "et",
+      "primary": true,
+      "ended": false
+    },
+    {
+      "name": "Hainbat artista",
+      "sort_name": "Hainbat artista",
+      "locale": "eu",
+      "primary": true,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "هنرمندان مختلف",
+      "sort_name": "هنرمندان مختلف",
+      "locale": "fa",
+      "primary": true,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "Eri esittäjiä",
+      "sort_name": "Eri esittäjiä",
+      "locale": "fi",
+      "primary": true,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "Artistes divers",
+      "sort_name": "Artistes divers",
+      "locale": "fr",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Artistes variés",
+      "sort_name": "Artistes variés",
+      "locale": "fr",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Bande originale",
+      "sort_name": "Bande originale",
+      "locale": "fr",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Collectif",
+      "sort_name": "Collectif",
+      "locale": "fr",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Collégiale",
+      "sort_name": "Collégiale",
+      "locale": "fr",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Comp.",
+      "sort_name": "Comp.",
+      "locale": "fr",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Compilation",
+      "sort_name": "Compilation",
+      "locale": "fr",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Divers",
+      "sort_name": "Divers",
+      "locale": "fr",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Multi-artistes",
+      "sort_name": "Multi-artistes",
+      "locale": "fr",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Multi-interprètes",
+      "sort_name": "Multi-interprètes",
+      "locale": "fr",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Multi‐interprètes",
+      "sort_name": "Multi‐interprètes",
+      "locale": "fr",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Multi‐interprètes",
+      "sort_name": "Multi‐interprètes",
+      "locale": "fr",
+      "primary": true,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "Variées",
+      "sort_name": "Variées",
+      "locale": "fr",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Variés",
+      "sort_name": "Variés",
+      "locale": "fr",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "אומנים שונים",
+      "sort_name": "אומנים שונים",
+      "locale": "he",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "אמנים שונים",
+      "sort_name": "אמנים שונים",
+      "locale": "he",
+      "primary": true,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "Razni Izvođači",
+      "sort_name": "Razni Izvođači",
+      "locale": "hr",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Ýmsir hljóðfæraleikarar",
+      "sort_name": "Ýmsir hljóðfæraleikarar",
+      "locale": "is",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "A.A.V.V.",
+      "sort_name": "A.A.V.V.",
+      "locale": "it",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "AA.VV.",
+      "sort_name": "AA.VV.",
+      "locale": "it",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "AAVV",
+      "sort_name": "AAVV",
+      "locale": "it",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Artisti vari",
+      "sort_name": "Artisti vari",
+      "locale": "it",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Vari",
+      "sort_name": "Vari",
+      "locale": "it",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "さまざまなアーティスト",
+      "sort_name": "さまざまなアーティスト",
+      "locale": "ja",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "オムニバス",
+      "sort_name": "オムニバス",
+      "locale": "ja",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "ヴァリアス",
+      "sort_name": "ヴァリアス",
+      "locale": "ja",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "ヴァリアス・アーティスト",
+      "sort_name": "ヴァリアス・アーティスト",
+      "locale": "ja",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "ヴァリアス・アーティスト",
+      "sort_name": "ヴァリアス・アーティスト",
+      "locale": "ja",
+      "primary": true,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "여러 아티스트",
+      "sort_name": "여러 아티스트",
+      "locale": "ko",
+      "primary": true,
+      "ended": false
+    },
+    {
+      "name": "Įvairūs atlikėjai",
+      "sort_name": "atlikėjai, Įvairūs",
+      "locale": "lt",
+      "primary": true,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "Разни изведувачи",
+      "sort_name": "Razni izveduvači",
+      "locale": "mk",
+      "primary": true,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "Diverse Artister",
+      "sort_name": "Diverse Artister",
+      "locale": "nb",
+      "primary": true,
+      "ended": false
+    },
+    {
+      "name": "Diverse Artiesten",
+      "sort_name": "Diverse Artiesten",
+      "locale": "nl",
+      "primary": true,
+      "ended": false
+    },
+    {
+      "name": "Diverse componisten",
+      "sort_name": "Diverse componisten",
+      "locale": "nl",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Iedereen",
+      "sort_name": "Iedereen",
+      "locale": "nl",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Diverse Artistar",
+      "sort_name": "Diverse Artistar",
+      "locale": "nn",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Różni",
+      "sort_name": "Różni",
+      "locale": "pl",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Różni artyści",
+      "sort_name": "Różni artyści",
+      "locale": "pl",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Różni wykonawcy",
+      "sort_name": "Różni wykonawcy",
+      "locale": "pl",
+      "primary": true,
+      "ended": false
+    },
+    {
+      "name": "Wszyscy artysci",
+      "sort_name": "Wszyscy artysci",
+      "locale": "pl",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Coletânea",
+      "sort_name": "Coletânea",
+      "locale": "pt",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Vários",
+      "sort_name": "Vários",
+      "locale": "pt",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Vários artistas",
+      "sort_name": "Vários artistas",
+      "locale": "pt",
+      "primary": true,
+      "ended": false
+    },
+    {
+      "name": "Vários intérpretes",
+      "sort_name": "Vários intérpretes",
+      "locale": "pt",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "[различные исполнители]",
+      "sort_name": "различные исполнители",
+      "locale": "ru",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "razlichnye ispolniteli",
+      "sort_name": "razlichnye ispolniteli",
+      "locale": "ru",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Различные исполнители",
+      "sort_name": "Различные исполнители",
+      "locale": "ru",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Разные артисты",
+      "sort_name": "Разные артисты",
+      "locale": "ru",
+      "primary": true,
+      "ended": false
+    },
+    {
+      "name": "различных исполнителей",
+      "sort_name": "различных исполнителей",
+      "locale": "ru",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Razlièni izvajalci",
+      "sort_name": "Razlièni izvajalci",
+      "locale": "sl",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Razni Izvođači",
+      "sort_name": "Razni Izvođači",
+      "locale": "sr_Latn",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Blandade artister",
+      "sort_name": "Blandade artister",
+      "locale": "sv",
+      "primary": true,
+      "ended": false
+    },
+    {
+      "name": "Blandat",
+      "sort_name": "Blandat",
+      "locale": "sv",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "รวมศิลปิน",
+      "sort_name": "รวมศิลปิน",
+      "locale": "th",
+      "primary": true,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "หลากหลายศิลปิน",
+      "sort_name": "หลากหลายศิลปิน",
+      "locale": "th",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Çeşitli sanatçılar",
+      "sort_name": "Çeşitli sanatçılar",
+      "locale": "tr",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Rizni vykonavci",
+      "sort_name": "Rizni vykonavci",
+      "locale": "uk",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Rizni vykonavtsi",
+      "sort_name": "Rizni vykonavtsi",
+      "locale": "uk",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Різні виконавці",
+      "sort_name": "Різні виконавці",
+      "locale": "uk",
+      "primary": true,
+      "ended": false
+    },
+    {
+      "name": "різних виконавців",
+      "sort_name": "різних виконавців",
+      "locale": "uk",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Hợp ca",
+      "sort_name": "Hợp ca",
+      "locale": "vi",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Nhiều ca sĩ",
+      "sort_name": "Nhiều ca sĩ",
+      "locale": "vi",
+      "primary": true,
+      "ended": false
+    },
+    {
+      "name": "Nhiều nghệ sĩ",
+      "sort_name": "Nhiều nghệ sĩ",
+      "locale": "vi",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Tốp ca",
+      "sort_name": "Tốp ca",
+      "locale": "vi",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Tốp ca nam",
+      "sort_name": "Tốp ca nam",
+      "locale": "vi",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "群星",
+      "sort_name": "群星",
+      "locale": "zh",
+      "primary": true,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "(V.A.)",
+      "sort_name": "(V.A.)",
+      "primary": false,
+      "type": "Search hint",
+      "ended": false
+    },
+    {
+      "name": "30 Vermont Artists",
+      "sort_name": "30 Vermont Artists",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "A Pacific Northwest Tribute to Ray Charles",
+      "sort_name": "Pacific Northwest Tribute to Ray Charles",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "American Folk Blues Festival",
+      "sort_name": "American Folk Blues Festival",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Artis JK",
+      "sort_name": "Artis JK",
+      "primary": false,
+      "type": "Search hint",
+      "ended": false
+    },
+    {
+      "name": "Artistas Varios",
+      "sort_name": "Artistas Varios",
+      "primary": false,
+      "type": "Search hint",
+      "ended": false
+    },
+    {
+      "name": "Artisti uniti per l'Emilia",
+      "sort_name": "Artisti uniti per l'Emilia",
+      "primary": false,
+      "type": "Search hint",
+      "ended": false
+    },
+    {
+      "name": "Assorted Artisits",
+      "sort_name": "Assorted Artisits",
+      "primary": false,
+      "type": "Search hint",
+      "ended": false
+    },
+    {
+      "name": "Bassrush",
+      "sort_name": "Bassrush",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Battle of the Bits",
+      "sort_name": "Battle of the Bits",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Berühmtesten Opernchören",
+      "sort_name": "Group, The",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Blandede Kunstnere",
+      "sort_name": "Kunstnere, Blandede",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Bypass Audio",
+      "sort_name": "Bypass Audio",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Cheapbeats",
+      "sort_name": "Cheapbeats",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Christmas Karma",
+      "sort_name": "Christmas Karma",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Circus Records",
+      "sort_name": "Records, Circus",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Coala.Records",
+      "sort_name": "Coala Records",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "DESKPOP",
+      "sort_name": "DESKPOP",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Div. artister",
+      "sort_name": "Div. artister",
+      "primary": false,
+      "type": "Search hint",
+      "ended": false
+    },
+    {
+      "name": "Diverse Kunstnere",
+      "sort_name": "Diverse Kunstnere",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Dominicanos Varios",
+      "sort_name": "Dominicanos Varios",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "EXIT TUNES/PONY CANYON",
+      "sort_name": "EXIT TUNES/PONY CANYON",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Encrypted Audio",
+      "sort_name": "Encrypted Audio",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Ferkels grosses Abenteuer",
+      "sort_name": "Ferkels grosee Abenteuer",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Fitness Workout Music",
+      "sort_name": "Fitness Workout Music",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Goths For Palestine",
+      "sort_name": "Goths For Palestine",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Hazbin Hotel",
+      "sort_name": "Hazbin Hotel",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Helluva Boss",
+      "sort_name": "Helluva Boss",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Hitradio Ö3",
+      "sort_name": "Hitradio Ö3",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Icelandic Folk Music",
+      "sort_name": "Icelandic Folk Music",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Insomniac Music Group",
+      "sort_name": "Insomniac Music Group",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Intérpretes Diversos",
+      "sort_name": "Intérpretes Diversos",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "KC101—Connecticut's #1 Hit Music Station",
+      "sort_name": "KC101",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "KZOK 102.5FM",
+      "sort_name": "KZOK 102.5 FM",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "La Historia de la Fania",
+      "sort_name": "Historia de la Fania, La",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "MDB",
+      "sort_name": "MDB",
+      "primary": false,
+      "type": "Search hint",
+      "ended": false
+    },
+    {
+      "name": "MUSIC STUDY PROJECT",
+      "sort_name": "MUSIC STUDY PROJECT",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Multi Interprètes",
+      "sort_name": "Multi Interprètes",
+      "primary": false,
+      "type": "Search hint",
+      "ended": false
+    },
+    {
+      "name": "Multi‐interprètes",
+      "sort_name": "Multi‐interprètes",
+      "primary": false,
+      "type": "Search hint",
+      "ended": false
+    },
+    {
+      "name": "Nhiều Nghệ Sĩ",
+      "sort_name": "Nhiều Nghệ Sĩ",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Noevir",
+      "sort_name": "Noevir",
+      "primary": false,
+      "type": "Search hint",
+      "ended": false
+    },
+    {
+      "name": "Omnibus",
+      "sort_name": "Omnibus",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Razni",
+      "sort_name": "Razni",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Reinelex Records",
+      "sort_name": "Records, Reinelex",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Rossmann",
+      "sort_name": "Rossmann",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Siren Cues",
+      "sort_name": "Siren Cues",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Skratch 'N Sniff",
+      "sort_name": "Skratch 'N Sniff",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Suntory Oolong-cha CM Song Collection",
+      "sort_name": "Suntory Oolong-cha CM Song Collection",
+      "primary": false,
+      "type": "Search hint",
+      "ended": false
+    },
+    {
+      "name": "Tabu Recz",
+      "sort_name": "Tabu Recz",
+      "primary": false,
+      "type": "Search hint",
+      "ended": false
+    },
+    {
+      "name": "The Metal Observer",
+      "sort_name": "The Metal Observer",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "V. A.",
+      "sort_name": "V. A.",
+      "primary": false,
+      "type": "Search hint",
+      "ended": false
+    },
+    {
+      "name": "V.A.",
+      "sort_name": "V.A.",
+      "primary": false,
+      "type": "Search hint",
+      "ended": false
+    },
+    {
+      "name": "V.A.",
+      "sort_name": "V.A.",
+      "primary": false,
+      "type": "Search hint",
+      "ended": false
+    },
+    {
+      "name": "V/a",
+      "sort_name": "V/a",
+      "primary": false,
+      "type": "Search hint",
+      "ended": false
+    },
+    {
+      "name": "VA",
+      "sort_name": "VA",
+      "primary": false,
+      "type": "Search hint",
+      "ended": false
+    },
+    {
+      "name": "VAR",
+      "sort_name": "VAR",
+      "primary": false,
+      "type": "Search hint",
+      "ended": false
+    },
+    {
+      "name": "VV AA",
+      "sort_name": "VV AA",
+      "primary": false,
+      "type": "Search hint",
+      "ended": false
+    },
+    {
+      "name": "Vari",
+      "sort_name": "Vari",
+      "primary": false,
+      "type": "Search hint",
+      "ended": false
+    },
+    {
+      "name": "Vari Artisti",
+      "sort_name": "Vari Artisti",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Varias Artistas",
+      "sort_name": "Varias Artistas",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Varies",
+      "sort_name": "Varies",
+      "primary": false,
+      "type": "Search hint",
+      "ended": false
+    },
+    {
+      "name": "Variois",
+      "sort_name": "Variois",
+      "primary": false,
+      "type": "Search hint",
+      "ended": false
+    },
+    {
+      "name": "Varios Artistas",
+      "sort_name": "Varios Artistas",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Varios Intérpretes",
+      "sort_name": "Varios Intérpretes",
+      "primary": false,
+      "type": "Search hint",
+      "ended": false
+    },
+    {
+      "name": "Varios artists",
+      "sort_name": "Varios artists",
+      "primary": false,
+      "type": "Search hint",
+      "ended": false
+    },
+    {
+      "name": "Various 80's",
+      "sort_name": "80's, Various",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Various Arists",
+      "sort_name": "Various Arists",
+      "primary": false,
+      "type": "Search hint",
+      "ended": false
+    },
+    {
+      "name": "Various Artist",
+      "sort_name": "Various Artist",
+      "primary": false,
+      "type": "Search hint",
+      "ended": false
+    },
+    {
+      "name": "Various Artistes",
+      "sort_name": "Various Artistes",
+      "primary": false,
+      "type": "Search hint",
+      "ended": false
+    },
+    {
+      "name": "Various Artists (Rock)",
+      "sort_name": "Various Artists (Rock)",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Various Artists [DIY]",
+      "sort_name": "Various Artists [DIY]",
+      "primary": false,
+      "type": "Search hint",
+      "ended": false
+    },
+    {
+      "name": "Various Artitsts",
+      "sort_name": "Various Artitsts",
+      "primary": false,
+      "type": "Search hint",
+      "ended": false
+    },
+    {
+      "name": "Various Artsits",
+      "sort_name": "Various Artsits",
+      "primary": false,
+      "type": "Search hint",
+      "ended": false
+    },
+    {
+      "name": "Various Compiled By",
+      "sort_name": "Various Compiled By",
+      "primary": false,
+      "type": "Search hint",
+      "ended": false
+    },
+    {
+      "name": "Various DHM Artists",
+      "sort_name": "Various DHM Artists",
+      "primary": false,
+      "type": "Search hint",
+      "ended": false
+    },
+    {
+      "name": "Various Female Artists",
+      "sort_name": "Various Female Artists",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Various artists from CISM 89,3 FM",
+      "sort_name": "Various artists from CISM 89,3 FM",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "VariousArtist",
+      "sort_name": "VariousArtist",
+      "primary": false,
+      "type": "Search hint",
+      "ended": false
+    },
+    {
+      "name": "Variuos",
+      "sort_name": "Variuos",
+      "primary": false,
+      "type": "Search hint",
+      "ended": false
+    },
+    {
+      "name": "Variuos Artists",
+      "sort_name": "Variuos Artists",
+      "primary": false,
+      "type": "Search hint",
+      "ended": false
+    },
+    {
+      "name": "Varius",
+      "sort_name": "Varius",
+      "primary": false,
+      "type": "Search hint",
+      "ended": false
+    },
+    {
+      "name": "Varius Artist",
+      "sort_name": "Varius Artist",
+      "primary": false,
+      "type": "Search hint",
+      "ended": false
+    },
+    {
+      "name": "Varius Artists",
+      "sort_name": "Varius Artists",
+      "primary": false,
+      "type": "Search hint",
+      "ended": false
+    },
+    {
+      "name": "Varoius",
+      "sort_name": "Varoius",
+      "primary": false,
+      "type": "Search hint",
+      "ended": false
+    },
+    {
+      "name": "Varoius Artists",
+      "sort_name": "Varoius Artists",
+      "primary": false,
+      "type": "Search hint",
+      "ended": false
+    },
+    {
+      "name": "Verious",
+      "sort_name": "Verious",
+      "primary": false,
+      "type": "Search hint",
+      "ended": false
+    },
+    {
+      "name": "Vrious Artists",
+      "sort_name": "Vrious Artists",
+      "primary": false,
+      "type": "Search hint",
+      "ended": false
+    },
+    {
+      "name": "Vários Artistas",
+      "sort_name": "Vários Artistas",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "War Child Records",
+      "sort_name": "War Child Records",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "WiddFam",
+      "sort_name": "WiddFam",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "WitChoirRecords",
+      "sort_name": "WitChoirRecords",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Woman & Home / Classic FM",
+      "sort_name": "Woman & Home / Classic FM",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "div.",
+      "sort_name": "div.",
+      "primary": false,
+      "type": "Search hint",
+      "ended": false
+    },
+    {
+      "name": "val",
+      "sort_name": "val",
+      "primary": false,
+      "type": "Search hint",
+      "ended": false
+    },
+    {
+      "name": "varias",
+      "sort_name": "varias",
+      "primary": false,
+      "type": "Search hint",
+      "ended": false
+    },
+    {
+      "name": "various aritsts",
+      "sort_name": "various aritsts",
+      "primary": false,
+      "type": "Search hint",
+      "ended": false
+    },
+    {
+      "name": "various artiste",
+      "sort_name": "various artiste",
+      "primary": false,
+      "type": "Search hint",
+      "ended": false
+    },
+    {
+      "name": "Światowe Przeboje",
+      "sort_name": "Przeboje, Światowe",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Όλοι",
+      "sort_name": "Όλοι",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "כל המשתתפים",
+      "sort_name": "המשתתפים, כל",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "משתתפי פסטיגל",
+      "sort_name": "משתתפי פסטיגל",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Ｖ．Ａ.",
+      "sort_name": "Ｖ．Ａ.",
+      "primary": false,
+      "type": "Search hint",
+      "ended": false
+    }
+  ]
+}

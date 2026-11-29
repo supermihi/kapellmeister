@@ -1,0 +1,96 @@
+{
+  "mbid": "d650beb5-3a7f-3c61-847d-85b6a418dece",
+  "name": "Images, Livre 1, L. 110, CD 105 : No. 2. Hommage à Rameau",
+  "languages": [
+    "zxx"
+  ],
+  "attributes": [],
+  "iswcs": [],
+  "aliases": [
+    {
+      "name": "Images, Book I: 2. Hommage à Rameau",
+      "sort_name": "Images, Book I: 2. Hommage à Rameau",
+      "locale": "en",
+      "primary": true,
+      "type": "Work name",
+      "ended": false
+    },
+    {
+      "name": "Images I, L. 110: II. Hommage à Rameau",
+      "sort_name": "Images I, L. 110: II. Hommage à Rameau",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Images I: II. Hommages Rameau",
+      "sort_name": "Images I: II. Hommages Rameau",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Images für Klavier: Hommage à Rameau",
+      "sort_name": "Images für Klavier: Hommage à Rameau",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Images, Premier Livre: II. Hommage à Rameau",
+      "sort_name": "Images, Premier Livre: II. Hommage à Rameau",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "in honor of Rameau",
+      "sort_name": "in honor of Rameau",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "映像 第１集：ラモーを讃えて",
+      "sort_name": "映像 第１集：ラモーを讃えて",
+      "primary": false,
+      "ended": false
+    }
+  ],
+  "relationships": [
+    {
+      "type": "arrangement",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "2df6d4ad-a849-43ac-9e18-5f1575f83259",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "composer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "be50643c-0377-4968-b48c-47e06b2e2a3b",
+      "attributes": [],
+      "begin": "1901",
+      "end": "1905",
+      "ended": true
+    },
+    {
+      "type": "orchestration",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "2bb1c592-6968-40ee-b722-a4e75a47e3da",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "parts",
+      "direction": "backward",
+      "target_type": "work",
+      "target": "0b5def1a-3892-4716-a7a2-2ee02b10c55f",
+      "attributes": [
+        {
+          "name": "part of collection"
+        }
+      ],
+      "ended": false,
+      "link_order": 2
+    }
+  ]
+}

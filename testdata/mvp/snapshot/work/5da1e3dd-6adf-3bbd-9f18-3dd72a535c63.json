@@ -1,0 +1,142 @@
+{
+  "mbid": "5da1e3dd-6adf-3bbd-9f18-3dd72a535c63",
+  "name": "Concerto for Piano and Orchestra in A minor, op. 54: I. Allegro affettuoso",
+  "languages": [
+    "zxx"
+  ],
+  "attributes": [],
+  "iswcs": [],
+  "aliases": [
+    {
+      "name": "Concerto for Piano and Orchestra in A minor, Op. 54: I. Allegro affetuoso",
+      "sort_name": "Concerto for Piano and Orchestra in A minor, Op. 54: I. Allegro affetuoso",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Concerto for Piano in A minor, Op. 54: I. Allegro affettuoso",
+      "sort_name": "Concerto for Piano in A minor, Op. 54: I. Allegro affettuoso",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Concerto for Piano in A minor, Op. 54: I. Allegro affettuoso",
+      "sort_name": "Concerto for Piano in A minor, Op. 54: I. Allegro affettuoso",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Concerto per pianoforte e orchestra in La minore, Op. 54: I. Allegro affettuoso",
+      "sort_name": "Concerto per pianoforte e orchestra in La minore, Op. 54: I. Allegro affettuoso",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Concerto pour piano en la mineur, Op. 54: I. Allegro affettuoso",
+      "sort_name": "Concerto pour piano en la mineur, Op. 54: I. Allegro affettuoso",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Klavierkonzert a-Moll, Op. 54: I. Allegro affettuoso",
+      "sort_name": "Klavierkonzert a-Moll, Op. 54: I. Allegro affettuoso",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Klavierkonzert a-Moll, Op. 54: I. Allegro affettuoso",
+      "sort_name": "Klavierkonzert a-Moll, Op. 54: I. Allegro affettuoso",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Konzert für Klavier und Orchester a-Moll Op. 54: I. Allegro affettuoso",
+      "sort_name": "Konzert für Klavier und Orchester a-Moll Op. 54: I. Allegro affettuoso",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Konzert für Klavier und Orchester a-Moll, Op. 54: I. Allegro affettuoso",
+      "sort_name": "Konzert für Klavier und Orchester a-Moll, Op. 54: I. Allegro affettuoso",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Piano Concerto in A minor, Op. 54: I. Allegro",
+      "sort_name": "Piano Concerto in A minor, Op. 54: I. Allegro",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Piano Concerto in A minor, Op. 54: I. Allegro affettuoso",
+      "sort_name": "Piano Concerto in A minor, Op. 54: I. Allegro affettuoso",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Piano Concerto in A minor, Op. 54: I. Allegro affettuoso",
+      "sort_name": "Piano Concerto in A minor, Op. 54: I. Allegro affettuoso",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Piano Concerto in A minor, Op. 54: I. Allegro affettuoso - Andante espressivo - Allegro molto",
+      "sort_name": "Piano Concerto in A minor, Op. 54: I. Allegro affettuoso - Andante espressivo - Allegro molto",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Piano Concerto in A minor, Op. 54: I. Allegro affettuoso – Andante espressivo – Tempo 1 – Cadenza – Allegro molto",
+      "sort_name": "Piano Concerto in A minor, Op. 54: I. Allegro affettuoso – Andante espressivo – Tempo 1 – Cadenza – Allegro molto",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Piano Concerto in A minor: I. Allegro affetuoso",
+      "sort_name": "Piano Concerto in A minor: I. Allegro affetuoso",
+      "primary": false,
+      "ended": false
+    }
+  ],
+  "relationships": [
+    {
+      "type": "arrangement",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "bd5f6cf5-0c50-438d-91f6-df87c47924d7",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "composer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "3cd3882c-00f8-4362-a0c2-ad89ed248533",
+      "attributes": [],
+      "begin": "1845",
+      "end": "1845",
+      "ended": true
+    },
+    {
+      "type": "parts",
+      "direction": "backward",
+      "target_type": "work",
+      "target": "0883b91a-f2c5-32b1-befb-f009af0ffbd7",
+      "attributes": [
+        {
+          "name": "movement"
+        }
+      ],
+      "ended": false,
+      "link_order": 1
+    },
+    {
+      "type": "revision of",
+      "direction": "backward",
+      "target_type": "work",
+      "target": "fcad700e-dfac-4a47-a99b-07a939c8033e",
+      "attributes": [],
+      "ended": false
+    }
+  ]
+}

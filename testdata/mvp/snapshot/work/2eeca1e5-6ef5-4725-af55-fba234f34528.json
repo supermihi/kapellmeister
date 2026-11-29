@@ -1,0 +1,87 @@
+{
+  "mbid": "2eeca1e5-6ef5-4725-af55-fba234f34528",
+  "name": "Sonata for Piano no. 3 in B minor, op. 58",
+  "type": "Sonata",
+  "languages": [
+    "zxx"
+  ],
+  "attributes": [
+    {
+      "type": "Key",
+      "value": "B minor"
+    }
+  ],
+  "iswcs": [],
+  "aliases": [
+    {
+      "name": "Klaviersonate Nr. 3 h-moll, op. 58",
+      "sort_name": "Klaviersonate Nr. 3 h-moll, op. 58",
+      "primary": false,
+      "type": "Work name",
+      "ended": false
+    },
+    {
+      "name": "Sonata no. 3 in B minor, op. 58",
+      "sort_name": "Sonata no. 3 in B minor, op. 58",
+      "primary": false,
+      "type": "Work name",
+      "ended": false
+    }
+  ],
+  "relationships": [
+    {
+      "type": "composer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "09ff1fe8-d61c-4b98-bb82-18487c74d7b7",
+      "attributes": [],
+      "begin": "1844",
+      "end": "1844",
+      "ended": true
+    },
+    {
+      "type": "dedication",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "701a0ce8-5f7f-46cb-bcfa-f3c1bf98a810",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "parts",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "030cc835-f320-3385-8fb3-2a16c86ee31c",
+      "attributes": [],
+      "ended": false,
+      "link_order": 2
+    },
+    {
+      "type": "parts",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "156d62b0-be01-38ab-ada4-fd459feb9fba",
+      "attributes": [],
+      "ended": false,
+      "link_order": 1
+    },
+    {
+      "type": "parts",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "29ca5ba8-1b59-38ba-9f1a-d6d1ec94bc57",
+      "attributes": [],
+      "ended": false,
+      "link_order": 4
+    },
+    {
+      "type": "parts",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "2c3023bb-cb98-3550-8e93-d67f25602059",
+      "attributes": [],
+      "ended": false,
+      "link_order": 3
+    }
+  ]
+}

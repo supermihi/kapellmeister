@@ -1,0 +1,84 @@
+{
+  "mbid": "4ecb3381-bc65-3892-860e-ba240239f18e",
+  "name": "Images, Livre 2, L. 111, CD 120 : No. 1. Cloches à travers les feuilles",
+  "languages": [
+    "zxx"
+  ],
+  "attributes": [],
+  "iswcs": [],
+  "aliases": [
+    {
+      "name": "Images, Book II: 1. Cloches à travers les feuilles",
+      "sort_name": "Images, Book II: 1. Cloches à travers les feuilles",
+      "locale": "en",
+      "primary": true,
+      "type": "Work name",
+      "ended": false
+    },
+    {
+      "name": "Images II: I. Cloches trevers les feuilles",
+      "sort_name": "Images II: I. Cloches trevers les feuilles",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Images, Deuxième Livre: I. Cloches à travers les feuiles",
+      "sort_name": "Images, Deuxième Livre: I. Cloches à travers les feuiles",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Images, Livre 2, L. 111 No. 1 : Cloches à travers les feuilles",
+      "sort_name": "Images, Livre 2, L. 111 No. 1 : Cloches à travers les feuilles",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "bilder: lyden av klokker gjennom blad",
+      "sort_name": "bilder: lyden av klokker gjennom blad",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "images: the sound of Bells through the leaves",
+      "sort_name": "images: the sound of Bells through the leaves",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "映像 第２集：葉ずえを渡る鐘の音",
+      "sort_name": "映像 第２集：葉ずえを渡る鐘の音",
+      "primary": false,
+      "ended": false
+    }
+  ],
+  "relationships": [
+    {
+      "type": "composer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "be50643c-0377-4968-b48c-47e06b2e2a3b",
+      "attributes": [],
+      "begin": "1907-10",
+      "end": "1907-10",
+      "ended": true
+    },
+    {
+      "type": "dedication",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "b8d916f4-eeb9-4fe1-998f-e9ad4c299ad6",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "parts",
+      "direction": "backward",
+      "target_type": "work",
+      "target": "732c6498-cc95-43a7-be0a-f2092396bd88",
+      "attributes": [],
+      "ended": false,
+      "link_order": 1
+    }
+  ]
+}

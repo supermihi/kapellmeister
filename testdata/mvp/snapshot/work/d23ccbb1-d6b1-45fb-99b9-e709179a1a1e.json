@@ -1,0 +1,37 @@
+{
+  "mbid": "d23ccbb1-d6b1-45fb-99b9-e709179a1a1e",
+  "name": "Hungarian Rhapsody no. 2 in C-sharp minor, S. 244 no. 2",
+  "comment": "arr. Horowitz",
+  "languages": [
+    "zxx"
+  ],
+  "attributes": [],
+  "iswcs": [],
+  "aliases": [],
+  "relationships": [
+    {
+      "type": "arrangement",
+      "direction": "backward",
+      "target_type": "work",
+      "target": "90929826-5064-3212-89c1-689be90e1d4d",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "arranger",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "81269a28-c616-4e87-8942-a6f8e59b68e4",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "composer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "2cd475bb-1abd-40c4-9904-6d4b691c752c",
+      "attributes": [],
+      "ended": false
+    }
+  ]
+}

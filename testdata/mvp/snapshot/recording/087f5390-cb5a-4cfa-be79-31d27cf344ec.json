@@ -1,0 +1,71 @@
+{
+  "mbid": "087f5390-cb5a-4cfa-be79-31d27cf344ec",
+  "name": "Piano Sonata no. 19 in C minor, D. 958: IV. Allegro",
+  "length_ms": 546000,
+  "video": false,
+  "artist_credit": [
+    {
+      "artist": "4a37c64f-4151-4c4b-ab69-a58450f9967e",
+      "name": "Alfred Brendel",
+      "join_phrase": ""
+    }
+  ],
+  "relationships": [
+    {
+      "type": "balance",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "77daabd0-0987-4b29-98cc-ff945adff1c1",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "instrument",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "4a37c64f-4151-4c4b-ab69-a58450f9967e",
+      "attributes": [
+        {
+          "name": "piano"
+        }
+      ],
+      "begin": "1987-09",
+      "end": "1987-09",
+      "ended": true
+    },
+    {
+      "type": "performance",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "74352f12-0f4c-3a42-b5a8-b55955f279f3",
+      "attributes": [],
+      "begin": "1987-09",
+      "end": "1987-09",
+      "ended": true
+    },
+    {
+      "type": "producer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "77daabd0-0987-4b29-98cc-ff945adff1c1",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "recording",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "478c7add-60fe-4a11-ba24-b1faf8cd4f83",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "recording",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "904ec849-bd38-48a4-b5bd-21bd10776f2d",
+      "attributes": [],
+      "ended": false
+    }
+  ]
+}

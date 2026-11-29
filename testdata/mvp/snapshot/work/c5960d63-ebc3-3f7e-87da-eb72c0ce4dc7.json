@@ -1,0 +1,161 @@
+{
+  "mbid": "c5960d63-ebc3-3f7e-87da-eb72c0ce4dc7",
+  "name": "Golden Slumbers",
+  "comment": "The Beatles",
+  "type": "Song",
+  "languages": [
+    "eng"
+  ],
+  "attributes": [
+    {
+      "type": "AGADU ID",
+      "value": "6137722"
+    },
+    {
+      "type": "AKM ID",
+      "value": "17762301"
+    },
+    {
+      "type": "APA ID",
+      "value": "5243798"
+    },
+    {
+      "type": "APDAYC ID",
+      "value": "3307123"
+    },
+    {
+      "type": "APRA ID",
+      "value": "GW00615805"
+    },
+    {
+      "type": "ASCAP ID",
+      "value": "370097208"
+    },
+    {
+      "type": "BMI ID",
+      "value": "490357"
+    },
+    {
+      "type": "BUMA/STEMRA ID",
+      "value": "W-000137480"
+    },
+    {
+      "type": "COMPASS ID",
+      "value": "10247610"
+    },
+    {
+      "type": "COMPASS ID",
+      "value": "2449405"
+    },
+    {
+      "type": "ECAD ID",
+      "value": "20058"
+    },
+    {
+      "type": "GEMA ID",
+      "value": "633803-001"
+    },
+    {
+      "type": "JASRAC ID",
+      "value": "0G0-0803-1"
+    },
+    {
+      "type": "OSA ID",
+      "value": "I000.16.58.98"
+    },
+    {
+      "type": "PRS tune code",
+      "value": "26150L"
+    },
+    {
+      "type": "SABAM ID",
+      "value": "001138800"
+    },
+    {
+      "type": "SACEM ID",
+      "value": "63 834 860 11"
+    },
+    {
+      "type": "SACM ID",
+      "value": "017120921"
+    },
+    {
+      "type": "SACVEN ID",
+      "value": "3323426"
+    },
+    {
+      "type": "SADAIC ID",
+      "value": "220251"
+    },
+    {
+      "type": "SAYCE ID",
+      "value": "1357851"
+    },
+    {
+      "type": "SAYCO ID",
+      "value": "1357851"
+    },
+    {
+      "type": "SGAE ID",
+      "value": "41.454"
+    },
+    {
+      "type": "SOCAN ID",
+      "value": "12160148"
+    },
+    {
+      "type": "SUISA ID",
+      "value": "000015 195 29"
+    }
+  ],
+  "iswcs": [
+    "T-010.435.651-5"
+  ],
+  "aliases": [],
+  "relationships": [
+    {
+      "type": "arrangement",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "729d29a6-6511-46fd-ad76-ab7cc6ecb027",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "based on",
+      "direction": "backward",
+      "target_type": "work",
+      "target": "69b5d5d2-5591-4e2d-a349-b7436b6e8c85",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "other version",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "c4b6227c-0a2c-4e8a-8d76-ba77198e693e",
+      "attributes": [
+        {
+          "name": "translated"
+        }
+      ],
+      "ended": false
+    },
+    {
+      "type": "writer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "4d5447d7-c61c-4120-ba1b-d7f471d385b9",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "writer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "ba550d0e-adac-4864-b88b-407cab5e76af",
+      "attributes": [],
+      "ended": false
+    }
+  ]
+}

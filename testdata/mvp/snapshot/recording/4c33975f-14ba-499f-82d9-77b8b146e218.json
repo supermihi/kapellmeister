@@ -1,0 +1,39 @@
+{
+  "mbid": "4c33975f-14ba-499f-82d9-77b8b146e218",
+  "name": "Sonate für Klavier No. 50 in D-dur, Hob. XVI:37: I. Allegro con brio",
+  "length_ms": 308466,
+  "video": false,
+  "artist_credit": [
+    {
+      "artist": "4a37c64f-4151-4c4b-ab69-a58450f9967e",
+      "name": "Alfred Brendel",
+      "join_phrase": ""
+    }
+  ],
+  "relationships": [
+    {
+      "type": "instrument",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "4a37c64f-4151-4c4b-ab69-a58450f9967e",
+      "attributes": [
+        {
+          "name": "piano"
+        }
+      ],
+      "begin": "1985-07",
+      "end": "1985-07",
+      "ended": true
+    },
+    {
+      "type": "performance",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "8e20c0e2-dd84-3aab-8a9d-d2a7a85cae89",
+      "attributes": [],
+      "begin": "1985-07",
+      "end": "1985-07",
+      "ended": true
+    }
+  ]
+}

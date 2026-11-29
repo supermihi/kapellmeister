@@ -1,0 +1,365 @@
+{
+  "mbid": "44b16e44-da77-4580-b851-0d765904573e",
+  "name": "Сергей Васильевич Рахманинов",
+  "sort_name": "Rachmaninoff, Sergei Vasilievich",
+  "comment": "Russian composer",
+  "type": "Person",
+  "gender": "Male",
+  "area": "Russia",
+  "begin": "1873-04-01",
+  "end": "1943-03-28",
+  "ended": true,
+  "aliases": [
+    {
+      "name": "Sergei Rachmaninow",
+      "sort_name": "Rachmaninow, Sergei",
+      "locale": "de",
+      "primary": true,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "Sergei Wassiljewitsch Rachmaninow",
+      "sort_name": "Rachmaninow, Sergei Wassiljewitsch",
+      "locale": "de",
+      "primary": false,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "Rachmaninoff",
+      "sort_name": "Rachmaninoff",
+      "locale": "en",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Sergei Rachmaninoff",
+      "sort_name": "Rachmaninoff, Sergei",
+      "locale": "en",
+      "primary": true,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "Sergei Vasilievich Rachmaninoff",
+      "sort_name": "Rachmaninoff, Sergei Vasilievich",
+      "locale": "en",
+      "primary": false,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "Sergei Rahmaninov",
+      "sort_name": "Rahmaninov, Sergei",
+      "locale": "et",
+      "primary": true,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "Sergei Rahmaninov",
+      "sort_name": "Rahmaninov, Sergei",
+      "locale": "fi",
+      "primary": true,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "Sergei Vasiljevitš Rahmaninov",
+      "sort_name": "Rahmaninov, Sergei Vasiljevitš",
+      "locale": "fi",
+      "primary": false,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "Serge Rachmaninoff",
+      "sort_name": "Rachmaninoff, Serge",
+      "locale": "fr",
+      "primary": true,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "Sergueï Rachmaninov",
+      "sort_name": "Rachmaninov, Sergueï",
+      "locale": "fr",
+      "primary": false,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "セルゲイ・ラフマニノフ",
+      "sort_name": "セルゲイ・ラフマニノフ",
+      "locale": "ja",
+      "primary": true,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "Sergej Rachmaninov",
+      "sort_name": "Rachmaninov, Sergej",
+      "locale": "nl",
+      "primary": true,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "Сергей Васильевич Рахманинов",
+      "sort_name": "Рахманинов, Сергей Васильевич",
+      "locale": "ru",
+      "primary": false,
+      "type": "Legal name",
+      "ended": false
+    },
+    {
+      "name": "Сергей Рахманинов",
+      "sort_name": "Рахманинов, Сергей",
+      "locale": "ru",
+      "primary": true,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "Sergej Rachmaninov",
+      "sort_name": "Rachmaninov, Sergej",
+      "locale": "sv",
+      "primary": true,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "Sergej Vasiljevitj Rachmaninov",
+      "sort_name": "Rachmaninov, Sergej Vasiljevitj",
+      "locale": "sv",
+      "primary": false,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "Rachmaninoff, Serge",
+      "sort_name": "Rachmaninoff, Serge",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Rachmaninoff, Sergej",
+      "sort_name": "Rachmaninoff, Sergej",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Rachmaninov",
+      "sort_name": "Rachmaninov",
+      "primary": false,
+      "type": "Search hint",
+      "ended": false
+    },
+    {
+      "name": "Rachmaninov, Sergei",
+      "sort_name": "Rachmaninov, Sergei",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Rachmaninov, Sergei (1873–1943)",
+      "sort_name": "Rachmaninov, Sergei (1873–1943)",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Rachmaninov, Sergey",
+      "sort_name": "Rachmaninov, Sergey",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Rachmaninov, Sergey (1873–1943)",
+      "sort_name": "Rachmaninov, Sergey (1873–1943)",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Rachmaninow",
+      "sort_name": "Rachmaninow",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Racmaninov",
+      "sort_name": "Racmaninov",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Rakhmaninov",
+      "sort_name": "Rakhmaninov",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Rakhmaninov, Sergey",
+      "sort_name": "Rakhmaninov, Sergey",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Rhachmaninov",
+      "sort_name": "Rhachmaninov",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "S. Rachmaninoff",
+      "sort_name": "Rachmaninoff, S.",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "S. Rachmaninov",
+      "sort_name": "Rachmaninov, S.",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Serge Rachmaninov",
+      "sort_name": "Rachmaninov, Serge",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Serge Rachmaninow",
+      "sort_name": "Serge Rachmaninow",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Sergei Rachmaninov",
+      "sort_name": "Rachmaninov, Sergei",
+      "primary": false,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "Sergei Rachmaninov (1873–1943)",
+      "sort_name": "Rachmaninov, Sergei (1873–1943)",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Sergei Rachmaninow",
+      "sort_name": "Sergei Rachmaninow",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Sergei Rachmaniov",
+      "sort_name": "Sergei Rachmaniov",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Sergei Vasilievich Rachmaninov",
+      "sort_name": "Sergei Vasilievich Rachmaninov",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Sergei Vasilyevich Rachmaninoff",
+      "sort_name": "Rachmaninoff",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Sergej Rachmaninoff",
+      "sort_name": "Sergej Rachmaninoff",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Sergej Rachmaninov",
+      "sort_name": "Sergej Rachmaninov",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Sergej Rachmaninow",
+      "sort_name": "Sergej Rachmaninow",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Sergej Vasil'evič Rahmaninov",
+      "sort_name": "Rahmaninov, Sergej Vasil'evič",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Sergeri Rachmaninoff",
+      "sort_name": "Sergeri Rachmaninoff",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Sergey Rachmaninov",
+      "sort_name": "Sergey Rachmaninov",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Sergey Rachmarinov",
+      "sort_name": "Sergey Rachmarinov",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Sergey Rakhmaninov",
+      "sort_name": "Sergey Rakhmaninov",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Sergey Vasilyevich Rachmaninov",
+      "sort_name": "Rachmaninov, Sergey Vasilyevich",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Sergey Vasil’yevich Rakhmaninov",
+      "sort_name": "Rakhmaninov, Sergey Vasil’yevich",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Sergio Rachmaninoff",
+      "sort_name": "Sergio Rachmaninoff",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Sergiusz Rachmaninow",
+      "sort_name": "Sergiusz Rachmaninow",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Sergueï Rachmaninov",
+      "sort_name": "Sergueï Rachmaninov",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Siergiej Rachmaninow",
+      "sort_name": "Siergiej Rachmaninow",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "라흐마니노프",
+      "sort_name": "라흐마니노프",
+      "primary": false,
+      "ended": false
+    }
+  ]
+}

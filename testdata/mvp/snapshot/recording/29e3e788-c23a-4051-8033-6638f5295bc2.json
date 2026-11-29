@@ -1,0 +1,23 @@
+{
+  "mbid": "29e3e788-c23a-4051-8033-6638f5295bc2",
+  "name": "Marley Purt Drive",
+  "length_ms": 266000,
+  "video": false,
+  "artist_credit": [
+    {
+      "artist": "bf0f7e29-dfe1-416c-b5c6-f9ebc19ea810",
+      "name": "Bee Gees",
+      "join_phrase": ""
+    }
+  ],
+  "relationships": [
+    {
+      "type": "performance",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "df940e5e-7926-4f60-90c7-b3094f0bfe2b",
+      "attributes": [],
+      "ended": false
+    }
+  ]
+}

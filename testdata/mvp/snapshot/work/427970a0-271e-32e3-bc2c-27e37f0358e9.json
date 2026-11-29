@@ -1,0 +1,80 @@
+{
+  "mbid": "427970a0-271e-32e3-bc2c-27e37f0358e9",
+  "name": "Kreisleriana, op. 16: I. Äußerst bewegt",
+  "languages": [
+    "zxx"
+  ],
+  "attributes": [],
+  "iswcs": [],
+  "aliases": [
+    {
+      "name": "Kreisleriana, Op. 16 No. 1: Äußerst bewegt",
+      "sort_name": "Kreisleriana, Op. 16 No. 1: Äußerst bewegt",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Kreisleriana, Op. 16 No. 1: Äußerst bewegt. Agitatissimo",
+      "sort_name": "Kreisleriana, Op. 16 No. 1: Äußerst bewegt. Agitatissimo",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Kreisleriana, Op. 16 Nr. 1: Äußerst bewegt",
+      "sort_name": "Kreisleriana, Op. 16 Nr. 1: Äußerst bewegt",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Kreisleriana, Op. 16: I. Agitatissimo",
+      "sort_name": "Kreisleriana, Op. 16: I. Agitatissimo",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Kreisleriana, Op. 16: I. Extrèmement agité",
+      "sort_name": "Kreisleriana, Op. 16: I. Extrèmement agité",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Kreisleriana, Op. 16: I. Äußerst bewegt (Agitatissimo)",
+      "sort_name": "Kreisleriana, Op. 16: I. Äußerst bewegt (Agitatissimo)",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Kreisleriana, Op. 16: I. Äußerst bewegt. Agitatissimo",
+      "sort_name": "Kreisleriana, Op. 16: I. Äußerst bewegt. Agitatissimo",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Kreisleriana, Op. 16: Äußerst bewegt",
+      "sort_name": "Kreisleriana, Op. 16: Äußerst bewegt",
+      "primary": false,
+      "ended": false
+    }
+  ],
+  "relationships": [
+    {
+      "type": "composer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "3cd3882c-00f8-4362-a0c2-ad89ed248533",
+      "attributes": [],
+      "begin": "1838-04",
+      "end": "1838-04",
+      "ended": true
+    },
+    {
+      "type": "parts",
+      "direction": "backward",
+      "target_type": "work",
+      "target": "103b79e5-1115-464b-9d71-834aee584633",
+      "attributes": [],
+      "ended": false,
+      "link_order": 1
+    }
+  ]
+}

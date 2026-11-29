@@ -1,0 +1,20 @@
+{
+  "mbid": "afdfd1f3-e3c2-47e7-b861-465678a3dbc2",
+  "name": "Maurizio Pollini",
+  "sort_name": "Pollini, Maurizio",
+  "comment": "pianist",
+  "type": "Person",
+  "gender": "Male",
+  "area": "Italy",
+  "begin": "1942-01-05",
+  "end": "2024-03-23",
+  "ended": true,
+  "aliases": [
+    {
+      "name": "Maurizzio Pollini",
+      "sort_name": "Maurizzio Pollini",
+      "primary": false,
+      "ended": false
+    }
+  ]
+}

@@ -1,0 +1,110 @@
+{
+  "mbid": "7e57cb59-03d8-483c-90f1-b842551ecfff",
+  "name": "Piano Concerto no. 1 in B-flat minor, op. 23: III. Allegro con fuoco",
+  "length_ms": 416000,
+  "video": false,
+  "artist_credit": [
+    {
+      "artist": "3bb8b89e-5700-4d7a-aa0b-d48f8706831d",
+      "name": "Martha Argerich",
+      "join_phrase": ", "
+    },
+    {
+      "artist": "59cf9a49-c3b2-4388-8717-4fb836cc7269",
+      "name": "Symphonie-Orchester des Bayerischen Rundfunks",
+      "join_phrase": ", "
+    },
+    {
+      "artist": "ca668bdc-b289-4ca9-b4d2-5a20ff057fb5",
+      "name": "Kirill Kondrashin",
+      "join_phrase": ""
+    }
+  ],
+  "relationships": [
+    {
+      "type": "conductor",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "ca668bdc-b289-4ca9-b4d2-5a20ff057fb5",
+      "target_credit": "Kirill Kondrashin",
+      "attributes": [],
+      "begin": "1980-02-07",
+      "end": "1980-02-08",
+      "ended": true
+    },
+    {
+      "type": "conductor",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "ca668bdc-b289-4ca9-b4d2-5a20ff057fb5",
+      "target_credit": "Kirill Kondrashin",
+      "attributes": [],
+      "begin": "1980-02",
+      "end": "1980-02",
+      "ended": true
+    },
+    {
+      "type": "instrument",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "3bb8b89e-5700-4d7a-aa0b-d48f8706831d",
+      "attributes": [
+        {
+          "name": "piano"
+        }
+      ],
+      "begin": "1980-02-07",
+      "end": "1980-02-08",
+      "ended": true
+    },
+    {
+      "type": "instrument",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "3bb8b89e-5700-4d7a-aa0b-d48f8706831d",
+      "attributes": [
+        {
+          "name": "piano"
+        }
+      ],
+      "begin": "1980-02",
+      "end": "1980-02",
+      "ended": true
+    },
+    {
+      "type": "performance",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "3e046f64-34e4-378f-be9b-fd298902cddb",
+      "attributes": [
+        {
+          "name": "live"
+        }
+      ],
+      "begin": "1980-02-07",
+      "end": "1980-02-08",
+      "ended": true
+    },
+    {
+      "type": "performing orchestra",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "59cf9a49-c3b2-4388-8717-4fb836cc7269",
+      "target_credit": "Symphonie-Orchester des Bayerischen Rundfunks",
+      "attributes": [],
+      "begin": "1980-02-07",
+      "end": "1980-02-08",
+      "ended": true
+    },
+    {
+      "type": "performing orchestra",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "59cf9a49-c3b2-4388-8717-4fb836cc7269",
+      "attributes": [],
+      "begin": "1980-02",
+      "end": "1980-02",
+      "ended": true
+    }
+  ]
+}

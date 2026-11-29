@@ -1,0 +1,49 @@
+{
+  "mbid": "f9527e1b-13d9-4ef5-8d99-5af2e7f6f895",
+  "name": "Trois études de concert, S. 144",
+  "languages": [
+    "zxx"
+  ],
+  "attributes": [],
+  "iswcs": [],
+  "aliases": [],
+  "relationships": [
+    {
+      "type": "composer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "2cd475bb-1abd-40c4-9904-6d4b691c752c",
+      "attributes": [],
+      "begin": "1845",
+      "end": "1849",
+      "ended": true
+    },
+    {
+      "type": "parts",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "16746656-dc9a-337f-9ef9-3ee954f3733e",
+      "attributes": [],
+      "ended": false,
+      "link_order": 1
+    },
+    {
+      "type": "parts",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "5fa00411-288d-36da-b1f5-f6ed08d64b5a",
+      "attributes": [],
+      "ended": false,
+      "link_order": 2
+    },
+    {
+      "type": "parts",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "ebacd0a3-ee0d-32e6-9279-441c068918ea",
+      "attributes": [],
+      "ended": false,
+      "link_order": 3
+    }
+  ]
+}

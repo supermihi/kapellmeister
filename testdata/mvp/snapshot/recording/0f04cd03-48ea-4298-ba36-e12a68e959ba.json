@@ -1,0 +1,63 @@
+{
+  "mbid": "0f04cd03-48ea-4298-ba36-e12a68e959ba",
+  "name": "Italian Concerto in F major, BWV 971: I. [...]",
+  "length_ms": 249733,
+  "video": false,
+  "artist_credit": [
+    {
+      "artist": "7002bf88-1269-4965-a772-4ba1e7a91eaa",
+      "name": "Glenn Gould",
+      "join_phrase": ""
+    }
+  ],
+  "relationships": [
+    {
+      "type": "instrument",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "7002bf88-1269-4965-a772-4ba1e7a91eaa",
+      "attributes": [
+        {
+          "name": "piano"
+        }
+      ],
+      "begin": "1959-06-22",
+      "end": "1959-06-26",
+      "ended": true
+    },
+    {
+      "type": "performance",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "556b2cff-c431-3052-a5c1-91da91162e09",
+      "attributes": [],
+      "begin": "1959-06-22",
+      "end": "1959-06-26",
+      "ended": true
+    },
+    {
+      "type": "producer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "2e17d006-5f30-41cd-b93c-df7aef0d01d5",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "producer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "64078387-5ff3-43d1-b203-38f98ef74c24",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "producer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "d41f7985-1014-4d59-a2eb-86a17778dd95",
+      "attributes": [],
+      "ended": false
+    }
+  ]
+}

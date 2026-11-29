@@ -1,0 +1,27 @@
+{
+  "mbid": "36df8e64-6ec6-4342-9045-e962ab9effb3",
+  "name": "Clara Schumann",
+  "sort_name": "Schumann, Clara",
+  "comment": "German pianist and composer",
+  "type": "Person",
+  "gender": "Female",
+  "area": "Germany",
+  "begin": "1819-09-13",
+  "end": "1896-05-20",
+  "ended": true,
+  "aliases": [
+    {
+      "name": "Clara Wieck",
+      "sort_name": "Wieck, Clara",
+      "primary": false,
+      "type": "Legal name",
+      "ended": false
+    },
+    {
+      "name": "Clara Wieck-Schumann",
+      "sort_name": "Clara Wieck-Schumann",
+      "primary": false,
+      "ended": false
+    }
+  ]
+}

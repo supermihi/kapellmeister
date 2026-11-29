@@ -1,0 +1,39 @@
+{
+  "mbid": "d0741096-ffb7-4042-b4e0-bfc441bd8d16",
+  "name": "Chromatische Fantasie und Fuge D-moll, BWV. 903",
+  "length_ms": 723333,
+  "video": false,
+  "artist_credit": [
+    {
+      "artist": "29c75fb9-d75c-4186-8892-6752d4bbc0a2",
+      "name": "Edwin Fischer",
+      "join_phrase": ""
+    }
+  ],
+  "relationships": [
+    {
+      "type": "instrument",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "29c75fb9-d75c-4186-8892-6752d4bbc0a2",
+      "attributes": [
+        {
+          "name": "piano"
+        }
+      ],
+      "begin": "1931-10",
+      "end": "1931-10",
+      "ended": true
+    },
+    {
+      "type": "performance",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "7031bd90-b425-421f-b41d-211a76e56359",
+      "attributes": [],
+      "begin": "1931-10",
+      "end": "1931-10",
+      "ended": true
+    }
+  ]
+}

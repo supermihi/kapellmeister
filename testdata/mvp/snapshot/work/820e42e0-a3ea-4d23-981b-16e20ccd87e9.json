@@ -1,0 +1,114 @@
+{
+  "mbid": "820e42e0-a3ea-4d23-981b-16e20ccd87e9",
+  "name": "10 Preludes, op. 23",
+  "languages": [
+    "zxx"
+  ],
+  "attributes": [],
+  "iswcs": [
+    "T-003.014.571-1"
+  ],
+  "aliases": [],
+  "relationships": [
+    {
+      "type": "composer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "44b16e44-da77-4580-b851-0d765904573e",
+      "attributes": [],
+      "begin": "1901",
+      "end": "1903",
+      "ended": true
+    },
+    {
+      "type": "parts",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "1496b5ab-fc6f-3a6f-b0b5-8b5b022e03b5",
+      "attributes": [],
+      "ended": false,
+      "link_order": 9
+    },
+    {
+      "type": "parts",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "5db89d7b-d1d1-3a25-ad6c-2c01551e8519",
+      "attributes": [],
+      "ended": false,
+      "link_order": 4
+    },
+    {
+      "type": "parts",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "63ec2ef8-5c31-3d97-8fc2-2692500e19d7",
+      "attributes": [],
+      "ended": false,
+      "link_order": 1
+    },
+    {
+      "type": "parts",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "83060f3d-63fb-3b0e-b1d7-ddb91089f35d",
+      "attributes": [],
+      "ended": false,
+      "link_order": 3
+    },
+    {
+      "type": "parts",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "8b3b9147-de55-3e5d-b082-0c7ad3c3b7cf",
+      "attributes": [],
+      "ended": false,
+      "link_order": 8
+    },
+    {
+      "type": "parts",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "aecd9670-5296-3ac9-9eef-a808bb8d29a3",
+      "attributes": [],
+      "ended": false,
+      "link_order": 5
+    },
+    {
+      "type": "parts",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "d0b0e8e6-6d2f-3e67-83f4-1a283af88d78",
+      "attributes": [],
+      "ended": false,
+      "link_order": 6
+    },
+    {
+      "type": "parts",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "d6e35e13-0b02-328b-9eda-3ed4428a6df3",
+      "attributes": [],
+      "ended": false,
+      "link_order": 2
+    },
+    {
+      "type": "parts",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "ded94a27-cb28-328f-8f86-8d872f868b12",
+      "attributes": [],
+      "ended": false,
+      "link_order": 7
+    },
+    {
+      "type": "parts",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "e6351aa9-21ea-36c9-9ce0-c7a612618da4",
+      "attributes": [],
+      "ended": false,
+      "link_order": 10
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "mbid": "d0cbf65a-541b-476a-996c-fe2cd264bbd0",
+  "name": "Jimmy Cobb",
+  "sort_name": "Cobb, Jimmy",
+  "comment": "US jazz drummer",
+  "type": "Person",
+  "gender": "Male",
+  "area": "United States",
+  "begin": "1929-01-20",
+  "end": "2020-05-24",
+  "ended": true,
+  "aliases": [
+    {
+      "name": "James Edward Cobb",
+      "sort_name": "Cobb, James Edward",
+      "locale": "en",
+      "primary": false,
+      "type": "Legal name",
+      "ended": false
+    },
+    {
+      "name": "Jimmy Cobb",
+      "sort_name": "Cobb, Jimmy",
+      "locale": "en",
+      "primary": true,
+      "type": "Artist name",
+      "ended": false
+    }
+  ]
+}

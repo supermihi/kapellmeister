@@ -1,0 +1,145 @@
+{
+  "mbid": "6910fb86-7ccd-3152-8edf-42c762f29dd1",
+  "name": "Piano Concerto no. 3 in D minor, op. 30: III. Finale. Alla breve",
+  "languages": [],
+  "attributes": [],
+  "iswcs": [],
+  "aliases": [
+    {
+      "name": "Konzert für Klavier und Orchester Nr. 3 D-Moll, Op. 30: III. Finale. Alla Breve",
+      "sort_name": "Konzert für Klavier und Orchester Nr. 3 D-Moll, Op. 30: III. Finale. Alla Breve",
+      "locale": "de",
+      "primary": true,
+      "type": "Work name",
+      "ended": false
+    },
+    {
+      "name": "Concerto No. 3 D - III. Finale: Alla breve",
+      "sort_name": "Concerto No. 3 D - III. Finale: Alla breve",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Concerto for Piano and Orchestra No. 3 in D minor, Op. 30: III. Finale",
+      "sort_name": "Concerto for Piano and Orchestra No. 3 in D minor, Op. 30: III. Finale",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Concerto for Piano and Orchestra No. 3 in D minor, Op. 30: III. Finale. Alla breve",
+      "sort_name": "Concerto for Piano and Orchestra No. 3 in D minor, Op. 30: III. Finale. Alla breve",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Piano Concerto No. 3 in D minor Op. 30: Finale: Alle breve",
+      "sort_name": "Piano Concerto No. 3 in D minor Op. 30: Finale: Alle breve",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Piano Concerto No. 3 in D minor, Op. 30 III. Finale: Alla breve",
+      "sort_name": "Piano Concerto No. 3 in D minor, Op. 30 III. Finale: Alla breve",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Piano Concerto No. 3 in D minor, Op. 30: III. Alla breve",
+      "sort_name": "Piano Concerto No. 3 in D minor, Op. 30: III. Alla breve",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Piano Concerto No. 3 in D minor, Op. 30: III. Finale (Alla breve)",
+      "sort_name": "Piano Concerto No. 3 in D minor, Op. 30: III. Finale (Alla breve)",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Piano Concerto No. 3 in D minor, Op. 30: III. Finale (alla breve)",
+      "sort_name": "Piano Concerto No. 3 in D minor, Op. 30: III. Finale (alla breve)",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Piano Concerto No. 3 in D minor, Op. 30: III. Finale. Alla Breve",
+      "sort_name": "Piano Concerto No. 3 in D minor, Op. 30: III. Finale. Alla Breve",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Piano Concerto No. 3 in D minor, Op. 30: III. Finale. Alla breve",
+      "sort_name": "Piano Concerto No. 3 in D minor, Op. 30: III. Finale. Alla breve",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Piano Concerto No. 3 in D minor, Op. 30: III. Finale. Allegro",
+      "sort_name": "Piano Concerto No. 3 in D minor, Op. 30: III. Finale. Allegro",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Piano Concerto No. 3 in D minor, Op. 30: III. Finale: Alla breve",
+      "sort_name": "Piano Concerto No. 3 in D minor, Op. 30: III. Finale: Alla breve",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Piano Concerto No. 3 in D-minor, Op. 30: III. Finale: Alla breve",
+      "sort_name": "Piano Concerto No. 3 in D-minor, Op. 30: III. Finale: Alla breve",
+      "primary": false,
+      "ended": false
+    }
+  ],
+  "relationships": [
+    {
+      "type": "arrangement",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "10ffcf44-6255-482d-9fff-8150c279f9a1",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "arrangement",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "78438792-14c5-4a4d-bdd8-3ca64e4b2a42",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "arrangement",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "a51d4ec7-01b3-4d2f-a354-8c262e622c15",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "composer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "44b16e44-da77-4580-b851-0d765904573e",
+      "target_credit": "Sergei Rachmaninov",
+      "attributes": [],
+      "begin": "1909",
+      "end": "1909-09-23",
+      "ended": true
+    },
+    {
+      "type": "parts",
+      "direction": "backward",
+      "target_type": "work",
+      "target": "21b5596b-5b70-320c-bf3f-c7285f770783",
+      "attributes": [
+        {
+          "name": "movement"
+        }
+      ],
+      "ended": false,
+      "link_order": 3
+    }
+  ]
+}

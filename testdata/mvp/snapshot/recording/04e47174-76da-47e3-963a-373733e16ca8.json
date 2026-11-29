@@ -1,0 +1,44 @@
+{
+  "mbid": "04e47174-76da-47e3-963a-373733e16ca8",
+  "name": "Humoreske in B-flat, op. 20: Nach und nach immer lebhafter und stärker",
+  "length_ms": 128199,
+  "video": false,
+  "artist_credit": [
+    {
+      "artist": "81269a28-c616-4e87-8942-a6f8e59b68e4",
+      "name": "Vladimir Horowitz",
+      "join_phrase": ""
+    }
+  ],
+  "relationships": [
+    {
+      "type": "instrument",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "81269a28-c616-4e87-8942-a6f8e59b68e4",
+      "target_credit": "Vladimir Horowitz",
+      "attributes": [
+        {
+          "name": "piano"
+        }
+      ],
+      "begin": "1979-04-08",
+      "end": "1979-04-22",
+      "ended": true
+    },
+    {
+      "type": "performance",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "f0a2c2c9-a6ae-378d-b7ea-038b40858c56",
+      "attributes": [
+        {
+          "name": "live"
+        }
+      ],
+      "begin": "1979-04-08",
+      "end": "1979-04-22",
+      "ended": true
+    }
+  ]
+}

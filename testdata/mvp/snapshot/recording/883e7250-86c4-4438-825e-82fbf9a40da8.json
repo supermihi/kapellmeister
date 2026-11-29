@@ -1,0 +1,47 @@
+{
+  "mbid": "883e7250-86c4-4438-825e-82fbf9a40da8",
+  "name": "4 Impromptus D. 935 Nr. 2 As-dur",
+  "length_ms": 288000,
+  "video": false,
+  "artist_credit": [
+    {
+      "artist": "29c75fb9-d75c-4186-8892-6752d4bbc0a2",
+      "name": "Edwin Fischer",
+      "join_phrase": ""
+    }
+  ],
+  "relationships": [
+    {
+      "type": "balance",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "d6bbb845-cd6d-456a-a865-824782ea7e43",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "instrument",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "29c75fb9-d75c-4186-8892-6752d4bbc0a2",
+      "attributes": [
+        {
+          "name": "piano"
+        }
+      ],
+      "begin": "1938-03-08",
+      "end": "1938-03-09",
+      "ended": true
+    },
+    {
+      "type": "performance",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "236d0d86-2e8d-3136-8ee8-9065c641558e",
+      "attributes": [],
+      "begin": "1938-03-08",
+      "end": "1938-03-09",
+      "ended": true
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "mbid": "dea86d0e-798f-4456-a5f2-c9a776baeda2",
+  "name": "Paganini-Variationen Op. 35",
+  "length_ms": 997000,
+  "video": false,
+  "artist_credit": [
+    {
+      "artist": "f0eca52a-cece-4844-9902-46c55f82aa5a",
+      "name": "Arturo Benedetti Michelangeli",
+      "join_phrase": ""
+    }
+  ],
+  "relationships": [
+    {
+      "type": "instrument",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "f0eca52a-cece-4844-9902-46c55f82aa5a",
+      "attributes": [
+        {
+          "name": "piano"
+        }
+      ],
+      "begin": "1948",
+      "end": "1948",
+      "ended": true
+    },
+    {
+      "type": "performance",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "3667b340-dbb0-4b75-8153-619c6638e58d",
+      "attributes": [],
+      "begin": "1948",
+      "end": "1948",
+      "ended": true
+    }
+  ]
+}

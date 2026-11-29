@@ -1,0 +1,47 @@
+{
+  "mbid": "0a000881-7508-450a-8ca3-1798c6a04bcc",
+  "name": "4 Impromptus D. 935 Nr. 1 F-moll",
+  "length_ms": 522293,
+  "video": false,
+  "artist_credit": [
+    {
+      "artist": "29c75fb9-d75c-4186-8892-6752d4bbc0a2",
+      "name": "Edwin Fischer",
+      "join_phrase": ""
+    }
+  ],
+  "relationships": [
+    {
+      "type": "balance",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "d6bbb845-cd6d-456a-a865-824782ea7e43",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "instrument",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "29c75fb9-d75c-4186-8892-6752d4bbc0a2",
+      "attributes": [
+        {
+          "name": "piano"
+        }
+      ],
+      "begin": "1938-03-08",
+      "end": "1938-03-09",
+      "ended": true
+    },
+    {
+      "type": "performance",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "ddd46013-9f08-31f5-9746-2489599c234f",
+      "attributes": [],
+      "begin": "1938-03-08",
+      "end": "1938-03-09",
+      "ended": true
+    }
+  ]
+}

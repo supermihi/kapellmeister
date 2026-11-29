@@ -1,0 +1,40 @@
+{
+  "mbid": "b5761e7b-baa5-4c2b-b123-1a82e810927a",
+  "name": "Prelude in B-flat minor, op. 32 no. 2: Allegretto",
+  "length_ms": 191000,
+  "video": false,
+  "artist_credit": [
+    {
+      "artist": "2014bfbb-c65d-45dc-9973-35bead3833fa",
+      "name": "Sviatoslav Richter",
+      "join_phrase": ""
+    }
+  ],
+  "relationships": [
+    {
+      "type": "instrument",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "2014bfbb-c65d-45dc-9973-35bead3833fa",
+      "target_credit": "Sviatoslav Richter",
+      "attributes": [
+        {
+          "name": "piano"
+        }
+      ],
+      "begin": "1959-04-28",
+      "end": "1959-05-02",
+      "ended": true
+    },
+    {
+      "type": "performance",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "faaac863-7896-3b7b-90bd-8d912c9c85c2",
+      "attributes": [],
+      "begin": "1959-04-28",
+      "end": "1959-05-02",
+      "ended": true
+    }
+  ]
+}

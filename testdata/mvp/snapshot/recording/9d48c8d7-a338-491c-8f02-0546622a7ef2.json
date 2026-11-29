@@ -1,0 +1,55 @@
+{
+  "mbid": "9d48c8d7-a338-491c-8f02-0546622a7ef2",
+  "name": "33 Variationen über einen Walzer von Diabelli op. 120: Var. 30 Andante, sempre cantabile",
+  "length_ms": 106693,
+  "video": false,
+  "artist_credit": [
+    {
+      "artist": "afdfd1f3-e3c2-47e7-b861-465678a3dbc2",
+      "name": "Maurizio Pollini",
+      "join_phrase": ""
+    }
+  ],
+  "relationships": [
+    {
+      "type": "instrument",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "afdfd1f3-e3c2-47e7-b861-465678a3dbc2",
+      "attributes": [
+        {
+          "name": "piano"
+        }
+      ],
+      "begin": "1998-09",
+      "end": "1998-09",
+      "ended": true
+    },
+    {
+      "type": "performance",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "31394ac9-6986-314b-b2f6-743921f5144f",
+      "attributes": [],
+      "begin": "1998",
+      "end": "1998",
+      "ended": true
+    },
+    {
+      "type": "producer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "693835f8-4237-4323-875e-6faa72cda0c0",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "recording",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "7e5e0c74-4259-4608-8398-161aa9da78b1",
+      "attributes": [],
+      "ended": false
+    }
+  ]
+}

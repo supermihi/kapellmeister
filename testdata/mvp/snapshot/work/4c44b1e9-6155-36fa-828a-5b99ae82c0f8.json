@@ -1,0 +1,376 @@
+{
+  "mbid": "4c44b1e9-6155-36fa-828a-5b99ae82c0f8",
+  "name": "Sonata for Piano no. 2 in B‐flat minor, op. 35: III. Marche funèbre. Lento",
+  "languages": [
+    "zxx"
+  ],
+  "attributes": [],
+  "iswcs": [],
+  "aliases": [
+    {
+      "name": "Funeral March (from Piano Sonata No. 2)",
+      "sort_name": "Funeral March (from Piano Sonata No. 2)",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Funeral March from \"Piano Sonata no. 2 in B flat minor Op. 35",
+      "sort_name": "Funeral March from \"Piano Sonata no. 2 in B flat minor Op. 35",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Funeral March from Piano Sonata No. 2",
+      "sort_name": "Funeral March from Piano Sonata No. 2",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Funeral March, Op. 35/2 from Sonata in B-flat minor",
+      "sort_name": "Funeral March, Op. 35/2 from Sonata in B-flat minor",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Klaviersonate Nr. 2: Trauermarsch",
+      "sort_name": "Klaviersonate Nr. 2: Trauermarsch",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "March from Piano Sonata No. 2",
+      "sort_name": "March from Piano Sonata No. 2",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Marche Funebre",
+      "sort_name": "Marche Funebre",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Marche funèbre",
+      "sort_name": "Marche funèbre",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Piano Sonata No. 2 in B-flat minor, Op. 35 \"Funeral March\": III. Marche Funebre.",
+      "sort_name": "Piano Sonata No. 2 in B-flat minor, Op. 35 \"Funeral March\": III. Marche Funebre.",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Piano Sonata No. 2 in B-flat minor, Op. 35 \"Funeral March\": III. Marche funèbre",
+      "sort_name": "Piano Sonata No. 2 in B-flat minor, Op. 35 \"Funeral March\": III. Marche funèbre",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Piano Sonata No. 2 in B-flat minor, Op. 35 \"Funeral March\": III. Marche funèbre, Lento",
+      "sort_name": "Piano Sonata No. 2 in B-flat minor, Op. 35 \"Funeral March\": III. Marche funèbre, Lento",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Piano Sonata No. 2 in B-flat minor, Op. 35 \"Marche funèbre\"",
+      "sort_name": "Piano Sonata No. 2 in B-flat minor, Op. 35 \"Marche funèbre\"",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Piano Sonata No. 2 in B-flat minor, Op. 35: III. Funeral March",
+      "sort_name": "Piano Sonata No. 2 in B-flat minor, Op. 35: III. Funeral March",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Piano Sonata No. 2 in B-flat minor, Op. 35: III. Marche Funebre",
+      "sort_name": "Piano Sonata No. 2 in B-flat minor, Op. 35: III. Marche Funebre",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Piano Sonata No. 2 in B-flat minor, Op. 35: III. Marche Funèbre",
+      "sort_name": "Piano Sonata No. 2 in B-flat minor, Op. 35: III. Marche Funèbre",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Piano Sonata No. 2 in B-flat minor, Op. 35: III. Marche Funèbre (Lento)",
+      "sort_name": "Piano Sonata No. 2 in B-flat minor, Op. 35: III. Marche Funèbre (Lento)",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Piano Sonata No. 2 in B-flat minor, Op. 35: III. Marche funebre",
+      "sort_name": "Piano Sonata No. 2 in B-flat minor, Op. 35: III. Marche funebre",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Piano Sonata No. 2 in B-flat minor, Op. 35: III. Marche funebre, lento",
+      "sort_name": "Piano Sonata No. 2 in B-flat minor, Op. 35: III. Marche funebre, lento",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Piano Sonata No. 2 in B-flat minor, Op. 35: III. Marche funebre. Lento",
+      "sort_name": "Piano Sonata No. 2 in B-flat minor, Op. 35: III. Marche funebre. Lento",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Piano Sonata No. 2 in B-flat minor, Op. 35: III. Marche funebre: Lento",
+      "sort_name": "Piano Sonata No. 2 in B-flat minor, Op. 35: III. Marche funebre: Lento",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Piano Sonata No. 2 in B-flat minor, Op. 35: III. Marche funèbre",
+      "sort_name": "Piano Sonata No. 2 in B-flat minor, Op. 35: III. Marche funèbre",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Piano Sonata No. 2 in B-flat minor, Op. 35: III. Marche funèbre. Lento",
+      "sort_name": "Piano Sonata No. 2 in B-flat minor, Op. 35: III. Marche funèbre. Lento",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Piano Sonata No. 2 in B-flat minor, Op. 35: III. Marche funébre (Lento)",
+      "sort_name": "Piano Sonata No. 2 in B-flat minor, Op. 35: III. Marche funébre (Lento)",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Piano Sonata No. 2 in B-flat minor, Op. 35: III. Marchefunebre. Lento",
+      "sort_name": "Piano Sonata No. 2 in B-flat minor, Op. 35: III. Marchefunebre. Lento",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Piano Sonata No. 2 in B-flat minor, Op. 35: III. Marcia Funebre. Lento",
+      "sort_name": "Piano Sonata No. 2 in B-flat minor, Op. 35: III. Marcia Funebre. Lento",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Piano Sonata No. 2 in B-flat minor, Op. 35: III. Marcio funebre. Lento",
+      "sort_name": "Piano Sonata No. 2 in B-flat minor, Op. 35: III. Marcio funebre. Lento",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Piano Sonata No. 2 in B-flat minor, Op. 35: Marche funèbre, Lento",
+      "sort_name": "Piano Sonata No. 2 in B-flat minor, Op. 35: Marche funèbre, Lento",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Piano Sonata No. 2, Marche Funebre",
+      "sort_name": "Piano Sonata No. 2, Marche Funebre",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Piano Sonata No. 2, Op. 35: III. Marche funèbre. Lento",
+      "sort_name": "Piano Sonata No. 2, Op. 35: III. Marche funèbre. Lento",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Piano Sonata No. 2: 3. Marche",
+      "sort_name": "Piano Sonata No. 2: 3. Marche",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Sonata No. 2 in B-flat minor, Op. 35 \"Funeral March\"",
+      "sort_name": "Sonata No. 2 in B-flat minor, Op. 35 \"Funeral March\"",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Sonata No. 2 in B-flat minor, Op. 35 \"Funeral March\": III. Marche funèbre",
+      "sort_name": "Sonata No. 2 in B-flat minor, Op. 35 \"Funeral March\": III. Marche funèbre",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Sonata No. 2 in B-flat minor, Op. 35: III. Marche funebre",
+      "sort_name": "Sonata No. 2 in B-flat minor, Op. 35: III. Marche funebre",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Sonata No. 2 in B-flat minor, Op. 35: III. Marche funebre. Lento",
+      "sort_name": "Sonata No. 2 in B-flat minor, Op. 35: III. Marche funebre. Lento",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Sonata No. 2 in B-flat minor, Op. 35: III. Marche funèbre",
+      "sort_name": "Sonata No. 2 in B-flat minor, Op. 35: III. Marche funèbre",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Sonata No. 2 in B-flat minor, Op. 35: III. Marche funèbre. Lento",
+      "sort_name": "Sonata No. 2 in B-flat minor, Op. 35: III. Marche funèbre. Lento",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Sonata No. 2 in B-flat minor, Op. 35: III. Marche funèbre: Lento",
+      "sort_name": "Sonata No. 2 in B-flat minor, Op. 35: III. Marche funèbre: Lento",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Sonata No. 2, Op. 35: III. Marche Funebre: Lento",
+      "sort_name": "Sonata No. 2, Op. 35: III. Marche Funebre: Lento",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Sonata No. 2, Op. 35: III. Marche funébre",
+      "sort_name": "Sonata No. 2, Op. 35: III. Marche funébre",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Sonata for Piano No. 2 in B-flat minor, Op. 35: III. Lento: Marche funebre",
+      "sort_name": "Sonata for Piano No. 2 in B-flat minor, Op. 35: III. Lento: Marche funebre",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Sonata for Piano No. 2 in B-flat minor, Op. 35: III. Trauermarsch, Lento",
+      "sort_name": "Sonata for Piano No. 2 in B-flat minor, Op. 35: III. Trauermarsch, Lento",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Sonata in B Flat Minor Op. 35 Lenot: Middle Section",
+      "sort_name": "Sonata in B Flat Minor Op. 35 Lenot: Middle Section",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Sonata in B-flat minor, Op. 35: III. Marche funebre: Lento",
+      "sort_name": "Sonata in B-flat minor, Op. 35: III. Marche funebre: Lento",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Sonata: Marche Funebre: No.2 in B, Op.35",
+      "sort_name": "Sonata: Marche Funebre: No.2 in B, Op.35",
+      "primary": false,
+      "ended": false
+    }
+  ],
+  "relationships": [
+    {
+      "type": "arrangement",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "66cf2e0e-6000-4d0a-8753-cd7e57c71a9b",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "arrangement",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "c2c38e5a-4ac0-4986-9ed0-4717ab5068d7",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "arrangement",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "f9d6bee8-191a-440c-85f6-1c0a4c3c9b60",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "arrangement",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "f9ec22a2-6c71-43f9-8999-8bf0a926da2f",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "based on",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "59d96d15-11f9-492c-93ae-299d4d8f0c7a",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "based on",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "eef91bde-e045-4da2-8ad5-06b69757d154",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "composer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "09ff1fe8-d61c-4b98-bb82-18487c74d7b7",
+      "attributes": [],
+      "begin": "1839",
+      "end": "1839",
+      "ended": true
+    },
+    {
+      "type": "orchestration",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "6d3ae5cb-1cd9-475f-bc3c-1cc8e1693be6",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "orchestration",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "8e502789-e364-4154-8588-9d8e6edcaa58",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "orchestration",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "94fa5541-e0ee-49c1-8719-6f299ff4b974",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "other version",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "ac2c2c94-5413-3918-bb0b-b7bfd5673018",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "parts",
+      "direction": "backward",
+      "target_type": "work",
+      "target": "7f3f7fdf-6a54-3f28-ba5c-765dbe3d689f",
+      "attributes": [],
+      "ended": false,
+      "link_order": 3
+    }
+  ]
+}

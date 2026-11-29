@@ -1,0 +1,83 @@
+{
+  "mbid": "43607dad-bf8c-4684-b91d-a080d02c1a3d",
+  "name": "Lieder ohne Worte, op. 53",
+  "languages": [
+    "zxx"
+  ],
+  "attributes": [],
+  "iswcs": [],
+  "aliases": [
+    {
+      "name": "Songs Without Words, op. 53",
+      "sort_name": "Songs Without Words, op. 53",
+      "locale": "en",
+      "primary": true,
+      "type": "Work name",
+      "ended": false
+    }
+  ],
+  "relationships": [
+    {
+      "type": "composer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "0e85eb79-1c05-44ba-827c-7b259a3d941a",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "parts",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "54493452-bffd-3988-8c80-5e9867916689",
+      "attributes": [],
+      "ended": false,
+      "link_order": 1
+    },
+    {
+      "type": "parts",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "5b875b3e-1a60-3ff4-b1eb-a80cd1d0714b",
+      "attributes": [],
+      "ended": false,
+      "link_order": 5
+    },
+    {
+      "type": "parts",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "8e5614a7-9169-3a39-a8a6-1ec5cccbeed7",
+      "attributes": [],
+      "ended": false,
+      "link_order": 3
+    },
+    {
+      "type": "parts",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "992d284b-90bf-3e3b-bca0-de68f9f9f49c",
+      "attributes": [],
+      "ended": false,
+      "link_order": 6
+    },
+    {
+      "type": "parts",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "9b5b4242-f66f-36f9-b78e-1f26915a6612",
+      "attributes": [],
+      "ended": false,
+      "link_order": 4
+    },
+    {
+      "type": "parts",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "eacd7cee-9cc4-32ca-8e7d-984a282eac9c",
+      "attributes": [],
+      "ended": false,
+      "link_order": 2
+    }
+  ]
+}

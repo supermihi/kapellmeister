@@ -1,0 +1,72 @@
+{
+  "mbid": "521e6d1d-cbe6-3560-88e0-7d88d86a0285",
+  "name": "Carnaval, op. 9: I. Préambule",
+  "languages": [
+    "zxx"
+  ],
+  "attributes": [],
+  "iswcs": [],
+  "aliases": [
+    {
+      "name": "Carnaval, Op. 9: I. Préamble",
+      "sort_name": "Carnaval, Op. 9: I. Préamble",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Carnaval, Op. 9: Preamble",
+      "sort_name": "Carnaval, Op. 9: Preamble",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Carnaval, Op. 9: Preambule",
+      "sort_name": "Carnaval, Op. 9: Preambule",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Carnaval, Op. 9: Préambule",
+      "sort_name": "Carnaval, Op. 9: Préambule",
+      "primary": false,
+      "ended": false
+    }
+  ],
+  "relationships": [
+    {
+      "type": "arrangement",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "819287e2-8879-48b0-9d26-e1b7f652cbae",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "composer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "3cd3882c-00f8-4362-a0c2-ad89ed248533",
+      "attributes": [],
+      "begin": "1834",
+      "end": "1835",
+      "ended": true
+    },
+    {
+      "type": "orchestration",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "4b2f5510-5266-4ace-9d2d-6203df0463d5",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "parts",
+      "direction": "backward",
+      "target_type": "work",
+      "target": "20cb8152-c2ad-3e20-a818-bc32624b1838",
+      "attributes": [],
+      "ended": false,
+      "link_order": 1
+    }
+  ]
+}

@@ -1,0 +1,195 @@
+{
+  "mbid": "47f9b6cc-013a-33a5-a7fe-d3f3dc1a691f",
+  "name": "Tomorrow Never Knows",
+  "type": "Song",
+  "languages": [
+    "eng"
+  ],
+  "attributes": [
+    {
+      "type": "ACAM ID",
+      "value": "5031674"
+    },
+    {
+      "type": "AGADU ID",
+      "value": "6066897"
+    },
+    {
+      "type": "AKM ID",
+      "value": "11167301"
+    },
+    {
+      "type": "APA ID",
+      "value": "5243528"
+    },
+    {
+      "type": "APDAYC ID",
+      "value": "3325372"
+    },
+    {
+      "type": "APRA ID",
+      "value": "GW02289676"
+    },
+    {
+      "type": "ASCAP ID",
+      "value": "500175877"
+    },
+    {
+      "type": "BMI ID",
+      "value": "1528492"
+    },
+    {
+      "type": "BUMA/STEMRA ID",
+      "value": "W-000107829"
+    },
+    {
+      "type": "COMPASS ID",
+      "value": "10617784"
+    },
+    {
+      "type": "COMPASS ID",
+      "value": "2620574"
+    },
+    {
+      "type": "ECAD ID",
+      "value": "41887"
+    },
+    {
+      "type": "JASRAC ID",
+      "value": "0T1-8640-7"
+    },
+    {
+      "type": "PRS tune code",
+      "value": "69827H"
+    },
+    {
+      "type": "SABAM ID",
+      "value": "014597000"
+    },
+    {
+      "type": "SABAM ID",
+      "value": "425825300"
+    },
+    {
+      "type": "SACEM ID",
+      "value": "69 086 243 11"
+    },
+    {
+      "type": "SACM ID",
+      "value": "009886254"
+    },
+    {
+      "type": "SACVEN ID",
+      "value": "3505976"
+    },
+    {
+      "type": "SADAIC ID",
+      "value": "215647"
+    },
+    {
+      "type": "SAYCE ID",
+      "value": "1357990"
+    },
+    {
+      "type": "SAYCE ID",
+      "value": "9696912"
+    },
+    {
+      "type": "SAYCO ID",
+      "value": "1357990"
+    },
+    {
+      "type": "SAYCO ID",
+      "value": "9696912"
+    },
+    {
+      "type": "SGAE ID",
+      "value": "64.187"
+    },
+    {
+      "type": "SIAE ID",
+      "value": "75100383100"
+    },
+    {
+      "type": "SOCAN ID",
+      "value": "12485620"
+    },
+    {
+      "type": "SPA ID",
+      "value": "11809"
+    },
+    {
+      "type": "SUISA ID",
+      "value": "000015 275 31"
+    }
+  ],
+  "iswcs": [
+    "T-900.010.671-8"
+  ],
+  "aliases": [
+    {
+      "name": "That Beatles Tune",
+      "sort_name": "That Beatles Tune",
+      "primary": false,
+      "ended": false
+    }
+  ],
+  "relationships": [
+    {
+      "type": "based on",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "f5e8f55e-d72b-41a8-90a7-10be076c51d8",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "medley",
+      "direction": "backward",
+      "target_type": "work",
+      "target": "0adfae86-35e2-482e-b7f4-5e5488e7aef7",
+      "attributes": [],
+      "ended": false,
+      "link_order": 1
+    },
+    {
+      "type": "medley",
+      "direction": "backward",
+      "target_type": "work",
+      "target": "dbbd3d64-ef52-4f4f-b884-43b7a4cac41e",
+      "attributes": [],
+      "ended": false,
+      "link_order": 2
+    },
+    {
+      "type": "other version",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "3280fff0-f991-4ef1-b3c7-0da18a336f55",
+      "attributes": [
+        {
+          "name": "translated"
+        }
+      ],
+      "ended": false
+    },
+    {
+      "type": "writer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "4d5447d7-c61c-4120-ba1b-d7f471d385b9",
+      "attributes": [],
+      "begin": "1966-01",
+      "end": "1966-01",
+      "ended": true
+    },
+    {
+      "type": "writer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "ba550d0e-adac-4864-b88b-407cab5e76af",
+      "attributes": [],
+      "ended": false
+    }
+  ]
+}

@@ -1,0 +1,163 @@
+{
+  "mbid": "6e1870ec-cbc4-34ba-be79-a5123def7793",
+  "name": "Mean Mr Mustard",
+  "type": "Song",
+  "languages": [
+    "eng"
+  ],
+  "attributes": [
+    {
+      "type": "AGADU ID",
+      "value": "6281692"
+    },
+    {
+      "type": "AKM ID",
+      "value": "17762701"
+    },
+    {
+      "type": "APA ID",
+      "value": "5243803"
+    },
+    {
+      "type": "APDAYC ID",
+      "value": "9348545"
+    },
+    {
+      "type": "APRA ID",
+      "value": "GW02085145"
+    },
+    {
+      "type": "ASCAP ID",
+      "value": "430194613"
+    },
+    {
+      "type": "BMI ID",
+      "value": "972900"
+    },
+    {
+      "type": "BUMA/STEMRA ID",
+      "value": "W-000217587"
+    },
+    {
+      "type": "COMPASS ID",
+      "value": "10252898"
+    },
+    {
+      "type": "COMPASS ID",
+      "value": "6965942"
+    },
+    {
+      "type": "COMPASS ID",
+      "value": "7207449"
+    },
+    {
+      "type": "ECAD ID",
+      "value": "155776"
+    },
+    {
+      "type": "GEMA ID",
+      "value": "634975-001"
+    },
+    {
+      "type": "JASRAC ID",
+      "value": "0M2-5340-0"
+    },
+    {
+      "type": "PRS tune code",
+      "value": "43490E"
+    },
+    {
+      "type": "SABAM ID",
+      "value": "20000"
+    },
+    {
+      "type": "SACEM ID",
+      "value": "65 697 743 11"
+    },
+    {
+      "type": "SACM ID",
+      "value": "15503226"
+    },
+    {
+      "type": "SACVEN ID",
+      "value": "3966184"
+    },
+    {
+      "type": "SADAIC ID",
+      "value": "220292"
+    },
+    {
+      "type": "SAYCE ID",
+      "value": "1358038"
+    },
+    {
+      "type": "SAYCO ID",
+      "value": "1358038"
+    },
+    {
+      "type": "SGAE ID",
+      "value": "57.560"
+    },
+    {
+      "type": "SIAE ID",
+      "value": "78200367100"
+    },
+    {
+      "type": "SOCAN ID",
+      "value": "12311267"
+    },
+    {
+      "type": "SPA ID",
+      "value": "7147"
+    },
+    {
+      "type": "SUISA ID",
+      "value": "000015 235 43"
+    }
+  ],
+  "iswcs": [
+    "T-010.437.224-8"
+  ],
+  "aliases": [
+    {
+      "name": "Mean Mr Mustard",
+      "sort_name": "Mean Mr Mustard",
+      "locale": "en",
+      "primary": true,
+      "type": "Work name",
+      "ended": false
+    },
+    {
+      "name": "Mean Mister Mustard",
+      "sort_name": "Mean Mister Mustard",
+      "primary": false,
+      "type": "Search hint",
+      "ended": false
+    },
+    {
+      "name": "Mean Mr. Mustard",
+      "sort_name": "Mean Mr. Mustard",
+      "primary": false,
+      "type": "Search hint",
+      "ended": false
+    }
+  ],
+  "relationships": [
+    {
+      "type": "writer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "4d5447d7-c61c-4120-ba1b-d7f471d385b9",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "writer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "ba550d0e-adac-4864-b88b-407cab5e76af",
+      "attributes": [],
+      "ended": false
+    }
+  ]
+}

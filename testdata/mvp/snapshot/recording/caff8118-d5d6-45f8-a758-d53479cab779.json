@@ -1,0 +1,39 @@
+{
+  "mbid": "caff8118-d5d6-45f8-a758-d53479cab779",
+  "name": "Lieder ohne Worte Auswahl aus Op. 67: Nr. 3 B-dur",
+  "length_ms": 161000,
+  "video": false,
+  "artist_credit": [
+    {
+      "artist": "fac566b2-7a0e-4977-ad92-533f43420975",
+      "name": "Daniel Barenboim",
+      "join_phrase": ""
+    }
+  ],
+  "relationships": [
+    {
+      "type": "instrument",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "fac566b2-7a0e-4977-ad92-533f43420975",
+      "attributes": [
+        {
+          "name": "piano"
+        }
+      ],
+      "begin": "1974",
+      "end": "1974",
+      "ended": true
+    },
+    {
+      "type": "performance",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "0e760e57-7cfa-36d2-8833-0d5355db328f",
+      "attributes": [],
+      "begin": "1974",
+      "end": "1974",
+      "ended": true
+    }
+  ]
+}

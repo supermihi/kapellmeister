@@ -1,0 +1,376 @@
+{
+  "mbid": "fef21cee-269d-45cb-b41e-f90980979aca",
+  "name": "Pictures at an Exhibition",
+  "comment": "original piano version",
+  "languages": [
+    "zxx"
+  ],
+  "attributes": [],
+  "iswcs": [],
+  "aliases": [
+    {
+      "name": "Bilder einer Ausstellung",
+      "sort_name": "Bilder einer Ausstellung",
+      "locale": "de",
+      "primary": true,
+      "type": "Work name",
+      "ended": false
+    },
+    {
+      "name": "Pictures at an Exhibition",
+      "sort_name": "Pictures at an Exhibition",
+      "locale": "en",
+      "primary": true,
+      "type": "Work name",
+      "ended": false
+    },
+    {
+      "name": "Tableaux d'une exposition",
+      "sort_name": "Tableaux d'une exposition",
+      "locale": "fr",
+      "primary": true,
+      "type": "Work name",
+      "ended": false
+    },
+    {
+      "name": "Картинки с выставки",
+      "sort_name": "Картинки с выставки",
+      "locale": "ru",
+      "primary": true,
+      "type": "Work name",
+      "ended": false
+    }
+  ],
+  "relationships": [
+    {
+      "type": "arrangement",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "688a62b6-5a29-400e-a9fc-e02b4e883e0d",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "arrangement",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "775f23b6-ffc6-4465-b0de-47343370194c",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "arrangement",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "7de2e803-23fe-479c-8942-3800604e4172",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "arrangement",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "861ab5cb-e8b0-4818-8a80-dd848fdd610f",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "arrangement",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "89094eb5-d474-483c-9187-5f3743adcc65",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "arrangement",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "c829d816-4f52-46b2-8949-ef7a89e3ff66",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "arrangement",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "ce4afec8-edac-449e-b0ba-c45ab1305231",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "arrangement",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "e4697f07-e24a-4d28-9706-095f220f4b19",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "arrangement",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "e6f2912c-6317-441b-a6c5-a3ed7ffac802",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "based on",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "9b15b8ac-5e35-3fd6-910a-1f59f51aa0cc",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "composer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "c1380b12-3909-47d8-a5fd-d20e76123310",
+      "attributes": [],
+      "begin": "1874",
+      "end": "1874",
+      "ended": true
+    },
+    {
+      "type": "dedication",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "6518cda2-3b5f-4f4c-9015-be045d2d65d0",
+      "target_credit": "Viktor Hartmann",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "orchestration",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "2d769e8e-82b6-42b2-a452-476d6a084331",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "orchestration",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "2dc6e6f9-4835-47da-9942-601282258d1e",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "orchestration",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "42ba6e33-346d-476d-bb89-98ab871a4f7a",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "orchestration",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "b0509d10-b059-4898-b5e8-4367228370bf",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "orchestration",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "cb8b7391-1cbd-4248-a338-3b765d64c6ee",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "orchestration",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "d2f14ecb-2044-4843-8d95-e61c0f2401c0",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "orchestration",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "d41fcaee-7bc0-4fba-94f7-8e7924696a55",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "orchestration",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "e33fc508-cc34-4f9b-aa90-43426acab36e",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "orchestration",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "e624d7dc-5abc-4439-87f7-65bc1095bf57",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "orchestration",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "f7941774-a650-4b74-b458-1ce0907af07f",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "orchestration",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "fd7b4ea3-533e-4068-8bcd-3cd3d4ce4732",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "other version",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "e7f611e7-0b61-4e00-ba64-5bf09953261d",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "parts",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "0b37738a-91cc-4f49-89ac-b1b8c3590f25",
+      "attributes": [],
+      "ended": false,
+      "link_order": 4
+    },
+    {
+      "type": "parts",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "1dbf50aa-cafb-41af-b99d-8ab90ad6eef7",
+      "attributes": [],
+      "ended": false,
+      "link_order": 13
+    },
+    {
+      "type": "parts",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "52dcff83-0ecc-4465-9b2c-a75a1bd71a1f",
+      "attributes": [],
+      "ended": false,
+      "link_order": 15
+    },
+    {
+      "type": "parts",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "571aaa7c-c738-4d6d-8d08-1698f9d5cd93",
+      "attributes": [],
+      "ended": false,
+      "link_order": 7
+    },
+    {
+      "type": "parts",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "5d703c40-3c63-4944-9440-01c2bb6a034a",
+      "attributes": [],
+      "ended": false,
+      "link_order": 14
+    },
+    {
+      "type": "parts",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "83e50808-48ca-40d6-b5fa-d5050e082b7f",
+      "attributes": [],
+      "ended": false,
+      "link_order": 5
+    },
+    {
+      "type": "parts",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "9054fc6b-c402-49ef-bc13-c16770c48996",
+      "attributes": [],
+      "ended": false,
+      "link_order": 9
+    },
+    {
+      "type": "parts",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "9cd18a7a-808a-4876-8cb7-10394e9b8c0d",
+      "attributes": [],
+      "ended": false,
+      "link_order": 1
+    },
+    {
+      "type": "parts",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "a542068d-8f81-487b-891a-c28ac50a822d",
+      "attributes": [],
+      "ended": false,
+      "link_order": 12
+    },
+    {
+      "type": "parts",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "a6545185-503e-41e0-950b-00cca0dd8f27",
+      "attributes": [],
+      "ended": false,
+      "link_order": 10
+    },
+    {
+      "type": "parts",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "ad5d15d7-536f-4f07-8197-0937b50ebdf7",
+      "attributes": [],
+      "ended": false,
+      "link_order": 6
+    },
+    {
+      "type": "parts",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "b5ac2337-c888-4fbf-a83d-d208c6ed70f2",
+      "attributes": [],
+      "ended": false,
+      "link_order": 11
+    },
+    {
+      "type": "parts",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "bd534287-9746-4b89-8eb5-2dcc20f17326",
+      "attributes": [],
+      "ended": false,
+      "link_order": 3
+    },
+    {
+      "type": "parts",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "e9761cf7-2ddd-4ad8-869d-c5b671b5e321",
+      "attributes": [],
+      "ended": false,
+      "link_order": 8
+    },
+    {
+      "type": "parts",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "ed82919c-c9bd-41ca-acdc-8b333aecd3d3",
+      "attributes": [],
+      "ended": false,
+      "link_order": 2
+    }
+  ]
+}

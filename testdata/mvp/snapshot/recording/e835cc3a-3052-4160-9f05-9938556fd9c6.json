@@ -1,0 +1,110 @@
+{
+  "mbid": "e835cc3a-3052-4160-9f05-9938556fd9c6",
+  "name": "Piano Concerto no. 1 in B-flat minor, op. 23: II. Andantino simplice – Prestissimo – Tempo I",
+  "length_ms": 383000,
+  "video": false,
+  "artist_credit": [
+    {
+      "artist": "3bb8b89e-5700-4d7a-aa0b-d48f8706831d",
+      "name": "Martha Argerich",
+      "join_phrase": ", "
+    },
+    {
+      "artist": "59cf9a49-c3b2-4388-8717-4fb836cc7269",
+      "name": "Symphonie-Orchester des Bayerischen Rundfunks",
+      "join_phrase": ", "
+    },
+    {
+      "artist": "ca668bdc-b289-4ca9-b4d2-5a20ff057fb5",
+      "name": "Kirill Kondrashin",
+      "join_phrase": ""
+    }
+  ],
+  "relationships": [
+    {
+      "type": "conductor",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "ca668bdc-b289-4ca9-b4d2-5a20ff057fb5",
+      "target_credit": "Kirill Kondrashin",
+      "attributes": [],
+      "begin": "1980-02-07",
+      "end": "1980-02-08",
+      "ended": true
+    },
+    {
+      "type": "conductor",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "ca668bdc-b289-4ca9-b4d2-5a20ff057fb5",
+      "target_credit": "Kirill Kondrashin",
+      "attributes": [],
+      "begin": "1980-02",
+      "end": "1980-02",
+      "ended": true
+    },
+    {
+      "type": "instrument",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "3bb8b89e-5700-4d7a-aa0b-d48f8706831d",
+      "attributes": [
+        {
+          "name": "piano"
+        }
+      ],
+      "begin": "1980-02-07",
+      "end": "1980-02-08",
+      "ended": true
+    },
+    {
+      "type": "instrument",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "3bb8b89e-5700-4d7a-aa0b-d48f8706831d",
+      "attributes": [
+        {
+          "name": "piano"
+        }
+      ],
+      "begin": "1980-02",
+      "end": "1980-02",
+      "ended": true
+    },
+    {
+      "type": "performance",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "0a72eacf-ea9a-34e5-bb4f-7e4b8133e8f8",
+      "attributes": [
+        {
+          "name": "live"
+        }
+      ],
+      "begin": "1980-02-07",
+      "end": "1980-02-08",
+      "ended": true
+    },
+    {
+      "type": "performing orchestra",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "59cf9a49-c3b2-4388-8717-4fb836cc7269",
+      "target_credit": "Symphonie-Orchester des Bayerischen Rundfunks",
+      "attributes": [],
+      "begin": "1980-02-07",
+      "end": "1980-02-08",
+      "ended": true
+    },
+    {
+      "type": "performing orchestra",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "59cf9a49-c3b2-4388-8717-4fb836cc7269",
+      "attributes": [],
+      "begin": "1980-02",
+      "end": "1980-02",
+      "ended": true
+    }
+  ]
+}

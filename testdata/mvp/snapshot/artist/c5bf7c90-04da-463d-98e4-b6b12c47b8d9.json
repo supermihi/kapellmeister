@@ -1,0 +1,27 @@
+{
+  "mbid": "c5bf7c90-04da-463d-98e4-b6b12c47b8d9",
+  "name": "Bob Sargeant",
+  "sort_name": "Sargeant, Bob",
+  "type": "Person",
+  "area": "United Kingdom",
+  "begin": "1947-11-20",
+  "end": "2021-07-13",
+  "ended": true,
+  "aliases": [
+    {
+      "name": "Robert Sargeant",
+      "sort_name": "Sargeant, Robert",
+      "locale": "en",
+      "primary": false,
+      "type": "Legal name",
+      "ended": false
+    },
+    {
+      "name": "Bob Sargent",
+      "sort_name": "Bob Sargent",
+      "primary": false,
+      "type": "Search hint",
+      "ended": false
+    }
+  ]
+}

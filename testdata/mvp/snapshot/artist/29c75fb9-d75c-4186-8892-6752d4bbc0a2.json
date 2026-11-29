@@ -1,0 +1,20 @@
+{
+  "mbid": "29c75fb9-d75c-4186-8892-6752d4bbc0a2",
+  "name": "Edwin Fischer",
+  "sort_name": "Fischer, Edwin",
+  "comment": "pianist",
+  "type": "Person",
+  "gender": "Male",
+  "area": "Switzerland",
+  "begin": "1886-10-06",
+  "end": "1960-01-24",
+  "ended": true,
+  "aliases": [
+    {
+      "name": "Edwin Fischer (1886–1960)",
+      "sort_name": "Edwin Fischer (1886–1960)",
+      "primary": false,
+      "ended": false
+    }
+  ]
+}

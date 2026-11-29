@@ -1,0 +1,76 @@
+# Test instance "mvp": the user truth that powers the MVP walkthroughs
+# (WP-ALL, POP-ALB in docs/mvp.md) plus targeted noise.
+#
+# Each entry is one owned product (MB release). Semantics: all tracks of the
+# release are owned, unless `media` restricts ownership to some discs.
+# `title` is informational only (a human-readable check that the MBID is the
+# intended one); `why` documents what the entry is there to exercise.
+
+releases:
+  # --- WP-ALL: Rachmaninov Piano Concerto No. 3 ---------------------------
+  - mbid: a0bd7f76-f9c3-4ad0-a0c0-00d3ece8bac7
+    title: Rachmaninoff 3 • Tchaikovsky 1 (Philips, Europe 1995)
+    why: >
+      Argerich/Chailly/RSO Berlin 1982 Rach 3, owned-on album #1.
+      Also brings Tchaikovsky PC1 with Kondrashin (shared conductor with Gilels).
+
+  - mbid: b3203db0-659b-47ca-a463-d4101029f1eb
+    title: "Klavier Kaiser: 14 große Pianisten (20-CD box)"
+    why: >
+      Same Argerich Rach 3 recordings on disc 5, owned-on album #2 (via a box set).
+      Rest of the box is realistic classical noise: 14 pianists, lots of Chopin /
+      Beethoven / Schumann, spoken commentary tracks without works.
+
+  - mbid: db669850-294d-496e-8e85-28c43f5faa71
+    title: "Russian Legends: Legendary Russian Soloists of the 20th Century (100-CD box)"
+    media: [20]   # "Emil Gilels Edition CD09 (Rachmaninoff / Tchaikovsky)"
+    why: >
+      Gilels/Kondrashin/USSR State SO 1949 Rach 3. Restricted to one disc to keep
+      the instance small (the full box is 964 tracks).
+
+  # --- WP-ALL noise ---------------------------------------------------------
+  - mbid: e77099b5-521b-432b-8ac7-b81350e9f1ae
+    title: "Prokofieff: Klavierkonzert Nr. 3 C-Dur / Ravel: Klavierkonzert G-Dur (DG 1967)"
+    why: >
+      Another "Piano Concerto No. 3" by another composer, also with Argerich:
+      the work pill must be about the work, not the title text; the composer
+      pill must exclude it. Prokofiev's mvt II has nested variation sub-parts.
+
+  - mbid: 9537cf50-756f-4cd8-91fe-48cc5f491cdc
+    title: "Rachmaninoff: Piano Concerto no. 2 / 6 Préludes (Richter, DG 2009)"
+    why: >
+      Other Rachmaninov works: `concerto` after the Rachmaninov pill must suggest
+      PC2 and PC3 but not the Préludes.
+
+  # --- POP-ALB: The Beatles -------------------------------------------------
+  - mbid: 9e53c190-5621-3848-8ae4-39ad9f7d9ace
+    title: Abbey Road (CD, UK 1987)
+    why: The walkthrough album.
+
+  - mbid: d74365b0-288d-3b85-b344-7f9f603378b6
+    title: Revolver (CD, UK 1987)
+    why: '"every other owned Beatles album, each once"'
+
+  # --- POP-ALB noise --------------------------------------------------------
+  - mbid: 356e4651-4cfd-4b22-a130-eb17154be7f8
+    title: No One's Gonna Change Our World (Various Artists, 1969)
+    why: >
+      VA compilation with exactly one Beatles track (Across the Universe):
+      must NOT appear as a Beatles album (search model rule 2).
+
+  - mbid: b2ae1470-5e36-4ca6-9844-99190d986791
+    title: I Just Can't Stop It (The Beat, 1980)
+    why: Artist name matching `beat`; must not show up under the Beatles pill.
+
+  - mbid: b9a2e7d4-f1e4-4d18-a730-d98ccb43c12a
+    title: Beat Happening (Beat Happening, 1985)
+    why: Artist and album both named "Beat Happening"; suggestion list must show both entity types.
+
+  # --- unrelated ------------------------------------------------------------
+  - mbid: 62fce4a5-bb8f-4980-a800-b72314819cc5
+    title: Kind of Blue (Miles Davis, CD 1986)
+    why: Unrelated jazz album; should match no pill in either walkthrough.
+
+# Projection settings for this instance.
+settings:
+  languages: [de, en]

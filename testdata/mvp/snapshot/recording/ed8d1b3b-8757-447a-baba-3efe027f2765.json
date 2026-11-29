@@ -1,0 +1,70 @@
+{
+  "mbid": "ed8d1b3b-8757-447a-baba-3efe027f2765",
+  "name": "Her Majesty",
+  "comment": "original studio mix",
+  "length_ms": 23000,
+  "video": false,
+  "artist_credit": [
+    {
+      "artist": "b10bbbfc-cf9e-42e0-be17-e2c3e1d2600d",
+      "name": "The Beatles",
+      "join_phrase": ""
+    }
+  ],
+  "relationships": [
+    {
+      "type": "engineer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "91e7ebdb-07b3-4819-b269-08dab097e0ba",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "instrument",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "ba550d0e-adac-4864-b88b-407cab5e76af",
+      "attributes": [
+        {
+          "name": "acoustic guitar"
+        }
+      ],
+      "begin": "1969-07-02",
+      "end": "1969-07-02",
+      "ended": true
+    },
+    {
+      "type": "performance",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "201df4f4-a878-365f-96f9-841deaaea058",
+      "attributes": [],
+      "begin": "1969-07-02",
+      "end": "1969-07-02",
+      "ended": true
+    },
+    {
+      "type": "producer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "26fa8b67-6c7f-406c-ad64-a1d070092df2",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "vocal",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "ba550d0e-adac-4864-b88b-407cab5e76af",
+      "attributes": [
+        {
+          "name": "lead vocals"
+        }
+      ],
+      "begin": "1969-07-02",
+      "end": "1969-07-02",
+      "ended": true
+    }
+  ]
+}

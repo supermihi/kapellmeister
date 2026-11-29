@@ -1,0 +1,25 @@
+{
+  "mbid": "96d0bf36-b956-4501-9a65-e61f17c61be8",
+  "name": "Friedrich Wilhelm Michael Kalkbrenner",
+  "sort_name": "Kalkbrenner, Friedrich Wilhelm Michael",
+  "type": "Person",
+  "gender": "Male",
+  "area": "Germany",
+  "begin": "1784-11-07",
+  "end": "1849-06-10",
+  "ended": true,
+  "aliases": [
+    {
+      "name": "Friedrich Kalkbrenner",
+      "sort_name": "Friedrich Kalkbrenner",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Frédéric Kalkbrenner",
+      "sort_name": "Frédéric Kalkbrenner",
+      "primary": false,
+      "ended": false
+    }
+  ]
+}

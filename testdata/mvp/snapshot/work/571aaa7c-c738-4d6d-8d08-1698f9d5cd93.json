@@ -1,0 +1,166 @@
+{
+  "mbid": "571aaa7c-c738-4d6d-8d08-1698f9d5cd93",
+  "name": "Pictures at an Exhibition: No. 4 “Bydło”",
+  "comment": "original piano version",
+  "languages": [
+    "zxx"
+  ],
+  "attributes": [],
+  "iswcs": [],
+  "aliases": [
+    {
+      "name": "Bilder einer Ausstellung: Bydlo",
+      "sort_name": "Bilder einer Ausstellung: Bydlo",
+      "locale": "de",
+      "primary": false,
+      "type": "Work name",
+      "ended": false
+    },
+    {
+      "name": "Bilder einer Ausstellung: VII. Bydlo",
+      "sort_name": "Bilder einer Ausstellung: VII. Bydlo",
+      "locale": "de",
+      "primary": false,
+      "type": "Work name",
+      "ended": false
+    },
+    {
+      "name": "Pictures at an Exhibition: III. Bydło",
+      "sort_name": "Pictures at an Exhibition: III. Bydło",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Pictures at an Exhibition: No. 4 \"Bydlo\"",
+      "sort_name": "Pictures at an Exhibition: No. 4 \"Bydlo\"",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Pictures at an Exhibition: VII. 4. Bydlo",
+      "sort_name": "Pictures at an Exhibition: VII. 4. Bydlo",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Pictures at an Exhibition: VII. Bydlo, sempre moderato, pesante",
+      "sort_name": "Pictures at an Exhibition: VII. Bydlo, sempre moderato, pesante",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Pictures at an Exhibition: VII. No. 4 \"Bydło\"",
+      "sort_name": "Pictures at an Exhibition: VII. No. 4 \"Bydło\"",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Tableaux d'une Exposition: Bydlo",
+      "sort_name": "Tableaux d'une Exposition: Bydlo",
+      "primary": false,
+      "ended": false
+    }
+  ],
+  "relationships": [
+    {
+      "type": "arrangement",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "16b42878-3bb1-4ec7-85d0-e6aa9cc26048",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "arrangement",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "8a520437-1c82-4c22-beb9-99f29068c126",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "arrangement",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "d543d499-c8e9-4a36-97c0-349bc2493892",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "arrangement",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "d629bf75-1413-4323-975f-0589ba7a1ce5",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "composer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "c1380b12-3909-47d8-a5fd-d20e76123310",
+      "attributes": [],
+      "begin": "1874-06-02",
+      "end": "1874-06-22",
+      "ended": true
+    },
+    {
+      "type": "dedication",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "6518cda2-3b5f-4f4c-9015-be045d2d65d0",
+      "target_credit": "Viktor Hartmann",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "orchestration",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "0da717e6-5d61-4605-89e1-370af61c8d3f",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "orchestration",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "386387fd-c856-4bd3-96c7-48ffd833a0c3",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "orchestration",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "4006dcab-4bb3-4831-a567-68a3a27c413f",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "orchestration",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "ae08c61e-61fd-3168-9112-c4f58f444085",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "orchestration",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "c82b44b4-f339-4ec9-a000-79a7ea413aff",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "parts",
+      "direction": "backward",
+      "target_type": "work",
+      "target": "fef21cee-269d-45cb-b41e-f90980979aca",
+      "attributes": [],
+      "ended": false,
+      "link_order": 7
+    }
+  ]
+}

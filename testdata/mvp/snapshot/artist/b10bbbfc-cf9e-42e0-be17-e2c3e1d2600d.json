@@ -1,0 +1,346 @@
+{
+  "mbid": "b10bbbfc-cf9e-42e0-be17-e2c3e1d2600d",
+  "name": "The Beatles",
+  "sort_name": "Beatles, The",
+  "comment": "UK rock band, “The Fab Four”",
+  "type": "Group",
+  "area": "United Kingdom",
+  "begin": "1960-03-27",
+  "end": "1970-04-10",
+  "ended": true,
+  "aliases": [
+    {
+      "name": "ዘ ቢተልስ",
+      "sort_name": "ዘ ቢተልስ",
+      "locale": "am",
+      "primary": false,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "البيتلز",
+      "sort_name": "البيتلز",
+      "locale": "ar",
+      "primary": false,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "দ্য বিটল্‌স",
+      "sort_name": "দ্য বিটল্‌স",
+      "locale": "bn",
+      "primary": false,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "Die Beatles",
+      "sort_name": "Beatles, Die",
+      "locale": "de",
+      "primary": false,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "Beatles",
+      "sort_name": "Beatles",
+      "locale": "en",
+      "primary": false,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "The Beatles",
+      "sort_name": "Beatles, The",
+      "locale": "en",
+      "primary": true,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "The Silver Beatles",
+      "sort_name": "Silver Beatles, The",
+      "locale": "en",
+      "primary": false,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "Los Beatles",
+      "sort_name": "Beatles, Los",
+      "locale": "es",
+      "primary": true,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "بیتلز",
+      "sort_name": "بیتلز",
+      "locale": "fa",
+      "primary": false,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "Les Beatles",
+      "sort_name": "Beatles, Les",
+      "locale": "fr",
+      "primary": false,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "ધ બિટલ્સ",
+      "sort_name": "ધ બિટલ્સ",
+      "locale": "gu",
+      "primary": false,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "הביטלס",
+      "sort_name": "הביטלס",
+      "locale": "he",
+      "primary": false,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "द बीटल्स",
+      "sort_name": "द बीटल्स",
+      "locale": "hi",
+      "primary": false,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "Պիթլս",
+      "sort_name": "Պիթլս",
+      "locale": "hy",
+      "primary": false,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "Bítlarnir",
+      "sort_name": "Bítlarnir",
+      "locale": "is",
+      "primary": false,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "I Beatles",
+      "sort_name": "Beatles, I",
+      "locale": "it",
+      "primary": false,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "ザ・ビートルズ",
+      "sort_name": "ビートルズ（ザ）",
+      "locale": "ja",
+      "primary": false,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "ბითლზი",
+      "sort_name": "ბითლზი",
+      "locale": "ka",
+      "primary": false,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "ದಿ ಬೀಟಲ್ಸ್",
+      "sort_name": "ದಿ ಬೀಟಲ್ಸ್",
+      "locale": "kn",
+      "primary": false,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "더 비틀즈",
+      "sort_name": "더 비틀즈",
+      "locale": "ko",
+      "primary": true,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "비틀스",
+      "sort_name": "비틀스",
+      "locale": "ko",
+      "primary": false,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "Битлси",
+      "sort_name": "Битлси",
+      "locale": "mk",
+      "primary": false,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "ദി ബീറ്റിൽസ്",
+      "sort_name": "ദി ബീറ്റിൽസ്",
+      "locale": "ml",
+      "primary": false,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "ဘီးတဲလ်အဖွဲ့",
+      "sort_name": "ဘီးတဲလ်အဖွဲ့",
+      "locale": "my",
+      "primary": false,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "द बिटल्स",
+      "sort_name": "द बिटल्स",
+      "locale": "ne",
+      "primary": false,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "ਦ ਬੀਟਲਜ਼",
+      "sort_name": "ਦ ਬੀਟਲਜ਼",
+      "locale": "pa",
+      "primary": false,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "Битлз",
+      "sort_name": "Битлз",
+      "locale": "ru",
+      "primary": false,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "ᱫᱚ ᱵᱤᱴᱞᱮᱥ",
+      "sort_name": "ᱫᱚ ᱵᱤᱴᱞᱮᱥ",
+      "locale": "sat",
+      "primary": false,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "பீட்டில்ஸ்",
+      "sort_name": "பீட்டில்ஸ்",
+      "locale": "ta",
+      "primary": false,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "ద బీటిల్స్",
+      "sort_name": "ద బీటిల్స్",
+      "locale": "te",
+      "primary": false,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "เดอะบีเทิลส์",
+      "sort_name": "เดอะบีเทิลส์",
+      "locale": "th",
+      "primary": false,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "Бітлз",
+      "sort_name": "Бітлз",
+      "locale": "uk",
+      "primary": false,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "بیٹلز",
+      "sort_name": "بیٹلز",
+      "locale": "ur",
+      "primary": false,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "די ביטלס",
+      "sort_name": "די ביטלס",
+      "locale": "yi",
+      "primary": false,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "披头士",
+      "sort_name": "披头士",
+      "locale": "zh_Hans",
+      "primary": true,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "披头士乐队",
+      "sort_name": "披头士乐队",
+      "locale": "zh_Hans",
+      "primary": false,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "披头士乐队",
+      "sort_name": "披头士乐队",
+      "locale": "zh_Hans_CN",
+      "primary": true,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "披頭四",
+      "sort_name": "披頭四",
+      "locale": "zh_Hant",
+      "primary": true,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "披頭四樂團",
+      "sort_name": "披頭四樂團",
+      "locale": "zh_Hant",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "披頭四樂隊",
+      "sort_name": "披頭四樂隊",
+      "locale": "zh_Hant",
+      "primary": false,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "Beetles",
+      "sort_name": "Beetles",
+      "primary": false,
+      "type": "Search hint",
+      "ended": false
+    },
+    {
+      "name": "fab four",
+      "sort_name": "fab four",
+      "primary": false,
+      "type": "Search hint",
+      "ended": false
+    }
+  ]
+}

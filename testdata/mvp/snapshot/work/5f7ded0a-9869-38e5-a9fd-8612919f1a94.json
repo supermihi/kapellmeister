@@ -1,0 +1,157 @@
+{
+  "mbid": "5f7ded0a-9869-38e5-a9fd-8612919f1a94",
+  "name": "Concerto for Piano and Orchestra no. 1 in E minor, op. 11",
+  "type": "Concerto",
+  "languages": [
+    "zxx"
+  ],
+  "attributes": [
+    {
+      "type": "JASRAC ID",
+      "value": "0Q3-6278-5"
+    },
+    {
+      "type": "Key",
+      "value": "E minor"
+    }
+  ],
+  "iswcs": [],
+  "aliases": [
+    {
+      "name": "Klavierkonzert Nr. 1 e-Moll, op. 11",
+      "sort_name": "Klavierkonzert Nr. 1 e-Moll, op. 11",
+      "locale": "de",
+      "primary": true,
+      "type": "Work name",
+      "ended": false
+    },
+    {
+      "name": "Konzert für Klavier und Orchester Nr. 1 e-Moll, op. 11",
+      "sort_name": "Konzert für Klavier und Orchester Nr. 1 e-Moll, op. 11",
+      "locale": "de",
+      "primary": false,
+      "type": "Work name",
+      "ended": false
+    },
+    {
+      "name": "Concerto pour piano No. 1 en mi mineur, Op. 11",
+      "sort_name": "Concerto pour piano No. 1 en mi mineur, Op. 11",
+      "locale": "fr",
+      "primary": false,
+      "type": "Work name",
+      "ended": false
+    },
+    {
+      "name": "I Koncert fortepianowy e-moll op. 11",
+      "sort_name": "I Koncert fortepianowy e-moll op. 11",
+      "locale": "pl",
+      "primary": false,
+      "type": "Work name",
+      "ended": false
+    },
+    {
+      "name": "Koncert na fortepian i orkiestrę nr. 1 e-moll op. 11",
+      "sort_name": "Koncert na fortepian i orkiestrę nr. 1 e-moll op. 11",
+      "locale": "pl",
+      "primary": false,
+      "type": "Work name",
+      "ended": false
+    },
+    {
+      "name": "Piano Concerto No. 1, Op. 11",
+      "sort_name": "Piano Concerto No. 1, Op. 11",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Piano Concerto no. 1 in E minor, op. 11",
+      "sort_name": "Piano Concerto no. 1 in E minor, op. 11",
+      "primary": false,
+      "type": "Work name",
+      "ended": false
+    }
+  ],
+  "relationships": [
+    {
+      "type": "arrangement",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "0cf08e1f-e3d3-4c73-a524-ab936813a84a",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "arrangement",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "366c68b8-6d8c-493b-a2a6-473ad884a1a9",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "arrangement",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "d31fdaeb-71c3-4cfa-9bb8-2108cb315a1f",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "composer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "09ff1fe8-d61c-4b98-bb82-18487c74d7b7",
+      "attributes": [],
+      "begin": "1830",
+      "end": "1830",
+      "ended": true
+    },
+    {
+      "type": "dedication",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "96d0bf36-b956-4501-9a65-e61f17c61be8",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "parts",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "d969c022-6d25-3dbb-8102-95a3d9d3de83",
+      "attributes": [
+        {
+          "name": "movement"
+        }
+      ],
+      "ended": false,
+      "link_order": 1
+    },
+    {
+      "type": "parts",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "e3e7c7e4-ec65-35af-a42d-b698daadcc01",
+      "attributes": [
+        {
+          "name": "movement"
+        }
+      ],
+      "ended": false,
+      "link_order": 3
+    },
+    {
+      "type": "parts",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "e84bb55d-522e-3ec1-890a-ae64fe417f53",
+      "attributes": [
+        {
+          "name": "movement"
+        }
+      ],
+      "ended": false,
+      "link_order": 2
+    }
+  ]
+}

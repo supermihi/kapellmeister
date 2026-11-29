@@ -1,0 +1,43 @@
+{
+  "mbid": "d884d540-77b0-4366-9edc-8890806f0787",
+  "name": "Klaviersonate As-dur, L. 186: Allegro",
+  "length_ms": 174000,
+  "video": false,
+  "artist_credit": [
+    {
+      "artist": "81269a28-c616-4e87-8942-a6f8e59b68e4",
+      "name": "Vladimir Horowitz",
+      "join_phrase": ""
+    }
+  ],
+  "relationships": [
+    {
+      "type": "instrument",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "81269a28-c616-4e87-8942-a6f8e59b68e4",
+      "attributes": [
+        {
+          "name": "piano"
+        }
+      ],
+      "begin": "1981",
+      "end": "1981",
+      "ended": true
+    },
+    {
+      "type": "performance",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "67cb618a-1eaa-4ac8-bd85-10b6ee256666",
+      "attributes": [
+        {
+          "name": "live"
+        }
+      ],
+      "begin": "1981",
+      "end": "1981",
+      "ended": true
+    }
+  ]
+}

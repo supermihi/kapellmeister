@@ -1,0 +1,89 @@
+{
+  "mbid": "5860cd7d-cf07-48de-88f2-17177dd1ea7f",
+  "name": "Sonata for Piano no. 19 in C minor, D. 958",
+  "type": "Sonata",
+  "languages": [
+    "zxx"
+  ],
+  "attributes": [
+    {
+      "type": "Key",
+      "value": "C minor"
+    }
+  ],
+  "iswcs": [],
+  "aliases": [
+    {
+      "name": "Sonate pour piano nº 19 en do mineur, D. 958",
+      "sort_name": "Sonate pour piano nº 19 en do mineur, D. 958",
+      "locale": "fr",
+      "primary": true,
+      "type": "Work name",
+      "ended": false
+    }
+  ],
+  "relationships": [
+    {
+      "type": "composer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "f91e3a88-24ee-4563-8963-fab73d2765ed",
+      "attributes": [],
+      "begin": "1828",
+      "end": "1828",
+      "ended": true
+    },
+    {
+      "type": "parts",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "0069eaab-1df5-3c9f-a751-33b4ad831f7a",
+      "attributes": [
+        {
+          "name": "movement"
+        }
+      ],
+      "ended": false,
+      "link_order": 1
+    },
+    {
+      "type": "parts",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "090ada53-a192-3862-8250-fa291146f674",
+      "attributes": [
+        {
+          "name": "movement"
+        }
+      ],
+      "ended": false,
+      "link_order": 2
+    },
+    {
+      "type": "parts",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "53f5478f-204e-315d-a778-521a0c26bead",
+      "attributes": [
+        {
+          "name": "movement"
+        }
+      ],
+      "ended": false,
+      "link_order": 3
+    },
+    {
+      "type": "parts",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "74352f12-0f4c-3a42-b5a8-b55955f279f3",
+      "attributes": [
+        {
+          "name": "movement"
+        }
+      ],
+      "ended": false,
+      "link_order": 4
+    }
+  ]
+}

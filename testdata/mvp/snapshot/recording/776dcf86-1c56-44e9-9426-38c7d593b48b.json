@@ -1,0 +1,39 @@
+{
+  "mbid": "776dcf86-1c56-44e9-9426-38c7d593b48b",
+  "name": "Lieder ohne Worte Auswahl aus Op. 62: Nr. 5 a-moll \"Venezianisches Gondellied\"",
+  "length_ms": 169000,
+  "video": false,
+  "artist_credit": [
+    {
+      "artist": "fac566b2-7a0e-4977-ad92-533f43420975",
+      "name": "Daniel Barenboim",
+      "join_phrase": ""
+    }
+  ],
+  "relationships": [
+    {
+      "type": "instrument",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "fac566b2-7a0e-4977-ad92-533f43420975",
+      "attributes": [
+        {
+          "name": "piano"
+        }
+      ],
+      "begin": "1974",
+      "end": "1974",
+      "ended": true
+    },
+    {
+      "type": "performance",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "2cbd8f6f-ee73-31d7-a91c-4100587d14d5",
+      "attributes": [],
+      "begin": "1974",
+      "end": "1974",
+      "ended": true
+    }
+  ]
+}

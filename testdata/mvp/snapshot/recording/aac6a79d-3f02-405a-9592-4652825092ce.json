@@ -1,0 +1,85 @@
+{
+  "mbid": "aac6a79d-3f02-405a-9592-4652825092ce",
+  "name": "Piano Concerto no. 5 in E-flat major, op. 73 \"Emperor\": III. Rondo Allegro",
+  "length_ms": 627000,
+  "video": false,
+  "artist_credit": [
+    {
+      "artist": "29c75fb9-d75c-4186-8892-6752d4bbc0a2",
+      "name": "Edwin Fischer",
+      "join_phrase": ", "
+    },
+    {
+      "artist": "5610302e-bfd9-421c-80e2-03d790a0f5e5",
+      "name": "Philharmonia Orchestra",
+      "join_phrase": ", "
+    },
+    {
+      "artist": "816b8a86-fe42-42c3-ac9e-958654436698",
+      "name": "Wilhelm Furtwängler",
+      "join_phrase": ""
+    }
+  ],
+  "relationships": [
+    {
+      "type": "balance",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "6ae8c698-d55c-4765-9ae0-3af41c4bbdf3",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "conductor",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "816b8a86-fe42-42c3-ac9e-958654436698",
+      "attributes": [],
+      "begin": "1951-02-19",
+      "end": "1951-02-20",
+      "ended": true
+    },
+    {
+      "type": "instrument",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "29c75fb9-d75c-4186-8892-6752d4bbc0a2",
+      "attributes": [
+        {
+          "name": "piano"
+        }
+      ],
+      "begin": "1951-02-19",
+      "end": "1951-02-20",
+      "ended": true
+    },
+    {
+      "type": "performance",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "b6b0a615-adf9-3427-a3ba-cd34556d9997",
+      "attributes": [],
+      "begin": "1951-02-19",
+      "end": "1951-02-20",
+      "ended": true
+    },
+    {
+      "type": "performing orchestra",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "5610302e-bfd9-421c-80e2-03d790a0f5e5",
+      "attributes": [],
+      "begin": "1951-02-19",
+      "end": "1951-02-20",
+      "ended": true
+    },
+    {
+      "type": "producer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "08cdbe82-ba81-491b-93a6-00b19af7b557",
+      "attributes": [],
+      "ended": false
+    }
+  ]
+}

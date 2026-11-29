@@ -1,0 +1,58 @@
+{
+  "mbid": "ffc176b7-fd77-3c0a-add2-a8397f3322d0",
+  "name": "Lied ohne Worte G-Dur, op. 62 Nr. 4",
+  "languages": [
+    "zxx"
+  ],
+  "attributes": [
+    {
+      "type": "Key",
+      "value": "G major"
+    }
+  ],
+  "iswcs": [],
+  "aliases": [
+    {
+      "name": "Song Without Words in G major, Op. 62 No. 4",
+      "sort_name": "Song Without Words in G major, Op. 62 No. 4",
+      "locale": "en",
+      "primary": true,
+      "ended": false
+    },
+    {
+      "name": "Song Without Words Book Five, op. 62: No. 4 in G major - Allegro con anima",
+      "sort_name": "Song Without Words Book Five, op. 62: No. 4 in G major - Allegro con anima",
+      "primary": false,
+      "ended": false
+    }
+  ],
+  "relationships": [
+    {
+      "type": "arrangement",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "14a4d922-22d3-411f-a29f-32af37810755",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "composer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "0e85eb79-1c05-44ba-827c-7b259a3d941a",
+      "attributes": [],
+      "begin": "1842",
+      "end": "1844",
+      "ended": true
+    },
+    {
+      "type": "parts",
+      "direction": "backward",
+      "target_type": "work",
+      "target": "fe2e9ed4-1a06-4dee-9b5d-7cade7072c93",
+      "attributes": [],
+      "ended": false,
+      "link_order": 4
+    }
+  ]
+}

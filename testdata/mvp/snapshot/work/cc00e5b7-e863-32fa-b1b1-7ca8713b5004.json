@@ -1,0 +1,77 @@
+{
+  "mbid": "cc00e5b7-e863-32fa-b1b1-7ca8713b5004",
+  "name": "Piano Sonata no. 62 in E-flat major, Hob. XVI:52: III. Finale: Presto",
+  "languages": [
+    "zxx"
+  ],
+  "attributes": [
+    {
+      "type": "Key",
+      "value": "E-flat major"
+    }
+  ],
+  "iswcs": [],
+  "aliases": [
+    {
+      "name": "Piano Sonata in E-flat major, Hob. XVI/52: III. Finale: Presto",
+      "sort_name": "Piano Sonata in E-flat major, Hob. XVI/52: III. Finale: Presto",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Piano Sonata no. 52 in E-flat major: Finale. Presto",
+      "sort_name": "Piano Sonata no. 52 in E-flat major: Finale. Presto",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Sonata in E-flat major, Hob. XVI/52: III. Presto",
+      "sort_name": "Sonata in E-flat major, Hob. XVI/52: III. Presto",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Sonata in E-flat major, Hob. XVI:52: III. Finale. Presto",
+      "sort_name": "Sonata in E-flat major, Hob. XVI:52: III. Finale. Presto",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Sonate en mi bémol majeur Hob XVI/52 : Presto",
+      "sort_name": "Sonate en mi bémol majeur Hob XVI/52 : Presto",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Sonate für Klavier No. 62 in Es-dur, Hob. XVI:52: III. Finale. Presto",
+      "sort_name": "Sonate für Klavier No. 62 in Es-dur, Hob. XVI:52: III. Finale. Presto",
+      "primary": false,
+      "ended": false
+    }
+  ],
+  "relationships": [
+    {
+      "type": "composer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "c130b0fb-5dce-449d-9f40-1437f889f7fe",
+      "attributes": [],
+      "begin": "1794",
+      "end": "1794",
+      "ended": true
+    },
+    {
+      "type": "parts",
+      "direction": "backward",
+      "target_type": "work",
+      "target": "19458141-f419-4f39-83f0-544835869584",
+      "attributes": [
+        {
+          "name": "movement"
+        }
+      ],
+      "ended": false,
+      "link_order": 3
+    }
+  ]
+}

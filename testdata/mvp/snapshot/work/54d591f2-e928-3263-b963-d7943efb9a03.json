@@ -1,0 +1,203 @@
+{
+  "mbid": "54d591f2-e928-3263-b963-d7943efb9a03",
+  "name": "Blue in Green",
+  "type": "Song",
+  "languages": [
+    "zxx"
+  ],
+  "attributes": [
+    {
+      "type": "AACIMH ID",
+      "value": "4053608"
+    },
+    {
+      "type": "ACAM ID",
+      "value": "4053608"
+    },
+    {
+      "type": "AEI ID",
+      "value": "4053608"
+    },
+    {
+      "type": "AGADU ID",
+      "value": "6216464"
+    },
+    {
+      "type": "AKM ID",
+      "value": "39322001"
+    },
+    {
+      "type": "AMRA ID",
+      "value": "AWK177737"
+    },
+    {
+      "type": "APDAYC ID",
+      "value": "141996"
+    },
+    {
+      "type": "APRA ID",
+      "value": "GW00713085"
+    },
+    {
+      "type": "APRA ID",
+      "value": "GW48322702"
+    },
+    {
+      "type": "BMI ID",
+      "value": "128941"
+    },
+    {
+      "type": "BUMA/STEMRA ID",
+      "value": "W-000010502"
+    },
+    {
+      "type": "COMPASS ID",
+      "value": "1982419"
+    },
+    {
+      "type": "ECAD ID",
+      "value": "3990000"
+    },
+    {
+      "type": "GEMA ID",
+      "value": "425206-001"
+    },
+    {
+      "type": "JASRAC ID",
+      "value": "0H7-2767-8"
+    },
+    {
+      "type": "NICAUTOR ID",
+      "value": "4053608"
+    },
+    {
+      "type": "PRS tune code",
+      "value": "51811GM"
+    },
+    {
+      "type": "PRS tune code",
+      "value": "6482851H"
+    },
+    {
+      "type": "SABAM ID",
+      "value": "A09NIFT00"
+    },
+    {
+      "type": "SACEM ID",
+      "value": "82 189 640 11"
+    },
+    {
+      "type": "SACIM ID",
+      "value": "4053608"
+    },
+    {
+      "type": "SACM ID",
+      "value": "049705952"
+    },
+    {
+      "type": "SADAIC ID",
+      "value": "297924"
+    },
+    {
+      "type": "SAYCE ID",
+      "value": "1366211"
+    },
+    {
+      "type": "SAYCO ID",
+      "value": "1366211"
+    },
+    {
+      "type": "SGACEDOM ID",
+      "value": "4053608"
+    },
+    {
+      "type": "SGAE ID",
+      "value": "143.135"
+    },
+    {
+      "type": "SIAE ID",
+      "value": "74200743900"
+    },
+    {
+      "type": "SOBODAYCOM ID",
+      "value": "4053608"
+    },
+    {
+      "type": "SOCAN ID",
+      "value": "12042844"
+    },
+    {
+      "type": "SPA ID",
+      "value": "101163"
+    },
+    {
+      "type": "SPAC ID",
+      "value": "4053608"
+    },
+    {
+      "type": "SUISA ID",
+      "value": "000169 026 96"
+    }
+  ],
+  "iswcs": [
+    "T-073.092.724-8"
+  ],
+  "aliases": [
+    {
+      "name": "Blue and Green",
+      "sort_name": "Blue and Green",
+      "primary": false,
+      "ended": false
+    }
+  ],
+  "relationships": [
+    {
+      "type": "arrangement",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "1ea07e26-0ad8-4150-8c59-3da3b1bb864f",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "based on",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "4d5c64d5-3aeb-42ff-bdd2-e038553d8694",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "based on",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "5a4c0c01-736d-4ef7-8489-8760f163d3b3",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "composer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "561d854a-6a28-4aa7-8c99-323e6ce46c2a",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "composer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "8247a3f2-3a8e-4256-b322-6c57b03a4e36",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "other version",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "56215a7e-b9b8-42b2-913f-58e78f8c88e2",
+      "attributes": [],
+      "ended": false
+    }
+  ]
+}

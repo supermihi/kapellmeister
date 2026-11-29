@@ -1,0 +1,165 @@
+{
+  "mbid": "3911c0ca-0a63-3154-b5dd-947eddc1e161",
+  "name": "And Your Bird Can Sing",
+  "type": "Song",
+  "languages": [
+    "eng"
+  ],
+  "attributes": [
+    {
+      "type": "AGADU ID",
+      "value": "6352789"
+    },
+    {
+      "type": "AKM ID",
+      "value": "9652601"
+    },
+    {
+      "type": "APA ID",
+      "value": "5243507"
+    },
+    {
+      "type": "APDAYC ID",
+      "value": "3307238"
+    },
+    {
+      "type": "APRA ID",
+      "value": "GW00521496"
+    },
+    {
+      "type": "ASCAP ID",
+      "value": "310103983"
+    },
+    {
+      "type": "BMI ID",
+      "value": "40864"
+    },
+    {
+      "type": "BUMA/STEMRA ID",
+      "value": "W-000228650"
+    },
+    {
+      "type": "COMPASS ID",
+      "value": "10617659"
+    },
+    {
+      "type": "COMPASS ID",
+      "value": "6966764"
+    },
+    {
+      "type": "ECAD ID",
+      "value": "37401"
+    },
+    {
+      "type": "GEMA ID",
+      "value": "631874-001"
+    },
+    {
+      "type": "PRS tune code",
+      "value": "19125K"
+    },
+    {
+      "type": "SABAM ID",
+      "value": "014106400"
+    },
+    {
+      "type": "SACEM ID",
+      "value": "60 407 750 11"
+    },
+    {
+      "type": "SACM ID",
+      "value": "016211727"
+    },
+    {
+      "type": "SACVEN ID",
+      "value": "3976959"
+    },
+    {
+      "type": "SADAIC ID",
+      "value": "214394"
+    },
+    {
+      "type": "SAYCE ID",
+      "value": "11899072"
+    },
+    {
+      "type": "SAYCE ID",
+      "value": "1357906"
+    },
+    {
+      "type": "SAYCO ID",
+      "value": "1357906"
+    },
+    {
+      "type": "SGAE ID",
+      "value": "63.125"
+    },
+    {
+      "type": "SIAE ID",
+      "value": "75100014800"
+    },
+    {
+      "type": "SOCAN ID",
+      "value": "12013055"
+    },
+    {
+      "type": "SPA ID",
+      "value": "32570"
+    },
+    {
+      "type": "SUISA ID",
+      "value": "000075 850 88"
+    }
+  ],
+  "iswcs": [
+    "T-010.435.159-8"
+  ],
+  "aliases": [],
+  "relationships": [
+    {
+      "type": "based on",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "df3478ba-4c1f-4701-a7d5-332a0e49d065",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "medley",
+      "direction": "backward",
+      "target_type": "work",
+      "target": "45b0694c-8461-452a-af1b-f0fe960f18a7",
+      "attributes": [],
+      "ended": false,
+      "link_order": 14
+    },
+    {
+      "type": "other version",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "e471676d-14c0-474b-bc3e-a26cabbb9494",
+      "attributes": [
+        {
+          "name": "translated"
+        }
+      ],
+      "ended": false
+    },
+    {
+      "type": "writer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "4d5447d7-c61c-4120-ba1b-d7f471d385b9",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "writer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "ba550d0e-adac-4864-b88b-407cab5e76af",
+      "attributes": [],
+      "ended": false
+    }
+  ]
+}

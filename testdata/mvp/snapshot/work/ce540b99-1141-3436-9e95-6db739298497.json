@@ -1,0 +1,71 @@
+{
+  "mbid": "ce540b99-1141-3436-9e95-6db739298497",
+  "name": "Italienisches Konzert F-Dur, BWV 971: II. Andante",
+  "languages": [
+    "zxx"
+  ],
+  "attributes": [
+    {
+      "type": "Key",
+      "value": "F major"
+    }
+  ],
+  "iswcs": [],
+  "aliases": [
+    {
+      "name": "Italian Concerto in F major, BWV 971: II. Andante",
+      "sort_name": "Italian Concerto in F major, BWV 971: II. Andante",
+      "locale": "en",
+      "primary": true,
+      "type": "Work name",
+      "ended": false
+    },
+    {
+      "name": "Italienisches Konzert F-dur, BWV 971: Andante",
+      "sort_name": "Italienisches Konzert F-dur, BWV 971: Andante",
+      "primary": false,
+      "ended": false
+    }
+  ],
+  "relationships": [
+    {
+      "type": "arrangement",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "c6b40793-a0c5-4670-8e20-080a6693b161",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "composer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "24f1766e-9635-4d58-a4d4-9413f9f98a4c",
+      "attributes": [],
+      "begin": "1735",
+      "end": "1735",
+      "ended": true
+    },
+    {
+      "type": "orchestration",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "77d073e9-2fb1-41a8-9115-909b012439c0",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "parts",
+      "direction": "backward",
+      "target_type": "work",
+      "target": "97a2c256-65d3-4da7-a633-6624261a7cf4",
+      "attributes": [
+        {
+          "name": "movement"
+        }
+      ],
+      "ended": false,
+      "link_order": 2
+    }
+  ]
+}

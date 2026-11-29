@@ -1,0 +1,26 @@
+{
+  "mbid": "8065a063-88bf-3122-b607-0b10c12f6894",
+  "name": "Bend It",
+  "languages": [],
+  "attributes": [],
+  "iswcs": [],
+  "aliases": [],
+  "relationships": [
+    {
+      "type": "composer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "adf7640f-95d7-4f45-aa2c-95c22b48b126",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "lyricist",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "b428097b-31b6-4af2-b366-bb16217a19f8",
+      "attributes": [],
+      "ended": false
+    }
+  ]
+}

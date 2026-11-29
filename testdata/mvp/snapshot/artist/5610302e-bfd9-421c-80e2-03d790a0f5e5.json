@@ -1,0 +1,154 @@
+{
+  "mbid": "5610302e-bfd9-421c-80e2-03d790a0f5e5",
+  "name": "Philharmonia Orchestra",
+  "sort_name": "Philharmonia Orchestra",
+  "comment": "London orchestra, known as New Philharmonia Orchestra from 1964–1976",
+  "type": "Orchestra",
+  "area": "London",
+  "begin": "1945-10",
+  "ended": false,
+  "aliases": [
+    {
+      "name": "Neues Philharmonia Orchester London",
+      "sort_name": "Neues Philharmonia Orchester London",
+      "locale": "de",
+      "primary": false,
+      "type": "Artist name",
+      "begin": "1964",
+      "end": "1976",
+      "ended": true
+    },
+    {
+      "name": "New Philharmonia Orchestra",
+      "sort_name": "New Philharmonia Orchestra",
+      "locale": "en",
+      "primary": false,
+      "type": "Artist name",
+      "begin": "1964",
+      "end": "1976",
+      "ended": true
+    },
+    {
+      "name": "Philharmonia Orchestra",
+      "sort_name": "Philharmonia Orchestra",
+      "locale": "en",
+      "primary": true,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "Philharmonia Orchestra of London",
+      "sort_name": "Philharmonia Orchestra of London",
+      "locale": "en",
+      "primary": false,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "The Philharmonia",
+      "sort_name": "The Philharmonia",
+      "locale": "en",
+      "primary": false,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "The Philharmonia Orchestra",
+      "sort_name": "The Philharmonia Orchestra",
+      "locale": "en",
+      "primary": false,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "London Philharmonia Orchestra",
+      "sort_name": "London Philharmonia Orchestra",
+      "locale": "en_US",
+      "primary": false,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "Philharmonia-orkesteri",
+      "sort_name": "Philharmonia-orkesteri",
+      "locale": "fi",
+      "primary": true,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "Philharmonia Orchestra",
+      "sort_name": "フィルハーモニア管弦楽団",
+      "locale": "ja_JP",
+      "primary": true,
+      "ended": false
+    },
+    {
+      "name": "\"New Philharmonia\" Orchestra",
+      "sort_name": "New Philharmonia Orchestra",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "New Phil",
+      "sort_name": "New Phil",
+      "primary": false,
+      "type": "Search hint",
+      "ended": false
+    },
+    {
+      "name": "New Philarmonia Orchestra",
+      "sort_name": "New Philarmonia Orchestra",
+      "primary": false,
+      "type": "Search hint",
+      "ended": false
+    },
+    {
+      "name": "New Philharmonia Orchestra London",
+      "sort_name": "New Philharmonia Orchestra London",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "New Philharmonic Orchestra",
+      "sort_name": "New Philharmonic Orchestra",
+      "primary": false,
+      "type": "Search hint",
+      "ended": false
+    },
+    {
+      "name": "Philarmonia Orchestra",
+      "sort_name": "Philarmonia Orchestra",
+      "primary": false,
+      "type": "Search hint",
+      "ended": false
+    },
+    {
+      "name": "Philharmonic Orchestra",
+      "sort_name": "Philharmonic Orchestra",
+      "primary": false,
+      "type": "Search hint",
+      "ended": false
+    },
+    {
+      "name": "Philharmonic Orchestra and Chorus",
+      "sort_name": "Philharmonic Orchestra and Chorus",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Philharmonica Orchestra",
+      "sort_name": "Philharmonica Orchestra",
+      "primary": false,
+      "type": "Search hint",
+      "ended": false
+    },
+    {
+      "name": "Оркестр «Филармония»",
+      "sort_name": "Оркестр «Филармония»",
+      "primary": false,
+      "type": "Search hint",
+      "ended": false
+    }
+  ]
+}

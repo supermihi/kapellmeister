@@ -1,0 +1,44 @@
+{
+  "mbid": "1d6f0398-d999-47e8-a9e3-c4bba873a79a",
+  "name": "Humoreske in B-flat, op. 20: Sehr lebhaft",
+  "length_ms": 111413,
+  "video": false,
+  "artist_credit": [
+    {
+      "artist": "81269a28-c616-4e87-8942-a6f8e59b68e4",
+      "name": "Vladimir Horowitz",
+      "join_phrase": ""
+    }
+  ],
+  "relationships": [
+    {
+      "type": "instrument",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "81269a28-c616-4e87-8942-a6f8e59b68e4",
+      "target_credit": "Vladimir Horowitz",
+      "attributes": [
+        {
+          "name": "piano"
+        }
+      ],
+      "begin": "1979-04-08",
+      "end": "1979-04-22",
+      "ended": true
+    },
+    {
+      "type": "performance",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "d20a744b-29a7-3a7b-8042-19c3da97b526",
+      "attributes": [
+        {
+          "name": "live"
+        }
+      ],
+      "begin": "1979-04-08",
+      "end": "1979-04-22",
+      "ended": true
+    }
+  ]
+}

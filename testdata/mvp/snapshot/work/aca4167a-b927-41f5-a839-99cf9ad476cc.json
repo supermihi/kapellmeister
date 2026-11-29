@@ -1,0 +1,181 @@
+{
+  "mbid": "aca4167a-b927-41f5-a839-99cf9ad476cc",
+  "name": "Piano Concerto no. 2 in C minor, op. 18",
+  "type": "Concerto",
+  "languages": [
+    "zxx"
+  ],
+  "attributes": [
+    {
+      "type": "APDAYC ID",
+      "value": "3106422"
+    },
+    {
+      "type": "BUMA/STEMRA ID",
+      "value": "W-000143101"
+    },
+    {
+      "type": "COMPASS ID",
+      "value": "11269514"
+    },
+    {
+      "type": "COMPASS ID",
+      "value": "6962744"
+    },
+    {
+      "type": "Key",
+      "value": "C minor"
+    },
+    {
+      "type": "OSA ID",
+      "value": "I000.75.19.15"
+    },
+    {
+      "type": "PRS tune code",
+      "value": "1797283Q"
+    },
+    {
+      "type": "SABAM ID",
+      "value": "026558400"
+    },
+    {
+      "type": "SACEM ID",
+      "value": "62 123 255 01"
+    },
+    {
+      "type": "SACM ID",
+      "value": "047501003"
+    },
+    {
+      "type": "SPA ID",
+      "value": "13771"
+    },
+    {
+      "type": "SPA ID",
+      "value": "42405"
+    },
+    {
+      "type": "SPA ID",
+      "value": "593465"
+    }
+  ],
+  "iswcs": [
+    "T-003.007.883-1"
+  ],
+  "aliases": [],
+  "relationships": [
+    {
+      "type": "arrangement",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "03434130-45fb-4fb5-931d-c65ba61c546a",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "arrangement",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "157643f8-c987-43b7-b83f-7aa27ad5a8c1",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "arrangement",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "b1c5d53d-789a-4474-8a84-d61ac7ea9411",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "based on",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "585f89e1-8f5f-4540-8a91-504c03147059",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "based on",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "6349d082-0282-4dd1-af97-dec43c1ecc2f",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "based on",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "6afbfdf3-66fe-4c9b-9bbf-8926dc5819f5",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "based on",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "83386046-6d03-36ca-bb37-639feea1b840",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "composer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "44b16e44-da77-4580-b851-0d765904573e",
+      "attributes": [],
+      "begin": "1900-10",
+      "end": "1901-04",
+      "ended": true
+    },
+    {
+      "type": "dedication",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "f9fb846e-8506-4454-ae5a-94abd340add0",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "parts",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "4661a9a2-3986-30a8-a044-b79359dfd4fc",
+      "attributes": [
+        {
+          "name": "movement"
+        }
+      ],
+      "ended": false,
+      "link_order": 1
+    },
+    {
+      "type": "parts",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "ee48e04f-d88e-3562-b5b9-98ceb0d218d1",
+      "attributes": [
+        {
+          "name": "movement"
+        }
+      ],
+      "ended": false,
+      "link_order": 2
+    },
+    {
+      "type": "parts",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "f06a3c2f-ae0d-30d0-b108-c8cf8af6fc33",
+      "attributes": [
+        {
+          "name": "movement"
+        }
+      ],
+      "ended": false,
+      "link_order": 3
+    }
+  ]
+}

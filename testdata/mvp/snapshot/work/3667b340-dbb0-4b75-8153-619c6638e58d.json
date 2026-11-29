@@ -1,0 +1,54 @@
+{
+  "mbid": "3667b340-dbb0-4b75-8153-619c6638e58d",
+  "name": "Variations on a Theme by Paganini, op. 35",
+  "comment": "Brahms, solo piano",
+  "languages": [
+    "zxx"
+  ],
+  "attributes": [
+    {
+      "type": "Key",
+      "value": "A minor"
+    }
+  ],
+  "iswcs": [],
+  "aliases": [],
+  "relationships": [
+    {
+      "type": "based on",
+      "direction": "backward",
+      "target_type": "work",
+      "target": "47fd6ff8-c237-34bd-8f75-3abf847fc6b3",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "composer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "c70d12a2-24fe-4f83-a6e6-57d84f8efb51",
+      "attributes": [],
+      "begin": "1862",
+      "end": "1863",
+      "ended": true
+    },
+    {
+      "type": "parts",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "3948ae03-6bb6-3e01-bd14-21962982ef4b",
+      "attributes": [],
+      "ended": false,
+      "link_order": 1
+    },
+    {
+      "type": "parts",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "d3f4e643-22c6-3635-b363-f74efe91524c",
+      "attributes": [],
+      "ended": false,
+      "link_order": 16
+    }
+  ]
+}

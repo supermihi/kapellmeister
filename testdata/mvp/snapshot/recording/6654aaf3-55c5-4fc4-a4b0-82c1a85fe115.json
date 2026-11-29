@@ -1,0 +1,56 @@
+{
+  "mbid": "6654aaf3-55c5-4fc4-a4b0-82c1a85fe115",
+  "name": "Jesu bleibet meine Freude BWV 147 (arr. Hess)",
+  "length_ms": 205000,
+  "video": false,
+  "artist_credit": [
+    {
+      "artist": "dff7bf31-661a-4c7e-962b-4b75eea6fdeb",
+      "name": "Dinu Lipatti",
+      "join_phrase": ""
+    }
+  ],
+  "relationships": [
+    {
+      "type": "engineer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "c8876fad-b15b-4f35-a30d-6e9d650b63e5",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "instrument",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "dff7bf31-661a-4c7e-962b-4b75eea6fdeb",
+      "attributes": [
+        {
+          "name": "piano",
+          "credited_as": "Klavier"
+        }
+      ],
+      "begin": "1950-07-10",
+      "end": "1950-07-10",
+      "ended": true
+    },
+    {
+      "type": "performance",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "4ed21112-6b38-3277-b4cd-12a371faec95",
+      "attributes": [],
+      "begin": "1950-07-10",
+      "end": "1950-07-10",
+      "ended": true
+    },
+    {
+      "type": "producer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "08cdbe82-ba81-491b-93a6-00b19af7b557",
+      "attributes": [],
+      "ended": false
+    }
+  ]
+}

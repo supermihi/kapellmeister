@@ -1,0 +1,109 @@
+{
+  "mbid": "a9669983-0daa-35a1-8cbd-ac9ffd3c9624",
+  "name": "Lied ohne Worte A-Dur, op. 62 Nr. 6",
+  "comment": "Frühlingslied / Spring Song; original for piano",
+  "languages": [
+    "zxx"
+  ],
+  "attributes": [
+    {
+      "type": "Key",
+      "value": "A major"
+    }
+  ],
+  "iswcs": [],
+  "aliases": [
+    {
+      "name": "Sechs Lieder ohne Worte (5. Heft), op. 62: VI. Allegretto grazioso A-Dur (Frühlingslied)",
+      "sort_name": "Sechs Lieder ohne Worte (5. Heft), op. 62: VI. Allegretto grazioso A-Dur (Frühlingslied)",
+      "locale": "de",
+      "primary": true,
+      "type": "Work name",
+      "ended": false
+    },
+    {
+      "name": "Song Without Words in A major, Op. 62 No. 6",
+      "sort_name": "Song Without Words in A major, Op. 62 No. 6",
+      "locale": "en",
+      "primary": true,
+      "ended": false
+    },
+    {
+      "name": "Song Without Words Book Five, op. 62: No. 6 in A major - Allegretto grazioso \"Spring Song\"",
+      "sort_name": "Song Without Words Book Five, op. 62: No. 6 in A major - Allegretto grazioso \"Spring Song\"",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Songs Without Words, Op. 62: No. 6 in A major \"Spring Song\"",
+      "sort_name": "Songs Without Words, Op. 62: No. 6 in A major \"Spring Song\"",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Songs without Words, Book 5, Op. 62, No. 6: Spring Song",
+      "sort_name": "Songs without Words, Book 5, Op. 62, No. 6: Spring Song",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Spring Song",
+      "sort_name": "Spring Song",
+      "primary": false,
+      "ended": false
+    }
+  ],
+  "relationships": [
+    {
+      "type": "arrangement",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "055218d9-9ddd-411c-ae28-7f6b3fc3d173",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "arrangement",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "63b83c73-163e-48c4-99e6-f83d202fccb6",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "arrangement",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "9a4fbe7e-aec8-4713-8a16-bc2b63e0136b",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "composer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "0e85eb79-1c05-44ba-827c-7b259a3d941a",
+      "attributes": [],
+      "begin": "1842",
+      "end": "1844",
+      "ended": true
+    },
+    {
+      "type": "orchestration",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "5d073081-a12e-4695-9178-31cc82027a21",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "parts",
+      "direction": "backward",
+      "target_type": "work",
+      "target": "fe2e9ed4-1a06-4dee-9b5d-7cade7072c93",
+      "attributes": [],
+      "ended": false,
+      "link_order": 6
+    }
+  ]
+}

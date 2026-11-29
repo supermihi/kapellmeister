@@ -1,0 +1,117 @@
+{
+  "mbid": "d770374d-05e9-4ed3-a068-3fbd4e6e4dd6",
+  "name": "Wiener Philharmoniker",
+  "sort_name": "Wiener Philharmoniker",
+  "type": "Orchestra",
+  "area": "Austria",
+  "begin": "1842",
+  "ended": false,
+  "aliases": [
+    {
+      "name": "Wiener Philharmoniker",
+      "sort_name": "Wiener Philharmoniker",
+      "locale": "de",
+      "primary": true,
+      "ended": false
+    },
+    {
+      "name": "The Vienna Philharmonic Orchestra",
+      "sort_name": "Vienna Philharmonic Orchestra, The",
+      "locale": "en",
+      "primary": false,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "Vienna Philharmonic",
+      "sort_name": "Vienna Philharmonic",
+      "locale": "en",
+      "primary": true,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "Orquesta Filarmónica de Viena",
+      "sort_name": "Orquesta Filarmónica de Viena",
+      "locale": "es",
+      "primary": true,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "Orchestre philharmonique de Vienne",
+      "sort_name": "Orchestre philharmonique de Vienne",
+      "locale": "fr",
+      "primary": true,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "ウィーン・フィルハーモニー管弦楽団",
+      "sort_name": "ウィーン・フィルハーモニーかんげんがくだん",
+      "locale": "ja",
+      "primary": true,
+      "ended": false
+    },
+    {
+      "name": "Orchestre Philarmonique de Vienne",
+      "sort_name": "Orchestre Philarmonique de Vienne",
+      "primary": false,
+      "type": "Search hint",
+      "ended": false
+    },
+    {
+      "name": "Orchestre philarmonique de Vienne",
+      "sort_name": "Orchestre philarmonique de Vienne",
+      "primary": false,
+      "type": "Search hint",
+      "ended": false
+    },
+    {
+      "name": "VPO",
+      "sort_name": "VPO",
+      "primary": false,
+      "type": "Search hint",
+      "ended": false
+    },
+    {
+      "name": "Vienna Philarmonica",
+      "sort_name": "Vienna Philarmonica",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Vienna Philharmonic Orchestra",
+      "sort_name": "Vienna Philharmonic Orchestra",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Weiner Philharmoniker",
+      "sort_name": "Weiner Philharmoniker",
+      "primary": false,
+      "type": "Search hint",
+      "ended": false
+    },
+    {
+      "name": "Wiener Hofoper Orchestra",
+      "sort_name": "Wiener Hofoper Orchestra",
+      "primary": false,
+      "type": "Search hint",
+      "ended": false
+    },
+    {
+      "name": "Wiener Philarmoniker",
+      "sort_name": "Wiener Philarmoniker",
+      "primary": false,
+      "type": "Search hint",
+      "ended": false
+    },
+    {
+      "name": "Wiener Philharmonic",
+      "sort_name": "Wiener Philharmonic",
+      "primary": false,
+      "ended": false
+    }
+  ]
+}

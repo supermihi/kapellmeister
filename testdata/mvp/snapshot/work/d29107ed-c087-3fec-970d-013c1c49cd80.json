@@ -1,0 +1,76 @@
+{
+  "mbid": "d29107ed-c087-3fec-970d-013c1c49cd80",
+  "name": "Carnaval, op. 9: X. A.S.C.H. - S.C.H.A.: Lettres dansantes",
+  "languages": [
+    "zxx"
+  ],
+  "attributes": [],
+  "iswcs": [],
+  "aliases": [
+    {
+      "name": "Carnaval, Op. 9: A.S.C.H.-S.C.H.A. (Lettres Dansantes- Dansing Letters)",
+      "sort_name": "Carnaval, Op. 9: A.S.C.H.-S.C.H.A. (Lettres Dansantes- Dansing Letters)",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Carnaval, Op. 9: A.S.C.H.-S.C.H.A. (Lettres dansantes)",
+      "sort_name": "Carnaval, Op. 9: A.S.C.H.-S.C.H.A. (Lettres dansantes)",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Carnaval, Op. 9: ASCH - SCHA (Lettres Dansantes)",
+      "sort_name": "Carnaval, Op. 9: ASCH - SCHA (Lettres Dansantes)",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Carnaval, Op. 9: X. A.S.C.H. - S.C.H.A (Lettres dansantes)",
+      "sort_name": "Carnaval, Op. 9: X. A.S.C.H. - S.C.H.A (Lettres dansantes)",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Carnaval, Op. 9: X. ASCH-SCHA Lettres dansantes",
+      "sort_name": "Carnaval, Op. 9: X. ASCH-SCHA Lettres dansantes",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Carnaval, op. 9: A.S.C.H. - S.C.H.A. (Lettres dansantes)",
+      "sort_name": "Carnaval, op. 9: A.S.C.H. - S.C.H.A. (Lettres dansantes)",
+      "primary": false,
+      "ended": false
+    }
+  ],
+  "relationships": [
+    {
+      "type": "arrangement",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "654fc747-d6ed-4f12-b7fd-9a2b2020f0f1",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "composer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "3cd3882c-00f8-4362-a0c2-ad89ed248533",
+      "attributes": [],
+      "begin": "1834",
+      "end": "1835",
+      "ended": true
+    },
+    {
+      "type": "parts",
+      "direction": "backward",
+      "target_type": "work",
+      "target": "20cb8152-c2ad-3e20-a818-bc32624b1838",
+      "attributes": [],
+      "ended": false,
+      "link_order": 11
+    }
+  ]
+}

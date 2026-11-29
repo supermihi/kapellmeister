@@ -1,0 +1,127 @@
+{
+  "mbid": "2fafd730-423f-342e-b6c7-3a7d6599a72e",
+  "name": "So What",
+  "languages": [
+    "zxx"
+  ],
+  "attributes": [
+    {
+      "type": "AGADU ID",
+      "value": "6354686"
+    },
+    {
+      "type": "AKM ID",
+      "value": "444954301"
+    },
+    {
+      "type": "AMRA ID",
+      "value": "AWK530446"
+    },
+    {
+      "type": "APRA ID",
+      "value": "GW01287029"
+    },
+    {
+      "type": "BMI ID",
+      "value": "1366513"
+    },
+    {
+      "type": "BUMA/STEMRA ID",
+      "value": "W-000124905"
+    },
+    {
+      "type": "COMPASS ID",
+      "value": "2620354"
+    },
+    {
+      "type": "ECAD ID",
+      "value": "1012554"
+    },
+    {
+      "type": "ECAD ID",
+      "value": "24219476"
+    },
+    {
+      "type": "GEMA ID",
+      "value": "24471674-001"
+    },
+    {
+      "type": "GEMA ID",
+      "value": "426936-001"
+    },
+    {
+      "type": "JASRAC ID",
+      "value": "0K1-1865-3"
+    },
+    {
+      "type": "PRS tune code",
+      "value": "0132KQ"
+    },
+    {
+      "type": "SABAM ID",
+      "value": "000857200"
+    },
+    {
+      "type": "SACEM ID",
+      "value": "82 189 632 11"
+    },
+    {
+      "type": "SACM ID",
+      "value": "048697823"
+    },
+    {
+      "type": "SADAIC ID",
+      "value": "298131"
+    },
+    {
+      "type": "SAYCE ID",
+      "value": "626598"
+    },
+    {
+      "type": "SAYCO ID",
+      "value": "626598"
+    },
+    {
+      "type": "SGAE ID",
+      "value": "716.701"
+    },
+    {
+      "type": "SIAE ID",
+      "value": "74200746400"
+    },
+    {
+      "type": "SOCAN ID",
+      "value": "12435011"
+    },
+    {
+      "type": "SPA ID",
+      "value": "203753"
+    },
+    {
+      "type": "SUISA ID",
+      "value": "001599 491 15"
+    }
+  ],
+  "iswcs": [
+    "T-073.092.797-5"
+  ],
+  "aliases": [],
+  "relationships": [
+    {
+      "type": "composer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "561d854a-6a28-4aa7-8c99-323e6ce46c2a",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "included works",
+      "direction": "backward",
+      "target_type": "work",
+      "target": "014dee7e-20f1-4545-a650-e6b0ab0856ff",
+      "attributes": [],
+      "ended": false
+    }
+  ]
+}

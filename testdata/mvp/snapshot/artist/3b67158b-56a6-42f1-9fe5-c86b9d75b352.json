@@ -1,0 +1,35 @@
+{
+  "mbid": "3b67158b-56a6-42f1-9fe5-c86b9d75b352",
+  "name": "Archduke Rudolph of Austria",
+  "sort_name": "Rudolph of Austria, Archduke",
+  "type": "Person",
+  "gender": "Male",
+  "area": "Austria",
+  "begin": "1788-01-08",
+  "end": "1831-07-24",
+  "ended": true,
+  "aliases": [
+    {
+      "name": "Archduke Rudolf of Austria",
+      "sort_name": "Archduke Rudolf of Austria",
+      "locale": "en",
+      "primary": false,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "Serenissimus Rudolfus Dux",
+      "sort_name": "Serenissimus Rudolfus Dux",
+      "locale": "la",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Rudolph Johann Joseph Rainer von Österreich",
+      "sort_name": "Rudolph Johann Joseph Rainer von Österreich",
+      "primary": false,
+      "type": "Artist name",
+      "ended": false
+    }
+  ]
+}

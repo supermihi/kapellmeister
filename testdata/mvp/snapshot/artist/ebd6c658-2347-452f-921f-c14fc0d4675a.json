@@ -1,0 +1,51 @@
+{
+  "mbid": "ebd6c658-2347-452f-921f-c14fc0d4675a",
+  "name": "Ranking Roger",
+  "sort_name": "Ranking Roger",
+  "type": "Person",
+  "gender": "Male",
+  "area": "United Kingdom",
+  "begin": "1963-02-21",
+  "end": "2019-03-26",
+  "ended": true,
+  "aliases": [
+    {
+      "name": "Rankin Roger",
+      "sort_name": "Rankin Roger",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Rankin Roger of the Beat",
+      "sort_name": "Rankin Roger of the Beat",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Rankin' Roger",
+      "sort_name": "Rankin' Roger",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Ranking Roger",
+      "sort_name": "Roger, Ranking",
+      "primary": false,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "Ranking Roger of The Beat",
+      "sort_name": "Ranking Roger of The Beat",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Roger Charlery",
+      "sort_name": "Charlery, Roger",
+      "primary": false,
+      "type": "Legal name",
+      "ended": false
+    }
+  ]
+}

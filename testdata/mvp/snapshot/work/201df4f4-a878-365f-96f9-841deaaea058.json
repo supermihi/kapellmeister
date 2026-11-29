@@ -1,0 +1,152 @@
+{
+  "mbid": "201df4f4-a878-365f-96f9-841deaaea058",
+  "name": "Her Majesty",
+  "type": "Song",
+  "languages": [
+    "eng"
+  ],
+  "attributes": [
+    {
+      "type": "ACAM ID",
+      "value": "4031397"
+    },
+    {
+      "type": "AGADU ID",
+      "value": "6281690"
+    },
+    {
+      "type": "AKM ID",
+      "value": "94975201"
+    },
+    {
+      "type": "APA ID",
+      "value": "5243799"
+    },
+    {
+      "type": "APDAYC ID",
+      "value": "9335148"
+    },
+    {
+      "type": "APRA ID",
+      "value": "GW02048672"
+    },
+    {
+      "type": "ASCAP ID",
+      "value": "380135773"
+    },
+    {
+      "type": "BMI ID",
+      "value": "556701"
+    },
+    {
+      "type": "BUMA/STEMRA ID",
+      "value": "W-018493892"
+    },
+    {
+      "type": "COMPASS ID",
+      "value": "6965881"
+    },
+    {
+      "type": "ECAD ID",
+      "value": "155762"
+    },
+    {
+      "type": "GEMA ID",
+      "value": "634102-001"
+    },
+    {
+      "type": "JASRAC ID",
+      "value": "0H0-0662-8"
+    },
+    {
+      "type": "PRS tune code",
+      "value": "43023Z"
+    },
+    {
+      "type": "SABAM ID",
+      "value": "004965500"
+    },
+    {
+      "type": "SACEM ID",
+      "value": "63 989 152 11"
+    },
+    {
+      "type": "SACM ID",
+      "value": "015502817"
+    },
+    {
+      "type": "SACVEN ID",
+      "value": "3966188"
+    },
+    {
+      "type": "SADAIC ID",
+      "value": "220256"
+    },
+    {
+      "type": "SAYCE ID",
+      "value": "10890760"
+    },
+    {
+      "type": "SAYCE ID",
+      "value": "1358022"
+    },
+    {
+      "type": "SAYCO ID",
+      "value": "10890760"
+    },
+    {
+      "type": "SAYCO ID",
+      "value": "1358022"
+    },
+    {
+      "type": "SGAE ID",
+      "value": "63.260"
+    },
+    {
+      "type": "SIAE ID",
+      "value": "75100150400"
+    },
+    {
+      "type": "SOCAN ID",
+      "value": "12182210"
+    },
+    {
+      "type": "SPA ID",
+      "value": "227789"
+    },
+    {
+      "type": "SUISA ID",
+      "value": "000015 204 54"
+    }
+  ],
+  "iswcs": [
+    "T-010.437.176-7"
+  ],
+  "aliases": [],
+  "relationships": [
+    {
+      "type": "other version",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "214be758-a651-4f60-86c9-b289209e1856",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "writer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "4d5447d7-c61c-4120-ba1b-d7f471d385b9",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "writer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "ba550d0e-adac-4864-b88b-407cab5e76af",
+      "attributes": [],
+      "ended": false
+    }
+  ]
+}

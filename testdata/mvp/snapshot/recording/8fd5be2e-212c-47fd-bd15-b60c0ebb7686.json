@@ -1,0 +1,39 @@
+{
+  "mbid": "8fd5be2e-212c-47fd-bd15-b60c0ebb7686",
+  "name": "Piano Sonata no. 21 in B-flat major, D. 960: III. Scherzo (Allegro vivace con delicatezza) & Trio",
+  "length_ms": 251866,
+  "video": false,
+  "artist_credit": [
+    {
+      "artist": "3b3d28fa-caaf-46ed-a545-29558adf25ec",
+      "name": "Artur Schnabel",
+      "join_phrase": ""
+    }
+  ],
+  "relationships": [
+    {
+      "type": "instrument",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "3b3d28fa-caaf-46ed-a545-29558adf25ec",
+      "attributes": [
+        {
+          "name": "piano"
+        }
+      ],
+      "begin": "1939-01-25",
+      "end": "1939-01-26",
+      "ended": true
+    },
+    {
+      "type": "performance",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "2cccdd4b-69b4-38e0-be0d-7af50b984d74",
+      "attributes": [],
+      "begin": "1939-01-25",
+      "end": "1939-01-26",
+      "ended": true
+    }
+  ]
+}

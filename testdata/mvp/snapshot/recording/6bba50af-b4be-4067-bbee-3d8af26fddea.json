@@ -1,0 +1,47 @@
+{
+  "mbid": "6bba50af-b4be-4067-bbee-3d8af26fddea",
+  "name": "Impromptus, D. 899 no. 3 in G-flat: Andante",
+  "length_ms": 305146,
+  "video": false,
+  "artist_credit": [
+    {
+      "artist": "29c75fb9-d75c-4186-8892-6752d4bbc0a2",
+      "name": "Edwin Fischer",
+      "join_phrase": ""
+    }
+  ],
+  "relationships": [
+    {
+      "type": "balance",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "d6bbb845-cd6d-456a-a865-824782ea7e43",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "instrument",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "29c75fb9-d75c-4186-8892-6752d4bbc0a2",
+      "attributes": [
+        {
+          "name": "piano"
+        }
+      ],
+      "begin": "1938-03-08",
+      "end": "1938-03-09",
+      "ended": true
+    },
+    {
+      "type": "performance",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "3d6466d1-2f34-3166-8dbf-61c59ff8eca0",
+      "attributes": [],
+      "begin": "1938-03-08",
+      "end": "1938-03-09",
+      "ended": true
+    }
+  ]
+}

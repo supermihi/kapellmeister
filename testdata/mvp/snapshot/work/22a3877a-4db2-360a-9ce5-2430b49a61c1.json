@@ -1,0 +1,87 @@
+{
+  "mbid": "22a3877a-4db2-360a-9ce5-2430b49a61c1",
+  "name": "3 intermezzi, op. 117: Nr. 2 in b‐Moll. Andante non troppo e con molta espressione",
+  "languages": [
+    "zxx"
+  ],
+  "attributes": [
+    {
+      "type": "Key",
+      "value": "B-flat minor"
+    }
+  ],
+  "iswcs": [],
+  "aliases": [
+    {
+      "name": "3 Intermezzi, op. 117: No. 2 in B-flat minor. Andante non troppo e con molta espressione",
+      "sort_name": "3 Intermezzi, op. 117: No. 2 in B-flat minor. Andante non troppo e con molta espressione",
+      "locale": "en",
+      "primary": true,
+      "ended": false
+    },
+    {
+      "name": "Intermezzo in B-flat minor, Op. 117 No. 2: Andante non troppo e con molta espressione",
+      "sort_name": "Intermezzo in B-flat minor, Op. 117 No. 2: Andante non troppo e con molta espressione",
+      "locale": "en",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Drei Intermezzi, Op. 117: II. Andante non troppo e con molta espressione",
+      "sort_name": "Drei Intermezzi, Op. 117: II. Andante non troppo e con molta espressione",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Intermezzo No. 2 in B-flat minor, Op. 117: Andante non troppo e con molta espressione",
+      "sort_name": "Intermezzo No. 2 in B-flat minor, Op. 117: Andante non troppo e con molta espressione",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Intermezzo Op. 117, No. 2 in B-flat major",
+      "sort_name": "Intermezzo Op. 117, No. 2 in B-flat major",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Intermezzo in B-flat major, Op. 117 No. 2",
+      "sort_name": "Intermezzo in B-flat major, Op. 117 No. 2",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Intermezzo in B-flat minor, Op. 117 No. 2: II. Andante ma non troppo",
+      "sort_name": "Intermezzo in B-flat minor, Op. 117 No. 2: II. Andante ma non troppo",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Intermezzo in B-flat minor, Op. 117, No. 2: Andante non troppo",
+      "sort_name": "Intermezzo in B-flat minor, Op. 117, No. 2: Andante non troppo",
+      "primary": false,
+      "ended": false
+    }
+  ],
+  "relationships": [
+    {
+      "type": "composer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "c70d12a2-24fe-4f83-a6e6-57d84f8efb51",
+      "attributes": [],
+      "begin": "1892",
+      "end": "1892",
+      "ended": true
+    },
+    {
+      "type": "parts",
+      "direction": "backward",
+      "target_type": "work",
+      "target": "915d1a6f-4817-48ae-91fa-c56bbff0c0e7",
+      "attributes": [],
+      "ended": false,
+      "link_order": 2
+    }
+  ]
+}

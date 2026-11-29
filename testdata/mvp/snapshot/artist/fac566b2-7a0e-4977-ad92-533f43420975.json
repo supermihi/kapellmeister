@@ -1,0 +1,21 @@
+{
+  "mbid": "fac566b2-7a0e-4977-ad92-533f43420975",
+  "name": "Daniel Barenboim",
+  "sort_name": "Barenboim, Daniel",
+  "comment": "pianist and conductor",
+  "type": "Person",
+  "gender": "Male",
+  "area": "Argentina",
+  "begin": "1942-11-15",
+  "ended": false,
+  "aliases": [
+    {
+      "name": "ダニエル・バレンボイム",
+      "sort_name": "ダニエル・バレンボイム",
+      "locale": "ja",
+      "primary": true,
+      "type": "Artist name",
+      "ended": false
+    }
+  ]
+}

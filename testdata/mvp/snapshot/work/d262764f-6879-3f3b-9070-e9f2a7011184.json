@@ -1,0 +1,74 @@
+{
+  "mbid": "d262764f-6879-3f3b-9070-e9f2a7011184",
+  "name": "Sonata for Piano no. 20 in A major, D. 959: IV. Rondo. Allegretto",
+  "languages": [
+    "zxx"
+  ],
+  "attributes": [],
+  "iswcs": [],
+  "aliases": [
+    {
+      "name": "Sonate pour piano nº 20 en la majeur, D. 959 : IV. Rondo. Allegretto – Presto",
+      "sort_name": "Sonate pour piano nº 20 en la majeur, D. 959 : IV. Rondo. Allegretto – Presto",
+      "locale": "fr",
+      "primary": true,
+      "type": "Work name",
+      "ended": false
+    },
+    {
+      "name": "Klaviersonate in A-Dur, D 959: IV. Rondo. Allegretto",
+      "sort_name": "Klaviersonate in A-Dur, D 959: IV. Rondo. Allegretto",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Piano Sonata No. 20 in A major, D. 959: IV. Rondo: Allegretto",
+      "sort_name": "Piano Sonata No. 20 in A major, D. 959: IV. Rondo: Allegretto",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Piano Sonata No. 21 in A major, D 959: IV. Rondo: Allegretto",
+      "sort_name": "Piano Sonata No. 21 in A major, D 959: IV. Rondo: Allegretto",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Piano Sonata in A major, D 959: IV. Rondo (Allegretto)",
+      "sort_name": "Piano Sonata in A major, D 959: IV. Rondo (Allegretto)",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Piano Sonata in A major, D959: IV. Rondo: Allegretto",
+      "sort_name": "Piano Sonata in A major, D959: IV. Rondo: Allegretto",
+      "primary": false,
+      "ended": false
+    }
+  ],
+  "relationships": [
+    {
+      "type": "composer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "f91e3a88-24ee-4563-8963-fab73d2765ed",
+      "attributes": [],
+      "begin": "1828-09",
+      "end": "1828-09",
+      "ended": true
+    },
+    {
+      "type": "parts",
+      "direction": "backward",
+      "target_type": "work",
+      "target": "c782e7e9-23c8-49e0-a5c9-9eed3696bdb8",
+      "attributes": [
+        {
+          "name": "movement"
+        }
+      ],
+      "ended": false,
+      "link_order": 4
+    }
+  ]
+}

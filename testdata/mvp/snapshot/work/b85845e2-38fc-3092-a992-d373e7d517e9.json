@@ -1,0 +1,392 @@
+{
+  "mbid": "b85845e2-38fc-3092-a992-d373e7d517e9",
+  "name": "Yellow Submarine",
+  "type": "Song",
+  "languages": [
+    "eng"
+  ],
+  "attributes": [
+    {
+      "type": "ACAM ID",
+      "value": "2166935"
+    },
+    {
+      "type": "AGADU ID",
+      "value": "6066798"
+    },
+    {
+      "type": "AKM ID",
+      "value": "9652101"
+    },
+    {
+      "type": "APA ID",
+      "value": "2166935"
+    },
+    {
+      "type": "APDAYC ID",
+      "value": "8924052"
+    },
+    {
+      "type": "APRA ID",
+      "value": "GW00183939"
+    },
+    {
+      "type": "ASCAP ID",
+      "value": "550057188"
+    },
+    {
+      "type": "BMI ID",
+      "value": "1702943"
+    },
+    {
+      "type": "BUMA/STEMRA ID",
+      "value": "W-000120538"
+    },
+    {
+      "type": "COMPASS ID",
+      "value": "10046421"
+    },
+    {
+      "type": "COMPASS ID",
+      "value": "1973773"
+    },
+    {
+      "type": "COMPASS ID",
+      "value": "9985204"
+    },
+    {
+      "type": "ECAD ID",
+      "value": "43554"
+    },
+    {
+      "type": "GEMA ID",
+      "value": "636008-001"
+    },
+    {
+      "type": "Key",
+      "value": "G-flat major"
+    },
+    {
+      "type": "PRS tune code",
+      "value": "10346R"
+    },
+    {
+      "type": "SABAM ID",
+      "value": "001276600"
+    },
+    {
+      "type": "SACEM ID",
+      "value": "68 576 570 11"
+    },
+    {
+      "type": "SACM ID",
+      "value": "009741780"
+    },
+    {
+      "type": "SACVEN ID",
+      "value": "1555202"
+    },
+    {
+      "type": "SADAIC ID",
+      "value": "215763"
+    },
+    {
+      "type": "SAYCE ID",
+      "value": "620289"
+    },
+    {
+      "type": "SAYCO ID",
+      "value": "620289"
+    },
+    {
+      "type": "SGAE ID",
+      "value": "2.061.068"
+    },
+    {
+      "type": "SOCAN ID",
+      "value": "12538985"
+    },
+    {
+      "type": "SPA ID",
+      "value": "40550"
+    },
+    {
+      "type": "SUISA ID",
+      "value": "000015 283 32"
+    }
+  ],
+  "iswcs": [
+    "T-010.434.240-6",
+    "T-011.219.025-6"
+  ],
+  "aliases": [
+    {
+      "name": "Yellow Submarine (Rochester Pops feat. conductor: Newton Wayland)",
+      "sort_name": "Yellow Submarine (Rochester Pops feat. conductor: Newton Wayland)",
+      "primary": false,
+      "ended": false
+    }
+  ],
+  "relationships": [
+    {
+      "type": "based on",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "793e04e2-9704-4f4e-8b90-89b882273a1a",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "based on",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "938aaddd-e54e-423f-81e5-d76e40c12c77",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "based on",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "df7ff995-aeec-4c41-895b-25871421d811",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "medley",
+      "direction": "backward",
+      "target_type": "work",
+      "target": "36a8485b-6f81-4aee-ade7-05c35e113e79",
+      "attributes": [],
+      "ended": false,
+      "link_order": 3
+    },
+    {
+      "type": "musical quotation",
+      "direction": "backward",
+      "target_type": "work",
+      "target": "c8fa17d0-32ec-4897-9aa2-2ef0cc93b516",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "other version",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "1f33afaa-6916-4759-97c3-0bcf9b55d56b",
+      "attributes": [
+        {
+          "name": "translated"
+        }
+      ],
+      "ended": false
+    },
+    {
+      "type": "other version",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "3978e001-a2d9-489d-a689-10fe20247098",
+      "attributes": [
+        {
+          "name": "translated"
+        }
+      ],
+      "ended": false
+    },
+    {
+      "type": "other version",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "3a929051-e185-403d-a6aa-da965bc5484b",
+      "attributes": [
+        {
+          "name": "translated"
+        }
+      ],
+      "ended": false
+    },
+    {
+      "type": "other version",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "3ad3282e-f4e9-3856-b7ef-f429ec5d8b40",
+      "attributes": [
+        {
+          "name": "parody"
+        },
+        {
+          "name": "translated"
+        }
+      ],
+      "ended": false
+    },
+    {
+      "type": "other version",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "3e804416-1c04-486c-b70a-b96183d912fa",
+      "attributes": [
+        {
+          "name": "translated"
+        }
+      ],
+      "ended": false
+    },
+    {
+      "type": "other version",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "4403eeed-aad7-4f61-8ec3-323e4777ed80",
+      "attributes": [
+        {
+          "name": "parody"
+        }
+      ],
+      "ended": false
+    },
+    {
+      "type": "other version",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "56c3d846-5cbe-3378-ad24-ad1efe7c12d8",
+      "attributes": [
+        {
+          "name": "parody"
+        }
+      ],
+      "ended": false
+    },
+    {
+      "type": "other version",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "5e82e134-5537-41e3-bf2d-d698bf29fc6f",
+      "attributes": [
+        {
+          "name": "translated"
+        }
+      ],
+      "ended": false
+    },
+    {
+      "type": "other version",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "7ab5ea7b-ce93-329f-a06d-44d1f4305531",
+      "attributes": [
+        {
+          "name": "translated"
+        }
+      ],
+      "ended": false
+    },
+    {
+      "type": "other version",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "8b39477e-7ba8-391c-96d8-902767d6e0a3",
+      "attributes": [
+        {
+          "name": "translated"
+        }
+      ],
+      "ended": false
+    },
+    {
+      "type": "other version",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "a7f3bd07-48ba-3144-ac4d-d90f19200b72",
+      "attributes": [
+        {
+          "name": "translated"
+        }
+      ],
+      "ended": false
+    },
+    {
+      "type": "other version",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "bcf311c9-bec5-4150-90a3-5b85f8ce5926",
+      "attributes": [
+        {
+          "name": "translated"
+        }
+      ],
+      "ended": false
+    },
+    {
+      "type": "other version",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "bd6ae926-5424-3c0a-82fe-617f85e86fb0",
+      "attributes": [
+        {
+          "name": "parody"
+        }
+      ],
+      "ended": false
+    },
+    {
+      "type": "other version",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "c6273b48-63db-492f-aa01-5a7aaa13ded5",
+      "attributes": [
+        {
+          "name": "parody"
+        }
+      ],
+      "ended": false
+    },
+    {
+      "type": "other version",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "d4b91c45-289e-3174-b394-2a283d7b63eb",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "other version",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "da61feb2-d1d1-41ee-8a92-abcc0bad32c9",
+      "attributes": [
+        {
+          "name": "parody"
+        }
+      ],
+      "ended": false
+    },
+    {
+      "type": "other version",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "dc783823-f6db-4a6b-a7fa-13f5da59035f",
+      "attributes": [
+        {
+          "name": "translated"
+        }
+      ],
+      "ended": false
+    },
+    {
+      "type": "writer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "4d5447d7-c61c-4120-ba1b-d7f471d385b9",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "writer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "ba550d0e-adac-4864-b88b-407cab5e76af",
+      "attributes": [],
+      "ended": false
+    }
+  ]
+}

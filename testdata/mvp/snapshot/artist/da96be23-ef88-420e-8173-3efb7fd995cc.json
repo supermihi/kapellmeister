@@ -1,0 +1,21 @@
+{
+  "mbid": "da96be23-ef88-420e-8173-3efb7fd995cc",
+  "name": "Arturo Toscanini",
+  "sort_name": "Toscanini, Arturo",
+  "comment": "conductor",
+  "type": "Person",
+  "gender": "Male",
+  "area": "Italy",
+  "begin": "1867-03-25",
+  "end": "1957-01-16",
+  "ended": true,
+  "aliases": [
+    {
+      "name": "Toscanini",
+      "sort_name": "Toscanini",
+      "primary": false,
+      "type": "Artist name",
+      "ended": false
+    }
+  ]
+}

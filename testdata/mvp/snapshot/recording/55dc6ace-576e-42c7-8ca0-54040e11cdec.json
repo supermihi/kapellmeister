@@ -1,0 +1,31 @@
+{
+  "mbid": "55dc6ace-576e-42c7-8ca0-54040e11cdec",
+  "name": "Hands Off… She's Mine",
+  "length_ms": 179644,
+  "video": false,
+  "artist_credit": [
+    {
+      "artist": "9727e632-c228-47f8-a7ae-398df94f00c7",
+      "name": "The Beat",
+      "join_phrase": ""
+    }
+  ],
+  "relationships": [
+    {
+      "type": "performance",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "ff7110c0-6086-4323-9bfe-a84405449625",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "producer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "c5bf7c90-04da-463d-98e4-b6b12c47b8d9",
+      "attributes": [],
+      "ended": false
+    }
+  ]
+}

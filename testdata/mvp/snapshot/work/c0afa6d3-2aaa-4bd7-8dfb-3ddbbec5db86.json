@@ -1,0 +1,56 @@
+{
+  "mbid": "c0afa6d3-2aaa-4bd7-8dfb-3ddbbec5db86",
+  "name": "Mazurkas, op. 68",
+  "languages": [
+    "zxx"
+  ],
+  "attributes": [],
+  "iswcs": [],
+  "aliases": [],
+  "relationships": [
+    {
+      "type": "composer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "09ff1fe8-d61c-4b98-bb82-18487c74d7b7",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "parts",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "3465f5ba-a680-318e-b25f-157563d562d9",
+      "attributes": [],
+      "ended": false,
+      "link_order": 3
+    },
+    {
+      "type": "parts",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "873125f1-57a9-3427-8d12-11daf2faa55e",
+      "attributes": [],
+      "ended": false,
+      "link_order": 4
+    },
+    {
+      "type": "parts",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "a84e92ea-be35-380e-a444-4dd0443dda2b",
+      "attributes": [],
+      "ended": false,
+      "link_order": 1
+    },
+    {
+      "type": "parts",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "f1678460-5a8d-34a5-8818-07c2527baaf2",
+      "attributes": [],
+      "ended": false,
+      "link_order": 2
+    }
+  ]
+}

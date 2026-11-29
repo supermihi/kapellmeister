@@ -1,0 +1,192 @@
+{
+  "mbid": "09de7db7-b41c-3373-a4aa-e8e4972e6ff0",
+  "name": "Good Day Sunshine",
+  "type": "Song",
+  "languages": [
+    "eng"
+  ],
+  "attributes": [
+    {
+      "type": "AGADU ID",
+      "value": "6352123"
+    },
+    {
+      "type": "AKM ID",
+      "value": "9651701"
+    },
+    {
+      "type": "APA ID",
+      "value": "5243513"
+    },
+    {
+      "type": "APDAYC ID",
+      "value": "9348513"
+    },
+    {
+      "type": "APRA ID",
+      "value": "GW01089578"
+    },
+    {
+      "type": "ASCAP ID",
+      "value": "370083197"
+    },
+    {
+      "type": "BMI ID",
+      "value": "493729"
+    },
+    {
+      "type": "BUMA/STEMRA ID",
+      "value": "W-000037704"
+    },
+    {
+      "type": "COMPASS ID",
+      "value": "10586516"
+    },
+    {
+      "type": "COMPASS ID",
+      "value": "17744510"
+    },
+    {
+      "type": "COMPASS ID",
+      "value": "6965878"
+    },
+    {
+      "type": "ECAD ID",
+      "value": "20151"
+    },
+    {
+      "type": "GEMA ID",
+      "value": "633836-001"
+    },
+    {
+      "type": "PRS tune code",
+      "value": "10142Y"
+    },
+    {
+      "type": "SABAM ID",
+      "value": "001502700"
+    },
+    {
+      "type": "SACEM ID",
+      "value": "63 838 632 11"
+    },
+    {
+      "type": "SACM ID",
+      "value": "009886548"
+    },
+    {
+      "type": "SACVEN ID",
+      "value": "3447692"
+    },
+    {
+      "type": "SADAIC ID",
+      "value": "214750"
+    },
+    {
+      "type": "SADAIC ID",
+      "value": "214862"
+    },
+    {
+      "type": "SAYCE ID",
+      "value": "11904394"
+    },
+    {
+      "type": "SAYCE ID",
+      "value": "1357930"
+    },
+    {
+      "type": "SAYCO ID",
+      "value": "1357930"
+    },
+    {
+      "type": "SGAE ID",
+      "value": "63.164"
+    },
+    {
+      "type": "SIAE ID",
+      "value": "75100139000"
+    },
+    {
+      "type": "SOCAN ID",
+      "value": "12161219"
+    },
+    {
+      "type": "SPA ID",
+      "value": "4766"
+    },
+    {
+      "type": "SUISA ID",
+      "value": "000015 196 27"
+    }
+  ],
+  "iswcs": [
+    "T-010.434.217-7",
+    "T-900.307.230-8"
+  ],
+  "aliases": [],
+  "relationships": [
+    {
+      "type": "medley",
+      "direction": "backward",
+      "target_type": "work",
+      "target": "2da48a64-c9d4-4902-9926-b31881ddd183",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "medley",
+      "direction": "backward",
+      "target_type": "work",
+      "target": "45b0694c-8461-452a-af1b-f0fe960f18a7",
+      "attributes": [],
+      "ended": false,
+      "link_order": 21
+    },
+    {
+      "type": "medley",
+      "direction": "backward",
+      "target_type": "work",
+      "target": "ccd55d19-3a77-4786-b289-ac00c6addd8e",
+      "attributes": [],
+      "ended": false,
+      "link_order": 2
+    },
+    {
+      "type": "medley",
+      "direction": "backward",
+      "target_type": "work",
+      "target": "ccd55d19-3a77-4786-b289-ac00c6addd8e",
+      "attributes": [],
+      "ended": false,
+      "link_order": 12
+    },
+    {
+      "type": "other version",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "d64c5bd3-795e-4e0d-aaf1-b8a6aeef6534",
+      "attributes": [
+        {
+          "name": "translated"
+        }
+      ],
+      "ended": false
+    },
+    {
+      "type": "writer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "4d5447d7-c61c-4120-ba1b-d7f471d385b9",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "writer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "ba550d0e-adac-4864-b88b-407cab5e76af",
+      "attributes": [],
+      "ended": false
+    }
+  ]
+}

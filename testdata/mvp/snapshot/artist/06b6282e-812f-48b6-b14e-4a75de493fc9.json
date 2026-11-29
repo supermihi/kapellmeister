@@ -1,0 +1,22 @@
+{
+  "mbid": "06b6282e-812f-48b6-b14e-4a75de493fc9",
+  "name": "Solomon",
+  "sort_name": "Solomon",
+  "comment": "British classical pianist Solomon Cutner",
+  "type": "Person",
+  "gender": "Male",
+  "area": "United Kingdom",
+  "begin": "1902-08-06",
+  "end": "1988-02-22",
+  "ended": true,
+  "aliases": [
+    {
+      "name": "Solomon Cutner",
+      "sort_name": "Cutner, Solomon",
+      "locale": "en",
+      "primary": false,
+      "type": "Legal name",
+      "ended": false
+    }
+  ]
+}

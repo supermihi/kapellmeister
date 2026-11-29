@@ -1,0 +1,18 @@
+{
+  "mbid": "fe66809b-d4d6-4566-892e-1dc86442a274",
+  "name": "Günter Hermanns",
+  "sort_name": "Hermanns, Günter",
+  "comment": "producer/engineer",
+  "type": "Person",
+  "gender": "Male",
+  "ended": false,
+  "aliases": [
+    {
+      "name": "Gunter Friedrich Hermanns",
+      "sort_name": "Hermanns, Gunter Friedrich",
+      "primary": false,
+      "type": "Artist name",
+      "ended": false
+    }
+  ]
+}

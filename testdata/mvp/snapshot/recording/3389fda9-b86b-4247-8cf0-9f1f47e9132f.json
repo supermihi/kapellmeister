@@ -1,0 +1,74 @@
+{
+  "mbid": "3389fda9-b86b-4247-8cf0-9f1f47e9132f",
+  "name": "Piano Concerto no. 3 in D minor, op. 30: III. Finale. Alla breve",
+  "length_ms": 838000,
+  "video": false,
+  "artist_credit": [
+    {
+      "artist": "3bb8b89e-5700-4d7a-aa0b-d48f8706831d",
+      "name": "Martha Argerich",
+      "join_phrase": ", "
+    },
+    {
+      "artist": "5010b425-bf4e-41b1-93a7-f8729794558b",
+      "name": "RSO Berlin",
+      "join_phrase": ", "
+    },
+    {
+      "artist": "28accaf9-3a4b-4052-b9d3-8033d3137d2d",
+      "name": "Riccardo Chailly",
+      "join_phrase": ""
+    }
+  ],
+  "relationships": [
+    {
+      "type": "conductor",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "28accaf9-3a4b-4052-b9d3-8033d3137d2d",
+      "attributes": [],
+      "begin": "1982-12",
+      "end": "1982-12",
+      "ended": true
+    },
+    {
+      "type": "instrument",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "3bb8b89e-5700-4d7a-aa0b-d48f8706831d",
+      "attributes": [
+        {
+          "name": "piano"
+        }
+      ],
+      "begin": "1982-12",
+      "end": "1982-12",
+      "ended": true
+    },
+    {
+      "type": "performance",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "6910fb86-7ccd-3152-8edf-42c762f29dd1",
+      "attributes": [
+        {
+          "name": "live"
+        }
+      ],
+      "begin": "1982-12",
+      "end": "1982-12",
+      "ended": true
+    },
+    {
+      "type": "performing orchestra",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "5010b425-bf4e-41b1-93a7-f8729794558b",
+      "target_credit": "RSO Berlin",
+      "attributes": [],
+      "begin": "1982-12",
+      "end": "1982-12",
+      "ended": true
+    }
+  ]
+}

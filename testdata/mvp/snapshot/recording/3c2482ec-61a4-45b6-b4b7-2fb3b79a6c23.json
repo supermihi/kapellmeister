@@ -1,0 +1,93 @@
+{
+  "mbid": "3c2482ec-61a4-45b6-b4b7-2fb3b79a6c23",
+  "name": "Konzert für Klavier und Orchester, op. 42: Giocoso (Moderato) - Stretto",
+  "length_ms": 362333,
+  "video": false,
+  "artist_credit": [
+    {
+      "artist": "afdfd1f3-e3c2-47e7-b861-465678a3dbc2",
+      "name": "Maurizio Pollini",
+      "join_phrase": ", "
+    },
+    {
+      "artist": "dea28aa9-1086-4ffa-8739-0ccc759de1ce",
+      "name": "Berliner Philharmoniker",
+      "join_phrase": ", "
+    },
+    {
+      "artist": "39e84597-3e0f-4ccc-89d2-6ee1dd6fb050",
+      "name": "Claudio Abbado",
+      "join_phrase": ""
+    }
+  ],
+  "relationships": [
+    {
+      "type": "balance",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "fe66809b-d4d6-4566-892e-1dc86442a274",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "conductor",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "39e84597-3e0f-4ccc-89d2-6ee1dd6fb050",
+      "attributes": [],
+      "begin": "1988-09",
+      "end": "1988-09",
+      "ended": true
+    },
+    {
+      "type": "editor",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "c735d5c4-1031-4150-9fa6-46a56c07b094",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "instrument",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "afdfd1f3-e3c2-47e7-b861-465678a3dbc2",
+      "attributes": [
+        {
+          "name": "piano"
+        }
+      ],
+      "begin": "1988-09",
+      "end": "1988-09",
+      "ended": true
+    },
+    {
+      "type": "performance",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "1273fac3-3791-37fb-9f49-ccae720fa68d",
+      "attributes": [],
+      "begin": "1988",
+      "end": "1988",
+      "ended": true
+    },
+    {
+      "type": "performing orchestra",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "dea28aa9-1086-4ffa-8739-0ccc759de1ce",
+      "attributes": [],
+      "begin": "1988-09",
+      "end": "1988-09",
+      "ended": true
+    },
+    {
+      "type": "producer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "693835f8-4237-4323-875e-6faa72cda0c0",
+      "attributes": [],
+      "ended": false
+    }
+  ]
+}

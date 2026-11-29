@@ -1,0 +1,110 @@
+{
+  "mbid": "60f750f4-d222-46b7-ad5c-905334c9a48a",
+  "name": "So What",
+  "comment": "stereo",
+  "length_ms": 545426,
+  "video": false,
+  "artist_credit": [
+    {
+      "artist": "561d854a-6a28-4aa7-8c99-323e6ce46c2a",
+      "name": "Miles Davis",
+      "join_phrase": ""
+    }
+  ],
+  "relationships": [
+    {
+      "type": "instrument",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "561d854a-6a28-4aa7-8c99-323e6ce46c2a",
+      "attributes": [
+        {
+          "name": "trumpet"
+        }
+      ],
+      "begin": "1959-03-02",
+      "end": "1959-03-02",
+      "ended": true
+    },
+    {
+      "type": "instrument",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "8247a3f2-3a8e-4256-b322-6c57b03a4e36",
+      "attributes": [
+        {
+          "name": "piano"
+        }
+      ],
+      "begin": "1959-03-02",
+      "end": "1959-03-02",
+      "ended": true
+    },
+    {
+      "type": "instrument",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "a4c73ebe-b2c7-4f13-b99d-2fe1f9f27da8",
+      "attributes": [
+        {
+          "name": "alto saxophone"
+        }
+      ],
+      "begin": "1959-03-02",
+      "end": "1959-03-02",
+      "ended": true
+    },
+    {
+      "type": "instrument",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "b625448e-bf4a-41c3-a421-72ad46cdb831",
+      "attributes": [
+        {
+          "name": "tenor saxophone"
+        }
+      ],
+      "begin": "1959-03-02",
+      "end": "1959-03-02",
+      "ended": true
+    },
+    {
+      "type": "instrument",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "b6ff4fd0-03ae-41a6-942e-7de13124b970",
+      "attributes": [
+        {
+          "name": "double bass"
+        }
+      ],
+      "begin": "1959-03-02",
+      "end": "1959-03-02",
+      "ended": true
+    },
+    {
+      "type": "instrument",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "d0cbf65a-541b-476a-996c-fe2cd264bbd0",
+      "attributes": [
+        {
+          "name": "drums (drum set)"
+        }
+      ],
+      "begin": "1959-03-02",
+      "end": "1959-03-02",
+      "ended": true
+    },
+    {
+      "type": "performance",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "2fafd730-423f-342e-b6c7-3a7d6599a72e",
+      "attributes": [],
+      "begin": "1959-03-02",
+      "end": "1959-03-02",
+      "ended": true
+    }
+  ]
+}

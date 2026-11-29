@@ -1,0 +1,166 @@
+{
+  "mbid": "9cd18a7a-808a-4876-8cb7-10394e9b8c0d",
+  "name": "Pictures at an Exhibition: Promenade (1st)",
+  "comment": "original piano version",
+  "languages": [
+    "zxx"
+  ],
+  "attributes": [],
+  "iswcs": [],
+  "aliases": [
+    {
+      "name": "Bilder einer Ausstellung: I. Promenade",
+      "sort_name": "Bilder einer Ausstellung: I. Promenade",
+      "locale": "de_DE",
+      "primary": true,
+      "type": "Work name",
+      "ended": false
+    },
+    {
+      "name": "Pictures at an Exhibition: I. Promenade. Allegro giusto, nel modo rustico, senza allegrezza, ma poco sostenuto",
+      "sort_name": "Pictures at an Exhibition: I. Promenade. Allegro giusto, nel modo rustico, senza allegrezza, ma poco sostenuto",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Tableaux d'une Exposition: Promenade",
+      "sort_name": "Tableaux d'une Exposition: Promenade",
+      "primary": false,
+      "ended": false
+    }
+  ],
+  "relationships": [
+    {
+      "type": "arrangement",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "0fe046d3-36bd-4d71-abbb-c7e5c92e4741",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "arrangement",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "5b7b1652-08c3-466b-aae2-7597294d6028",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "arrangement",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "69c5c6ab-cc35-4640-b1f7-521ca7f18bf0",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "arrangement",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "6a845bb0-d404-33ad-b3e2-0241526fbb47",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "arrangement",
+      "direction": "backward",
+      "target_type": "work",
+      "target": "77ebf93b-3aa8-4fcc-86a0-d26afb8633d6",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "arrangement",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "99efca00-e962-4fc7-a97b-20fb398846a9",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "composer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "c1380b12-3909-47d8-a5fd-d20e76123310",
+      "attributes": [],
+      "begin": "1874-06-02",
+      "end": "1874-06-22",
+      "ended": true
+    },
+    {
+      "type": "dedication",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "6518cda2-3b5f-4f4c-9015-be045d2d65d0",
+      "target_credit": "Viktor Hartmann",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "musical quotation",
+      "direction": "backward",
+      "target_type": "work",
+      "target": "9754b88e-e90c-459e-89eb-b12b63cb1706",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "orchestration",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "6bbf6aa3-4ed2-4a96-974b-93a81a4785ad",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "orchestration",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "8c59ab02-be40-383e-9740-58565d3c7aad",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "orchestration",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "966bc5e9-1efc-362c-8113-42235025e9e6",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "orchestration",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "ac388600-d702-41b3-83b7-b828f21e70a6",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "orchestration",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "c1a234af-a6f9-4573-b430-0a8d442ccef4",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "orchestration",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "f1041115-86aa-4c8c-acf5-8481a9f68cfd",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "parts",
+      "direction": "backward",
+      "target_type": "work",
+      "target": "fef21cee-269d-45cb-b41e-f90980979aca",
+      "attributes": [],
+      "ended": false,
+      "link_order": 1
+    }
+  ]
+}

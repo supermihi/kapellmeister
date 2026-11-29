@@ -1,0 +1,123 @@
+{
+  "mbid": "3cd3882c-00f8-4362-a0c2-ad89ed248533",
+  "name": "Robert Schumann",
+  "sort_name": "Schumann, Robert",
+  "comment": "German classical composer",
+  "type": "Person",
+  "gender": "Male",
+  "area": "Germany",
+  "begin": "1810-06-08",
+  "end": "1856-07-29",
+  "ended": true,
+  "aliases": [
+    {
+      "name": "Robert Schumann",
+      "sort_name": "Schumann, Robert",
+      "locale": "en",
+      "primary": true,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "R Schumann",
+      "sort_name": "R Schumann",
+      "primary": false,
+      "type": "Search hint",
+      "ended": false
+    },
+    {
+      "name": "R. Schumann",
+      "sort_name": "R. Schumann",
+      "primary": false,
+      "type": "Search hint",
+      "ended": false
+    },
+    {
+      "name": "R.Schumann",
+      "sort_name": "R.Schumann",
+      "primary": false,
+      "type": "Search hint",
+      "ended": false
+    },
+    {
+      "name": "Robert Schmann",
+      "sort_name": "Robert Schmann",
+      "primary": false,
+      "type": "Search hint",
+      "ended": false
+    },
+    {
+      "name": "Robert Schuhmann",
+      "sort_name": "Schuhmann, Robert",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Robert Shumann",
+      "sort_name": "Robert Shumann",
+      "primary": false,
+      "type": "Search hint",
+      "ended": false
+    },
+    {
+      "name": "Schuhmann",
+      "sort_name": "Schuhmann",
+      "primary": false,
+      "type": "Search hint",
+      "ended": false
+    },
+    {
+      "name": "Schuman",
+      "sort_name": "Schuman",
+      "primary": false,
+      "type": "Search hint",
+      "ended": false
+    },
+    {
+      "name": "Schumann",
+      "sort_name": "Schumann",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Scuman",
+      "sort_name": "Scuman",
+      "primary": false,
+      "type": "Search hint",
+      "ended": false
+    },
+    {
+      "name": "Scumann",
+      "sort_name": "Scumann",
+      "primary": false,
+      "type": "Search hint",
+      "ended": false
+    },
+    {
+      "name": "Shcuman",
+      "sort_name": "Shcuman",
+      "primary": false,
+      "type": "Search hint",
+      "ended": false
+    },
+    {
+      "name": "Shcumann",
+      "sort_name": "Shcumann",
+      "primary": false,
+      "type": "Search hint",
+      "ended": false
+    },
+    {
+      "name": "シューマン",
+      "sort_name": "シューマン",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "슈만",
+      "sort_name": "슈만",
+      "primary": false,
+      "ended": false
+    }
+  ]
+}

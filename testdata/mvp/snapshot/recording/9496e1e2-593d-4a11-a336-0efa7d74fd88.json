@@ -1,0 +1,39 @@
+{
+  "mbid": "9496e1e2-593d-4a11-a336-0efa7d74fd88",
+  "name": "Piano Sonata in A major, D 959: III. Scherzo (Allegro vivace)",
+  "length_ms": 349000,
+  "video": false,
+  "artist_credit": [
+    {
+      "artist": "3905011f-ac59-4d50-9095-1545a9944de8",
+      "name": "Claudio Arrau",
+      "join_phrase": ""
+    }
+  ],
+  "relationships": [
+    {
+      "type": "instrument",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "3905011f-ac59-4d50-9095-1545a9944de8",
+      "attributes": [
+        {
+          "name": "piano"
+        }
+      ],
+      "begin": "1982-08",
+      "end": "1982-08",
+      "ended": true
+    },
+    {
+      "type": "performance",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "a9e55d80-2a2b-3432-9fc7-d503aa21e490",
+      "attributes": [],
+      "begin": "1982-08",
+      "end": "1982-08",
+      "ended": true
+    }
+  ]
+}

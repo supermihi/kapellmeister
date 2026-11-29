@@ -1,0 +1,147 @@
+{
+  "mbid": "9b48ceb4-d714-317e-b081-4c341c4eb9c4",
+  "name": "For No One",
+  "type": "Song",
+  "languages": [
+    "eng"
+  ],
+  "attributes": [
+    {
+      "type": "ACDAM ID",
+      "value": "939044"
+    },
+    {
+      "type": "AGADU ID",
+      "value": "6352791"
+    },
+    {
+      "type": "AKM ID",
+      "value": "9764001"
+    },
+    {
+      "type": "APA ID",
+      "value": "5243510"
+    },
+    {
+      "type": "APDAYC ID",
+      "value": "9218544"
+    },
+    {
+      "type": "APRA ID",
+      "value": "GW02757140"
+    },
+    {
+      "type": "ASCAP ID",
+      "value": "360087925"
+    },
+    {
+      "type": "BMI ID",
+      "value": "433253"
+    },
+    {
+      "type": "BUMA/STEMRA ID",
+      "value": "W-000236439"
+    },
+    {
+      "type": "COMPASS ID",
+      "value": "3231079"
+    },
+    {
+      "type": "ECAD ID",
+      "value": "18238"
+    },
+    {
+      "type": "GEMA ID",
+      "value": "633635-001"
+    },
+    {
+      "type": "PRS tune code",
+      "value": "49432P"
+    },
+    {
+      "type": "SABAM ID",
+      "value": "001138600"
+    },
+    {
+      "type": "SACEM ID",
+      "value": "63 547 835 11"
+    },
+    {
+      "type": "SACM ID",
+      "value": "009874852"
+    },
+    {
+      "type": "SACVEN ID",
+      "value": "3269586"
+    },
+    {
+      "type": "SADAIC ID",
+      "value": "214831"
+    },
+    {
+      "type": "SAYCE ID",
+      "value": "11899089"
+    },
+    {
+      "type": "SAYCE ID",
+      "value": "1357926"
+    },
+    {
+      "type": "SAYCO ID",
+      "value": "1357926"
+    },
+    {
+      "type": "SGAE ID",
+      "value": "62.393"
+    },
+    {
+      "type": "SIAE ID",
+      "value": "75100120700"
+    },
+    {
+      "type": "SOCAN ID",
+      "value": "12142078"
+    },
+    {
+      "type": "SPA ID",
+      "value": "32571"
+    },
+    {
+      "type": "SUISA ID",
+      "value": "000015 189 24"
+    }
+  ],
+  "iswcs": [
+    "T-010.437.719-6",
+    "T-900.306.505-2"
+  ],
+  "aliases": [],
+  "relationships": [
+    {
+      "type": "lyrical quotation",
+      "direction": "backward",
+      "target_type": "work",
+      "target": "2140b1b8-d65a-4fa2-a5b4-797f85b46fac",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "writer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "4d5447d7-c61c-4120-ba1b-d7f471d385b9",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "writer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "ba550d0e-adac-4864-b88b-407cab5e76af",
+      "attributes": [],
+      "begin": "1966-03",
+      "end": "1966-03",
+      "ended": true
+    }
+  ]
+}

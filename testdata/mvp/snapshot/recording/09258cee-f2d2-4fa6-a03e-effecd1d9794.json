@@ -1,0 +1,53 @@
+{
+  "mbid": "09258cee-f2d2-4fa6-a03e-effecd1d9794",
+  "name": "Trois Études de Concert Nr. 2 „La leggierezza“",
+  "length_ms": 269000,
+  "video": false,
+  "artist_credit": [
+    {
+      "artist": "06b6282e-812f-48b6-b14e-4a75de493fc9",
+      "name": "Solomon",
+      "join_phrase": ""
+    }
+  ],
+  "relationships": [
+    {
+      "type": "instrument",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "06b6282e-812f-48b6-b14e-4a75de493fc9",
+      "attributes": [
+        {
+          "name": "piano"
+        }
+      ],
+      "begin": "1930-07-17",
+      "end": "1930-07-17",
+      "ended": true
+    },
+    {
+      "type": "instrument",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "06b6282e-812f-48b6-b14e-4a75de493fc9",
+      "attributes": [
+        {
+          "name": "piano"
+        }
+      ],
+      "begin": "1929-11-21",
+      "end": "1929-11-21",
+      "ended": true
+    },
+    {
+      "type": "performance",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "5fa00411-288d-36da-b1f5-f6ed08d64b5a",
+      "attributes": [],
+      "begin": "1929-11-21",
+      "end": "1930-07-17",
+      "ended": true
+    }
+  ]
+}

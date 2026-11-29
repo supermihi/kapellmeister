@@ -1,0 +1,27 @@
+{
+  "mbid": "38d89294-0f34-40af-93ad-c1dd6b7a60b6",
+  "name": "Bad Seeds (live)",
+  "length_ms": 123666,
+  "video": false,
+  "artist_credit": [
+    {
+      "artist": "449e44cb-bcae-4c48-a1af-5d8df0f81456",
+      "name": "Beat Happening",
+      "join_phrase": ""
+    }
+  ],
+  "relationships": [
+    {
+      "type": "performance",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "c179c4ab-bb31-3f14-b4ee-4d17cb60945d",
+      "attributes": [
+        {
+          "name": "live"
+        }
+      ],
+      "ended": false
+    }
+  ]
+}

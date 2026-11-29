@@ -1,0 +1,133 @@
+{
+  "mbid": "aecd9670-5296-3ac9-9eef-a808bb8d29a3",
+  "name": "10 Preludes, op. 23: No. 5 in G minor: Alla marcia",
+  "languages": [
+    "zxx"
+  ],
+  "attributes": [
+    {
+      "type": "Key",
+      "value": "G minor"
+    }
+  ],
+  "iswcs": [],
+  "aliases": [
+    {
+      "name": "Prelude No. 5 in G minor, Op. 23",
+      "sort_name": "Prelude No. 5 in G minor, Op. 23",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Prelude in G minor, Op. 23 No. 5",
+      "sort_name": "Prelude in G minor, Op. 23 No. 5",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Prelude in G minor, Op. 23, No. 5",
+      "sort_name": "Prelude in G minor, Op. 23, No. 5",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Prelude in G minor, Op. 23/5",
+      "sort_name": "Prelude in G minor, Op. 23/5",
+      "primary": false,
+      "ended": false
+    }
+  ],
+  "relationships": [
+    {
+      "type": "arrangement",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "18bb569c-ac25-4c0f-a1b3-112510756d4e",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "arrangement",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "48c48c99-9715-4be4-a44f-3218201ca441",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "arrangement",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "701de990-0f26-440c-a499-84362d1bde98",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "arrangement",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "79f2ab7a-394b-4fde-abce-75d3cef0e94b",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "arrangement",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "cf26c532-7629-4d04-bc9f-dc7fd5ac9481",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "arrangement",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "ea0909a4-41ec-4ee3-9195-a0fefad17fa2",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "arrangement",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "f0c6aa55-dfb8-4a27-9222-d86e5d34ea7c",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "composer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "44b16e44-da77-4580-b851-0d765904573e",
+      "attributes": [],
+      "begin": "1901",
+      "end": "1901",
+      "ended": true
+    },
+    {
+      "type": "musical quotation",
+      "direction": "backward",
+      "target_type": "work",
+      "target": "cf523dd8-ea70-42ec-b8dc-1748381ab61a",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "orchestration",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "021ee84b-2453-4a42-8cef-986d36d4b245",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "parts",
+      "direction": "backward",
+      "target_type": "work",
+      "target": "820e42e0-a3ea-4d23-981b-16e20ccd87e9",
+      "attributes": [],
+      "ended": false,
+      "link_order": 5
+    }
+  ]
+}

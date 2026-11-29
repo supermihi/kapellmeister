@@ -1,0 +1,98 @@
+{
+  "mbid": "e2619551-b46a-3317-be41-a9fb2041f194",
+  "name": "Kreisleriana, op. 16: VIII. Schnell und spielend",
+  "languages": [
+    "zxx"
+  ],
+  "attributes": [],
+  "iswcs": [],
+  "aliases": [
+    {
+      "name": "KREISLERIANA, Op.16, VIII. Vivace e scherzand",
+      "sort_name": "KREISLERIANA, Op.16, VIII. Vivace e scherzand",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Kreisleriana, Op. 16 No. 8: Schnell und spielend",
+      "sort_name": "Kreisleriana, Op. 16 No. 8: Schnell und spielend",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Kreisleriana, Op. 16 No. 8: Schnell und spielend. Vivace e scherzando",
+      "sort_name": "Kreisleriana, Op. 16 No. 8: Schnell und spielend. Vivace e scherzando",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Kreisleriana, Op. 16 Nr. 8: Schnell und spielend",
+      "sort_name": "Kreisleriana, Op. 16 Nr. 8: Schnell und spielend",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Kreisleriana, Op. 16: Schnell und spielend",
+      "sort_name": "Kreisleriana, Op. 16: Schnell und spielend",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Kreisleriana, Op. 16: VIII. Rapide et comme en jouant",
+      "sort_name": "Kreisleriana, Op. 16: VIII. Rapide et comme en jouant",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Kreisleriana, Op. 16: VIII. Schnell Und Spielend",
+      "sort_name": "Kreisleriana, Op. 16: VIII. Schnell Und Spielend",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Kreisleriana, Op. 16: VIII. Schnell und spielend (Vivace e Scherzando)",
+      "sort_name": "Kreisleriana, Op. 16: VIII. Schnell und spielend (Vivace e Scherzando)",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Kreisleriana, Op. 16: VIII. Schnell und spielend. Vivace e scherzano",
+      "sort_name": "Kreisleriana, Op. 16: VIII. Schnell und spielend. Vivace e scherzano",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Kreisleriana, Op. 16: VIII. Vivace e scherzando",
+      "sort_name": "Kreisleriana, Op. 16: VIII. Vivace e scherzando",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "クライスレリアーナ作品16～弟8曲ヴィヴァーチェ・エ・スケルツァンド",
+      "sort_name": "クライスレリアーナ作品16～弟8曲ヴィヴァーチェ・エ・スケルツァンド",
+      "primary": false,
+      "ended": false
+    }
+  ],
+  "relationships": [
+    {
+      "type": "composer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "3cd3882c-00f8-4362-a0c2-ad89ed248533",
+      "attributes": [],
+      "begin": "1838-04",
+      "end": "1838-04",
+      "ended": true
+    },
+    {
+      "type": "parts",
+      "direction": "backward",
+      "target_type": "work",
+      "target": "103b79e5-1115-464b-9d71-834aee584633",
+      "attributes": [],
+      "ended": false,
+      "link_order": 8
+    }
+  ]
+}

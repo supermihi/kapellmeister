@@ -1,0 +1,96 @@
+{
+  "mbid": "5f7fc222-b46f-403d-9c10-5029bdca6220",
+  "name": "Concerto for Piano no. 9 in E-flat major, K. 271 \"Jeunehomme\": I. Allegro",
+  "length_ms": 639720,
+  "video": false,
+  "artist_credit": [
+    {
+      "artist": "4a37c64f-4151-4c4b-ab69-a58450f9967e",
+      "name": "Alfred Brendel",
+      "join_phrase": ", "
+    },
+    {
+      "artist": "068632ae-2db3-4817-be30-f035fdc2478b",
+      "name": "Scottish Chamber Orchestra",
+      "join_phrase": ", "
+    },
+    {
+      "artist": "69a7d073-869e-4af2-a58b-a62fe34454d6",
+      "name": "Charles Mackerras",
+      "join_phrase": ""
+    }
+  ],
+  "relationships": [
+    {
+      "type": "balance",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "ef874832-019f-4ea9-9832-1a44779e99ba",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "conductor",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "69a7d073-869e-4af2-a58b-a62fe34454d6",
+      "attributes": [],
+      "begin": "2001-07-03",
+      "end": "2001-07-06",
+      "ended": true
+    },
+    {
+      "type": "instrument",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "4a37c64f-4151-4c4b-ab69-a58450f9967e",
+      "attributes": [
+        {
+          "name": "piano"
+        },
+        {
+          "name": "solo"
+        }
+      ],
+      "begin": "2001-07-03",
+      "end": "2001-07-06",
+      "ended": true
+    },
+    {
+      "type": "performance",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "ba2dd89e-e065-3d33-a866-65e7e1d4f235",
+      "attributes": [],
+      "begin": "2001-07-03",
+      "end": "2001-07-06",
+      "ended": true
+    },
+    {
+      "type": "performing orchestra",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "068632ae-2db3-4817-be30-f035fdc2478b",
+      "attributes": [],
+      "begin": "2001-07-03",
+      "end": "2001-07-06",
+      "ended": true
+    },
+    {
+      "type": "producer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "0a200099-db2e-41c2-8948-4bfc6eff46b1",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "recording",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "50f8df51-b22c-4f5f-a75e-41eda86c1842",
+      "attributes": [],
+      "ended": false
+    }
+  ]
+}

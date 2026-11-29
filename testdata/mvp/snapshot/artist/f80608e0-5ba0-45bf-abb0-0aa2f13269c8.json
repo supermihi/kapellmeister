@@ -1,0 +1,24 @@
+{
+  "mbid": "f80608e0-5ba0-45bf-abb0-0aa2f13269c8",
+  "name": "Orkiestra Kameralna Filharmonii Narodowej",
+  "sort_name": "Narodowej, Orkiestra Kameralna Filharmonii",
+  "type": "Orchestra",
+  "area": "Poland",
+  "ended": false,
+  "aliases": [
+    {
+      "name": "The Warsaw Philharmonic Chamber Orchestra",
+      "sort_name": "Warsaw Philharmonic Chamber Orchestra, The",
+      "locale": "en",
+      "primary": true,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "Philharmonisches Kammerorchester Warschau",
+      "sort_name": "Philharmonisches Kammerorchester Warschau",
+      "primary": false,
+      "ended": false
+    }
+  ]
+}

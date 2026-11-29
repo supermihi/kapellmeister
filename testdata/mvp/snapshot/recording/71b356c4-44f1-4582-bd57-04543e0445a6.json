@@ -1,0 +1,55 @@
+{
+  "mbid": "71b356c4-44f1-4582-bd57-04543e0445a6",
+  "name": "33 Variationen über einen Walzer von Diabelli op. 120: Var. 9 Allegro pesante e risoluto",
+  "length_ms": 118320,
+  "video": false,
+  "artist_credit": [
+    {
+      "artist": "afdfd1f3-e3c2-47e7-b861-465678a3dbc2",
+      "name": "Maurizio Pollini",
+      "join_phrase": ""
+    }
+  ],
+  "relationships": [
+    {
+      "type": "instrument",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "afdfd1f3-e3c2-47e7-b861-465678a3dbc2",
+      "attributes": [
+        {
+          "name": "piano"
+        }
+      ],
+      "begin": "1998-09",
+      "end": "1998-09",
+      "ended": true
+    },
+    {
+      "type": "performance",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "3ad34e8d-f2be-3966-81d4-39de3f60e5a8",
+      "attributes": [],
+      "begin": "1998",
+      "end": "1998",
+      "ended": true
+    },
+    {
+      "type": "producer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "693835f8-4237-4323-875e-6faa72cda0c0",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "recording",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "7e5e0c74-4259-4608-8398-161aa9da78b1",
+      "attributes": [],
+      "ended": false
+    }
+  ]
+}

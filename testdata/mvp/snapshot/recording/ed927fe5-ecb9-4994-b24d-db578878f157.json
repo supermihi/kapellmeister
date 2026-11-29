@@ -1,0 +1,39 @@
+{
+  "mbid": "ed927fe5-ecb9-4994-b24d-db578878f157",
+  "name": "Klaviersonate Nr. 31 As-dur, Op. 110: III. Adagio ma non troppo - Fuga: Allegro ma non troppo",
+  "length_ms": 646000,
+  "video": false,
+  "artist_credit": [
+    {
+      "artist": "06b6282e-812f-48b6-b14e-4a75de493fc9",
+      "name": "Solomon",
+      "join_phrase": ""
+    }
+  ],
+  "relationships": [
+    {
+      "type": "instrument",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "06b6282e-812f-48b6-b14e-4a75de493fc9",
+      "attributes": [
+        {
+          "name": "piano"
+        }
+      ],
+      "begin": "1962",
+      "end": "1962",
+      "ended": true
+    },
+    {
+      "type": "performance",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "989195d3-99b5-35f2-b296-9cc3979f14e0",
+      "attributes": [],
+      "begin": "1962",
+      "end": "1962",
+      "ended": true
+    }
+  ]
+}

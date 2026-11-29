@@ -1,0 +1,86 @@
+{
+  "mbid": "e62c1cae-c32d-3266-b16d-980edbfc4d86",
+  "name": "Kreisleriana, op. 16: VII. Sehr rasch",
+  "languages": [
+    "zxx"
+  ],
+  "attributes": [],
+  "iswcs": [],
+  "aliases": [
+    {
+      "name": "Kreisleriana, Op. 16 No. 7: Sehr rasch",
+      "sort_name": "Kreisleriana, Op. 16 No. 7: Sehr rasch",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Kreisleriana, Op. 16 No. 7: Sehr rasch. Molto presto",
+      "sort_name": "Kreisleriana, Op. 16 No. 7: Sehr rasch. Molto presto",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Kreisleriana, Op. 16 Nr. 7: Sehr rasch",
+      "sort_name": "Kreisleriana, Op. 16 Nr. 7: Sehr rasch",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Kreisleriana, Op. 16: Sehr rach",
+      "sort_name": "Kreisleriana, Op. 16: Sehr rach",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Kreisleriana, Op. 16: VII. 7 Sehr rasch (Molto Presto)",
+      "sort_name": "Kreisleriana, Op. 16: VII. 7 Sehr rasch (Molto Presto)",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Kreisleriana, Op. 16: VII. Molto presto",
+      "sort_name": "Kreisleriana, Op. 16: VII. Molto presto",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Kreisleriana, Op. 16: VII. Sehr Rasch - Noch Schneller - Etwas Langsamer",
+      "sort_name": "Kreisleriana, Op. 16: VII. Sehr Rasch - Noch Schneller - Etwas Langsamer",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Kreisleriana, Op. 16: VII. Sehr rasch. Molto presto",
+      "sort_name": "Kreisleriana, Op. 16: VII. Sehr rasch. Molto presto",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Kreisleriana, Op. 16: VII. Très rapide",
+      "sort_name": "Kreisleriana, Op. 16: VII. Très rapide",
+      "primary": false,
+      "ended": false
+    }
+  ],
+  "relationships": [
+    {
+      "type": "composer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "3cd3882c-00f8-4362-a0c2-ad89ed248533",
+      "attributes": [],
+      "begin": "1838-04",
+      "end": "1838-04",
+      "ended": true
+    },
+    {
+      "type": "parts",
+      "direction": "backward",
+      "target_type": "work",
+      "target": "103b79e5-1115-464b-9d71-834aee584633",
+      "attributes": [],
+      "ended": false,
+      "link_order": 7
+    }
+  ]
+}

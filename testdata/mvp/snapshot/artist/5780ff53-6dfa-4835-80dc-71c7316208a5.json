@@ -1,0 +1,39 @@
+{
+  "mbid": "5780ff53-6dfa-4835-80dc-71c7316208a5",
+  "name": "Doc Pomus",
+  "sort_name": "Pomus, Doc",
+  "type": "Person",
+  "gender": "Male",
+  "area": "United States",
+  "begin": "1925-06-27",
+  "end": "1991-03-14",
+  "ended": true,
+  "aliases": [
+    {
+      "name": "D. Pomus",
+      "sort_name": "Pomus, D.",
+      "locale": "en",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Jerome Felder",
+      "sort_name": "Felder, Jerome",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Jerome S. Felder",
+      "sort_name": "Felder, Jerome S.",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Jerome Solon Felder",
+      "sort_name": "Felder, Jerome Solon",
+      "primary": false,
+      "type": "Legal name",
+      "ended": false
+    }
+  ]
+}

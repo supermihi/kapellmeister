@@ -1,0 +1,327 @@
+{
+  "mbid": "e84bb55d-522e-3ec1-890a-ae64fe417f53",
+  "name": "Concerto for Piano and Orchestra no. 1 in E minor, op. 11: II. Romance. Larghetto",
+  "languages": [
+    "zxx"
+  ],
+  "attributes": [],
+  "iswcs": [],
+  "aliases": [
+    {
+      "name": "Konzert für Klavier und Orchester No. 1 in E-moll, Op. 11: II. Larghetto",
+      "sort_name": "Konzert für Klavier und Orchester No. 1 in E-moll, Op. 11: II. Larghetto",
+      "locale": "de",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Concerto pour piano et orchestre No. 1 en Mi mineur, Op. 11: II. Romanze - Larghetto",
+      "sort_name": "Concerto pour piano et orchestre No. 1 en Mi mineur, Op. 11: II. Romanze - Larghetto",
+      "locale": "fr",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Concerto pour piano et orchestre No. 1 en mi mineur, Op. 11: II. Romance - Larghetto",
+      "sort_name": "Concerto pour piano et orchestre No. 1 en mi mineur, Op. 11: II. Romance - Larghetto",
+      "locale": "fr",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "I Koncert fortepianowy e-moll op. 11: II. Romance. Larghetto",
+      "sort_name": "I Koncert fortepianowy e-moll op. 11: II. Romance. Larghetto",
+      "locale": "pl",
+      "primary": false,
+      "type": "Work name",
+      "ended": false
+    },
+    {
+      "name": "Koncert na fortepian i orkiestrę nr. 1 e-moll op. 11: II. Romance. Larghetto",
+      "sort_name": "Koncert na fortepian i orkiestrę nr. 1 e-moll op. 11: II. Romance. Larghetto",
+      "locale": "pl",
+      "primary": false,
+      "type": "Work name",
+      "ended": false
+    },
+    {
+      "name": "Concerto No. 1 for Piano & Orchestra in E minor, Op. 11: II. Romanze: Larghetto",
+      "sort_name": "Concerto No. 1 for Piano & Orchestra in E minor, Op. 11: II. Romanze: Larghetto",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Concerto No. 1 for Piano & Orchestra, Op. 11: II. Romanze: Larghetto",
+      "sort_name": "Concerto No. 1 for Piano & Orchestra, Op. 11: II. Romanze: Larghetto",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Concerto for Piano and Orchestra No. 1 in E minor, Op. 11: II. Romance - Larghetto",
+      "sort_name": "Concerto for Piano and Orchestra No. 1 in E minor, Op. 11: II. Romance - Larghetto",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Concerto for Piano and Orchestra No. 1 in E minor, Op. 11: II. Romanza. Larghetto",
+      "sort_name": "Concerto for Piano and Orchestra No. 1 in E minor, Op. 11: II. Romanza. Larghetto",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Concerto for Piano and Orchestra No. 1 in E minor, Op. 11: II. Romanze",
+      "sort_name": "Concerto for Piano and Orchestra No. 1 in E minor, Op. 11: II. Romanze",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Concerto for Piano and Orchestra No. 1 in E minor, Op. 11: II. Romanze (Larghetto)",
+      "sort_name": "Concerto for Piano and Orchestra No. 1 in E minor, Op. 11: II. Romanze (Larghetto)",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Concerto para Piano e Orquestra No. 1 em Mi menor op. 11: II. Romanza. Larghetto",
+      "sort_name": "Concerto para Piano e Orquestra No. 1 em Mi menor op. 11: II. Romanza. Larghetto",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Concerto para piano e orquestra No. 1 em mi menor, Op. 11: II. Romance: Larghetto",
+      "sort_name": "Concerto para piano e orquestra No. 1 em mi menor, Op. 11: II. Romance: Larghetto",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Concerto per pianoforte e orchestra in mi minore No. 1, Op. 11: Romanza. Larghetto",
+      "sort_name": "Concerto per pianoforte e orchestra in mi minore No. 1, Op. 11: Romanza. Larghetto",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Klavierkonzert No. 1 Op. 11 in E-Moll: II. Romanze. Larghetto",
+      "sort_name": "Klavierkonzert No. 1 Op. 11 in E-Moll: II. Romanze. Larghetto",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Klavierkonzert Nr. 1 e-Moll, Op. 11: II. Romanze. Larghetto",
+      "sort_name": "Klavierkonzert Nr. 1 e-Moll, Op. 11: II. Romanze. Larghetto",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Klavierkonzert Nr. 1 e-Moll, Op. 11: II. Romanze. Larghetto. Rondo. Vivace",
+      "sort_name": "Klavierkonzert Nr. 1 e-Moll, Op. 11: II. Romanze. Larghetto. Rondo. Vivace",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Klavierkonzert Nr. 1: Romanze: Larghetto",
+      "sort_name": "Klavierkonzert Nr. 1: Romanze: Larghetto",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Piano Concerto No. 1 in E minor, Op. 11: II. Allegro maestoso: Romanze / Larghetto",
+      "sort_name": "Piano Concerto No. 1 in E minor, Op. 11: II. Allegro maestoso: Romanze / Larghetto",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Piano Concerto No. 1 in E minor, Op. 11: II. Romance",
+      "sort_name": "Piano Concerto No. 1 in E minor, Op. 11: II. Romance",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Piano Concerto No. 1 in E minor, Op. 11: II. Romance",
+      "sort_name": "Piano Concerto No. 1 in E minor, Op. 11: II. Romance",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Piano Concerto No. 1 in E minor, Op. 11: II. Romance (Larghetto)",
+      "sort_name": "Piano Concerto No. 1 in E minor, Op. 11: II. Romance (Larghetto)",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Piano Concerto No. 1 in E minor, Op. 11: II. Romance - Larghetto",
+      "sort_name": "Piano Concerto No. 1 in E minor, Op. 11: II. Romance - Larghetto",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Piano Concerto No. 1 in E minor, Op. 11: II. Romance - Larghetto",
+      "sort_name": "Piano Concerto No. 1 in E minor, Op. 11: II. Romance - Larghetto",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Piano Concerto No. 1 in E minor, Op. 11: II. Romance - Larghetto",
+      "sort_name": "Piano Concerto No. 1 in E minor, Op. 11: II. Romance - Larghetto",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Piano Concerto No. 1 in E minor, Op. 11: II. Romance, Larghetto",
+      "sort_name": "Piano Concerto No. 1 in E minor, Op. 11: II. Romance, Larghetto",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Piano Concerto No. 1 in E minor, Op. 11: II. Romance. Larghetto",
+      "sort_name": "Piano Concerto No. 1 in E minor, Op. 11: II. Romance. Larghetto",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Piano Concerto No. 1 in E minor, Op. 11: II. Romance: Larghetto",
+      "sort_name": "Piano Concerto No. 1 in E minor, Op. 11: II. Romance: Larghetto",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Piano Concerto No. 1 in E minor, Op. 11: II. Romanza. Largehetto",
+      "sort_name": "Piano Concerto No. 1 in E minor, Op. 11: II. Romanza. Largehetto",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Piano Concerto No. 1 in E minor, Op. 11: II. Romanza. Larghetto",
+      "sort_name": "Piano Concerto No. 1 in E minor, Op. 11: II. Romanza. Larghetto",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Piano Concerto No. 1 in E minor, Op. 11: II. Romanze",
+      "sort_name": "Piano Concerto No. 1 in E minor, Op. 11: II. Romanze",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Piano Concerto No. 1 in E minor, Op. 11: II. Romanze. Larghetto",
+      "sort_name": "Piano Concerto No. 1 in E minor, Op. 11: II. Romanze. Larghetto",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Piano Concerto No. 1 in E minor, Op. 11: II. Romanze: Larghetto",
+      "sort_name": "Piano Concerto No. 1 in E minor, Op. 11: II. Romanze: Larghetto",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Piano Concerto No. 1 in E minor, Op. 11: Romance (Larghetto)",
+      "sort_name": "Piano Concerto No. 1 in E minor, Op. 11: Romance (Larghetto)",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Piano Concerto No. 1, Op. 11: II. Larghetto",
+      "sort_name": "Piano Concerto No. 1, Op. 11: II. Larghetto",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Piano Concerto No. 1, Op. 11: II. Romance - Larghetto",
+      "sort_name": "Piano Concerto No. 1, Op. 11: II. Romance - Larghetto",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Piano Concerto No. 1, Op. 11: II. Romance - Larghetto",
+      "sort_name": "Piano Concerto No. 1, Op. 11: II. Romance - Larghetto",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Piano Concerto No. 1, Op. 11: II. Romanze (Larghetto)",
+      "sort_name": "Piano Concerto No. 1, Op. 11: II. Romanze (Larghetto)",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Piano Concerto No. 1, Op. 11: II. Romanze - Larghetto",
+      "sort_name": "Piano Concerto No. 1, Op. 11: II. Romanze - Larghetto",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Piano Concerto No. 1, Op. 11: II. Romanze. Larghetto",
+      "sort_name": "Piano Concerto No. 1, Op. 11: II. Romanze. Larghetto",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Piano concerto N°1 - MI mineur, op.11 / 2ème mouvement",
+      "sort_name": "Piano concerto N°1 - MI mineur, op.11 / 2ème mouvement",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Romanze, from Piano Concerto No. 1, Op. 11",
+      "sort_name": "Romanze, from Piano Concerto No. 1, Op. 11",
+      "primary": false,
+      "ended": false
+    }
+  ],
+  "relationships": [
+    {
+      "type": "arrangement",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "119a9dc4-ce14-4d1f-903e-34376982672b",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "arrangement",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "65b162c8-f279-4b40-9167-164c11b67f11",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "arrangement",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "b6f286f9-7863-44b3-9ab8-cac7ea94830d",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "arrangement",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "e91426b8-be78-4461-8e9b-03fae70df503",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "composer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "09ff1fe8-d61c-4b98-bb82-18487c74d7b7",
+      "attributes": [],
+      "begin": "1830-04",
+      "end": "1830-09",
+      "ended": true
+    },
+    {
+      "type": "parts",
+      "direction": "backward",
+      "target_type": "work",
+      "target": "5f7ded0a-9869-38e5-a9fd-8612919f1a94",
+      "attributes": [
+        {
+          "name": "movement"
+        }
+      ],
+      "ended": false,
+      "link_order": 2
+    }
+  ]
+}

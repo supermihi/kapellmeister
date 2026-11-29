@@ -1,0 +1,20 @@
+{
+  "mbid": "3f114714-880f-46d7-8240-c873b4d3f3b6",
+  "name": "Klaus Voormann",
+  "sort_name": "Voormann, Klaus",
+  "type": "Person",
+  "gender": "Male",
+  "area": "Germany",
+  "begin": "1938-04-29",
+  "ended": false,
+  "aliases": [
+    {
+      "name": "Клаус Вурманн",
+      "sort_name": "Вурманн, Клаус",
+      "locale": "ru",
+      "primary": false,
+      "type": "Artist name",
+      "ended": false
+    }
+  ]
+}

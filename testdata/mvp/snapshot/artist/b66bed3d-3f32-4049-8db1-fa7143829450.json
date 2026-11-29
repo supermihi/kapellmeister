@@ -1,0 +1,36 @@
+{
+  "mbid": "b66bed3d-3f32-4049-8db1-fa7143829450",
+  "name": "Hank Marvin",
+  "sort_name": "Marvin, Hank",
+  "comment": "lead guitarist of The Shadows, songwriter",
+  "type": "Person",
+  "gender": "Male",
+  "area": "United Kingdom",
+  "begin": "1941-10-28",
+  "ended": false,
+  "aliases": [
+    {
+      "name": "Brian Robson Rankin",
+      "sort_name": "Rankin, Brian Robson",
+      "locale": "en",
+      "primary": false,
+      "type": "Legal name",
+      "ended": false
+    },
+    {
+      "name": "Hank Marvin",
+      "sort_name": "Marvin, Hank",
+      "locale": "en",
+      "primary": true,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "Hank B. Marvin",
+      "sort_name": "Marvin, Hank B.",
+      "primary": false,
+      "type": "Artist name",
+      "ended": false
+    }
+  ]
+}

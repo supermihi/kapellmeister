@@ -1,0 +1,31 @@
+{
+  "mbid": "8766a218-44d2-4e23-a9b5-5fa6e3297f50",
+  "name": "Click Click",
+  "length_ms": 88200,
+  "video": false,
+  "artist_credit": [
+    {
+      "artist": "9727e632-c228-47f8-a7ae-398df94f00c7",
+      "name": "The Beat",
+      "join_phrase": ""
+    }
+  ],
+  "relationships": [
+    {
+      "type": "performance",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "2beee07c-4cc8-49f2-88af-6adfd623ba68",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "producer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "c5bf7c90-04da-463d-98e4-b6b12c47b8d9",
+      "attributes": [],
+      "ended": false
+    }
+  ]
+}

@@ -1,0 +1,299 @@
+{
+  "mbid": "7fc5a01f-0c35-41d7-897d-1b48481fd529",
+  "name": "Variations and Fugue on a Theme by Handel, op. 24",
+  "languages": [
+    "zxx"
+  ],
+  "attributes": [
+    {
+      "type": "Key",
+      "value": "B-flat major"
+    }
+  ],
+  "iswcs": [],
+  "aliases": [
+    {
+      "name": "Handel Variations, Op. 24",
+      "sort_name": "Handel Variations, Op. 24",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Variations and Fugue on a Theme by Handel in B-flat major, Op. 24",
+      "sort_name": "Variations and Fugue on a Theme by Handel in B-flat major, Op. 24",
+      "primary": false,
+      "ended": false
+    }
+  ],
+  "relationships": [
+    {
+      "type": "based on",
+      "direction": "backward",
+      "target_type": "work",
+      "target": "e44ee63b-5129-3d4d-92f1-267359e5b9b5",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "composer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "c70d12a2-24fe-4f83-a6e6-57d84f8efb51",
+      "attributes": [],
+      "begin": "1861",
+      "end": "1861",
+      "ended": true
+    },
+    {
+      "type": "orchestration",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "b5cbfacc-38a0-438b-b099-62b19f92cf8d",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "parts",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "0a378966-5daa-323c-9e94-9096c911bbb0",
+      "attributes": [],
+      "ended": false,
+      "link_order": 24
+    },
+    {
+      "type": "parts",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "17afa671-d1cd-3a44-a48e-65d0d4efe1e4",
+      "attributes": [],
+      "ended": false,
+      "link_order": 16
+    },
+    {
+      "type": "parts",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "231d9615-f4a9-3de2-b65a-b820f5095baa",
+      "attributes": [],
+      "ended": false,
+      "link_order": 21
+    },
+    {
+      "type": "parts",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "24f8eb26-f89c-3c30-9bb8-5bf94517b1e3",
+      "attributes": [],
+      "ended": false,
+      "link_order": 18
+    },
+    {
+      "type": "parts",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "295bacb0-554b-385a-86f0-5162f9d00dd8",
+      "attributes": [],
+      "ended": false,
+      "link_order": 15
+    },
+    {
+      "type": "parts",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "29ca445c-c8f7-3b17-9a1f-ab6839f0132d",
+      "attributes": [],
+      "ended": false,
+      "link_order": 27
+    },
+    {
+      "type": "parts",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "2e62ca14-2c40-342a-b5eb-6cd2255fe28e",
+      "attributes": [],
+      "ended": false,
+      "link_order": 2
+    },
+    {
+      "type": "parts",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "39c7aaa6-7e03-3114-99ca-47fc0a4ccd58",
+      "attributes": [],
+      "ended": false,
+      "link_order": 9
+    },
+    {
+      "type": "parts",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "5e3acf7a-c0c4-3a12-bc45-85a2484a8ea4",
+      "attributes": [],
+      "ended": false,
+      "link_order": 26
+    },
+    {
+      "type": "parts",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "6f3d3c76-5615-3b22-8d0c-a29bb26774c7",
+      "attributes": [],
+      "ended": false,
+      "link_order": 12
+    },
+    {
+      "type": "parts",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "723ed6ee-193a-3a3d-96e2-6c4c1e5fcf0d",
+      "attributes": [],
+      "ended": false,
+      "link_order": 6
+    },
+    {
+      "type": "parts",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "8379e108-2d8d-37a2-b5b1-adfe86bfbe85",
+      "attributes": [],
+      "ended": false,
+      "link_order": 25
+    },
+    {
+      "type": "parts",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "a766bfe5-275f-3f9c-8b14-470d92d6167a",
+      "attributes": [],
+      "ended": false,
+      "link_order": 3
+    },
+    {
+      "type": "parts",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "a93f76f7-5c55-3037-afca-a5e67879595d",
+      "attributes": [],
+      "ended": false,
+      "link_order": 14
+    },
+    {
+      "type": "parts",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "aec2c909-1c03-3e1c-bf2e-c773d815aabd",
+      "attributes": [],
+      "ended": false,
+      "link_order": 17
+    },
+    {
+      "type": "parts",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "b4426ef6-9895-3037-9fa8-f8d5c6d489a0",
+      "attributes": [],
+      "ended": false,
+      "link_order": 11
+    },
+    {
+      "type": "parts",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "b85ad782-0a7e-3dc7-84d3-cfe20e30f5ff",
+      "attributes": [],
+      "ended": false,
+      "link_order": 7
+    },
+    {
+      "type": "parts",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "bc169939-c728-3b94-829a-f9575ae25598",
+      "attributes": [],
+      "ended": false,
+      "link_order": 5
+    },
+    {
+      "type": "parts",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "bdc3570c-d65f-3397-a5a8-4372d731ca1c",
+      "attributes": [],
+      "ended": false,
+      "link_order": 10
+    },
+    {
+      "type": "parts",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "cda67780-4492-3599-86aa-d80296e152cb",
+      "attributes": [],
+      "ended": false,
+      "link_order": 13
+    },
+    {
+      "type": "parts",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "d639850f-8c83-38df-af91-ebfa741441fe",
+      "attributes": [],
+      "ended": false,
+      "link_order": 19
+    },
+    {
+      "type": "parts",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "d79902f4-44a0-3f77-8994-d578a1221980",
+      "attributes": [],
+      "ended": false,
+      "link_order": 22
+    },
+    {
+      "type": "parts",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "e6ebef4e-96d4-3860-954b-8ddc04ee9950",
+      "attributes": [],
+      "ended": false,
+      "link_order": 23
+    },
+    {
+      "type": "parts",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "f3d7df1e-708f-3715-a061-cde02da89bb4",
+      "attributes": [],
+      "ended": false,
+      "link_order": 1
+    },
+    {
+      "type": "parts",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "f3e0fd86-0273-362c-9d0f-0fb1b6451ee9",
+      "attributes": [],
+      "ended": false,
+      "link_order": 8
+    },
+    {
+      "type": "parts",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "f5b1bd11-847c-3fef-b937-2f46c2181353",
+      "attributes": [],
+      "ended": false,
+      "link_order": 20
+    },
+    {
+      "type": "parts",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "f5bbff50-016b-3942-980e-e8034cc4c827",
+      "attributes": [],
+      "ended": false,
+      "link_order": 4
+    }
+  ]
+}

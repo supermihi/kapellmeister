@@ -1,0 +1,59 @@
+{
+  "mbid": "48d15db5-f344-3721-9ccf-881d91a0db92",
+  "name": "Carnaval, op. 9: Intermezzo: Paganini",
+  "comment": "XVIb, often combined with XVI",
+  "languages": [
+    "zxx"
+  ],
+  "attributes": [],
+  "iswcs": [],
+  "aliases": [
+    {
+      "name": "Carnaval, Op. 9: Paganini",
+      "sort_name": "Carnaval, Op. 9: Paganini",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Carnaval, Op. 9: XVII. Paganini",
+      "sort_name": "Carnaval, Op. 9: XVII. Paganini",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Carnaval, Op. 9: XVIb Intermezzo: Paganini",
+      "sort_name": "Carnaval, Op. 9: XVIb Intermezzo: Paganini",
+      "primary": false,
+      "ended": false
+    }
+  ],
+  "relationships": [
+    {
+      "type": "arrangement",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "9be7e09b-2b0b-47aa-b106-030f2fbf6a95",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "composer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "3cd3882c-00f8-4362-a0c2-ad89ed248533",
+      "attributes": [],
+      "begin": "1834",
+      "end": "1835",
+      "ended": true
+    },
+    {
+      "type": "parts",
+      "direction": "backward",
+      "target_type": "work",
+      "target": "20cb8152-c2ad-3e20-a818-bc32624b1838",
+      "attributes": [],
+      "ended": false,
+      "link_order": 18
+    }
+  ]
+}

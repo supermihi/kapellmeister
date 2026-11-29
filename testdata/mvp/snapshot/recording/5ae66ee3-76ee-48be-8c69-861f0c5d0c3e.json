@@ -1,0 +1,31 @@
+{
+  "mbid": "5ae66ee3-76ee-48be-8c69-861f0c5d0c3e",
+  "name": "Twist & Crawl",
+  "length_ms": 154480,
+  "video": false,
+  "artist_credit": [
+    {
+      "artist": "9727e632-c228-47f8-a7ae-398df94f00c7",
+      "name": "The Beat",
+      "join_phrase": ""
+    }
+  ],
+  "relationships": [
+    {
+      "type": "performance",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "68823baf-2729-3057-8972-bbe948ddc585",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "producer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "c5bf7c90-04da-463d-98e4-b6b12c47b8d9",
+      "attributes": [],
+      "ended": false
+    }
+  ]
+}

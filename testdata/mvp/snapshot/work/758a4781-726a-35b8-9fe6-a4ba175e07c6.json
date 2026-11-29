@@ -1,0 +1,140 @@
+{
+  "mbid": "758a4781-726a-35b8-9fe6-a4ba175e07c6",
+  "name": "The End",
+  "type": "Song",
+  "languages": [
+    "eng"
+  ],
+  "attributes": [
+    {
+      "type": "AGADU ID",
+      "value": "6212220"
+    },
+    {
+      "type": "AKM ID",
+      "value": "17762201"
+    },
+    {
+      "type": "APA ID",
+      "value": "5243797"
+    },
+    {
+      "type": "APDAYC ID",
+      "value": "3260376"
+    },
+    {
+      "type": "APRA ID",
+      "value": "GW01882853"
+    },
+    {
+      "type": "ASCAP ID",
+      "value": "350059822"
+    },
+    {
+      "type": "BMI ID",
+      "value": "374639"
+    },
+    {
+      "type": "BUMA/STEMRA ID",
+      "value": "W-000239701"
+    },
+    {
+      "type": "BUMA/STEMRA ID",
+      "value": "W-001672889"
+    },
+    {
+      "type": "COMPASS ID",
+      "value": "4825118"
+    },
+    {
+      "type": "ECAD ID",
+      "value": "25019"
+    },
+    {
+      "type": "GEMA ID",
+      "value": "633481-001"
+    },
+    {
+      "type": "JASRAC ID",
+      "value": "0E0-1137-0"
+    },
+    {
+      "type": "PRS tune code",
+      "value": "39360A"
+    },
+    {
+      "type": "SABAM ID",
+      "value": "426104500"
+    },
+    {
+      "type": "SABAM ID",
+      "value": "4966000"
+    },
+    {
+      "type": "SACEM ID",
+      "value": "63 018 230 11"
+    },
+    {
+      "type": "SACM ID",
+      "value": "019627670"
+    },
+    {
+      "type": "SACVEN ID",
+      "value": "3447718"
+    },
+    {
+      "type": "SADAIC ID",
+      "value": "220240"
+    },
+    {
+      "type": "SAYCE ID",
+      "value": "1358016"
+    },
+    {
+      "type": "SAYCO ID",
+      "value": "1358016"
+    },
+    {
+      "type": "SGAE ID",
+      "value": "55.677"
+    },
+    {
+      "type": "SIAE ID",
+      "value": "75100106500"
+    },
+    {
+      "type": "SOCAN ID",
+      "value": "12123310"
+    },
+    {
+      "type": "SPA ID",
+      "value": "28761"
+    },
+    {
+      "type": "SUISA ID",
+      "value": "000087 226 93"
+    }
+  ],
+  "iswcs": [
+    "T-010.436.800-4"
+  ],
+  "aliases": [],
+  "relationships": [
+    {
+      "type": "writer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "4d5447d7-c61c-4120-ba1b-d7f471d385b9",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "writer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "ba550d0e-adac-4864-b88b-407cab5e76af",
+      "attributes": [],
+      "ended": false
+    }
+  ]
+}

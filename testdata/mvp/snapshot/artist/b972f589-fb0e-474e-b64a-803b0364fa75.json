@@ -1,0 +1,193 @@
+{
+  "mbid": "b972f589-fb0e-474e-b64a-803b0364fa75",
+  "name": "Wolfgang Amadeus Mozart",
+  "sort_name": "Mozart, Wolfgang Amadeus",
+  "comment": "classical composer",
+  "type": "Person",
+  "gender": "Male",
+  "area": "Austria",
+  "begin": "1756-01-27",
+  "end": "1791-12-05",
+  "ended": true,
+  "aliases": [
+    {
+      "name": "Wolfgang Amadeus Mozart",
+      "sort_name": "Mozart, Wolfgang Amadeus",
+      "locale": "de",
+      "primary": true,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "Mozart",
+      "sort_name": "Mozart",
+      "locale": "en",
+      "primary": false,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "W.A.Mozart",
+      "sort_name": "Mozart, W.A.",
+      "locale": "en",
+      "primary": false,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "Wolfgang Amadeus Mozart",
+      "sort_name": "Mozart, Wolfgang Amadeus",
+      "locale": "en",
+      "primary": true,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "モーツァルト",
+      "sort_name": "モーツァルト",
+      "locale": "ja",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "ヴォルフガンク・アマデウス・モーツァルト",
+      "sort_name": "ヴォルフガンク・アマデウス・モーツァルト",
+      "locale": "ja",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "볼프강 아마데우스 모짜르트",
+      "sort_name": "모짜르트",
+      "locale": "ko",
+      "primary": false,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "Volfgangs Amadejs Mocarts",
+      "sort_name": "Mocarts, Volfgangs Amadejs",
+      "locale": "lv",
+      "primary": true,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "Вольфганг Амадей Моцарт",
+      "sort_name": "Моцарт, Вольфганг Амадей",
+      "locale": "ru",
+      "primary": true,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "Johannes Chrysostomus Wolfgangus Theophilus Mozart",
+      "sort_name": "Mozart, Johannes Chrysostomus Wolfgangus Theophilus",
+      "primary": false,
+      "type": "Legal name",
+      "ended": false
+    },
+    {
+      "name": "Mosart",
+      "sort_name": "Mosart",
+      "primary": false,
+      "type": "Search hint",
+      "ended": false
+    },
+    {
+      "name": "W A Mozart",
+      "sort_name": "W A Mozart",
+      "primary": false,
+      "type": "Search hint",
+      "ended": false
+    },
+    {
+      "name": "W. A. Mozart",
+      "sort_name": "W. A. Mozart",
+      "primary": false,
+      "type": "Search hint",
+      "ended": false
+    },
+    {
+      "name": "W.A. Mozart",
+      "sort_name": "W.A. Mozart",
+      "primary": false,
+      "type": "Search hint",
+      "ended": false
+    },
+    {
+      "name": "WA Mozart",
+      "sort_name": "WA Mozart",
+      "primary": false,
+      "type": "Search hint",
+      "ended": false
+    },
+    {
+      "name": "Wolfang A. Mozart",
+      "sort_name": "Wolfang A. Mozart",
+      "primary": false,
+      "type": "Search hint",
+      "ended": false
+    },
+    {
+      "name": "Wolfang Amadeus Mozart",
+      "sort_name": "Mozart, Wolfgang Amadeus",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Wolfgan Amadeus Mozart",
+      "sort_name": "Wolfgan Amadeus Mozart",
+      "primary": false,
+      "type": "Search hint",
+      "ended": false
+    },
+    {
+      "name": "Wolfgang A. Mozart",
+      "sort_name": "Wolfgang A. Mozart",
+      "primary": false,
+      "type": "Search hint",
+      "ended": false
+    },
+    {
+      "name": "Wolfgang Amade Mozart",
+      "sort_name": "Wolfgang Amade Mozart",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Wolfgang Amadeaus Mozart",
+      "sort_name": "Wolfgang Amadeaus Mozart",
+      "primary": false,
+      "type": "Search hint",
+      "ended": false
+    },
+    {
+      "name": "Wolfgang Amadues Mozart",
+      "sort_name": "Wolfgang Amadues Mozart",
+      "primary": false,
+      "type": "Search hint",
+      "ended": false
+    },
+    {
+      "name": "Wolfgang Amedeus Mozart",
+      "sort_name": "Wolfgang Amedeus Mozart",
+      "primary": false,
+      "type": "Search hint",
+      "ended": false
+    },
+    {
+      "name": "Wolfgang Anadeus Mozart",
+      "sort_name": "Wolfgang Anadeus Mozart",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Wolfgang Armadeus Mozart",
+      "sort_name": "Wolfgang Armadeus Mozart",
+      "primary": false,
+      "type": "Search hint",
+      "ended": false
+    }
+  ]
+}

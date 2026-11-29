@@ -1,0 +1,39 @@
+{
+  "mbid": "7db98294-f3c3-4a9c-bb08-3538bca1a603",
+  "name": "Piano Sonata no. 23 in F minor, op. 57 \"Appassionata\": III. Allegro ma non troppo",
+  "length_ms": 430000,
+  "video": false,
+  "artist_credit": [
+    {
+      "artist": "3b3d28fa-caaf-46ed-a545-29558adf25ec",
+      "name": "Artur Schnabel",
+      "join_phrase": ""
+    }
+  ],
+  "relationships": [
+    {
+      "type": "instrument",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "3b3d28fa-caaf-46ed-a545-29558adf25ec",
+      "attributes": [
+        {
+          "name": "piano"
+        }
+      ],
+      "begin": "1933-04-11",
+      "end": "1933-04-11",
+      "ended": true
+    },
+    {
+      "type": "performance",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "810e6450-7e87-329d-9739-687406e80dba",
+      "attributes": [],
+      "begin": "1933-04-11",
+      "end": "1933-04-11",
+      "ended": true
+    }
+  ]
+}

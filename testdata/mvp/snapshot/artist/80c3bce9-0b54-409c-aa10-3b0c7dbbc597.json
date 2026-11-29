@@ -1,0 +1,54 @@
+{
+  "mbid": "80c3bce9-0b54-409c-aa10-3b0c7dbbc597",
+  "name": "Simon Rattle",
+  "sort_name": "Rattle, Simon",
+  "comment": "conductor",
+  "type": "Person",
+  "gender": "Male",
+  "area": "United Kingdom",
+  "begin": "1955-01-19",
+  "ended": false,
+  "aliases": [
+    {
+      "name": "Simon Denis Rattle, CBE",
+      "sort_name": "Rattle, Simon Denis",
+      "locale": "en",
+      "primary": false,
+      "type": "Legal name",
+      "begin": "1987",
+      "end": "1994",
+      "ended": true
+    },
+    {
+      "name": "Simon Rattle",
+      "sort_name": "Rattle, Simon",
+      "locale": "en",
+      "primary": true,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "Sir Simon Denis Rattle, CBE",
+      "sort_name": "Rattle, Simon Denis, Sir",
+      "locale": "en",
+      "primary": false,
+      "type": "Legal name",
+      "begin": "1994",
+      "ended": false
+    },
+    {
+      "name": "サイモン・ラトル",
+      "sort_name": "サイモン・ラトル",
+      "locale": "ja",
+      "primary": true,
+      "ended": false
+    },
+    {
+      "name": "Sir Simon Rattle",
+      "sort_name": "Rattle, Simon, Sir",
+      "primary": false,
+      "type": "Artist name",
+      "ended": false
+    }
+  ]
+}

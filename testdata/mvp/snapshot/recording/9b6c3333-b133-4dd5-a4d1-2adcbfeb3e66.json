@@ -1,0 +1,44 @@
+{
+  "mbid": "9b6c3333-b133-4dd5-a4d1-2adcbfeb3e66",
+  "name": "Humoreske in B-flat, op. 20: Innig",
+  "length_ms": 158973,
+  "video": false,
+  "artist_credit": [
+    {
+      "artist": "81269a28-c616-4e87-8942-a6f8e59b68e4",
+      "name": "Vladimir Horowitz",
+      "join_phrase": ""
+    }
+  ],
+  "relationships": [
+    {
+      "type": "instrument",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "81269a28-c616-4e87-8942-a6f8e59b68e4",
+      "target_credit": "Vladimir Horowitz",
+      "attributes": [
+        {
+          "name": "piano"
+        }
+      ],
+      "begin": "1979-04-08",
+      "end": "1979-04-22",
+      "ended": true
+    },
+    {
+      "type": "performance",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "5dbbd599-8e08-3a4e-9460-8ce980f17707",
+      "attributes": [
+        {
+          "name": "live"
+        }
+      ],
+      "begin": "1979-04-08",
+      "end": "1979-04-22",
+      "ended": true
+    }
+  ]
+}

@@ -1,0 +1,105 @@
+{
+  "mbid": "9754ccf3-f57a-4b73-9710-1e3ddcbb9d61",
+  "name": "Concerto for Piano and Orchestra no. 3 in C major, op. 26: II. Andantino",
+  "length_ms": 543000,
+  "video": false,
+  "artist_credit": [
+    {
+      "artist": "3bb8b89e-5700-4d7a-aa0b-d48f8706831d",
+      "name": "Martha Argerich",
+      "join_phrase": ", "
+    },
+    {
+      "artist": "dea28aa9-1086-4ffa-8739-0ccc759de1ce",
+      "name": "Berliner Philharmoniker",
+      "join_phrase": ", "
+    },
+    {
+      "artist": "39e84597-3e0f-4ccc-89d2-6ee1dd6fb050",
+      "name": "Claudio Abbado",
+      "join_phrase": ""
+    }
+  ],
+  "relationships": [
+    {
+      "type": "balance",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "b424c64e-7ec7-42cd-bd0d-d70ac18c9409",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "conductor",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "39e84597-3e0f-4ccc-89d2-6ee1dd6fb050",
+      "attributes": [],
+      "begin": "1967-05",
+      "end": "1967-06",
+      "ended": true
+    },
+    {
+      "type": "instrument",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "3bb8b89e-5700-4d7a-aa0b-d48f8706831d",
+      "attributes": [
+        {
+          "name": "piano"
+        }
+      ],
+      "begin": "1967-05",
+      "end": "1967-06",
+      "ended": true
+    },
+    {
+      "type": "performance",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "cdfbf7ed-2387-3d5f-809c-13bf42287af6",
+      "attributes": [],
+      "begin": "1967-06",
+      "end": "1967-06",
+      "ended": true
+    },
+    {
+      "type": "performing orchestra",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "dea28aa9-1086-4ffa-8739-0ccc759de1ce",
+      "attributes": [],
+      "begin": "1967-05",
+      "end": "1967-06",
+      "ended": true
+    },
+    {
+      "type": "producer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "38707998-cd21-48fe-830e-9aff230985f0",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "producer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "cf7fe783-d1e9-4342-ac62-6eaa8bb99b49",
+      "attributes": [
+        {
+          "name": "executive"
+        }
+      ],
+      "ended": false
+    },
+    {
+      "type": "producer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "db0f70dc-798f-4c86-91b1-d394807703c1",
+      "attributes": [],
+      "ended": false
+    }
+  ]
+}

@@ -1,0 +1,115 @@
+{
+  "mbid": "236d0d86-2e8d-3136-8ee8-9065c641558e",
+  "name": "Impromptu in A‐flat major, D. 935 no. 2. Allegretto",
+  "languages": [
+    "zxx"
+  ],
+  "attributes": [
+    {
+      "type": "Key",
+      "value": "A-flat major"
+    }
+  ],
+  "iswcs": [],
+  "aliases": [
+    {
+      "name": "4 Impromptus for Piano, D 935/Op. 142 No. 2 in A-flat major: Allegretto",
+      "sort_name": "4 Impromptus for Piano, D 935/Op. 142 No. 2 in A-flat major: Allegretto",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Impromptu No. 2 en la bémol majeur, D. 935, Op. 142",
+      "sort_name": "Impromptu No. 2 en la bémol majeur, D. 935, Op. 142",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Impromptu No. 2 in A-flat major, Op. 142 D. 935: Allegretto",
+      "sort_name": "Impromptu No. 2 in A-flat major, Op. 142 D. 935: Allegretto",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Impromptu No. 6 in A-flat major, Op. 142/2, D. 935, No. 2",
+      "sort_name": "Impromptu No. 6 in A-flat major, Op. 142/2, D. 935, No. 2",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Impromptu for Piano in A-flat major, D. 935 No. 2",
+      "sort_name": "Impromptu for Piano in A-flat major, D. 935 No. 2",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Impromptu in A-flat major, D 935 No. 2",
+      "sort_name": "Impromptu in A-flat major, D 935 No. 2",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Impromptu in A-flat major, Op. 142 No. 2",
+      "sort_name": "Impromptu in A-flat major, Op. 142 No. 2",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Impromptu in A-flat major, Op. 142, No. 2: Allegretto",
+      "sort_name": "Impromptu in A-flat major, Op. 142, No. 2: Allegretto",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Impromptus Nr. 2 in As-Dur, D 935: Allegretto",
+      "sort_name": "Impromptus Nr. 2 in As-Dur, D 935: Allegretto",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Impromptus, D 935 No. 2 As-dur: Allegretto - Trio",
+      "sort_name": "Impromptus, D 935 No. 2 As-dur: Allegretto - Trio",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Impromptus, D 935: No. 2 In A-flat major",
+      "sort_name": "Impromptus, D 935: No. 2 In A-flat major",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Impromptus, Op. 142 D. 935: No. 2 in A-flat major",
+      "sort_name": "Impromptus, Op. 142 D. 935: No. 2 in A-flat major",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Impromptus, Op. 142, D.935: No. 2 in A-flat major",
+      "sort_name": "Impromptus, Op. 142, D.935: No. 2 in A-flat major",
+      "primary": false,
+      "ended": false
+    }
+  ],
+  "relationships": [
+    {
+      "type": "composer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "f91e3a88-24ee-4563-8963-fab73d2765ed",
+      "attributes": [],
+      "begin": "1827",
+      "end": "1827",
+      "ended": true
+    },
+    {
+      "type": "parts",
+      "direction": "backward",
+      "target_type": "work",
+      "target": "b6971a84-e256-4c7c-9803-e06084a54ea0",
+      "attributes": [],
+      "ended": false,
+      "link_order": 2
+    }
+  ]
+}

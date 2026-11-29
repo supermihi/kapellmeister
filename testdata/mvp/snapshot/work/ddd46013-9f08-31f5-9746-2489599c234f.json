@@ -1,0 +1,103 @@
+{
+  "mbid": "ddd46013-9f08-31f5-9746-2489599c234f",
+  "name": "Impromptu in F minor, D. 935 no. 1. Allegro moderato",
+  "languages": [
+    "zxx"
+  ],
+  "attributes": [
+    {
+      "type": "Key",
+      "value": "F minor"
+    }
+  ],
+  "iswcs": [],
+  "aliases": [
+    {
+      "name": "4 Impromptus for Piano, D 935/Op. 142 No. 1 in F minor: Allegro moderato",
+      "sort_name": "4 Impromptus for Piano, D 935/Op. 142 No. 1 in F minor: Allegro moderato",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Impromptu No. 1 en fa mineur, D. 935, Op. 142",
+      "sort_name": "Impromptu No. 1 en fa mineur, D. 935, Op. 142",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Impromptu in F minor, D. 935 No. 1: Allegro moderato",
+      "sort_name": "Impromptu in F minor, D. 935 No. 1: Allegro moderato",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Impromptu in F minor, Op. 142 No. 1",
+      "sort_name": "Impromptu in F minor, Op. 142 No. 1",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Impromptu in F minor, Op. 142 No. 1: Allegro moderato",
+      "sort_name": "Impromptu in F minor, Op. 142 No. 1: Allegro moderato",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Impromptu in F-minor, D 935 No. 1",
+      "sort_name": "Impromptu in F-minor, D 935 No. 1",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Impromptus Nr. 1 in f-Moll, D 935: Allegro moderato",
+      "sort_name": "Impromptus Nr. 1 in f-Moll, D 935: Allegro moderato",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Impromptus, D 935 No. 1 f-moll: Allegro moderato",
+      "sort_name": "Impromptus, D 935 No. 1 f-moll: Allegro moderato",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Impromptus, D 935: No. 1 In F minor",
+      "sort_name": "Impromptus, D 935: No. 1 In F minor",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Impromptus, Op. 142 D. 935: No. 1 in F minor",
+      "sort_name": "Impromptus, Op. 142 D. 935: No. 1 in F minor",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Impromptus, Op. 142, D.935: No. 1 in F minor",
+      "sort_name": "Impromptus, Op. 142, D.935: No. 1 in F minor",
+      "primary": false,
+      "ended": false
+    }
+  ],
+  "relationships": [
+    {
+      "type": "composer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "f91e3a88-24ee-4563-8963-fab73d2765ed",
+      "attributes": [],
+      "begin": "1827",
+      "end": "1827",
+      "ended": true
+    },
+    {
+      "type": "parts",
+      "direction": "backward",
+      "target_type": "work",
+      "target": "b6971a84-e256-4c7c-9803-e06084a54ea0",
+      "attributes": [],
+      "ended": false,
+      "link_order": 1
+    }
+  ]
+}

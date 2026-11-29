@@ -1,0 +1,109 @@
+{
+  "mbid": "d86341be-882c-48ee-9564-0e0911213af9",
+  "name": "Klavierkonzert Nr. 4 G-dur, Op. 58: II. Andante con moto",
+  "length_ms": 303000,
+  "video": false,
+  "artist_credit": [
+    {
+      "artist": "4a37c64f-4151-4c4b-ab69-a58450f9967e",
+      "name": "Alfred Brendel",
+      "join_phrase": ", "
+    },
+    {
+      "artist": "d770374d-05e9-4ed3-a068-3fbd4e6e4dd6",
+      "name": "Wiener Philharmoniker",
+      "join_phrase": ", "
+    },
+    {
+      "artist": "80c3bce9-0b54-409c-aa10-3b0c7dbbc597",
+      "name": "Sir Simon Rattle",
+      "join_phrase": ""
+    }
+  ],
+  "relationships": [
+    {
+      "type": "artists and repertoire",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "f194ec64-860a-4222-a3d9-046de47a65b9",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "balance",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "8ff215bb-e874-4724-a891-2574f5c4cb69",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "conductor",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "80c3bce9-0b54-409c-aa10-3b0c7dbbc597",
+      "attributes": [],
+      "begin": "1997-12",
+      "end": "1997-12",
+      "ended": true
+    },
+    {
+      "type": "instrument",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "4a37c64f-4151-4c4b-ab69-a58450f9967e",
+      "attributes": [
+        {
+          "name": "piano"
+        }
+      ],
+      "begin": "1997-12",
+      "end": "1997-12",
+      "ended": true
+    },
+    {
+      "type": "performance",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "5877ea7b-5fb6-3536-b1be-1615185cbe43",
+      "attributes": [],
+      "begin": "1997-12",
+      "end": "1997-12",
+      "ended": true
+    },
+    {
+      "type": "performing orchestra",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "d770374d-05e9-4ed3-a068-3fbd4e6e4dd6",
+      "attributes": [],
+      "begin": "1997-12",
+      "end": "1997-12",
+      "ended": true
+    },
+    {
+      "type": "producer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "0a200099-db2e-41c2-8948-4bfc6eff46b1",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "recording",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "4e11f604-8030-4fa2-9ea9-f42989bc7b1e",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "recording",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "904ec849-bd38-48a4-b5bd-21bd10776f2d",
+      "attributes": [],
+      "ended": false
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "mbid": "69a7d073-869e-4af2-a58b-a62fe34454d6",
+  "name": "Charles Mackerras",
+  "sort_name": "Mackerras, Charles",
+  "comment": "Australian conductor",
+  "type": "Person",
+  "gender": "Male",
+  "area": "Australia",
+  "begin": "1925-11-17",
+  "end": "2010-07-14",
+  "ended": true,
+  "aliases": [
+    {
+      "name": "Charles Mackeras",
+      "sort_name": "Charles Mackeras",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Sir Charles Mackerras",
+      "sort_name": "Mackerras, Sir Charles",
+      "primary": false,
+      "ended": false
+    }
+  ]
+}

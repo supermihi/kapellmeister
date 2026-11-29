@@ -1,0 +1,285 @@
+{
+  "mbid": "810e6450-7e87-329d-9739-687406e80dba",
+  "name": "Sonata for Piano no. 23 in F minor, op. 57 “Appassionata”: III. Allegro ma non troppo",
+  "languages": [
+    "zxx"
+  ],
+  "attributes": [
+    {
+      "type": "JASRAC ID",
+      "value": "0Q3-7479-1"
+    }
+  ],
+  "iswcs": [],
+  "aliases": [
+    {
+      "name": "Klaviersonate No. 23 f-moll, Op. 57 \"Appassionata\": III. Allegro ma non troppo",
+      "sort_name": "Klaviersonate No. 23 f-moll, Op. 57 \"Appassionata\": III. Allegro ma non troppo",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Klaviersonate Nr. 23 f-Moll, Op. 57 \"Appassionata\": III. Allegro ma non troppo - Presto",
+      "sort_name": "Klaviersonate Nr. 23 f-Moll, Op. 57 \"Appassionata\": III. Allegro ma non troppo - Presto",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Klaviersonate Nr. 23 f-Moll, Op. 57 \"Appassionata\": III. Allegro ma non troppo – Presto",
+      "sort_name": "Klaviersonate Nr. 23 f-Moll, Op. 57 \"Appassionata\": III. Allegro ma non troppo – Presto",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Klaviersonate Nr. 23 f-Moll, Op. 57 \"Appassionata\": III. Allegro, ma non troppo - Presto",
+      "sort_name": "Klaviersonate Nr. 23 f-Moll, Op. 57 \"Appassionata\": III. Allegro, ma non troppo - Presto",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Piano Sonata No. 23 in F minor, Op. 57 \"Appassionata\": III. Allegro ma non troppo",
+      "sort_name": "Piano Sonata No. 23 in F minor, Op. 57 \"Appassionata\": III. Allegro ma non troppo",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Piano Sonata No. 23 in F minor, Op. 57 \"Appassionata\": III. Allegro ma non troppo - Presto",
+      "sort_name": "Piano Sonata No. 23 in F minor, Op. 57 \"Appassionata\": III. Allegro ma non troppo - Presto",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Piano Sonata No. 23 in F minor, Op. 57 \"Appassionata\": III. Allegro ma non troppo – Presto",
+      "sort_name": "Piano Sonata No. 23 in F minor, Op. 57 \"Appassionata\": III. Allegro ma non troppo – Presto",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Piano Sonata No. 23 in F minor, Op. 57 \"Appassionata\": III. Allegro ma non troppo. Presto",
+      "sort_name": "Piano Sonata No. 23 in F minor, Op. 57 \"Appassionata\": III. Allegro ma non troppo. Presto",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Piano Sonata No. 23 in F minor, Op. 57 \"Appassionata\": III. Allegro, ma non troppo",
+      "sort_name": "Piano Sonata No. 23 in F minor, Op. 57 \"Appassionata\": III. Allegro, ma non troppo",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Piano Sonata No. 23 in F minor, Op. 57 \"Appassionata\": III. Allegro, ma non troppo - Presto",
+      "sort_name": "Piano Sonata No. 23 in F minor, Op. 57 \"Appassionata\": III. Allegro, ma non troppo - Presto",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Piano Sonata No. 23 in F minor, Op. 57 \"Appassionata\": III. Allegro, ma non troppo. Presto",
+      "sort_name": "Piano Sonata No. 23 in F minor, Op. 57 \"Appassionata\": III. Allegro, ma non troppo. Presto",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Piano Sonata No. 23 in F minor, Op. 57 \"Appassionata\": III. Andante con moto –",
+      "sort_name": "Piano Sonata No. 23 in F minor, Op. 57 \"Appassionata\": III. Andante con moto –",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Piano Sonata No. 23 in F minor, Op. 57 \"Appassionata\": III. Presto. Allegro ma non troppo",
+      "sort_name": "Piano Sonata No. 23 in F minor, Op. 57 \"Appassionata\": III. Presto. Allegro ma non troppo",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Piano Sonata No. 23 in F minor, Op. 57 \"Áppassionata\": III. Allegro ma non troppo - Presto",
+      "sort_name": "Piano Sonata No. 23 in F minor, Op. 57 \"Áppassionata\": III. Allegro ma non troppo - Presto",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Piano Sonata No. 23 in F minor, Op. 57: III. Allegro ma non troppo – Presto",
+      "sort_name": "Piano Sonata No. 23 in F minor, Op. 57: III. Allegro ma non troppo – Presto",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Piano Sonata No. 23, Op. 57 \"Appassionata\": III. Allegro ma non troppo",
+      "sort_name": "Piano Sonata No. 23, Op. 57 \"Appassionata\": III. Allegro ma non troppo",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Sonata No. 23 in F minor, Op. 57 \"Appassionata\": III. Allegro ma non troppo",
+      "sort_name": "Sonata No. 23 in F minor, Op. 57 \"Appassionata\": III. Allegro ma non troppo",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Sonata No. 23 in F minor, Op. 57 \"Appassionata\": III. Allegro ma non troppo - Presto",
+      "sort_name": "Sonata No. 23 in F minor, Op. 57 \"Appassionata\": III. Allegro ma non troppo - Presto",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Sonata No. 23 in F minor, Op. 57 \"Appassionata\": III. Allegro ma non troppo – Presto",
+      "sort_name": "Sonata No. 23 in F minor, Op. 57 \"Appassionata\": III. Allegro ma non troppo – Presto",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Sonata No. 23 in F minor, Op. 57 \"Appassionata\": III. Allegro ma non troppo. Presto",
+      "sort_name": "Sonata No. 23 in F minor, Op. 57 \"Appassionata\": III. Allegro ma non troppo. Presto",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Sonata No. 23 in F minor, Op. 57: III. Allegro, ma non troppo. Presto",
+      "sort_name": "Sonata No. 23 in F minor, Op. 57: III. Allegro, ma non troppo. Presto",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Sonata No. 23, Op. 57 \"Appassionata\": III. Allegro ma non troppo",
+      "sort_name": "Sonata No. 23, Op. 57 \"Appassionata\": III. Allegro ma non troppo",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Sonata for Piano No. 23 in F minor, Op. 57 \"Appassionata\": III. Allegro ma non troppo - Presto",
+      "sort_name": "Sonata for Piano No. 23 in F minor, Op. 57 \"Appassionata\": III. Allegro ma non troppo - Presto",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Sonata for Piano No. 23 in F minor, Op. 57 \"Appassionata\": III. Allegro ma non troppo. Presto",
+      "sort_name": "Sonata for Piano No. 23 in F minor, Op. 57 \"Appassionata\": III. Allegro ma non troppo. Presto",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Sonata for Piano No. 23 in F minor, Op. 57 \"Appassionata\": III. Allegro, ma non troppo",
+      "sort_name": "Sonata for Piano No. 23 in F minor, Op. 57 \"Appassionata\": III. Allegro, ma non troppo",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Sonata for Piano No. 23 in F minor, Op. 57 \"Appassionata\": III. Allegro, ma non troppo - Presto",
+      "sort_name": "Sonata for Piano No. 23 in F minor, Op. 57 \"Appassionata\": III. Allegro, ma non troppo - Presto",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Sonata in F minor, Op. 57 \"Appassionata\": III. Allegro ma non troppo",
+      "sort_name": "Sonata in F minor, Op. 57 \"Appassionata\": III. Allegro ma non troppo",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Sonata in F minor, Op. 57 \"Appassionata\": III. Allegro ma non troppo - Presto",
+      "sort_name": "Sonata in F minor, Op. 57 \"Appassionata\": III. Allegro ma non troppo - Presto",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Sonata per pianoforte No. 23 in fa minore, Op. 57 \"Appassionata\": III. Allegro ma non troppo",
+      "sort_name": "Sonata per pianoforte No. 23 in fa minore, Op. 57 \"Appassionata\": III. Allegro ma non troppo",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Sonata per pianoforte in fa minore, Op. 57 \"Appassionata\": III. Allegro ma non troppo",
+      "sort_name": "Sonata per pianoforte in fa minore, Op. 57 \"Appassionata\": III. Allegro ma non troppo",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Sonate No. 23 F-moll, Op. 57 \"Appassionata\": III. Allegro ma non troppo",
+      "sort_name": "Sonate No. 23 F-moll, Op. 57 \"Appassionata\": III. Allegro ma non troppo",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Sonate No. 23 en Fa mineur, Op. 57 \"Appassionata\": III. Allegro ma non troppo - Presto",
+      "sort_name": "Sonate No. 23 en Fa mineur, Op. 57 \"Appassionata\": III. Allegro ma non troppo - Presto",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Sonate No. 23, Op. 57: III. Allegro ma non troppo",
+      "sort_name": "Sonate No. 23, Op. 57: III. Allegro ma non troppo",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Sonate Nr. 23 f-Moll, Op. 57 \"Appassionata\": III. Allegro ma non troppo",
+      "sort_name": "Sonate Nr. 23 f-Moll, Op. 57 \"Appassionata\": III. Allegro ma non troppo",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Sonate für Klavier Nr. 23 in f-Moll, Op. 57 \"Appassionata\": III. Allegro ma non troppo",
+      "sort_name": "Sonate für Klavier Nr. 23 in f-Moll, Op. 57 \"Appassionata\": III. Allegro ma non troppo",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Sonate pour piano No. 23 en Fa mineur, Op. 57 \"Appassionata\": III. Allegro ma non troppo",
+      "sort_name": "Sonate pour piano No. 23 en Fa mineur, Op. 57 \"Appassionata\": III. Allegro ma non troppo",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Sonate pour piano No. 23 en Fa mineur, Op. 57 « Appassionata »: III. Allegro ma non troppo - Presto",
+      "sort_name": "Sonate pour piano No. 23 en Fa mineur, Op. 57 « Appassionata »: III. Allegro ma non troppo - Presto",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Sonate pour piano No. 23, Op. 57 \"Appassionata\": III. Allegro ma non troppo",
+      "sort_name": "Sonate pour piano No. 23, Op. 57 \"Appassionata\": III. Allegro ma non troppo",
+      "primary": false,
+      "ended": false
+    }
+  ],
+  "relationships": [
+    {
+      "type": "arrangement",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "11646cfe-9ebb-4416-97a4-a2df83df79de",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "composer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "1f9df192-a621-4f54-8850-2c5373b7eac9",
+      "attributes": [],
+      "begin": "1804",
+      "end": "1806",
+      "ended": true
+    },
+    {
+      "type": "musical quotation",
+      "direction": "backward",
+      "target_type": "work",
+      "target": "cf523dd8-ea70-42ec-b8dc-1748381ab61a",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "parts",
+      "direction": "backward",
+      "target_type": "work",
+      "target": "88a8eaa9-d07b-3b9b-b284-72289e2eeb43",
+      "attributes": [
+        {
+          "name": "movement"
+        }
+      ],
+      "ended": false,
+      "link_order": 3
+    }
+  ]
+}

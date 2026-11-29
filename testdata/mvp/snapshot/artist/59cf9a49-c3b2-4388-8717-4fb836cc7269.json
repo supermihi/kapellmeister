@@ -1,0 +1,87 @@
+{
+  "mbid": "59cf9a49-c3b2-4388-8717-4fb836cc7269",
+  "name": "Symphonieorchester des Bayerischen Rundfunks",
+  "sort_name": "Symphonieorchester des Bayerischen Rundfunks",
+  "type": "Orchestra",
+  "area": "Germany",
+  "begin": "1949",
+  "ended": false,
+  "aliases": [
+    {
+      "name": "Symphonie-Orchester des Bayerischen Rundfunks",
+      "sort_name": "Symphonie-Orchester des Bayerischen Rundfunks",
+      "locale": "de",
+      "primary": true,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "Bavarian Radio Symphony Orchestra",
+      "sort_name": "Bavarian Radio Symphony Orchestra",
+      "locale": "en",
+      "primary": true,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "Orquesta Sinfónica de la Radio Bávara",
+      "sort_name": "Orquesta Sinfónica de la Radio Bávara",
+      "locale": "es",
+      "primary": false,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "Orquesta Sinfónica de la Radio de Baviera",
+      "sort_name": "Orquesta Sinfónica de la Radio de Baviera",
+      "locale": "es",
+      "primary": true,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "BRSO",
+      "sort_name": "BRSO",
+      "primary": false,
+      "type": "Search hint",
+      "ended": false
+    },
+    {
+      "name": "Bayerischer Rundfunk. Orchester",
+      "sort_name": "Bayerischer Rundfunk. Orchester",
+      "primary": false,
+      "type": "Search hint",
+      "ended": false
+    },
+    {
+      "name": "Choeur & Orchestre De La Radio Diffusion Bavaroise",
+      "sort_name": "Choeur & Orchestre De La Radio Diffusion Bavaroise",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Orchestre symphonique de la radio Bavaroise",
+      "sort_name": "Orchestre symphonique de la radio Bavaroise",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Orchestre symphonique de la radiodiffusion bavaroise",
+      "sort_name": "Orchestre symphonique de la radiodiffusion bavaroise",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Symphonie Orchester des bayrischen Rundfunks",
+      "sort_name": "Symphonie Orchester des bayrischen Rundfunks",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "orchrestre symphonique de la radio-diffusion bavaroise",
+      "sort_name": "orchrestre symphonique de la radio-diffusion bavaroise",
+      "primary": false,
+      "ended": false
+    }
+  ]
+}

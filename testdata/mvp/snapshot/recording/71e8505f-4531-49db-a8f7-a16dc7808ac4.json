@@ -1,0 +1,39 @@
+{
+  "mbid": "71e8505f-4531-49db-a8f7-a16dc7808ac4",
+  "name": "Sonata no. 29 in B‐flat major, op. 106 “Hammerklavier”: II. Scherzo",
+  "length_ms": 150680,
+  "video": false,
+  "artist_credit": [
+    {
+      "artist": "06b6282e-812f-48b6-b14e-4a75de493fc9",
+      "name": "Solomon",
+      "join_phrase": ""
+    }
+  ],
+  "relationships": [
+    {
+      "type": "instrument",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "06b6282e-812f-48b6-b14e-4a75de493fc9",
+      "attributes": [
+        {
+          "name": "piano"
+        }
+      ],
+      "begin": "1952-09-15",
+      "end": "1952-11-22",
+      "ended": true
+    },
+    {
+      "type": "performance",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "7813c9cf-6054-3ef3-b9ed-8ae4690581c9",
+      "attributes": [],
+      "begin": "1952-09-15",
+      "end": "1952-11-22",
+      "ended": true
+    }
+  ]
+}

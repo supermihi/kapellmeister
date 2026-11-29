@@ -1,0 +1,50 @@
+{
+  "mbid": "6b87a2e8-c58a-3328-bb19-f39eaecd4604",
+  "name": "13 Preludes, op. 32: No. 1 in C major: Allegro vivace",
+  "languages": [
+    "zxx"
+  ],
+  "attributes": [],
+  "iswcs": [],
+  "aliases": [
+    {
+      "name": "Prelude No. 1 in C major, Op. 32",
+      "sort_name": "Prelude No. 1 in C major, Op. 32",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Prelude in C major, Op. 32 No. 1: Allegro vivace",
+      "sort_name": "Prelude in C major, Op. 32 No. 1: Allegro vivace",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Prélude in C, Op. 32, No.1",
+      "sort_name": "Prélude in C, Op. 32, No.1",
+      "primary": false,
+      "ended": false
+    }
+  ],
+  "relationships": [
+    {
+      "type": "composer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "44b16e44-da77-4580-b851-0d765904573e",
+      "attributes": [],
+      "begin": "1910",
+      "end": "1910",
+      "ended": true
+    },
+    {
+      "type": "parts",
+      "direction": "backward",
+      "target_type": "work",
+      "target": "b1fc68bd-e444-40d7-b019-5623cce498dd",
+      "attributes": [],
+      "ended": false,
+      "link_order": 1
+    }
+  ]
+}

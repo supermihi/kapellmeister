@@ -1,0 +1,39 @@
+{
+  "mbid": "4b54c3f5-a9d0-4b6f-bc97-66d4a0467910",
+  "name": "Piano Sonata in A major, D 959: I. Allegro",
+  "length_ms": 938000,
+  "video": false,
+  "artist_credit": [
+    {
+      "artist": "3905011f-ac59-4d50-9095-1545a9944de8",
+      "name": "Claudio Arrau",
+      "join_phrase": ""
+    }
+  ],
+  "relationships": [
+    {
+      "type": "instrument",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "3905011f-ac59-4d50-9095-1545a9944de8",
+      "attributes": [
+        {
+          "name": "piano"
+        }
+      ],
+      "begin": "1982-08",
+      "end": "1982-08",
+      "ended": true
+    },
+    {
+      "type": "performance",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "cfb4b93f-a9e9-37cb-8f5c-541137baae10",
+      "attributes": [],
+      "begin": "1982-08",
+      "end": "1982-08",
+      "ended": true
+    }
+  ]
+}

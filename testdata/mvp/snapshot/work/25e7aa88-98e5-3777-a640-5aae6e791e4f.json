@@ -1,0 +1,143 @@
+{
+  "mbid": "25e7aa88-98e5-3777-a640-5aae6e791e4f",
+  "name": "She Said She Said",
+  "type": "Song",
+  "languages": [
+    "eng"
+  ],
+  "attributes": [
+    {
+      "type": "AGADU ID",
+      "value": "6352794"
+    },
+    {
+      "type": "AKM ID",
+      "value": "46997301"
+    },
+    {
+      "type": "APA ID",
+      "value": "5243525"
+    },
+    {
+      "type": "APDAYC ID",
+      "value": "3325371"
+    },
+    {
+      "type": "APRA ID",
+      "value": "GW00764688"
+    },
+    {
+      "type": "ASCAP ID",
+      "value": "490240978"
+    },
+    {
+      "type": "BMI ID",
+      "value": "1327723"
+    },
+    {
+      "type": "BUMA/STEMRA ID",
+      "value": "W-000100973"
+    },
+    {
+      "type": "COMPASS ID",
+      "value": "10617901"
+    },
+    {
+      "type": "COMPASS ID",
+      "value": "6965965"
+    },
+    {
+      "type": "ECAD ID",
+      "value": "50164"
+    },
+    {
+      "type": "GEMA ID",
+      "value": "635654-001"
+    },
+    {
+      "type": "JASRAC ID",
+      "value": "0S3-3130-6"
+    },
+    {
+      "type": "PRS tune code",
+      "value": "71334L"
+    },
+    {
+      "type": "SABAM ID",
+      "value": "001607700"
+    },
+    {
+      "type": "SACEM ID",
+      "value": "68 298 840 11"
+    },
+    {
+      "type": "SACM ID",
+      "value": "009874950"
+    },
+    {
+      "type": "SACVEN ID",
+      "value": "3504051"
+    },
+    {
+      "type": "SADAIC ID",
+      "value": "215506"
+    },
+    {
+      "type": "SAYCE ID",
+      "value": "1357976"
+    },
+    {
+      "type": "SAYCO ID",
+      "value": "1357976"
+    },
+    {
+      "type": "SGAE ID",
+      "value": "62.932"
+    },
+    {
+      "type": "SIAE ID",
+      "value": "75100328500"
+    },
+    {
+      "type": "SOCAN ID",
+      "value": "12422496"
+    },
+    {
+      "type": "SPA ID",
+      "value": "10586"
+    },
+    {
+      "type": "SUISA ID",
+      "value": "000015 262 40"
+    }
+  ],
+  "iswcs": [
+    "T-900.010.716-4"
+  ],
+  "aliases": [
+    {
+      "name": "She Said, She Said",
+      "sort_name": "She Said, She Said",
+      "primary": false,
+      "ended": false
+    }
+  ],
+  "relationships": [
+    {
+      "type": "writer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "4d5447d7-c61c-4120-ba1b-d7f471d385b9",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "writer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "ba550d0e-adac-4864-b88b-407cab5e76af",
+      "attributes": [],
+      "ended": false
+    }
+  ]
+}

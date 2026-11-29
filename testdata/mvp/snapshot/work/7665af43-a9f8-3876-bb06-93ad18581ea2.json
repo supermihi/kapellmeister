@@ -1,0 +1,75 @@
+{
+  "mbid": "7665af43-a9f8-3876-bb06-93ad18581ea2",
+  "name": "Lied ohne Worte fis-Moll, op. 30 Nr. 6",
+  "comment": "Venetianisches Gondellied",
+  "type": "Song",
+  "languages": [
+    "zxx"
+  ],
+  "attributes": [],
+  "iswcs": [],
+  "aliases": [
+    {
+      "name": "Song Without Words in F-sharp minor, Op. 30 No. 6",
+      "sort_name": "Song Without Words in F-sharp minor, Op. 30 No. 6",
+      "locale": "en",
+      "primary": true,
+      "ended": false
+    },
+    {
+      "name": "Song Without Words Book Two, op. 30: No. 6 in F-sharp minor - Allegretto tranquillo \"Venetian Gondolier's Song\"",
+      "sort_name": "Song Without Words Book Two, op. 30: No. 6 in F-sharp minor - Allegretto tranquillo \"Venetian Gondolier's Song\"",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Songs Without Words, Op. 30: No. 6 in F sharp minor \"Venetian Gondola Song\"",
+      "sort_name": "Songs Without Words, Op. 30: No. 6 in F sharp minor \"Venetian Gondola Song\"",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "op. 30/6 \"Venetianisches Gondellied\". Allegretto tranquillo",
+      "sort_name": "op. 30/6 \"Venetianisches Gondellied\". Allegretto tranquillo",
+      "primary": false,
+      "ended": false
+    }
+  ],
+  "relationships": [
+    {
+      "type": "arrangement",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "a5aca060-55bd-4586-b936-5bd6977203a6",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "based on",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "55e2fd42-1966-4a5a-956e-b2fff6542f78",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "composer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "0e85eb79-1c05-44ba-827c-7b259a3d941a",
+      "attributes": [],
+      "begin": "1833",
+      "end": "1834",
+      "ended": true
+    },
+    {
+      "type": "parts",
+      "direction": "backward",
+      "target_type": "work",
+      "target": "f839f497-443a-4056-9526-86ce87a9f7a3",
+      "attributes": [],
+      "ended": false,
+      "link_order": 6
+    }
+  ]
+}

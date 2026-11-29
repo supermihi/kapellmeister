@@ -1,0 +1,128 @@
+{
+  "mbid": "250b3f1d-7620-42a9-87b3-5d1a166e0f2f",
+  "name": "Flamenco Sketches",
+  "comment": "stereo",
+  "length_ms": 564800,
+  "video": false,
+  "artist_credit": [
+    {
+      "artist": "561d854a-6a28-4aa7-8c99-323e6ce46c2a",
+      "name": "Miles Davis",
+      "join_phrase": ""
+    }
+  ],
+  "relationships": [
+    {
+      "type": "instrument",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "561d854a-6a28-4aa7-8c99-323e6ce46c2a",
+      "attributes": [
+        {
+          "name": "trumpet"
+        }
+      ],
+      "begin": "1959-04-22",
+      "end": "1959-04-22",
+      "ended": true
+    },
+    {
+      "type": "instrument",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "8247a3f2-3a8e-4256-b322-6c57b03a4e36",
+      "attributes": [
+        {
+          "name": "piano"
+        }
+      ],
+      "begin": "1959-04-22",
+      "end": "1959-04-22",
+      "ended": true
+    },
+    {
+      "type": "instrument",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "a4c73ebe-b2c7-4f13-b99d-2fe1f9f27da8",
+      "attributes": [
+        {
+          "name": "alto saxophone"
+        }
+      ],
+      "begin": "1959-04-22",
+      "end": "1959-04-22",
+      "ended": true
+    },
+    {
+      "type": "instrument",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "b625448e-bf4a-41c3-a421-72ad46cdb831",
+      "attributes": [
+        {
+          "name": "tenor saxophone"
+        }
+      ],
+      "begin": "1959-04-22",
+      "end": "1959-04-22",
+      "ended": true
+    },
+    {
+      "type": "instrument",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "b6ff4fd0-03ae-41a6-942e-7de13124b970",
+      "attributes": [
+        {
+          "name": "double bass"
+        }
+      ],
+      "begin": "1959-04-22",
+      "end": "1959-04-22",
+      "ended": true
+    },
+    {
+      "type": "instrument",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "d0cbf65a-541b-476a-996c-fe2cd264bbd0",
+      "attributes": [
+        {
+          "name": "drums (drum set)"
+        }
+      ],
+      "begin": "1959-04-22",
+      "end": "1959-04-22",
+      "ended": true
+    },
+    {
+      "type": "performance",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "36ff917b-6e10-3ee0-9e42-c46c80a82e1b",
+      "attributes": [],
+      "begin": "1959-04-22",
+      "end": "1959-04-22",
+      "ended": true
+    },
+    {
+      "type": "producer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "5ca16cfc-f480-4203-93e7-f35080d12d60",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "recording",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "febc30e8-5033-4c65-b25c-084c872be8e5",
+      "attributes": [],
+      "begin": "1959-04-22",
+      "end": "1959-04-22",
+      "ended": true
+    }
+  ]
+}

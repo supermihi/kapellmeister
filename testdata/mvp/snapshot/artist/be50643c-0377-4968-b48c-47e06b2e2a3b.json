@@ -1,0 +1,92 @@
+{
+  "mbid": "be50643c-0377-4968-b48c-47e06b2e2a3b",
+  "name": "Claude Debussy",
+  "sort_name": "Debussy, Claude",
+  "comment": "French composer",
+  "type": "Person",
+  "gender": "Male",
+  "area": "France",
+  "begin": "1862-08-22",
+  "end": "1918-03-25",
+  "ended": true,
+  "aliases": [
+    {
+      "name": "Claude Debussy",
+      "sort_name": "Debussy, Claude",
+      "locale": "en",
+      "primary": true,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "Claude Debussy",
+      "sort_name": "Debussy, Claude",
+      "locale": "fr",
+      "primary": true,
+      "ended": false
+    },
+    {
+      "name": "Claude‐Achille Debussy",
+      "sort_name": "Debussy, Claude‐Achille",
+      "locale": "fr",
+      "primary": false,
+      "type": "Legal name",
+      "ended": false
+    },
+    {
+      "name": "クロード・ドビュッシー",
+      "sort_name": "クロード・ドビュッシー",
+      "locale": "ja",
+      "primary": true,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "드뷔시",
+      "sort_name": "드뷔시",
+      "locale": "ko",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "C. Debussy",
+      "sort_name": "Debussy, C.",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Calude Debussy",
+      "sort_name": "Calude Debussy",
+      "primary": false,
+      "type": "Search hint",
+      "ended": false
+    },
+    {
+      "name": "Claude Debusy",
+      "sort_name": "Claude Debusy",
+      "primary": false,
+      "type": "Search hint",
+      "ended": false
+    },
+    {
+      "name": "Debussey",
+      "sort_name": "Debussey",
+      "primary": false,
+      "type": "Search hint",
+      "ended": false
+    },
+    {
+      "name": "Debussy, Claude (1862-1918)",
+      "sort_name": "Debussy, Claude (1862-1918)",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Debyssy",
+      "sort_name": "Debyssy",
+      "primary": false,
+      "type": "Search hint",
+      "ended": false
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "mbid": "d5d61d97-0a5b-4adc-a073-5cf1f7992c50",
+  "name": "Julie von Webenau",
+  "sort_name": "Webenau, Julie von",
+  "comment": "composer, 1813-1887",
+  "type": "Person",
+  "gender": "Female",
+  "area": "Germany",
+  "begin": "1813-10-16",
+  "end": "1887-07-02",
+  "ended": true,
+  "aliases": [
+    {
+      "name": "Julie von Baroni-Cavalcabò",
+      "sort_name": "Baroni-Cavalcabò, Julie von",
+      "primary": false,
+      "type": "Artist name",
+      "ended": false
+    }
+  ]
+}

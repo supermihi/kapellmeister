@@ -1,0 +1,71 @@
+{
+  "mbid": "6d14b9eb-e77e-47ba-be2c-9f9efde78b4d",
+  "name": "Piano Sonata no. 3 in F-sharp minor, op. 23",
+  "type": "Sonata",
+  "languages": [
+    "zxx"
+  ],
+  "attributes": [
+    {
+      "type": "Key",
+      "value": "F-sharp minor"
+    }
+  ],
+  "iswcs": [],
+  "aliases": [
+    {
+      "name": "Piano Sonata no. 3, op. 23",
+      "sort_name": "Piano Sonata no. 3, op. 23",
+      "primary": false,
+      "ended": false
+    }
+  ],
+  "relationships": [
+    {
+      "type": "composer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "a4eba7b5-aceb-4acf-b297-3c0a3cd42757",
+      "attributes": [],
+      "begin": "1897",
+      "end": "1898",
+      "ended": true
+    },
+    {
+      "type": "parts",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "0f2ee94a-68af-3729-bb92-605830fa13cd",
+      "attributes": [],
+      "ended": false,
+      "link_order": 1
+    },
+    {
+      "type": "parts",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "8b63aa0c-0181-3c25-a4ce-bb9910475b81",
+      "attributes": [],
+      "ended": false,
+      "link_order": 2
+    },
+    {
+      "type": "parts",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "a93fea73-5dc4-3f8b-88b1-00bc71ec727c",
+      "attributes": [],
+      "ended": false,
+      "link_order": 4
+    },
+    {
+      "type": "parts",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "aaca2c78-ef51-395f-90a5-ee05e9eb88a2",
+      "attributes": [],
+      "ended": false,
+      "link_order": 3
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "mbid": "e4161258-1716-4534-9c17-813c372d0b6f",
+  "name": "Piano Sonata in A major, D 959: II. Andantino",
+  "length_ms": 536000,
+  "video": false,
+  "artist_credit": [
+    {
+      "artist": "3905011f-ac59-4d50-9095-1545a9944de8",
+      "name": "Claudio Arrau",
+      "join_phrase": ""
+    }
+  ],
+  "relationships": [
+    {
+      "type": "instrument",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "3905011f-ac59-4d50-9095-1545a9944de8",
+      "attributes": [
+        {
+          "name": "piano"
+        }
+      ],
+      "begin": "1982-08",
+      "end": "1982-08",
+      "ended": true
+    },
+    {
+      "type": "performance",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "05a4f097-474d-31b8-9123-23e445713736",
+      "attributes": [],
+      "begin": "1982-08",
+      "end": "1982-08",
+      "ended": true
+    }
+  ]
+}

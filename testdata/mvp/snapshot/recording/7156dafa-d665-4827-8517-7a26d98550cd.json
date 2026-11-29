@@ -1,0 +1,39 @@
+{
+  "mbid": "7156dafa-d665-4827-8517-7a26d98550cd",
+  "name": "Piano Sonata no. 21 in B-flat major, D. 960: I. Molto moderato",
+  "length_ms": 833000,
+  "video": false,
+  "artist_credit": [
+    {
+      "artist": "3b3d28fa-caaf-46ed-a545-29558adf25ec",
+      "name": "Artur Schnabel",
+      "join_phrase": ""
+    }
+  ],
+  "relationships": [
+    {
+      "type": "instrument",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "3b3d28fa-caaf-46ed-a545-29558adf25ec",
+      "attributes": [
+        {
+          "name": "piano"
+        }
+      ],
+      "begin": "1939-01-25",
+      "end": "1939-01-26",
+      "ended": true
+    },
+    {
+      "type": "performance",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "a3f1c983-1e58-33cc-a667-21a36dd33f93",
+      "attributes": [],
+      "begin": "1939-01-25",
+      "end": "1939-01-26",
+      "ended": true
+    }
+  ]
+}

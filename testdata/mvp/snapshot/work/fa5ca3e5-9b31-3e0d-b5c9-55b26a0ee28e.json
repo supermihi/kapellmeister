@@ -1,0 +1,84 @@
+{
+  "mbid": "fa5ca3e5-9b31-3e0d-b5c9-55b26a0ee28e",
+  "name": "Lied ohne Worte C-Dur, op. 67 Nr. 4",
+  "comment": "Spinnerlied; Spinning Song",
+  "languages": [
+    "zxx"
+  ],
+  "attributes": [],
+  "iswcs": [],
+  "aliases": [
+    {
+      "name": "Spinnerlied",
+      "sort_name": "Spinnerlied",
+      "locale": "de",
+      "primary": false,
+      "type": "Work name",
+      "ended": false
+    },
+    {
+      "name": "Song Without Words in C major, Op. 67 No. 4",
+      "sort_name": "Song Without Words in C major, Op. 67 No. 4",
+      "locale": "en",
+      "primary": true,
+      "ended": false
+    },
+    {
+      "name": "Songs Without Words Book Six, Op. 67: No. 4 in C major - Presto \"Spinning Song\"",
+      "sort_name": "Songs Without Words Book Six, Op. 67: No. 4 in C major - Presto \"Spinning Song\"",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Songs Without Words, Op. 67: No. 4 in C major \"The Bee's Wedding\"",
+      "sort_name": "Songs Without Words, Op. 67: No. 4 in C major \"The Bee's Wedding\"",
+      "primary": false,
+      "ended": false
+    }
+  ],
+  "relationships": [
+    {
+      "type": "arrangement",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "acbd5020-33c9-45de-9209-d6f88ea2a11c",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "arrangement",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "c3d90bb2-f02a-47c6-910d-12a6bfa31258",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "composer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "0e85eb79-1c05-44ba-827c-7b259a3d941a",
+      "attributes": [],
+      "begin": "1843",
+      "end": "1845",
+      "ended": true
+    },
+    {
+      "type": "orchestration",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "1b1f5f55-9402-4bbf-8521-1bb6199a169e",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "parts",
+      "direction": "backward",
+      "target_type": "work",
+      "target": "82b881e8-5c78-4399-b4a2-60cb16b70523",
+      "attributes": [],
+      "ended": false,
+      "link_order": 4
+    }
+  ]
+}

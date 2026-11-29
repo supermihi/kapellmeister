@@ -1,0 +1,54 @@
+{
+  "mbid": "afc3fc5f-b245-312e-8a5f-5f38d51a6c59",
+  "name": "Sonata in F minor, K 466, L 118: Andante moderato",
+  "type": "Sonata",
+  "languages": [],
+  "attributes": [],
+  "iswcs": [],
+  "aliases": [
+    {
+      "name": "Cembalosonaten: Sonate in f-Moll, L 118",
+      "sort_name": "Cembalosonaten: Sonate in f-Moll, L 118",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Klaviersonate f-moll, L. 118 (K. 466): Andante moderato",
+      "sort_name": "Klaviersonate f-moll, L. 118 (K. 466): Andante moderato",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Sonata in F minor, K 466 (L118)",
+      "sort_name": "Sonata in F minor, K 466 (L118)",
+      "primary": false,
+      "ended": false
+    }
+  ],
+  "relationships": [
+    {
+      "type": "based on",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "a99cbd7b-8377-422b-8acf-7f2902888826",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "based on",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "c43fb56a-7ec2-4c3f-9010-829d284c5f43",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "composer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "95c7a1d1-5cfd-41d5-99f9-0611262de8e1",
+      "attributes": [],
+      "ended": false
+    }
+  ]
+}

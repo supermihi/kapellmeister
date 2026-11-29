@@ -1,0 +1,52 @@
+{
+  "mbid": "a4c73ebe-b2c7-4f13-b99d-2fe1f9f27da8",
+  "name": "Cannonball Adderley",
+  "sort_name": "Adderley, Cannonball",
+  "type": "Person",
+  "gender": "Male",
+  "area": "United States",
+  "begin": "1928-09-15",
+  "end": "1975-08-08",
+  "ended": true,
+  "aliases": [
+    {
+      "name": "Дж. К. Адърли",
+      "sort_name": "Адърли, Дж. К.",
+      "locale": "bg",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Cannonball Adderly",
+      "sort_name": "Adderly, Cannonball",
+      "primary": false,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "Julian Adderley",
+      "sort_name": "Julian Adderley",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Julian Cannonball Adderley",
+      "sort_name": "Julian Cannonball Adderley",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Julian Cannonball Adderly",
+      "sort_name": "Julian Cannonball Adderly",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Julian ‘Cannonball’ Adderley",
+      "sort_name": "Adderley, Julian ‘Cannonball’",
+      "primary": false,
+      "type": "Artist name",
+      "ended": false
+    }
+  ]
+}

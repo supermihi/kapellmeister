@@ -1,0 +1,39 @@
+{
+  "mbid": "374d5d4d-6f26-473c-9437-f95ea499e64f",
+  "name": "Piano Sonata no. 21 in B-flat major, D. 960: IV. Allegro, ma non troppo - Presto",
+  "length_ms": 434640,
+  "video": false,
+  "artist_credit": [
+    {
+      "artist": "3b3d28fa-caaf-46ed-a545-29558adf25ec",
+      "name": "Artur Schnabel",
+      "join_phrase": ""
+    }
+  ],
+  "relationships": [
+    {
+      "type": "instrument",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "3b3d28fa-caaf-46ed-a545-29558adf25ec",
+      "attributes": [
+        {
+          "name": "piano"
+        }
+      ],
+      "begin": "1939-01-25",
+      "end": "1939-01-26",
+      "ended": true
+    },
+    {
+      "type": "performance",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "20d79a72-c652-3126-b22d-8281a6b1a0fb",
+      "attributes": [],
+      "begin": "1939-01-25",
+      "end": "1939-01-26",
+      "ended": true
+    }
+  ]
+}

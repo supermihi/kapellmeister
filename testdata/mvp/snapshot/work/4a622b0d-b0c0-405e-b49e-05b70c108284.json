@@ -1,0 +1,121 @@
+{
+  "mbid": "4a622b0d-b0c0-405e-b49e-05b70c108284",
+  "name": "Sonata for Piano no. 29 in B-flat major, op. 106 \"Hammer-Klavier\"",
+  "type": "Sonata",
+  "languages": [
+    "zxx"
+  ],
+  "attributes": [
+    {
+      "type": "Key",
+      "value": "B-flat major"
+    }
+  ],
+  "iswcs": [],
+  "aliases": [
+    {
+      "name": "Sonata for Piano no. 29 in B-flat major, op. 106 \"Hammerklavier\"",
+      "sort_name": "Sonata for Piano no. 29 in B-flat major, op. 106 \"Hammerklavier\"",
+      "locale": "en",
+      "primary": true,
+      "type": "Work name",
+      "ended": false
+    }
+  ],
+  "relationships": [
+    {
+      "type": "based on",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "92aaf89b-0bc1-410a-a530-908a18c13b99",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "composer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "1f9df192-a621-4f54-8850-2c5373b7eac9",
+      "attributes": [],
+      "begin": "1817",
+      "end": "1818",
+      "ended": true
+    },
+    {
+      "type": "dedication",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "3b67158b-56a6-42f1-9fe5-c86b9d75b352",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "musical quotation",
+      "direction": "backward",
+      "target_type": "work",
+      "target": "bb723517-49dd-4ed2-86db-c046cffb45f1",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "orchestration",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "36ea97d9-5fdd-448f-8071-01cdacbd7d4a",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "parts",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "7813c9cf-6054-3ef3-b9ed-8ae4690581c9",
+      "attributes": [
+        {
+          "name": "movement"
+        }
+      ],
+      "ended": false,
+      "link_order": 2
+    },
+    {
+      "type": "parts",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "7d110747-f011-41d4-9ce5-a1fad9abed2f",
+      "attributes": [
+        {
+          "name": "movement"
+        }
+      ],
+      "ended": false,
+      "link_order": 3
+    },
+    {
+      "type": "parts",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "80cbaf7b-a1da-3fc5-b650-6eb72a803980",
+      "attributes": [
+        {
+          "name": "movement"
+        }
+      ],
+      "ended": false,
+      "link_order": 1
+    },
+    {
+      "type": "parts",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "cfa82cd6-bcb5-39dd-9beb-c98e275c7c84",
+      "attributes": [
+        {
+          "name": "movement"
+        }
+      ],
+      "ended": false,
+      "link_order": 4
+    }
+  ]
+}

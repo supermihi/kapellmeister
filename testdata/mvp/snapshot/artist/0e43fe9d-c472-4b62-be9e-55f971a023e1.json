@@ -1,0 +1,261 @@
+{
+  "mbid": "0e43fe9d-c472-4b62-be9e-55f971a023e1",
+  "name": "Сергей Сергеевич Прокофьев",
+  "sort_name": "Prokofiev, Sergei Sergeyevich",
+  "comment": "Russian composer",
+  "type": "Person",
+  "gender": "Male",
+  "area": "Russia",
+  "begin": "1891-04-27",
+  "end": "1953-03-05",
+  "ended": true,
+  "aliases": [
+    {
+      "name": "Sergei Prokofjew",
+      "sort_name": "Prokofjew, Sergei",
+      "locale": "de",
+      "primary": true,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "Sergei Prokofiev",
+      "sort_name": "Prokofiev, Sergei",
+      "locale": "en",
+      "primary": true,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "Sergei Prokofjev",
+      "sort_name": "Prokofjev, Sergei",
+      "locale": "et",
+      "primary": true,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "Sergueï Prokofiev",
+      "sort_name": "Prokofiev, Sergueï",
+      "locale": "fr",
+      "primary": true,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "S. Prokofjevs",
+      "sort_name": "Prokofjevs, S.",
+      "locale": "lv",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Sergej Prokofjev",
+      "sort_name": "Prokofjev, Sergej",
+      "locale": "nl",
+      "primary": true,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "Сергей Прокофьев",
+      "sort_name": "Прокофьев, Сергей",
+      "locale": "ru",
+      "primary": true,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "Сергей Сергеевич Прокофьев",
+      "sort_name": "Прокофьев, Сергей Сергеевич",
+      "locale": "ru",
+      "primary": false,
+      "type": "Legal name",
+      "ended": false
+    },
+    {
+      "name": "Sergej Prokofjev",
+      "sort_name": "Prokofjev, Sergej",
+      "locale": "sv",
+      "primary": true,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "Sergej Sergejevitj Prokofjev",
+      "sort_name": "Prokofjev, Sergej Sergejevitj",
+      "locale": "sv",
+      "primary": false,
+      "type": "Legal name",
+      "ended": false
+    },
+    {
+      "name": "Prokefiev",
+      "sort_name": "Prokefiev",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Prokofief",
+      "sort_name": "Prokofief",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Prokofieff",
+      "sort_name": "Prokofieff",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Prokofiev",
+      "sort_name": "Prokofiev",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Prokofiev, Sergei",
+      "sort_name": "Prokofiev, Sergei",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Prokofiev, Sergej",
+      "sort_name": "Prokofiev, Sergej",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Prokovieff",
+      "sort_name": "Prokovieff",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "S. Prokofiev",
+      "sort_name": "S. Prokofiev",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Serge Prokofieff",
+      "sort_name": "Serge Prokofieff",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Serge Prokofiev",
+      "sort_name": "Serge Prokofiev",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Serge Prokofjev",
+      "sort_name": "Serge Prokofjev",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Serge Prokofjew",
+      "sort_name": "Serge Prokofjew",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Sergei Prokofief",
+      "sort_name": "Sergei Prokofief",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Sergei Prokofieff",
+      "sort_name": "Sergei Prokofieff",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Sergei Prokofiev",
+      "sort_name": "Sergei Prokofiev",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Sergei Prokofjef",
+      "sort_name": "Sergei Prokofjef",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Sergei Prokoviev",
+      "sort_name": "Sergei Prokoviev",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Sergej Prokofieff",
+      "sort_name": "Prokofieff, Sergej",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Sergej Prokofiev",
+      "sort_name": "Sergej Prokofiev",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Sergej Prokofjev",
+      "sort_name": "Sergej Prokofjev",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Sergej Prokofjew",
+      "sort_name": "Sergej Prokofjew",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Sergej Sergeevič Prokof'ev",
+      "sort_name": "Sergej Sergeevič Prokof'ev",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Sergey Prokofiev",
+      "sort_name": "Sergey Prokofiev",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Sergey Sergeyevich Prokofiev",
+      "sort_name": "Sergey Sergeyevich Prokofiev",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Serghei Prokofiev",
+      "sort_name": "Serghei Prokofiev",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Sergi Prokofiev",
+      "sort_name": "Sergi Prokofiev",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Прокофьев|Prokofiev",
+      "sort_name": "Прокофьев|Prokofiev",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "プロコフィエフ",
+      "sort_name": "プロコフィエフ",
+      "primary": false,
+      "ended": false
+    }
+  ]
+}

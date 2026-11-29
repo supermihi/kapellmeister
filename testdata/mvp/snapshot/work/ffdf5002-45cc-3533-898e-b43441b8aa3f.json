@@ -1,0 +1,339 @@
+{
+  "mbid": "ffdf5002-45cc-3533-898e-b43441b8aa3f",
+  "name": "Concerto for Piano and Orchestra no. 5 in E-flat major, op. 73 “Emperor”: II. Adagio un poco mosso",
+  "languages": [
+    "zxx"
+  ],
+  "attributes": [
+    {
+      "type": "Key",
+      "value": "E-flat major"
+    }
+  ],
+  "iswcs": [],
+  "aliases": [
+    {
+      "name": "Adagio from Piano Concerto No. 5",
+      "sort_name": "Adagio from Piano Concerto No. 5",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Adagio from the Piano Concerto No. 5 in E-flat major, Op. 73 \"The Emperor\"",
+      "sort_name": "Adagio from the Piano Concerto No. 5 in E-flat major, Op. 73 \"The Emperor\"",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Concerto No. 5 em mi bemol maior, Op. 73 'Imperador': II. Adagio un poco mosso",
+      "sort_name": "Concerto No. 5 em mi bemol maior, Op. 73 'Imperador': II. Adagio un poco mosso",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Concerto No. 5 for Piano and Orchestra in E-flat major, Op. 73 \"Emperor\": II. Adagio un poco mosso",
+      "sort_name": "Concerto No. 5 for Piano and Orchestra in E-flat major, Op. 73 \"Emperor\": II. Adagio un poco mosso",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Concerto No. 5 in E-flat major for Piano and Orchestra, Op. 73 \"Emperor\": II. Adagio un poco mosso",
+      "sort_name": "Concerto No. 5 in E-flat major for Piano and Orchestra, Op. 73 \"Emperor\": II. Adagio un poco mosso",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Concerto No. 5 in E-flat major, Op. 73 \"Emperor\": II. Adagio un poco mosso",
+      "sort_name": "Concerto No. 5 in E-flat major, Op. 73 \"Emperor\": II. Adagio un poco mosso",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Concerto No. 5 in E-flat major, Op. 73: II. Adagio un poco mosso",
+      "sort_name": "Concerto No. 5 in E-flat major, Op. 73: II. Adagio un poco mosso",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Concerto No. 5 in E-flat major, Op. 73: II. Adagio un poco mosso",
+      "sort_name": "Concerto No. 5 in E-flat major, Op. 73: II. Adagio un poco mosso",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Concerto for Piano No. 5 in E-flat major, Op. 73 \"Emperor\": II. Adagio un poco mosso",
+      "sort_name": "Concerto for Piano No. 5 in E-flat major, Op. 73 \"Emperor\": II. Adagio un poco mosso",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Concerto for Piano No. 5 in E-flat major, Op. 73 \"Emperor\": II. Adagio un poco mosso",
+      "sort_name": "Concerto for Piano No. 5 in E-flat major, Op. 73 \"Emperor\": II. Adagio un poco mosso",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Concerto for Piano No. 5 in E-flat major, Op. 73 \"The Emperor\": II. Adagio un poco mosso",
+      "sort_name": "Concerto for Piano No. 5 in E-flat major, Op. 73 \"The Emperor\": II. Adagio un poco mosso",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Concerto for Piano and Orchestra No. 5 in E-flat major, Op. 73 \"Emperor\": II. Adagio un poco mosso",
+      "sort_name": "Concerto for Piano and Orchestra No. 5 in E-flat major, Op. 73 \"Emperor\": II. Adagio un poco mosso",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Concerto for Piano and Orchestra No. 5 in E-flat major, Op. 73 \"Emperor\": II. Adagio un poco mosso",
+      "sort_name": "Concerto for Piano and Orchestra No. 5 in E-flat major, Op. 73 \"Emperor\": II. Adagio un poco mosso",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Concerto for Piano and Orchestra No. 5 in E-flat major, Op. 73: II. Adagio un poco mosso",
+      "sort_name": "Concerto for Piano and Orchestra No. 5 in E-flat major, Op. 73: II. Adagio un poco mosso",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Concerto for Piano and Orchestra No. 5 in E-flat major, Op. 73: II. Adagio un poco moto",
+      "sort_name": "Concerto for Piano and Orchestra No. 5 in E-flat major, Op. 73: II. Adagio un poco moto",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Concerto for Piano and Orchestra no. 5 in E-flat major, op. 73 “Emperor”: II. Adagio un poco moto",
+      "sort_name": "Concerto for Piano and Orchestra no. 5 in E-flat major, op. 73 “Emperor”: II. Adagio un poco moto",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Concerto for Piano no. 5 in E-flat major, op. 73 “Emperor”: II. Adagio un poco mosso",
+      "sort_name": "Concerto for Piano no. 5 in E-flat major, op. 73 “Emperor”: II. Adagio un poco mosso",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Concerto pour piano No. 5 en Mi bémol majeur, Op. 73 \"L'Empereur\": II. Adagio un poco mosso",
+      "sort_name": "Concerto pour piano No. 5 en Mi bémol majeur, Op. 73 \"L'Empereur\": II. Adagio un poco mosso",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Concerto pour piano No. 5 en mi bémol majeur, Op. 73 \"Empereur\": II. Adagio un poco mosso",
+      "sort_name": "Concerto pour piano No. 5 en mi bémol majeur, Op. 73 \"Empereur\": II. Adagio un poco mosso",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Concerto pour piano No. 5 en mi bémol majeur, Op. 73 \"L'Empereur\": II. Adagio un poco mosso",
+      "sort_name": "Concerto pour piano No. 5 en mi bémol majeur, Op. 73 \"L'Empereur\": II. Adagio un poco mosso",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Concerto pour piano No. 5: II. Adagio un poco mosso",
+      "sort_name": "Concerto pour piano No. 5: II. Adagio un poco mosso",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Concerto pour piano et orchestre No. 5 en mi bémol majeur, Op. 73 \"L'Empereur\": II. Adagio un poco mosso",
+      "sort_name": "Concerto pour piano et orchestre No. 5 en mi bémol majeur, Op. 73 \"L'Empereur\": II. Adagio un poco mosso",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Emperor Concerto in E-flat major, Op. 73: II. Adagio un poco mosso",
+      "sort_name": "Emperor Concerto in E-flat major, Op. 73: II. Adagio un poco mosso",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Emperor Concerto, Op. 73: II. Adagio un poco mosso",
+      "sort_name": "Emperor Concerto, Op. 73: II. Adagio un poco mosso",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Epilogue (Beethoven Piano Concerto No. 5 \"Emperor\" - II)",
+      "sort_name": "Epilogue (Beethoven Piano Concerto No. 5 \"Emperor\" - II)",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Klavierkonzert Nr. 5 Es-Dur, Op. 73 \"Emperor\": II. Adagio un poco mosso",
+      "sort_name": "Klavierkonzert Nr. 5 Es-Dur, Op. 73 \"Emperor\": II. Adagio un poco mosso",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Klavierkonzert Nr. 5 Es-Dur, Op. 73 \"Emperor\": II. Adagio un poco mosso",
+      "sort_name": "Klavierkonzert Nr. 5 Es-Dur, Op. 73 \"Emperor\": II. Adagio un poco mosso",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Klavierkonzert Nr. 5 Es-Dur, Op. 73 \"Emperor\": II. Adagio un poco mosso",
+      "sort_name": "Klavierkonzert Nr. 5 Es-Dur, Op. 73 \"Emperor\": II. Adagio un poco mosso",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Klavierkonzert Nr. 5 Es-Dur, Op. 73 \"Emperor\": II. Adagio un poco moto",
+      "sort_name": "Klavierkonzert Nr. 5 Es-Dur, Op. 73 \"Emperor\": II. Adagio un poco moto",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Klavierkonzert Nr. 5 Es-Dur, Op. 73: II. Adagio",
+      "sort_name": "Klavierkonzert Nr. 5 Es-Dur, Op. 73: II. Adagio",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Klavierkonzert Nr. 5 Es-Dur, Op. 73: II. Adagio un poco mosso",
+      "sort_name": "Klavierkonzert Nr. 5 Es-Dur, Op. 73: II. Adagio un poco mosso",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Klavierkonzert Nr. 5 Es-Dur, Op. 73: II. Adagio un poco moto",
+      "sort_name": "Klavierkonzert Nr. 5 Es-Dur, Op. 73: II. Adagio un poco moto",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Klavierkonzert Nr. 5 in Es-Dur, Op. 73 \"Emperor\": II. Adagio un poco mosso",
+      "sort_name": "Klavierkonzert Nr. 5 in Es-Dur, Op. 73 \"Emperor\": II. Adagio un poco mosso",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Konzert für Klavier und Orchester Nr. 5 Es-Dur, Op. 73: II. Adagio un poco mosso",
+      "sort_name": "Konzert für Klavier und Orchester Nr. 5 Es-Dur, Op. 73: II. Adagio un poco mosso",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Konzert für Klavier und Orchester Nr. 5 Es-Dur, Op. 73: II. Adagio un poco mosso -",
+      "sort_name": "Konzert für Klavier und Orchester Nr. 5 Es-Dur, Op. 73: II. Adagio un poco mosso -",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "No. 5, Op. 73, Es-Dur / in E flat (Emperor): Adagio un poco mosso",
+      "sort_name": "No. 5, Op. 73, Es-Dur / in E flat (Emperor): Adagio un poco mosso",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Piano Concerto No. 5 in E-flat major, Op. 73 \"Emperor Concerto\": II. Adagio un poco mosso",
+      "sort_name": "Piano Concerto No. 5 in E-flat major, Op. 73 \"Emperor Concerto\": II. Adagio un poco mosso",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Piano Concerto No. 5 in E-flat major, Op. 73 \"Emperor\": II. Adagio",
+      "sort_name": "Piano Concerto No. 5 in E-flat major, Op. 73 \"Emperor\": II. Adagio",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Piano Concerto No. 5 in E-flat major, Op. 73 \"Emperor\": II. Adagio un poco mosso",
+      "sort_name": "Piano Concerto No. 5 in E-flat major, Op. 73 \"Emperor\": II. Adagio un poco mosso",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Piano Concerto No. 5 in E-flat major, Op. 73 \"Emperor\": II. Adagio un poco mosso",
+      "sort_name": "Piano Concerto No. 5 in E-flat major, Op. 73 \"Emperor\": II. Adagio un poco mosso",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Piano Concerto No. 5 in E-flat major, Op. 73 \"Emperor\": II. Adagio un poco moto",
+      "sort_name": "Piano Concerto No. 5 in E-flat major, Op. 73 \"Emperor\": II. Adagio un poco moto",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Piano Concerto No. 5 in E-flat major, Op. 73 \"Emperor\": II. Adagio un poco moto",
+      "sort_name": "Piano Concerto No. 5 in E-flat major, Op. 73 \"Emperor\": II. Adagio un poco moto",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Piano Concerto No. 5 in E-flat major, Op. 73: II. Adagio un poco mosso",
+      "sort_name": "Piano Concerto No. 5 in E-flat major, Op. 73: II. Adagio un poco mosso",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Piano Concerto No. 5 in E-flat major, Op. 73: II. Adagio un poco moto",
+      "sort_name": "Piano Concerto No. 5 in E-flat major, Op. 73: II. Adagio un poco moto",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Piano Concerto No. 5, Op. 73 \"Emperor\": II. Adagio un poco mosso",
+      "sort_name": "Piano Concerto No. 5, Op. 73 \"Emperor\": II. Adagio un poco mosso",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Piano Concerto No. 5, Op. 73: II. Adagio un poco mosso",
+      "sort_name": "Piano Concerto No. 5, Op. 73: II. Adagio un poco mosso",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Pianokonsert No. 5, Op. 73: II. Adagio un poco mosso",
+      "sort_name": "Pianokonsert No. 5, Op. 73: II. Adagio un poco mosso",
+      "primary": false,
+      "ended": false
+    }
+  ],
+  "relationships": [
+    {
+      "type": "arrangement",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "33715591-35d6-4b8c-9883-d66ce19d4862",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "arrangement",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "c468c29d-fb0b-4ee0-8afd-68aaf6c31967",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "composer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "1f9df192-a621-4f54-8850-2c5373b7eac9",
+      "attributes": [],
+      "begin": "1809",
+      "end": "1809",
+      "ended": true
+    },
+    {
+      "type": "parts",
+      "direction": "backward",
+      "target_type": "work",
+      "target": "e5cfd8b5-74c2-3330-9ca4-42ecd22dffef",
+      "attributes": [
+        {
+          "name": "movement"
+        }
+      ],
+      "ended": false,
+      "link_order": 2
+    }
+  ]
+}

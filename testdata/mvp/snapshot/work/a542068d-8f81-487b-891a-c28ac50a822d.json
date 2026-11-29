@@ -1,0 +1,180 @@
+{
+  "mbid": "a542068d-8f81-487b-891a-c28ac50a822d",
+  "name": "Pictures at an Exhibition: No. 7 “Limoges”, le marché (La grande nouvelle)",
+  "comment": "original piano version",
+  "languages": [
+    "zxx"
+  ],
+  "attributes": [],
+  "iswcs": [],
+  "aliases": [
+    {
+      "name": "Bilder einer Ausstellung: Der Marktplatz von Limoges",
+      "sort_name": "Bilder einer Ausstellung: Der Marktplatz von Limoges",
+      "locale": "de",
+      "primary": true,
+      "type": "Work name",
+      "ended": false
+    },
+    {
+      "name": "Bilder einer Ausstellung: XI. Limoges: le marché",
+      "sort_name": "Bilder einer Ausstellung: XI. Limoges: le marché",
+      "locale": "de",
+      "primary": false,
+      "type": "Work name",
+      "ended": false
+    },
+    {
+      "name": "Pictures at an Exhibition: Limoges - The Market",
+      "sort_name": "Pictures at an Exhibition: Limoges - The Market",
+      "locale": "en",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Pictures at an Exhibition: Limoges: The Market",
+      "sort_name": "Pictures at an Exhibition: Limoges: The Market",
+      "locale": "en",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Pictures at an Exhibition: VI. Market Place of Limoges",
+      "sort_name": "Pictures at an Exhibition: VI. Market Place of Limoges",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Pictures at an Exhibition: XI. Limoges: The Market",
+      "sort_name": "Pictures at an Exhibition: XI. Limoges: The Market",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Pictures at an Exhibition: XII. No. 7 \"The Market at Limoges\"",
+      "sort_name": "Pictures at an Exhibition: XII. No. 7 \"The Market at Limoges\"",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Pictures at an Exhibition: XII. The Market-place at Limoges",
+      "sort_name": "Pictures at an Exhibition: XII. The Market-place at Limoges",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Pictures at an Exhibition: XII. The market-place at Limoges, allegretto vivo, sempre scherzando",
+      "sort_name": "Pictures at an Exhibition: XII. The market-place at Limoges, allegretto vivo, sempre scherzando",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Tableaux d'une Exposition: Limoges. Le marché (La grande nouvelle)",
+      "sort_name": "Tableaux d'une Exposition: Limoges. Le marché (La grande nouvelle)",
+      "primary": false,
+      "ended": false
+    }
+  ],
+  "relationships": [
+    {
+      "type": "arrangement",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "a3b2795d-7e2e-4570-93b0-666062257ede",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "arrangement",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "b0463609-6385-4d6f-9417-17ccf91a2b47",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "arrangement",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "c3d83ad2-c190-45d6-8c61-e35bf732f15b",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "arrangement",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "e100c2e9-28a8-4ff8-b771-f60a9ddf8877",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "composer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "c1380b12-3909-47d8-a5fd-d20e76123310",
+      "attributes": [],
+      "begin": "1874-06-02",
+      "end": "1874-06-22",
+      "ended": true
+    },
+    {
+      "type": "dedication",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "6518cda2-3b5f-4f4c-9015-be045d2d65d0",
+      "target_credit": "Viktor Hartmann",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "orchestration",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "7a2e7715-d174-4b9e-8e6a-33f988bb193d",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "orchestration",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "d561bfa8-efc4-438a-80f4-212fa84db834",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "orchestration",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "eb292157-943b-4551-9a19-98cb7991e051",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "orchestration",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "faf36f81-cc42-4a2a-9f2c-69babcd93620",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "orchestration",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "ffd85c47-facc-3b43-88a2-544cc8613b0d",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "parts",
+      "direction": "backward",
+      "target_type": "work",
+      "target": "fef21cee-269d-45cb-b41e-f90980979aca",
+      "attributes": [],
+      "ended": false,
+      "link_order": 12
+    }
+  ]
+}

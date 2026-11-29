@@ -1,0 +1,20 @@
+{
+  "mbid": "adcfccd9-30fa-449b-a4bb-4c1e3312912c",
+  "name": "Harry Secombe",
+  "sort_name": "Secombe, Harry",
+  "comment": "actor, comedian, singer, television presenter",
+  "type": "Person",
+  "gender": "Male",
+  "area": "United Kingdom",
+  "begin": "1921-09-08",
+  "end": "2001-04-11",
+  "ended": true,
+  "aliases": [
+    {
+      "name": "Sir Harry Secombe",
+      "sort_name": "Sir Harry Secombe",
+      "primary": false,
+      "ended": false
+    }
+  ]
+}

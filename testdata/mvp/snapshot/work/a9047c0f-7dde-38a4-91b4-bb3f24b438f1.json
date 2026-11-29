@@ -1,0 +1,52 @@
+{
+  "mbid": "a9047c0f-7dde-38a4-91b4-bb3f24b438f1",
+  "name": "Polonaise in F‐sharp minor, op. 44",
+  "languages": [
+    "zxx"
+  ],
+  "attributes": [
+    {
+      "type": "Key",
+      "value": "F-sharp minor"
+    }
+  ],
+  "iswcs": [],
+  "aliases": [
+    {
+      "name": "Polonaise No. 5 Fis-moll, Op. 44",
+      "sort_name": "Polonaise No. 5 Fis-moll, Op. 44",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Polonaise Nr. 5 in F-sharp major, Op. 44",
+      "sort_name": "Polonaise Nr. 5 in F-sharp major, Op. 44",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Polonaise for Piano in F-sharp minor, B 135/Op. 44",
+      "sort_name": "Polonaise for Piano in F-sharp minor, B 135/Op. 44",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Polonaise in F-sharp minor, Op. 44",
+      "sort_name": "Polonaise in F-sharp minor, Op. 44",
+      "primary": false,
+      "ended": false
+    }
+  ],
+  "relationships": [
+    {
+      "type": "composer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "09ff1fe8-d61c-4b98-bb82-18487c74d7b7",
+      "attributes": [],
+      "begin": "1840",
+      "end": "1841",
+      "ended": true
+    }
+  ]
+}

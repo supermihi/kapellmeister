@@ -1,0 +1,68 @@
+{
+  "mbid": "53f5478f-204e-315d-a778-521a0c26bead",
+  "name": "Sonata for Piano no. 19 in C minor, D. 958: III. Menuetto: Allegro – Trio",
+  "languages": [
+    "zxx"
+  ],
+  "attributes": [],
+  "iswcs": [],
+  "aliases": [
+    {
+      "name": "Sonate pour piano nº 19 en do mineur, D. 958 : III. Menuetto : allegro — Trio",
+      "sort_name": "Sonate pour piano nº 19 en do mineur, D. 958 : III. Menuetto : allegro — Trio",
+      "locale": "fr",
+      "primary": true,
+      "type": "Work name",
+      "ended": false
+    },
+    {
+      "name": "Klaviersonate in c-Moll, D 958: III. Menuetto. Allegro",
+      "sort_name": "Klaviersonate in c-Moll, D 958: III. Menuetto. Allegro",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Piano Sonata in C minor, D 958: III. Menuetto (Allegro)",
+      "sort_name": "Piano Sonata in C minor, D 958: III. Menuetto (Allegro)",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Piano Sonata in C minor, D 958: III. Menuetto. Allegro",
+      "sort_name": "Piano Sonata in C minor, D 958: III. Menuetto. Allegro",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Sonata for Piano No. 19 in C minor, D 958: II. Menuetto. Allegro – Trio",
+      "sort_name": "Sonata for Piano No. 19 in C minor, D 958: II. Menuetto. Allegro – Trio",
+      "primary": false,
+      "ended": false
+    }
+  ],
+  "relationships": [
+    {
+      "type": "composer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "f91e3a88-24ee-4563-8963-fab73d2765ed",
+      "attributes": [],
+      "begin": "1828",
+      "end": "1828",
+      "ended": true
+    },
+    {
+      "type": "parts",
+      "direction": "backward",
+      "target_type": "work",
+      "target": "5860cd7d-cf07-48de-88f2-17177dd1ea7f",
+      "attributes": [
+        {
+          "name": "movement"
+        }
+      ],
+      "ended": false,
+      "link_order": 3
+    }
+  ]
+}

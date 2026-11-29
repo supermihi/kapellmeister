@@ -1,0 +1,23 @@
+{
+  "mbid": "eacc88e4-7189-42e3-bf28-20f424c611aa",
+  "name": "I’m a Tiger",
+  "length_ms": 165000,
+  "video": false,
+  "artist_credit": [
+    {
+      "artist": "002e9f6e-13af-4347-83c5-f5ace70e0ec4",
+      "name": "Lulu",
+      "join_phrase": ""
+    }
+  ],
+  "relationships": [
+    {
+      "type": "performance",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "061bbf81-f05b-3536-b961-26a98011b944",
+      "attributes": [],
+      "ended": false
+    }
+  ]
+}

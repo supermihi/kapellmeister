@@ -1,0 +1,26 @@
+{
+  "mbid": "002e9f6e-13af-4347-83c5-f5ace70e0ec4",
+  "name": "Lulu",
+  "sort_name": "Lulu",
+  "comment": "Scottish singer and actress, best known for “To Sir With Love”",
+  "type": "Person",
+  "gender": "Female",
+  "area": "London",
+  "begin": "1948-11-03",
+  "ended": false,
+  "aliases": [
+    {
+      "name": "Lulu Kennedy-Cairns",
+      "sort_name": "Kennedy-Cairns, Lulu",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Marie McDonald McLaughlin Lawrie",
+      "sort_name": "McDonald McLaughlin Lawrie, Marie",
+      "primary": false,
+      "type": "Legal name",
+      "ended": false
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "mbid": "ca668bdc-b289-4ca9-b4d2-5a20ff057fb5",
+  "name": "Кирилл Кондрашин",
+  "sort_name": "Kondrashin, Kirill",
+  "comment": "conductor",
+  "type": "Person",
+  "gender": "Male",
+  "area": "Soviet Union",
+  "begin": "1914-03-06",
+  "end": "1981-03-07",
+  "ended": true,
+  "aliases": [
+    {
+      "name": "Kirill Kondrashin",
+      "sort_name": "Kondrashin, Kirill",
+      "locale": "en",
+      "primary": true,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "Kirill Kondrachine",
+      "sort_name": "Kondrachine, Kirill",
+      "locale": "fr",
+      "primary": true,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "Kirill Kondrasjin",
+      "sort_name": "Kondrasjin, Kirill",
+      "locale": "nl",
+      "primary": true,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "Kirill Petrovič Kondrašin",
+      "sort_name": "Kondrašin, Kirill Petrovič",
+      "locale": "ru",
+      "primary": false,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "Кирилл Кондрашин",
+      "sort_name": "Кондрашин, Кирилл",
+      "locale": "ru",
+      "primary": true,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "Кирилл Петрович Кондрашин",
+      "sort_name": "Кондрашин, Кирилл Петрович",
+      "locale": "ru",
+      "primary": false,
+      "type": "Legal name",
+      "ended": false
+    },
+    {
+      "name": "Kirill Kondrasjin",
+      "sort_name": "Kondrasjin, Kirill",
+      "locale": "sv",
+      "primary": true,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "Kirill Petrovitj Kondrasjin",
+      "sort_name": "Kondrasjin, Kirill Petrovitj",
+      "locale": "sv",
+      "primary": false,
+      "type": "Legal name",
+      "ended": false
+    },
+    {
+      "name": "Kiril Kondrashin",
+      "sort_name": "Kondrashin, Kiril",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Kyril Kondrashin",
+      "sort_name": "Kondrashin, Kyril",
+      "primary": false,
+      "ended": false
+    }
+  ]
+}

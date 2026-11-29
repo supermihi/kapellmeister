@@ -1,0 +1,71 @@
+{
+  "mbid": "82f2d45c-e4fc-3a02-9337-c39a38e7eeab",
+  "name": "Italienisches Konzert F-Dur, BWV 971: III. Presto",
+  "languages": [
+    "zxx"
+  ],
+  "attributes": [
+    {
+      "type": "Key",
+      "value": "F major"
+    }
+  ],
+  "iswcs": [],
+  "aliases": [
+    {
+      "name": "Italian Concerto in F major, BWV 971: III. Presto",
+      "sort_name": "Italian Concerto in F major, BWV 971: III. Presto",
+      "locale": "en",
+      "primary": true,
+      "type": "Work name",
+      "ended": false
+    },
+    {
+      "name": "Italienisches Konzert F-dur, BWV 971: Presto",
+      "sort_name": "Italienisches Konzert F-dur, BWV 971: Presto",
+      "primary": false,
+      "ended": false
+    }
+  ],
+  "relationships": [
+    {
+      "type": "arrangement",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "5c97ad32-3fae-403c-9c6c-543c26cc03b3",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "composer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "24f1766e-9635-4d58-a4d4-9413f9f98a4c",
+      "attributes": [],
+      "begin": "1735",
+      "end": "1735",
+      "ended": true
+    },
+    {
+      "type": "orchestration",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "0bb81324-836f-4abe-a2ba-5a7572effe0e",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "parts",
+      "direction": "backward",
+      "target_type": "work",
+      "target": "97a2c256-65d3-4da7-a633-6624261a7cf4",
+      "attributes": [
+        {
+          "name": "movement"
+        }
+      ],
+      "ended": false,
+      "link_order": 3
+    }
+  ]
+}

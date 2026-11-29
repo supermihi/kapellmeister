@@ -1,0 +1,29 @@
+{
+  "mbid": "59a3ab92-be01-47f3-b7c8-23a392d26ee3",
+  "name": "Ning Nang Nong",
+  "type": "Song",
+  "languages": [
+    "eng"
+  ],
+  "attributes": [],
+  "iswcs": [],
+  "aliases": [],
+  "relationships": [
+    {
+      "type": "writer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "a2175670-3804-43e8-8506-d79eea325f15",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "writer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "a23b5d34-47c6-46f5-9498-be33047b6c14",
+      "attributes": [],
+      "ended": false
+    }
+  ]
+}

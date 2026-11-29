@@ -1,0 +1,69 @@
+{
+  "mbid": "31186a0b-68c9-4f5c-b6d0-6be808b13cba",
+  "name": "Klavierkonzert Nr. 1 b-moll, Op. 23: Allegro non troppo e molto maestoso",
+  "length_ms": 1058000,
+  "video": false,
+  "artist_credit": [
+    {
+      "artist": "81269a28-c616-4e87-8942-a6f8e59b68e4",
+      "name": "Vladimir Horowitz",
+      "join_phrase": ", "
+    },
+    {
+      "artist": "229d5a97-b8e1-4195-a696-d74bc8db90ed",
+      "name": "NBC Symphony Orchestra",
+      "join_phrase": ", "
+    },
+    {
+      "artist": "da96be23-ef88-420e-8173-3efb7fd995cc",
+      "name": "Arturo Toscanini",
+      "join_phrase": ""
+    }
+  ],
+  "relationships": [
+    {
+      "type": "conductor",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "da96be23-ef88-420e-8173-3efb7fd995cc",
+      "attributes": [],
+      "begin": "1941",
+      "end": "1941",
+      "ended": true
+    },
+    {
+      "type": "instrument",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "81269a28-c616-4e87-8942-a6f8e59b68e4",
+      "attributes": [
+        {
+          "name": "piano"
+        }
+      ],
+      "begin": "1941",
+      "end": "1941",
+      "ended": true
+    },
+    {
+      "type": "performance",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "08b27018-d462-38a4-a070-1f4af8167b3e",
+      "attributes": [],
+      "begin": "1941",
+      "end": "1941",
+      "ended": true
+    },
+    {
+      "type": "performing orchestra",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "229d5a97-b8e1-4195-a696-d74bc8db90ed",
+      "attributes": [],
+      "begin": "1941",
+      "end": "1941",
+      "ended": true
+    }
+  ]
+}

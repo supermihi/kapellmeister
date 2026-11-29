@@ -1,0 +1,106 @@
+{
+  "mbid": "2dd17c0c-8b35-41a3-b23d-e47786277fb4",
+  "name": "Concerto for Piano and Orchestra no. 4 in G major, op. 58",
+  "type": "Concerto",
+  "languages": [
+    "zxx"
+  ],
+  "attributes": [
+    {
+      "type": "Key",
+      "value": "G major"
+    }
+  ],
+  "iswcs": [],
+  "aliases": [
+    {
+      "name": "Klavierkonzert Nr. 4 G-Dur op. 58",
+      "sort_name": "Klavierkonzert Nr. 4 G-Dur op. 58",
+      "locale": "de",
+      "primary": true,
+      "type": "Work name",
+      "ended": false
+    },
+    {
+      "name": "Piano Concerto No. 4 in G major, Op. 58",
+      "sort_name": "Piano Concerto No. 4 in G major, Op. 58",
+      "primary": false,
+      "ended": false
+    }
+  ],
+  "relationships": [
+    {
+      "type": "arrangement",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "7faf2f80-2bc2-4f44-92dd-dd3a9f9a5f1c",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "based on",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "c7dc11d2-ef99-4a41-9b48-1443a12f70bc",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "composer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "1f9df192-a621-4f54-8850-2c5373b7eac9",
+      "attributes": [],
+      "begin": "1804",
+      "end": "1807",
+      "ended": true
+    },
+    {
+      "type": "dedication",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "3b67158b-56a6-42f1-9fe5-c86b9d75b352",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "parts",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "5877ea7b-5fb6-3536-b1be-1615185cbe43",
+      "attributes": [
+        {
+          "name": "movement"
+        }
+      ],
+      "ended": false,
+      "link_order": 2
+    },
+    {
+      "type": "parts",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "60da45e9-2479-3b95-91ba-45d27ee14897",
+      "attributes": [
+        {
+          "name": "movement"
+        }
+      ],
+      "ended": false,
+      "link_order": 1
+    },
+    {
+      "type": "parts",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "8039ddb5-587f-350c-ad78-126ca9782aed",
+      "attributes": [
+        {
+          "name": "movement"
+        }
+      ],
+      "ended": false,
+      "link_order": 3
+    }
+  ]
+}

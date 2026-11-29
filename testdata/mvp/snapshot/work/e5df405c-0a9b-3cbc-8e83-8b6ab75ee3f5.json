@@ -1,0 +1,53 @@
+{
+  "mbid": "e5df405c-0a9b-3cbc-8e83-8b6ab75ee3f5",
+  "name": "Lied ohne Worte A-Dur, op. 19b Nr. 4",
+  "languages": [
+    "zxx"
+  ],
+  "attributes": [],
+  "iswcs": [],
+  "aliases": [
+    {
+      "name": "Song Without Words in A major, Op. 19b No. 4",
+      "sort_name": "Song Without Words in A major, Op. 19b No. 4",
+      "locale": "en",
+      "primary": true,
+      "ended": false
+    },
+    {
+      "name": "Song Without Words Book One, Op. 19b: No. 4 in A major - Moderato",
+      "sort_name": "Song Without Words Book One, Op. 19b: No. 4 in A major - Moderato",
+      "primary": false,
+      "ended": false
+    }
+  ],
+  "relationships": [
+    {
+      "type": "arrangement",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "de1d2250-3999-45b0-a15a-f9a5342b2836",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "composer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "0e85eb79-1c05-44ba-827c-7b259a3d941a",
+      "attributes": [],
+      "begin": "1829",
+      "end": "1830",
+      "ended": true
+    },
+    {
+      "type": "parts",
+      "direction": "backward",
+      "target_type": "work",
+      "target": "f70722cf-13f0-4bde-816c-5306172133f8",
+      "attributes": [],
+      "ended": false,
+      "link_order": 4
+    }
+  ]
+}

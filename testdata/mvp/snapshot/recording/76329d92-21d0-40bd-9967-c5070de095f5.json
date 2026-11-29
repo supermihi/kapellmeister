@@ -1,0 +1,43 @@
+{
+  "mbid": "76329d92-21d0-40bd-9967-c5070de095f5",
+  "name": "Klaviersonate h-moll, L. 33: Andante mosso",
+  "length_ms": 168000,
+  "video": false,
+  "artist_credit": [
+    {
+      "artist": "81269a28-c616-4e87-8942-a6f8e59b68e4",
+      "name": "Vladimir Horowitz",
+      "join_phrase": ""
+    }
+  ],
+  "relationships": [
+    {
+      "type": "instrument",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "81269a28-c616-4e87-8942-a6f8e59b68e4",
+      "attributes": [
+        {
+          "name": "piano"
+        }
+      ],
+      "begin": "1981",
+      "end": "1981",
+      "ended": true
+    },
+    {
+      "type": "performance",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "7d39f190-c744-3565-8718-dd507afd779a",
+      "attributes": [
+        {
+          "name": "live"
+        }
+      ],
+      "begin": "1981",
+      "end": "1981",
+      "ended": true
+    }
+  ]
+}

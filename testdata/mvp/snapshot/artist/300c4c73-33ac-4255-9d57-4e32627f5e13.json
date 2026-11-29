@@ -1,0 +1,50 @@
+{
+  "mbid": "300c4c73-33ac-4255-9d57-4e32627f5e13",
+  "name": "Ringo Starr",
+  "sort_name": "Starr, Ringo",
+  "comment": "The Beatles",
+  "type": "Person",
+  "gender": "Male",
+  "area": "United Kingdom",
+  "begin": "1940-07-07",
+  "ended": false,
+  "aliases": [
+    {
+      "name": "Ringo Starr",
+      "sort_name": "Starr, Ringo",
+      "locale": "en",
+      "primary": true,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "Ринго",
+      "sort_name": "Ринго",
+      "locale": "ru",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Ринго Старр",
+      "sort_name": "Старр, Ринго",
+      "locale": "ru",
+      "primary": true,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "Richard Starkey",
+      "sort_name": "Starkey, Richard",
+      "primary": false,
+      "type": "Legal name",
+      "ended": false
+    },
+    {
+      "name": "Sir Ringo Starr",
+      "sort_name": "Starr, Sir Ringo",
+      "primary": false,
+      "type": "Artist name",
+      "ended": false
+    }
+  ]
+}

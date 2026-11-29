@@ -1,0 +1,107 @@
+{
+  "mbid": "0abd2d6a-300b-4810-b24b-0829c4ddeec0",
+  "name": "Mirror in the Bathroom",
+  "length_ms": 188682,
+  "video": false,
+  "artist_credit": [
+    {
+      "artist": "9727e632-c228-47f8-a7ae-398df94f00c7",
+      "name": "The Beat",
+      "join_phrase": ""
+    }
+  ],
+  "relationships": [
+    {
+      "type": "instrument",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "3d6e9a6f-b94a-4243-adb4-450fdd1d5f38",
+      "attributes": [
+        {
+          "name": "bass"
+        }
+      ],
+      "ended": false
+    },
+    {
+      "type": "instrument",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "6356a56d-ce24-48aa-9d40-48613627bad1",
+      "attributes": [
+        {
+          "name": "guitar"
+        }
+      ],
+      "ended": false
+    },
+    {
+      "type": "instrument",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "85990bba-e011-4f52-bed1-d279761edd35",
+      "attributes": [
+        {
+          "name": "guitar"
+        }
+      ],
+      "ended": false
+    },
+    {
+      "type": "instrument",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "d3e55cec-f046-4abf-9b2c-36dc657bc9d4",
+      "attributes": [
+        {
+          "name": "drums (drum set)"
+        }
+      ],
+      "ended": false
+    },
+    {
+      "type": "instrument",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "ede33de3-4ad6-4e97-90e4-91cc7087a0b9",
+      "attributes": [
+        {
+          "name": "saxophone"
+        }
+      ],
+      "ended": false
+    },
+    {
+      "type": "performance",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "bda52c5e-065d-3f44-a157-50acd7f8f34f",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "producer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "c5bf7c90-04da-463d-98e4-b6b12c47b8d9",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "vocal",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "6356a56d-ce24-48aa-9d40-48613627bad1",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "vocal",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "ebd6c658-2347-452f-921f-c14fc0d4675a",
+      "attributes": [],
+      "ended": false
+    }
+  ]
+}

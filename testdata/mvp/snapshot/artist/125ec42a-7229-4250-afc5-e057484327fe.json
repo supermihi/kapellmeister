@@ -1,0 +1,2232 @@
+{
+  "mbid": "125ec42a-7229-4250-afc5-e057484327fe",
+  "name": "[unknown]",
+  "sort_name": "[unknown]",
+  "comment": "Special Purpose Artist – Do not add releases here, if possible.",
+  "type": "Other",
+  "gender": "Not applicable",
+  "area": "[Worldwide]",
+  "ended": false,
+  "aliases": [
+    {
+      "name": "[desconegut]",
+      "sort_name": "[desconegut]",
+      "locale": "ca",
+      "primary": true,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "[ubekendt]",
+      "sort_name": "[ubekendt]",
+      "locale": "da",
+      "primary": true,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "[ukendt]",
+      "sort_name": "[ukendt]",
+      "locale": "da",
+      "primary": false,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "[unbekannt]",
+      "sort_name": "[unbekannt]",
+      "locale": "de",
+      "primary": true,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "[unknown]",
+      "sort_name": "[unknown]",
+      "locale": "en",
+      "primary": true,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "[desconocido]",
+      "sort_name": "[desconocido]",
+      "locale": "es",
+      "primary": true,
+      "ended": false
+    },
+    {
+      "name": "[tundmatu]",
+      "sort_name": "[tundmatu]",
+      "locale": "et",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Tuntematon",
+      "sort_name": "Tuntematon",
+      "locale": "fi",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "[tuntematon]",
+      "sort_name": "[tuntematon]",
+      "locale": "fi",
+      "primary": true,
+      "ended": false
+    },
+    {
+      "name": "[inconnu]",
+      "sort_name": "[inconnu]",
+      "locale": "fr",
+      "primary": true,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "વૃંદ",
+      "sort_name": "વૃંદ",
+      "locale": "gu",
+      "primary": false,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "[sconosciuto]",
+      "sort_name": "[sconosciuto]",
+      "locale": "it",
+      "primary": true,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "アーティスト情報なし",
+      "sort_name": "アーティスト情報なし",
+      "locale": "ja",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "オルゴール",
+      "sort_name": "オルゴール",
+      "locale": "ja",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "未知の芸術家",
+      "sort_name": "未知の芸術家",
+      "locale": "ja",
+      "primary": false,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "（カラオケ）",
+      "sort_name": "（カラオケ）",
+      "locale": "ja",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "[nežinomas]",
+      "sort_name": "[nežinomas]",
+      "locale": "lt",
+      "primary": true,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "Aut. nez.",
+      "sort_name": "Aut. nez.",
+      "locale": "lv",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Aut. nezināms",
+      "sort_name": "Aut. nezināms",
+      "locale": "lv",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Autori nezināmi",
+      "sort_name": "Autori nezināmi",
+      "locale": "lv",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Autors nezināms",
+      "sort_name": "Autors nezināms",
+      "locale": "lv",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Karavīru dz.",
+      "sort_name": "Karavīru dz.",
+      "locale": "lv",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Nezināms autors",
+      "sort_name": "Nezināms autors",
+      "locale": "lv",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "nez",
+      "sort_name": "nez",
+      "locale": "lv",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "nez.",
+      "sort_name": "nez.",
+      "locale": "lv",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Julemusikk",
+      "sort_name": "Julemusikk",
+      "locale": "nb",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "[onbekend]",
+      "sort_name": "[onbekend]",
+      "locale": "nl",
+      "primary": true,
+      "ended": false
+    },
+    {
+      "name": "[неизвестный]",
+      "sort_name": "[неизвестный]",
+      "locale": "ru",
+      "primary": true,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "автор неизвестен",
+      "sort_name": "avtor neizvesten",
+      "locale": "ru",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "неизвестный",
+      "sort_name": "neizvestny",
+      "locale": "ru",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "okänd artist",
+      "sort_name": "okänd artist",
+      "locale": "sv",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "佚名",
+      "sort_name": "佚名",
+      "locale": "zh",
+      "primary": false,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "未知",
+      "sort_name": "未知",
+      "locale": "zh",
+      "primary": false,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "［佚名］",
+      "sort_name": "［佚名］",
+      "locale": "zh",
+      "primary": false,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "［未知］",
+      "sort_name": "［未知］",
+      "locale": "zh",
+      "primary": true,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "\"Machine Gun Kelly\" Studio Orchestra",
+      "sort_name": "Orchestra, \"Machine Gun Kelly\" Studio",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "\"Night Of The Demon\" Studio Orchestra",
+      "sort_name": "Orchestra, \"Night Of The Demon\" Studio",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "\"The Abominable Snowman\" Studio Orchestra",
+      "sort_name": "Orchestra, \"The Abominable Snowman\" Studio",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "\"The Deadly Mantis\" Studio Orchestra",
+      "sort_name": "Orchestra, \"The Deadly Mantis\" Studio",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "\"The Indian Tomb\" Studio Orchestra",
+      "sort_name": "Orchestra, \"The Indian Tomb\" Studio",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "(Bolivia - Afroyungas)",
+      "sort_name": "(Bolivia - Afroyungas)",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "(Bolivia)",
+      "sort_name": "(Bolivia)",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "(Instrumental)",
+      "sort_name": "(Instrumental)",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "(Peru)",
+      "sort_name": "Peru",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "(Unidentified small jazz combo)",
+      "sort_name": "(Unidentified small jazz combo)",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "(Unlisted 3 Second Track)",
+      "sort_name": "(Unlisted 3 Second Track)",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "(karaoke)",
+      "sort_name": "(karaoke)",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "(none listed)",
+      "sort_name": "(none listed)",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "(unknown)",
+      "sort_name": "(unknown)",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "-",
+      "sort_name": "-",
+      "primary": false,
+      "type": "Search hint",
+      "ended": false
+    },
+    {
+      "name": "12 Exitazos Rancheros",
+      "sort_name": "12 Exitazos Rancheros",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "14th Century Carol",
+      "sort_name": "14th Century Carol",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "20th Century Fox",
+      "sort_name": "20th Century Fox",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "3D Realms",
+      "sort_name": "3D Realms",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "?",
+      "sort_name": "?",
+      "primary": false,
+      "type": "Search hint",
+      "ended": false
+    },
+    {
+      "name": "ACapella Classics",
+      "sort_name": "ACapella Classics",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Aka",
+      "sort_name": "Aka",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Allegro Corporation",
+      "sort_name": "Allegro Corporation",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Alto Saxophone",
+      "sort_name": "Alto Saxophone",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Altın Şarkılar 03",
+      "sort_name": "Altın Şarkılar 03",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Anthologie Des Musiques De Bali",
+      "sort_name": "Anthologie Des Musiques De Bali",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Artist",
+      "sort_name": "Artist",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Asian Zen Meditation",
+      "sort_name": "Asian Zen Meditation",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Author Unknown",
+      "sort_name": "Author Unknown",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Avex Trax",
+      "sort_name": "Avex Trax",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "B.O. Film",
+      "sort_name": "B.O. Film",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "BBC SFX 16 .",
+      "sort_name": "BBC SFX 16 .",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Baby Genius",
+      "sort_name": "Baby Genius",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Bakuretsu Hunters",
+      "sort_name": "Bakuretsu Hunters",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Best of GuitarPlayer",
+      "sort_name": "Best of GuitarPlayer",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Bib",
+      "sort_name": "Bib",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Bollywood",
+      "sort_name": "Bollywood",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Bonus",
+      "sort_name": "Bonus",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Boys and Girls Group",
+      "sort_name": "Boys and Girls Group",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "British Broadcasting Corporation",
+      "sort_name": "British Broadcasting Corporation",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Buddhist Monks",
+      "sort_name": "Buddhist Monks",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "CLASSICS 100",
+      "sort_name": "CLASSICS 100",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Camp Stories Soundtrack",
+      "sort_name": "Camp Stories Soundtrack",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Cantonese Opera",
+      "sort_name": "Cantonese Opera",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Capitol Records Chorus",
+      "sort_name": "Capitol Records Chorus",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Card Captor Sakura",
+      "sort_name": "Card Captor Sakura",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Cartoni animati",
+      "sort_name": "Cartoni animati",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Cartoon Network",
+      "sort_name": "Cartoon Network",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Celtic Inspiration",
+      "sort_name": "Celtic Inspiration",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Children Favorites",
+      "sort_name": "Children Favorites",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Chinese Orchestra",
+      "sort_name": "Chinese Orchestra",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Choir",
+      "sort_name": "Choir",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Chorus",
+      "sort_name": "Chorus",
+      "primary": false,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "Christmas Spirit",
+      "sort_name": "Christmas Spirit",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Chromalox",
+      "sort_name": "Chromalox",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Cinema Century",
+      "sort_name": "Cinema Century",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Clark/moyet",
+      "sort_name": "Clark/moyet",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Classical Chinese",
+      "sort_name": "Classical Chinese",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Collections",
+      "sort_name": "Collections",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Concert Band",
+      "sort_name": "Concert Band",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Copyright Control",
+      "sort_name": "Copyright Control",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Coros",
+      "sort_name": "Coros",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Coros - La Bella y la Bestia",
+      "sort_name": "Coros - La Bella y la Bestia",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "DJ Mix",
+      "sort_name": "DJ Mix",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "DP",
+      "sort_name": "DP",
+      "primary": false,
+      "type": "Search hint",
+      "ended": false
+    },
+    {
+      "name": "Desconhecido",
+      "sort_name": "Desconhecido",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Difusion",
+      "sort_name": "Difusion",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Diverse koren en solisten",
+      "sort_name": "Diverse koren en solisten",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Dixieland",
+      "sort_name": "Dixieland",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Dong People",
+      "sort_name": "Dong People",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Dubstep",
+      "sort_name": "Dubstep",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Field workers",
+      "sort_name": "Field workers",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Film Hits",
+      "sort_name": "Film Hits",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Film ST",
+      "sort_name": "Film ST",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Forente Artister",
+      "sort_name": "Forente Artister",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Full Cast",
+      "sort_name": "Full Cast",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "GDR Propaganda",
+      "sort_name": "GDR Propaganda",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Girl Group",
+      "sort_name": "Girl Group",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Grease Soundtrack",
+      "sort_name": "Grease Soundtrack",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Group",
+      "sort_name": "Group",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Guitar Techniques",
+      "sort_name": "Guitar Techniques",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "HTOA Test CD",
+      "sort_name": "HTOA Test CD",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Halloween Sounds",
+      "sort_name": "Halloween Sounds",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Happy Anniversary",
+      "sort_name": "Happy Anniversary",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Happy Birthday",
+      "sort_name": "Happy Birthday",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Happy Divorce",
+      "sort_name": "Happy Divorce",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Happy Graduation",
+      "sort_name": "Happy Graduation",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Happy Marriage",
+      "sort_name": "Happy Marriage",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Happy Retirement",
+      "sort_name": "Happy Retirement",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Harp, Violin & Flute",
+      "sort_name": "Harp, Violin & Flute",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Have I Got News for You",
+      "sort_name": "Have I Got News for You",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Hillsborough Various Artists",
+      "sort_name": "Hillsborough Various Artists",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Hunter X Hunter",
+      "sort_name": "Hunter X Hunter",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "ID",
+      "sort_name": "ID",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Instr.",
+      "sort_name": "Instr.",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Instrumentaali",
+      "sort_name": "Instrumentaali",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Instrumental",
+      "sort_name": "Instrumental",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Instrumental JK",
+      "sort_name": "Instrumental JK",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Instrumental Music",
+      "sort_name": "Instrumental Music",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Instrumental Score",
+      "sort_name": "Instrumental Score",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Instrumental Version",
+      "sort_name": "Instrumental Version",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Intro",
+      "sort_name": "Intro",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Intro & Outro",
+      "sort_name": "Intro & Outro",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Ireland's Finest",
+      "sort_name": "Ireland's Finest",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Javanese Gamelan",
+      "sort_name": "Javanese Gamelan",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Jingle",
+      "sort_name": "Jingle",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Jule musikk",
+      "sort_name": "Jule musikk",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Just a Minute",
+      "sort_name": "Just a Minute",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Karaoke",
+      "sort_name": "Karaoke",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Karaoke Playback",
+      "sort_name": "Karaoke Playback",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Kinderlieder",
+      "sort_name": "Kinderlieder",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Kinderlieder-Klassiker",
+      "sort_name": "Kinderlieder-Klassiker",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Kindermusik",
+      "sort_name": "Kindermusik",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Kingsway Music",
+      "sort_name": "Kingsway Music",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Klassik",
+      "sort_name": "Klassik",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Kofan shaman",
+      "sort_name": "Kofan shaman",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Koro",
+      "sort_name": "Koro",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Kuoro",
+      "sort_name": "Kuoro",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Kurz vor Zwölf",
+      "sort_name": "Kurz vor Zwölf",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Kyoto Shakuhachi Master",
+      "sort_name": "Kyoto Shakuhachi Master",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "LaserLight Digital",
+      "sort_name": "LaserLight Digital",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Latin hymn, 17th century",
+      "sort_name": "Latin hymn, 17th century",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Latviešu tautas dziesmas",
+      "sort_name": "Latviešu tautas dziesmas",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Little Britain",
+      "sort_name": "Little Britain",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Lucas Arts",
+      "sort_name": "Lucas Arts",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "LucasArts",
+      "sort_name": "LucasArts",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Masters Of The Roll Compilations",
+      "sort_name": "Masters Of The Roll Compilations",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Mbuti Pygmies of the Ituri Rainforest",
+      "sort_name": "Mbuti Pygmies of the Ituri Rainforest",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Melan-ryu, Kimpu-ryu, Tozan-ryu, Ikuta-ryu and Kikusue-ryu",
+      "sort_name": "Melan-ryu, Kimpu-ryu, Tozan-ryu, Ikuta-ryu and Kikusue-ryu",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Minus One",
+      "sort_name": "Minus One",
+      "primary": false,
+      "type": "Search hint",
+      "ended": false
+    },
+    {
+      "name": "Mixed",
+      "sort_name": "Mixed",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Mnong",
+      "sort_name": "Mnong",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Mohawk Carol",
+      "sort_name": "Mohawk Carol",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Monferrato Musicians",
+      "sort_name": "Monferrato Musicians",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Movie Love Songs",
+      "sort_name": "Movie Love Songs",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Movie Score",
+      "sort_name": "Movie Score",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Musafir Various",
+      "sort_name": "Musafir Various",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Music of the Central African Pygmies",
+      "sort_name": "Music of the Central African Pygmies",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Musical Interlude",
+      "sort_name": "Musical Interlude",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Mystery Artist",
+      "sort_name": "Mystery Artist",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Männer Trio",
+      "sort_name": "Maenner Trio",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "National Lampoon's Christmas Vacation Cast",
+      "sort_name": "National Lampoon's Christmas Vacation Cast",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "New Age Artists",
+      "sort_name": "New Age Artists",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "New York Life presents",
+      "sort_name": "New York Life presents",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Neznámý",
+      "sort_name": "Neznámý",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Nickelodeon",
+      "sort_name": "Nickelodeon",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Nieznany",
+      "sort_name": "Nieznany",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Ningún artista",
+      "sort_name": "Ningún artista",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "No credit",
+      "sort_name": "No credit",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Not Attributed",
+      "sort_name": "Not Attributed",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Numerous Artist",
+      "sort_name": "Numerous Artist",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Nursery Rhymes",
+      "sort_name": "Nursery Rhymes",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "OST",
+      "sort_name": "OST",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Oh! My Goddess!",
+      "sort_name": "Oh! My Goddess!",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Olde English Carol",
+      "sort_name": "Olde English Carol",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Onbekend",
+      "sort_name": "Onbekend",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Onegai Sensei",
+      "sort_name": "Onegai Sensei",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Orchestra",
+      "sort_name": "Orchestra",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Original Motion Picture Cast",
+      "sort_name": "Original Motion Picture Cast",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Original Motion Picture Soundtrack",
+      "sort_name": "Original Motion Picture Soundtrack",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Original Motion Picture Soundtrak",
+      "sort_name": "Original Motion Picture Soundtrak",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Original Sound Track",
+      "sort_name": "Original Sound Track",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Original Soundtack",
+      "sort_name": "Original Soundtack",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Original Soundtrack",
+      "sort_name": "Original Soundtrack",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Original Soundtrack Score",
+      "sort_name": "Original Soundtrack Score",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Originaldarsteller",
+      "sort_name": "Originaldarsteller",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Others",
+      "sort_name": "Others",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Outro",
+      "sort_name": "Outro",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "PD",
+      "sort_name": "PD",
+      "primary": false,
+      "type": "Search hint",
+      "ended": false
+    },
+    {
+      "name": "PLATINUMGAMES",
+      "sort_name": "PLATINUMGAMES",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Pamplin Music",
+      "sort_name": "Pamplin Music",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Pan Flute Favourites",
+      "sort_name": "Pan Flute Favourites",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Pan Pipes",
+      "sort_name": "Pan Pipes",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Panflöte & Orchestra",
+      "sort_name": "Panflöte & Orchestra",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Performers Unknown",
+      "sort_name": "Performers Unknown",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Philips",
+      "sort_name": "Philips",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Piano & Orchestra",
+      "sort_name": "Piano & Orchestra",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Piano Solo",
+      "sort_name": "Piano Solo",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Pickin' On",
+      "sort_name": "Pickin' On",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Pickin' on Series",
+      "sort_name": "Pickin' on Series",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Popular Collection",
+      "sort_name": "Popular Collection",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Porter Music Box Company",
+      "sort_name": "Porter Music Box Company",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Porter Twin Disc Music Box",
+      "sort_name": "Porter Twin Disc Music Box",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Prism Leisure Corp.",
+      "sort_name": "Prism Leisure Corp.",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Prison Break",
+      "sort_name": "Prison Break",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Public Domain",
+      "sort_name": "Public Domain (Latin Music)",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Punk Covers",
+      "sort_name": "Punk Covers",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Romantic Christmas",
+      "sort_name": "Romantic Christmas",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Saber Marionette J",
+      "sort_name": "Saber Marionette J",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Scary Sounds",
+      "sort_name": "Scary Sounds",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Scotland Yard (radio play)",
+      "sort_name": "Scotland Yard (radio play)",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Sense",
+      "sort_name": "Sense",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Several",
+      "sort_name": "Several",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Sierra On-Line",
+      "sort_name": "Sierra On-Line",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Silent Möbius",
+      "sort_name": "Silent Möbius",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Simply Yoga",
+      "sort_name": "Simply Yoga",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Singer1",
+      "sort_name": "Singer1",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Singer2",
+      "sort_name": "Singer2",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Singer3",
+      "sort_name": "Singer3",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Sioni shaman & ayahuasca ritual participants",
+      "sort_name": "Sioni shaman & ayahuasca ritual participants",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Small Artisan Chorus",
+      "sort_name": "Small Artisan Chorus",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Spiderman Theme",
+      "sort_name": "Spiderman Theme",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Spooky Sounds",
+      "sort_name": "Spooky Sounds",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Sublime Frequencies",
+      "sort_name": "Sublime Frequencies",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Symphony Orchestra",
+      "sort_name": "Symphony Orchestra",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "T.O.T.S. - Cast",
+      "sort_name": "T.O.T.S. - Cast",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "TV Pilot",
+      "sort_name": "TV Pilot",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "TV TOONS",
+      "sort_name": "TV TOONS",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "TV Theme Songs",
+      "sort_name": "TV Theme Songs",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "The Associated Board of the Royal Schools of Music",
+      "sort_name": "Associated Board of the Royal Schools of Music",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "The Unknown Artist",
+      "sort_name": "Unknown Artist, The",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "The World Of Flamenco",
+      "sort_name": "The World Of Flamenco",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Three Older Female Singers",
+      "sort_name": "Three Older Female Singers",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Tonco Village Artisan Band",
+      "sort_name": "Tonco Village Artisan Band",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Total Guitar",
+      "sort_name": "Total Guitar",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Tuntetamon",
+      "sort_name": "Tuntetamon",
+      "primary": false,
+      "type": "Search hint",
+      "ended": false
+    },
+    {
+      "name": "Tv Theme",
+      "sort_name": "Tv Theme",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Twin Peaks Soundtrack",
+      "sort_name": "Twin Peaks Soundtrack",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Ukendt",
+      "sort_name": "Ukendt",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Un",
+      "sort_name": "Un",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Unblocked - Musik aus Osteuropa",
+      "sort_name": "Unblocked - Musik aus Osteuropa",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Uncredited",
+      "sort_name": "Uncredited",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Unforgettable Panpipes",
+      "sort_name": "Unforgettable Panpipes",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Unidentified",
+      "sort_name": "Unidentified",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Unidentified Performers",
+      "sort_name": "Unidentified Performers",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Unidentified Prisoners",
+      "sort_name": "prisoners, Unidentified",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Unidentified man",
+      "sort_name": "Unidentified man",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Unknown",
+      "sort_name": "Unknown",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Unknown (Country Banjos)",
+      "sort_name": "Unknown (Country Banjos)",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Unknown (German version)",
+      "sort_name": "Unknown (German version)",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Unknown Artist",
+      "sort_name": "Unknown Artist",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Unknown Cameroonian",
+      "sort_name": "Unknown Cameroonian",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Unknown Composer",
+      "sort_name": "Unknown Composer",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Unknown Greece Artists",
+      "sort_name": "Unknown Greece Artists",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Unknown Group",
+      "sort_name": "Unknown Group",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Unknown Guitarists",
+      "sort_name": "Unknown Guitarists",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Unknown Indian Artist",
+      "sort_name": "Unknown Indian Artist",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Unknown Moroccan Musicians",
+      "sort_name": "Unknown Moroccan Musicians",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Unknown Singer",
+      "sort_name": "Unknown Singer",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Unknown Trio",
+      "sort_name": "Unknown Trio",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Unkown",
+      "sort_name": "Unkown",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Unlisted Artist",
+      "sort_name": "Unlisted Artist",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Unutulmayan Ask Sarkilari",
+      "sort_name": "Unutulmayan Ask Sarkilari",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Various Artists Children's Choir",
+      "sort_name": "Various Artists Children's Choir",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Various Ghanaian Musicians",
+      "sort_name": "Various Ghanaian Musicians",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Various IHOP staff",
+      "sort_name": "Various IHOP staff",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Various Kannada Singers",
+      "sort_name": "Various Kannada Singers",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Various Korean Artists",
+      "sort_name": "Various Korean Artists",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Various Malian Artists",
+      "sort_name": "Various Malian Artists",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Waorani singers",
+      "sort_name": "Waorani singers",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "White Label",
+      "sort_name": "White Label",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Winkler/Rauch",
+      "sort_name": "Winkler/Rauch",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "World Premiere Song",
+      "sort_name": "World Premiere Song",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "[12th century French processional]",
+      "sort_name": "[12th century French processional]",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "[Christmas music]",
+      "sort_name": "[Christmas music]",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "[Instrumental]",
+      "sort_name": "[Instrumental]",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "[Japanese Kouta]",
+      "sort_name": "[Japanese Kouta]",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "[Unknow]",
+      "sort_name": "[Unknow]",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "[Unknown Artist]",
+      "sort_name": "Unknown",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "[Unknown Orchestra]",
+      "sort_name": "[Unknown Orchestra]",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "[classical music]",
+      "sort_name": "[classical music]",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "[east african music]",
+      "sort_name": "[east african music]",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "[field musicians]",
+      "sort_name": "[field musicians]",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "[instr.]",
+      "sort_name": "[instr.]",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "[instrumental]",
+      "sort_name": "[instrumental]",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "[interlude]",
+      "sort_name": "[interlude]",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "[news report]",
+      "sort_name": "[news report]",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "[no artist listed]",
+      "sort_name": "[no artist listed]",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "[soundtrack]",
+      "sort_name": "[soundtrack]",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "[tautas dziesma]",
+      "sort_name": "[tautas dziesma]",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "[tautasdziesma]",
+      "sort_name": "[tautasdziesma]",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "[television theme songs]",
+      "sort_name": "[television theme songs]",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "[tiidmäldä]",
+      "sort_name": "[tiidmäldä]",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "[uknown]",
+      "sort_name": "[uknown]",
+      "primary": false,
+      "type": "Search hint",
+      "ended": false
+    },
+    {
+      "name": "[uncredited]",
+      "sort_name": "[uncredited]",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "[unkn.]",
+      "sort_name": "[unkn.]",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "[unknown female]",
+      "sort_name": "[unknown female]",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "[unkown]",
+      "sort_name": "[unkown]",
+      "primary": false,
+      "type": "Search hint",
+      "ended": false
+    },
+    {
+      "name": "chorus (india)",
+      "sort_name": "chorus (india)",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "geleneksel",
+      "sort_name": "geleneksel",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "grup de copii",
+      "sort_name": "grup de copii",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "grup de soliști",
+      "sort_name": "grup de soliști",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "hidden artist",
+      "sort_name": "hidden artist",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "hòa tấu",
+      "sort_name": "hòa tấu",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "inconnu",
+      "sort_name": "inconnu",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "instrumental",
+      "sort_name": "instrumental",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "kor",
+      "sort_name": "kor",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "minddrops",
+      "sort_name": "minddrops",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "news report",
+      "sort_name": "news report",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "nhạc nước ngoại",
+      "sort_name": "nhạc nước ngoại",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "non connu",
+      "sort_name": "non connu",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "not specified",
+      "sort_name": "not specified",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "so läuft der Hase",
+      "sort_name": "so läuft der Hase",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "ukjent",
+      "sort_name": "ukjent",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "unbekannt",
+      "sort_name": "unbekannt",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "unknown writer",
+      "sort_name": "unknown writer",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "unlisted",
+      "sort_name": "unlisted",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "unnamed artist",
+      "sort_name": "unnamed artist",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "unown",
+      "sort_name": "unown",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "unspecified",
+      "sort_name": "unspecified",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "was ist Teufelswerk",
+      "sort_name": "was ist Teufelswerk",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "{unknown]",
+      "sort_name": "{unknown]",
+      "primary": false,
+      "type": "Search hint",
+      "ended": false
+    },
+    {
+      "name": "Íåèçâåñòíûé èñïîëíèòåëü",
+      "sort_name": "Íåèçâåñòíûé èñïîëíèòåëü",
+      "primary": false,
+      "type": "Search hint",
+      "ended": false
+    },
+    {
+      "name": "Ορχηστρικό",
+      "sort_name": "Ορχηστρικό",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Вокальный ансамбль",
+      "sort_name": "Вокальный ансамбль",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Изворна Народна",
+      "sort_name": "Изворна Народна",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Народна Песма",
+      "sort_name": "Народна Песма",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "הלהקה",
+      "sort_name": "הלהקה, Halahaka",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "חבורה",
+      "sort_name": "Havura",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "חבורת בנים בנות",
+      "sort_name": "Havurat Banim Banot",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "หมู่",
+      "sort_name": "Mu",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "★カラオケ",
+      "sort_name": "★カラオケ",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "オリジナル・カラオケ",
+      "sort_name": "Original Karaoke",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "カラオケ",
+      "sort_name": "カラオケ",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "ゲーム・ミュージック",
+      "sort_name": "ゲーム・ミュージック",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "サウンドトラック",
+      "sort_name": "サウンドトラック",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "サントラ",
+      "sort_name": "サントラ",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "ベトナム曲",
+      "sort_name": "ベトナム曲",
+      "primary": false,
+      "type": "Search hint",
+      "ended": false
+    },
+    {
+      "name": "ルーカス芸術",
+      "sort_name": "ルーカス芸術",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "佚名",
+      "sort_name": "佚名",
+      "primary": false,
+      "type": "Search hint",
+      "ended": false
+    },
+    {
+      "name": "未知",
+      "sort_name": "未知",
+      "primary": false,
+      "type": "Search hint",
+      "ended": false
+    },
+    {
+      "name": "？",
+      "sort_name": "？",
+      "primary": false,
+      "type": "Search hint",
+      "ended": false
+    },
+    {
+      "name": "Ｐ Ｄ",
+      "sort_name": "Ｐ Ｄ",
+      "primary": false,
+      "type": "Search hint",
+      "ended": false
+    },
+    {
+      "name": "ＴＶサントラ",
+      "sort_name": "ＴＶサントラ",
+      "primary": false,
+      "ended": false
+    }
+  ]
+}

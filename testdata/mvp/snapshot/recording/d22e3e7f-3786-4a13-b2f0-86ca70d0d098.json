@@ -1,0 +1,85 @@
+{
+  "mbid": "d22e3e7f-3786-4a13-b2f0-86ca70d0d098",
+  "name": "Piano Concerto in G major: III. Presto",
+  "length_ms": 237506,
+  "video": false,
+  "artist_credit": [
+    {
+      "artist": "f0eca52a-cece-4844-9902-46c55f82aa5a",
+      "name": "Arturo Benedetti Michelangeli",
+      "join_phrase": ", "
+    },
+    {
+      "artist": "5610302e-bfd9-421c-80e2-03d790a0f5e5",
+      "name": "Philharmonia Orchestra",
+      "join_phrase": ", "
+    },
+    {
+      "artist": "260ea151-2ea4-442c-9b1f-2144f65b1536",
+      "name": "Ettore Gracis",
+      "join_phrase": ""
+    }
+  ],
+  "relationships": [
+    {
+      "type": "conductor",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "260ea151-2ea4-442c-9b1f-2144f65b1536",
+      "attributes": [],
+      "begin": "1957-03-07",
+      "end": "1957-03-10",
+      "ended": true
+    },
+    {
+      "type": "engineer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "abf43eeb-ba07-483e-92c1-f56a7b17cc86",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "instrument",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "f0eca52a-cece-4844-9902-46c55f82aa5a",
+      "attributes": [
+        {
+          "name": "piano"
+        }
+      ],
+      "begin": "1957-03-07",
+      "end": "1957-03-10",
+      "ended": true
+    },
+    {
+      "type": "performance",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "95399729-16ca-349c-93f5-c92666a299c1",
+      "attributes": [],
+      "begin": "1957-03-07",
+      "end": "1957-03-10",
+      "ended": true
+    },
+    {
+      "type": "performing orchestra",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "5610302e-bfd9-421c-80e2-03d790a0f5e5",
+      "attributes": [],
+      "begin": "1957-03-07",
+      "end": "1957-03-10",
+      "ended": true
+    },
+    {
+      "type": "producer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "9ca9f877-0a02-497b-a0e3-5b63a51cb337",
+      "attributes": [],
+      "ended": false
+    }
+  ]
+}

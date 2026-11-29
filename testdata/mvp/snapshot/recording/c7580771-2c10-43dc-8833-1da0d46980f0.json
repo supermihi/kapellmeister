@@ -1,0 +1,146 @@
+{
+  "mbid": "c7580771-2c10-43dc-8833-1da0d46980f0",
+  "name": "For No One",
+  "comment": "original stereo studio mix",
+  "length_ms": 121706,
+  "video": false,
+  "artist_credit": [
+    {
+      "artist": "b10bbbfc-cf9e-42e0-be17-e2c3e1d2600d",
+      "name": "The Beatles",
+      "join_phrase": ""
+    }
+  ],
+  "relationships": [
+    {
+      "type": "instrument",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "300c4c73-33ac-4255-9d57-4e32627f5e13",
+      "attributes": [
+        {
+          "name": "drums (drum set)"
+        }
+      ],
+      "begin": "1966-05-09",
+      "end": "1966-05-09",
+      "ended": true
+    },
+    {
+      "type": "instrument",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "300c4c73-33ac-4255-9d57-4e32627f5e13",
+      "attributes": [
+        {
+          "name": "maracas"
+        }
+      ],
+      "begin": "1966-05-09",
+      "end": "1966-05-09",
+      "ended": true
+    },
+    {
+      "type": "instrument",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "300c4c73-33ac-4255-9d57-4e32627f5e13",
+      "attributes": [
+        {
+          "name": "tambourine"
+        }
+      ],
+      "begin": "1966-05-09",
+      "end": "1966-05-09",
+      "ended": true
+    },
+    {
+      "type": "instrument",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "300c4c73-33ac-4255-9d57-4e32627f5e13",
+      "attributes": [
+        {
+          "name": "hi-hat"
+        }
+      ],
+      "begin": "1966-05-09",
+      "end": "1966-05-09",
+      "ended": true
+    },
+    {
+      "type": "instrument",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "6b7cc27e-c524-497c-9afb-a64973f67ea7",
+      "attributes": [
+        {
+          "name": "French horn"
+        }
+      ],
+      "begin": "1966-05-19",
+      "end": "1966-05-19",
+      "ended": true
+    },
+    {
+      "type": "instrument",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "ba550d0e-adac-4864-b88b-407cab5e76af",
+      "attributes": [
+        {
+          "name": "clavichord"
+        }
+      ],
+      "begin": "1966-05-09",
+      "end": "1966-05-09",
+      "ended": true
+    },
+    {
+      "type": "instrument",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "ba550d0e-adac-4864-b88b-407cab5e76af",
+      "attributes": [
+        {
+          "name": "grand piano"
+        }
+      ],
+      "begin": "1966-05-09",
+      "end": "1966-05-09",
+      "ended": true
+    },
+    {
+      "type": "performance",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "9b48ceb4-d714-317e-b081-4c341c4eb9c4",
+      "attributes": [],
+      "begin": "1966-05-09",
+      "end": "1966-05-19",
+      "ended": true
+    },
+    {
+      "type": "producer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "26fa8b67-6c7f-406c-ad64-a1d070092df2",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "vocal",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "ba550d0e-adac-4864-b88b-407cab5e76af",
+      "attributes": [
+        {
+          "name": "lead vocals"
+        }
+      ],
+      "begin": "1966-05-16",
+      "end": "1966-05-16",
+      "ended": true
+    }
+  ]
+}

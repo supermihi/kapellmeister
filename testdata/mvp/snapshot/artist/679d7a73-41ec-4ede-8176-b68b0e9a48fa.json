@@ -1,0 +1,19 @@
+{
+  "mbid": "679d7a73-41ec-4ede-8176-b68b0e9a48fa",
+  "name": "Józef Hofmann",
+  "sort_name": "Hofmann, Józef",
+  "type": "Person",
+  "gender": "Male",
+  "area": "Poland",
+  "begin": "1876-01-20",
+  "end": "1957-02-16",
+  "ended": true,
+  "aliases": [
+    {
+      "name": "Josef Hofmann",
+      "sort_name": "Josef Hofmann",
+      "primary": false,
+      "ended": false
+    }
+  ]
+}

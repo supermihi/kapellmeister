@@ -1,0 +1,40 @@
+{
+  "mbid": "6ed6a493-0300-428d-82da-91c62b4d50aa",
+  "name": "Boston Symphony Orchestra",
+  "sort_name": "Boston Symphony Orchestra",
+  "type": "Orchestra",
+  "area": "Boston",
+  "begin": "1881",
+  "ended": false,
+  "aliases": [
+    {
+      "name": "Orchestre Symphonique de Boston",
+      "sort_name": "Orchestre Symphonique de Boston",
+      "locale": "fr",
+      "primary": false,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "ボストン交響楽団",
+      "sort_name": "ボストン交響楽団",
+      "locale": "ja",
+      "primary": false,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "BSO",
+      "sort_name": "BSO",
+      "primary": false,
+      "type": "Search hint",
+      "ended": false
+    },
+    {
+      "name": "Boston S O",
+      "sort_name": "Boston S O",
+      "primary": false,
+      "ended": false
+    }
+  ]
+}

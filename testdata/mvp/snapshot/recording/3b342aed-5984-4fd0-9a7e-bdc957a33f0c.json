@@ -1,0 +1,57 @@
+{
+  "mbid": "3b342aed-5984-4fd0-9a7e-bdc957a33f0c",
+  "name": "Images 2: I. Cloches à travers les Feuilles. Lent",
+  "length_ms": 262079,
+  "video": false,
+  "artist_credit": [
+    {
+      "artist": "f0eca52a-cece-4844-9902-46c55f82aa5a",
+      "name": "Arturo Benedetti Michelangeli",
+      "join_phrase": ""
+    }
+  ],
+  "relationships": [
+    {
+      "type": "balance",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "b424c64e-7ec7-42cd-bd0d-d70ac18c9409",
+      "attributes": [],
+      "begin": "1971-07-25",
+      "end": "1971-08-03",
+      "ended": true
+    },
+    {
+      "type": "instrument",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "f0eca52a-cece-4844-9902-46c55f82aa5a",
+      "attributes": [
+        {
+          "name": "piano"
+        }
+      ],
+      "begin": "1971-07-25",
+      "end": "1971-08-03",
+      "ended": true
+    },
+    {
+      "type": "performance",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "4ecb3381-bc65-3892-860e-ba240239f18e",
+      "attributes": [],
+      "begin": "1971-07-25",
+      "end": "1971-08-03",
+      "ended": true
+    },
+    {
+      "type": "producer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "db0f70dc-798f-4c86-91b1-d394807703c1",
+      "attributes": [],
+      "ended": false
+    }
+  ]
+}

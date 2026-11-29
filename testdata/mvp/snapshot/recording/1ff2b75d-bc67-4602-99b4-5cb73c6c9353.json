@@ -1,0 +1,39 @@
+{
+  "mbid": "1ff2b75d-bc67-4602-99b4-5cb73c6c9353",
+  "name": "Au bord d`une source (Nr. 4 aus: Années de pèlerinage, Première anné: Suisse)",
+  "length_ms": 207000,
+  "video": false,
+  "artist_credit": [
+    {
+      "artist": "81269a28-c616-4e87-8942-a6f8e59b68e4",
+      "name": "Vladimir Horowitz",
+      "join_phrase": ""
+    }
+  ],
+  "relationships": [
+    {
+      "type": "instrument",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "81269a28-c616-4e87-8942-a6f8e59b68e4",
+      "attributes": [
+        {
+          "name": "piano"
+        }
+      ],
+      "begin": "1947",
+      "end": "1947",
+      "ended": true
+    },
+    {
+      "type": "performance",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "6ed7e1b0-d7ff-35ed-be6c-561041de97b5",
+      "attributes": [],
+      "begin": "1947",
+      "end": "1947",
+      "ended": true
+    }
+  ]
+}

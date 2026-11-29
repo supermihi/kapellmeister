@@ -1,0 +1,73 @@
+{
+  "mbid": "dbd34abc-6c52-4850-bf73-7abaa146b621",
+  "name": "Dave Dee, Dozy, Beaky, Mick & Tich",
+  "sort_name": "Dave Dee, Dozy, Beaky, Mick & Tich",
+  "type": "Group",
+  "area": "United Kingdom",
+  "begin": "1961",
+  "ended": false,
+  "aliases": [
+    {
+      "name": "D. D., D, B, M & T",
+      "sort_name": "D. D., D, B, M & T",
+      "primary": false,
+      "type": "Search hint",
+      "ended": false
+    },
+    {
+      "name": "DD, D, B, M & T",
+      "sort_name": "DD, D, B, M & T",
+      "primary": false,
+      "type": "Search hint",
+      "ended": false
+    },
+    {
+      "name": "Dave Dee & Co.",
+      "sort_name": "Dave Dee & Co.",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Dave Dee, Dozy, Beaky Mick & Titch",
+      "sort_name": "Dave Dee, Dozy, Beaky Mick & Titch",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Dave Dee, Dozy, Beaky, Mich & Tich",
+      "sort_name": "Dave Dee, Dozy, Beaky, Mich & Tich",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Dave Dee, Dozy, Beaky, Mick & Titch",
+      "sort_name": "Dave Dee, Dozy, Beaky, Mick & Titch",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Dave Dee, Dozy, Beaky, Mitch & Tich",
+      "sort_name": "Dave Dee, Dozy, Beaky, Mitch & Tich",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Dave Dee, Dozy,Beaky, Mick and Tich",
+      "sort_name": "Dave Dee, Dozy,Beaky, Mick and Tich",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Dave, Dee, Dozy, Beaky, Mick and Tich",
+      "sort_name": "Dave, Dee, Dozy, Beaky, Mick and Tich",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Davy Dee, Dozy, Beaky, Mick & Tich",
+      "sort_name": "Davy Dee, Dozy, Beaky, Mick & Tich",
+      "primary": false,
+      "ended": false
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "mbid": "efc30438-4371-328a-930b-8a39dbce729c",
+  "name": "Carnaval, op. 9: VIII. Réplique",
+  "languages": [
+    "zxx"
+  ],
+  "attributes": [],
+  "iswcs": [],
+  "aliases": [
+    {
+      "name": "Carnaval, Op. 9: Replique",
+      "sort_name": "Carnaval, Op. 9: Replique",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Carnaval, Op. 9: Replique (Retort)",
+      "sort_name": "Carnaval, Op. 9: Replique (Retort)",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Carnaval, Op. 9: Réplique",
+      "sort_name": "Carnaval, Op. 9: Réplique",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Carnaval, Op. 9: VIII. Réplique (Sphinxes)",
+      "sort_name": "Carnaval, Op. 9: VIII. Réplique (Sphinxes)",
+      "primary": false,
+      "ended": false
+    }
+  ],
+  "relationships": [
+    {
+      "type": "arrangement",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "ef8cc82f-3bfc-4982-be43-3d7bae70728a",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "composer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "3cd3882c-00f8-4362-a0c2-ad89ed248533",
+      "attributes": [],
+      "begin": "1834",
+      "end": "1835",
+      "ended": true
+    },
+    {
+      "type": "parts",
+      "direction": "backward",
+      "target_type": "work",
+      "target": "20cb8152-c2ad-3e20-a818-bc32624b1838",
+      "attributes": [],
+      "ended": false,
+      "link_order": 8
+    }
+  ]
+}

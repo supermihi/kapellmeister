@@ -1,0 +1,23 @@
+{
+  "mbid": "ed17a6fd-b340-4264-9345-2da76ce95f49",
+  "name": "I Love You",
+  "length_ms": 123173,
+  "video": false,
+  "artist_credit": [
+    {
+      "artist": "449e44cb-bcae-4c48-a1af-5d8df0f81456",
+      "name": "Beat Happening",
+      "join_phrase": ""
+    }
+  ],
+  "relationships": [
+    {
+      "type": "performance",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "f9832f20-dda0-4f16-811f-7221c0d5090c",
+      "attributes": [],
+      "ended": false
+    }
+  ]
+}

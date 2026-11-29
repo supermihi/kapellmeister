@@ -1,0 +1,44 @@
+{
+  "mbid": "b48e6c95-5db8-4304-b688-a35e7d6b0956",
+  "name": "Humoreske in B-flat, op. 20: Mit einigem Pomp",
+  "length_ms": 88026,
+  "video": false,
+  "artist_credit": [
+    {
+      "artist": "81269a28-c616-4e87-8942-a6f8e59b68e4",
+      "name": "Vladimir Horowitz",
+      "join_phrase": ""
+    }
+  ],
+  "relationships": [
+    {
+      "type": "instrument",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "81269a28-c616-4e87-8942-a6f8e59b68e4",
+      "target_credit": "Vladimir Horowitz",
+      "attributes": [
+        {
+          "name": "piano"
+        }
+      ],
+      "begin": "1979-04-08",
+      "end": "1979-04-22",
+      "ended": true
+    },
+    {
+      "type": "performance",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "096e774b-b91f-42d0-b29f-f2e94043312b",
+      "attributes": [
+        {
+          "name": "live"
+        }
+      ],
+      "begin": "1979-04-08",
+      "end": "1979-04-22",
+      "ended": true
+    }
+  ]
+}

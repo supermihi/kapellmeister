@@ -1,0 +1,31 @@
+{
+  "mbid": "a168cd08-63e7-4fc6-8dca-d52ca47d4420",
+  "name": "Bad Seeds",
+  "length_ms": 110000,
+  "video": false,
+  "artist_credit": [
+    {
+      "artist": "449e44cb-bcae-4c48-a1af-5d8df0f81456",
+      "name": "Beat Happening",
+      "join_phrase": ""
+    }
+  ],
+  "relationships": [
+    {
+      "type": "performance",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "c179c4ab-bb31-3f14-b4ee-4d17cb60945d",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "producer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "275a4de2-cdc4-445b-b17a-501b0f75e460",
+      "attributes": [],
+      "ended": false
+    }
+  ]
+}

@@ -1,0 +1,155 @@
+{
+  "mbid": "c130b0fb-5dce-449d-9f40-1437f889f7fe",
+  "name": "Joseph Haydn",
+  "sort_name": "Haydn, Joseph",
+  "comment": "composer",
+  "type": "Person",
+  "gender": "Male",
+  "area": "Austria",
+  "begin": "1732-03-31",
+  "end": "1809-05-31",
+  "ended": true,
+  "aliases": [
+    {
+      "name": "フランツ・ヨーゼフ・ハイドン",
+      "sort_name": "フランツ・ヨーゼフ・ハイドン",
+      "locale": "ja",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Йозеф Гайдн",
+      "sort_name": "Йозеф Гайдн",
+      "locale": "ru",
+      "primary": true,
+      "ended": false
+    },
+    {
+      "name": "F. J. Haydn",
+      "sort_name": "Haydn, F. J.",
+      "primary": false,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "Franz Haydn",
+      "sort_name": "Franz Haydn",
+      "primary": false,
+      "type": "Search hint",
+      "ended": false
+    },
+    {
+      "name": "Franz Josef Haydn",
+      "sort_name": "Haydn, Franz Josef",
+      "primary": false,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "Franz Josepf Haydn",
+      "sort_name": "Haydn, Franz Josepf",
+      "primary": false,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "Franz Joseph Haydn",
+      "sort_name": "Haydn, Franz Joseph",
+      "primary": false,
+      "type": "Legal name",
+      "ended": false
+    },
+    {
+      "name": "Franz-Joseph Haydn",
+      "sort_name": "Haydn Franz-Joseph",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Hayd",
+      "sort_name": "Hayd",
+      "primary": false,
+      "type": "Search hint",
+      "ended": false
+    },
+    {
+      "name": "Haydn",
+      "sort_name": "Haydn",
+      "primary": false,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "Haydn, F J",
+      "sort_name": "Haydn, F J",
+      "primary": false,
+      "type": "Search hint",
+      "ended": false
+    },
+    {
+      "name": "Haydn, Franz Joseph (1732-1809 )",
+      "sort_name": "Haydn, Franz Joseph (1732-1809 )",
+      "primary": false,
+      "type": "Search hint",
+      "ended": false
+    },
+    {
+      "name": "Haydn, Joseph",
+      "sort_name": "Haydn, Joseph",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Haynd",
+      "sort_name": "Haynd",
+      "primary": false,
+      "type": "Search hint",
+      "ended": false
+    },
+    {
+      "name": "J. Haydn",
+      "sort_name": "J. Haydn",
+      "primary": false,
+      "type": "Search hint",
+      "ended": false
+    },
+    {
+      "name": "Joseph Hadyn",
+      "sort_name": "Joseph Hadyn",
+      "primary": false,
+      "type": "Search hint",
+      "ended": false
+    },
+    {
+      "name": "Joseph Hayden",
+      "sort_name": "Joseph Hayden",
+      "primary": false,
+      "type": "Search hint",
+      "ended": false
+    },
+    {
+      "name": "Joseph Haydn (Attributed to Leopold Hoffman)",
+      "sort_name": "Joseph Haydn (Attributed to Leopold Hoffman)",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Joseph Haydon",
+      "sort_name": "Joseph Haydon",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "ハイドン",
+      "sort_name": "ハイドン",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "하이든",
+      "sort_name": "하이든",
+      "primary": false,
+      "ended": false
+    }
+  ]
+}

@@ -1,0 +1,229 @@
+{
+  "mbid": "b2ae1470-5e36-4ca6-9844-99190d986791",
+  "name": "I Just Can't Stop It",
+  "status": "Official",
+  "barcode": "",
+  "artist_credit": [
+    {
+      "artist": "9727e632-c228-47f8-a7ae-398df94f00c7",
+      "name": "The Beat",
+      "join_phrase": ""
+    }
+  ],
+  "release_group": {
+    "mbid": "114cb3a9-9732-3f59-8a46-73cc65a47d16",
+    "name": "I Just Can’t Stop It",
+    "primary_type": "Album",
+    "secondary_types": [],
+    "first_release_date": "1980-05-01",
+    "artist_credit": [
+      {
+        "artist": "9727e632-c228-47f8-a7ae-398df94f00c7",
+        "name": "The Beat",
+        "join_phrase": ""
+      }
+    ]
+  },
+  "events": [
+    {
+      "date": "1980-05-01",
+      "country": "United Kingdom"
+    }
+  ],
+  "labels": [
+    {
+      "label": "Go-Feet Records",
+      "catalog_number": "BEAT 1"
+    }
+  ],
+  "medium_count": 1,
+  "relationships": [],
+  "media": [
+    {
+      "position": 1,
+      "format": "12\" Vinyl",
+      "tracks": [
+        {
+          "mbid": "cedd343b-a30a-42d5-a09e-e636d5e7804a",
+          "position": 1,
+          "number": "1",
+          "name": "Mirror in the Bathroom",
+          "length_ms": 190000,
+          "artist_credit": [
+            {
+              "artist": "9727e632-c228-47f8-a7ae-398df94f00c7",
+              "name": "The Beat",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "0abd2d6a-300b-4810-b24b-0829c4ddeec0"
+        },
+        {
+          "mbid": "5528699e-e478-4e1f-9c2d-c7e681d3fd29",
+          "position": 2,
+          "number": "2",
+          "name": "Hands Off... She's Mine",
+          "length_ms": 181000,
+          "artist_credit": [
+            {
+              "artist": "9727e632-c228-47f8-a7ae-398df94f00c7",
+              "name": "The Beat",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "55dc6ace-576e-42c7-8ca0-54040e11cdec"
+        },
+        {
+          "mbid": "2659ccc1-5210-4143-a3a1-c3656d2a478d",
+          "position": 3,
+          "number": "3",
+          "name": "Two Swords",
+          "length_ms": 140000,
+          "artist_credit": [
+            {
+              "artist": "9727e632-c228-47f8-a7ae-398df94f00c7",
+              "name": "The Beat",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "9197e8c1-7223-4f12-94dc-f5d4db240d9a"
+        },
+        {
+          "mbid": "5ae6995e-fbc8-4e35-8424-838f444ebe11",
+          "position": 4,
+          "number": "4",
+          "name": "Twist & Crawl",
+          "length_ms": 156000,
+          "artist_credit": [
+            {
+              "artist": "9727e632-c228-47f8-a7ae-398df94f00c7",
+              "name": "The Beat",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "5ae66ee3-76ee-48be-8c69-861f0c5d0c3e"
+        },
+        {
+          "mbid": "0d53dde5-17a9-41a2-a92a-d6149b7fc425",
+          "position": 5,
+          "number": "5",
+          "name": "Rough Rider",
+          "length_ms": 292000,
+          "artist_credit": [
+            {
+              "artist": "9727e632-c228-47f8-a7ae-398df94f00c7",
+              "name": "The Beat",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "91b62cfd-1eb0-47a6-b081-2bce3ca2c547"
+        },
+        {
+          "mbid": "59f2bedd-e223-4ccc-8f63-35dcb78ada34",
+          "position": 6,
+          "number": "6",
+          "name": "Click Click",
+          "length_ms": 89000,
+          "artist_credit": [
+            {
+              "artist": "9727e632-c228-47f8-a7ae-398df94f00c7",
+              "name": "The Beat",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "8766a218-44d2-4e23-a9b5-5fa6e3297f50"
+        },
+        {
+          "mbid": "abc56a86-bff4-4e93-8d9f-7b6933903a35",
+          "position": 7,
+          "number": "7",
+          "name": "Big Shot",
+          "length_ms": 155000,
+          "artist_credit": [
+            {
+              "artist": "9727e632-c228-47f8-a7ae-398df94f00c7",
+              "name": "The Beat",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "90bc1dfe-014d-4abd-aacd-f52c55fd22b8"
+        },
+        {
+          "mbid": "c779ed9f-8a4d-45c0-ab03-abfee9ea456c",
+          "position": 8,
+          "number": "8",
+          "name": "Whine & Grine / Stand Down Margaret",
+          "length_ms": 232000,
+          "artist_credit": [
+            {
+              "artist": "9727e632-c228-47f8-a7ae-398df94f00c7",
+              "name": "The Beat",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "603087ea-6f2c-4c62-8d0c-f9703d3efee6"
+        },
+        {
+          "mbid": "f268a9de-77e8-4651-bd9a-26afc2483c41",
+          "position": 9,
+          "number": "9",
+          "name": "Noise in This World",
+          "length_ms": 140000,
+          "artist_credit": [
+            {
+              "artist": "9727e632-c228-47f8-a7ae-398df94f00c7",
+              "name": "The Beat",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "a1fad02a-fac0-42e7-a054-37c1aa5454bc"
+        },
+        {
+          "mbid": "60e5ceb7-ef77-470b-90aa-4e21b6235b15",
+          "position": 10,
+          "number": "10",
+          "name": "Can't Get Used to Losing You",
+          "length_ms": 184000,
+          "artist_credit": [
+            {
+              "artist": "9727e632-c228-47f8-a7ae-398df94f00c7",
+              "name": "The Beat",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "e5d9e93e-22b5-4d46-84d4-a5ae9c1a1c61"
+        },
+        {
+          "mbid": "e1c426c0-f057-4058-97b4-0e35a793cf20",
+          "position": 11,
+          "number": "11",
+          "name": "Best Friend",
+          "length_ms": 181000,
+          "artist_credit": [
+            {
+              "artist": "9727e632-c228-47f8-a7ae-398df94f00c7",
+              "name": "The Beat",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "7eb1fe8e-5b9d-4bc8-96fe-e3fccad88d5a"
+        },
+        {
+          "mbid": "df852bea-865b-4443-82f1-6aca613d32ac",
+          "position": 12,
+          "number": "12",
+          "name": "Jackpot",
+          "length_ms": 259000,
+          "artist_credit": [
+            {
+              "artist": "9727e632-c228-47f8-a7ae-398df94f00c7",
+              "name": "The Beat",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "22d3781c-09f9-45ae-947e-8f419a7432ee"
+        }
+      ]
+    }
+  ]
+}

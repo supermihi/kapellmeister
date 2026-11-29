@@ -1,0 +1,169 @@
+{
+  "mbid": "236fc506-2afa-3c4c-b5f9-50640c56cd9b",
+  "name": "Across the Universe",
+  "type": "Song",
+  "languages": [
+    "eng"
+  ],
+  "attributes": [
+    {
+      "type": "ACDAM ID",
+      "value": "938993"
+    },
+    {
+      "type": "AGADU ID",
+      "value": "6130299"
+    },
+    {
+      "type": "AKM ID",
+      "value": "19772301"
+    },
+    {
+      "type": "APA ID",
+      "value": "3931650"
+    },
+    {
+      "type": "APDAYC ID",
+      "value": "139355"
+    },
+    {
+      "type": "APRA ID",
+      "value": "GW00968240"
+    },
+    {
+      "type": "ASCAP ID",
+      "value": "310123452"
+    },
+    {
+      "type": "BMI ID",
+      "value": "5272"
+    },
+    {
+      "type": "BUMA/STEMRA ID",
+      "value": "W-000000672"
+    },
+    {
+      "type": "COMPASS ID",
+      "value": "10248288"
+    },
+    {
+      "type": "COMPASS ID",
+      "value": "10868624"
+    },
+    {
+      "type": "COMPASS ID",
+      "value": "13491991"
+    },
+    {
+      "type": "COMPASS ID",
+      "value": "2449364"
+    },
+    {
+      "type": "ECAD ID",
+      "value": "13674"
+    },
+    {
+      "type": "GEMA ID",
+      "value": "631561-001"
+    },
+    {
+      "type": "JASRAC ID",
+      "value": "0A0-0228-7"
+    },
+    {
+      "type": "PRS tune code",
+      "value": "22068J"
+    },
+    {
+      "type": "SABAM ID",
+      "value": "001219700"
+    },
+    {
+      "type": "SACEM ID",
+      "value": "60 029 237 11"
+    },
+    {
+      "type": "SACM ID",
+      "value": "011522735"
+    },
+    {
+      "type": "SACVEN ID",
+      "value": "3268946"
+    },
+    {
+      "type": "SADAIC ID",
+      "value": "220199"
+    },
+    {
+      "type": "SAYCE ID",
+      "value": "1357904"
+    },
+    {
+      "type": "SAYCO ID",
+      "value": "1357904"
+    },
+    {
+      "type": "SGAE ID",
+      "value": "2.073.858"
+    },
+    {
+      "type": "SIAE ID",
+      "value": "75100002300"
+    },
+    {
+      "type": "SOCAN ID",
+      "value": "12001620"
+    },
+    {
+      "type": "SPA ID",
+      "value": "137"
+    },
+    {
+      "type": "SUISA ID",
+      "value": "000160 411 37"
+    }
+  ],
+  "iswcs": [
+    "T-010.435.379-8"
+  ],
+  "aliases": [],
+  "relationships": [
+    {
+      "type": "arrangement",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "bb659596-01b1-4711-8ffd-743118b2c3a2",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "medley",
+      "direction": "backward",
+      "target_type": "work",
+      "target": "0adfae86-35e2-482e-b7f4-5e5488e7aef7",
+      "attributes": [],
+      "ended": false,
+      "link_order": 2
+    },
+    {
+      "type": "writer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "4d5447d7-c61c-4120-ba1b-d7f471d385b9",
+      "attributes": [],
+      "begin": "1967",
+      "end": "1967",
+      "ended": true
+    },
+    {
+      "type": "writer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "ba550d0e-adac-4864-b88b-407cab5e76af",
+      "attributes": [],
+      "begin": "1967",
+      "end": "1967",
+      "ended": true
+    }
+  ]
+}

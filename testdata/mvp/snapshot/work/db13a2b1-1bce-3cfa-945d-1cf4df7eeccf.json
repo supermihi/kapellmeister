@@ -1,0 +1,144 @@
+{
+  "mbid": "db13a2b1-1bce-3cfa-945d-1cf4df7eeccf",
+  "name": "Nocturne no. 8 in D‐flat major, op. 27 no. 2: Lento sostenuto",
+  "languages": [
+    "zxx"
+  ],
+  "attributes": [
+    {
+      "type": "Key",
+      "value": "D-flat major"
+    }
+  ],
+  "iswcs": [],
+  "aliases": [
+    {
+      "name": "Nocturne Nr. 9 Des-Dur, op. 27 Nr. 2, BI. 96: Lento sostenuto",
+      "sort_name": "Nocturne Nr. 9 Des-Dur, op. 27 Nr. 2, BI. 96: Lento sostenuto",
+      "locale": "de",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Nocturne Des-Dur Op. 27, No.2",
+      "sort_name": "Nocturne Des-Dur Op. 27, No.2",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Nocturne No. 8 Des-Dur, Op. 27 No. 2: Lento sostenuto",
+      "sort_name": "Nocturne No. 8 Des-Dur, Op. 27 No. 2: Lento sostenuto",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Nocturne No. 8 en ré bémol major, Op. 27 No. 2",
+      "sort_name": "Nocturne No. 8 en ré bémol major, Op. 27 No. 2",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Nocturne No. 8 in D-flat major, Op. 27 No. 2",
+      "sort_name": "Nocturne No. 8 in D-flat major, Op. 27 No. 2",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Nocturne No. 8 in D-flat major, Op. 27 No. 2 (Claudio Arrau, piano)",
+      "sort_name": "Nocturne No. 8 in D-flat major, Op. 27 No. 2 (Claudio Arrau, piano)",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Nocturne No. 8 in D-flat minor, Op. 27 No. 2",
+      "sort_name": "Nocturne No. 8 in D-flat minor, Op. 27 No. 2",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Nocturne Op. 27 No. 2 in Des-Dur",
+      "sort_name": "Nocturne Op. 27 No. 2 in Des-Dur",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Nocturne in D-flat major, Op. 27 No. 2",
+      "sort_name": "Nocturne in D-flat major, Op. 27 No. 2",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Nocturne in Des-Dur, Op. 27 Nr. 2",
+      "sort_name": "Nocturne in Des-Dur, Op. 27 Nr. 2",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Nocturne, Op. 27 No. 2",
+      "sort_name": "Nocturne, Op. 27 No. 2",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Nocturne, Op. 27 No. 2 in D-flat major",
+      "sort_name": "Nocturne, Op. 27 No. 2 in D-flat major",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Op. 27, No. 2 in D-flat",
+      "sort_name": "Op. 27, No. 2 in D-flat",
+      "primary": false,
+      "ended": false
+    }
+  ],
+  "relationships": [
+    {
+      "type": "arrangement",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "0f7621c9-5cbe-4ec0-9f7d-ecb319945e9a",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "arrangement",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "a1057ecf-83dd-48e9-9f4a-4e10192f07a2",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "based on",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "816a6340-d030-481b-938a-230a7a80af03",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "composer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "09ff1fe8-d61c-4b98-bb82-18487c74d7b7",
+      "attributes": [],
+      "begin": "1836",
+      "end": "1836",
+      "ended": true
+    },
+    {
+      "type": "parts",
+      "direction": "backward",
+      "target_type": "work",
+      "target": "dc6c3632-3852-4d33-8219-0e9c5ae2ba28",
+      "attributes": [
+        {
+          "name": "part of collection"
+        }
+      ],
+      "ended": false,
+      "link_order": 2
+    }
+  ]
+}

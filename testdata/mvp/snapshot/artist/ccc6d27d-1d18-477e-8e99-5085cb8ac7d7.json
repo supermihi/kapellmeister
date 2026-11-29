@@ -1,0 +1,21 @@
+{
+  "mbid": "ccc6d27d-1d18-477e-8e99-5085cb8ac7d7",
+  "name": "Marguerite Long",
+  "sort_name": "Long, Marguerite",
+  "comment": "pianist",
+  "type": "Person",
+  "gender": "Female",
+  "area": "France",
+  "begin": "1874-11-13",
+  "end": "1966-02-13",
+  "ended": true,
+  "aliases": [
+    {
+      "name": "Marguerite Marie Charlotte Long",
+      "sort_name": "Long, Marguerite Marie Charlotte",
+      "primary": false,
+      "type": "Legal name",
+      "ended": false
+    }
+  ]
+}

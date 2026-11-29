@@ -1,0 +1,92 @@
+{
+  "mbid": "c417ed20-b436-3a1f-8ae6-041cd58f3254",
+  "name": "33 Variations for Piano in C major on a Waltz by Anton Diabelli, op. 120: Var. XVII. Allegro",
+  "languages": [
+    "zxx"
+  ],
+  "attributes": [],
+  "iswcs": [],
+  "aliases": [
+    {
+      "name": "33 Variations for Piano in C major on a Waltz by Anton Diabelli, Op. 120: Var. 17",
+      "sort_name": "33 Variations for Piano in C major on a Waltz by Anton Diabelli, Op. 120: Var. 17",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "33 Variations for Piano in C major on a Waltz by Anton Diabelli, Op. 120: Var. XVII",
+      "sort_name": "33 Variations for Piano in C major on a Waltz by Anton Diabelli, Op. 120: Var. XVII",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "33 Variations in C on a Waltz by Anton Diabelli, Op. 120: Var. XVII.",
+      "sort_name": "33 Variations in C on a Waltz by Anton Diabelli, Op. 120: Var. XVII.",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "33 Variations on a Waltz by Diabelli, Op. 120: Variation 17: [Allegro]",
+      "sort_name": "33 Variations on a Waltz by Diabelli, Op. 120: Variation 17: [Allegro]",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Diabelli Variations, Op. 120: XVII. --",
+      "sort_name": "Diabelli Variations, Op. 120: XVII. --",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Diabelli Variations, Op. 120: XVII. Allegro",
+      "sort_name": "Diabelli Variations, Op. 120: XVII. Allegro",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Piano Variations in C on a Waltz by Anton Diabelli, Op. 120: Variation XVII",
+      "sort_name": "Piano Variations in C on a Waltz by Anton Diabelli, Op. 120: Variation XVII",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Thirty-Three Variations on a Waltz by Anton Diabelli in C major, Op. 120: Variation 17",
+      "sort_name": "Thirty-Three Variations on a Waltz by Anton Diabelli in C major, Op. 120: Variation 17",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Variation XVII: -",
+      "sort_name": "Variation XVII: -",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Variations Diabelli, Op. 120: XVIII. Var. XVII",
+      "sort_name": "Variations Diabelli, Op. 120: XVIII. Var. XVII",
+      "primary": false,
+      "ended": false
+    }
+  ],
+  "relationships": [
+    {
+      "type": "composer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "1f9df192-a621-4f54-8850-2c5373b7eac9",
+      "attributes": [],
+      "begin": "1819",
+      "end": "1823",
+      "ended": true
+    },
+    {
+      "type": "parts",
+      "direction": "backward",
+      "target_type": "work",
+      "target": "1c9f6dbc-ea30-4a2c-b775-db345d277d96",
+      "attributes": [],
+      "ended": false,
+      "link_order": 18
+    }
+  ]
+}

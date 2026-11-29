@@ -1,0 +1,43 @@
+{
+  "mbid": "26fa8b67-6c7f-406c-ad64-a1d070092df2",
+  "name": "George Martin",
+  "sort_name": "Martin, George",
+  "comment": "producer, arranger, composer, conductor, audio engineer, and musician",
+  "type": "Person",
+  "gender": "Male",
+  "area": "United Kingdom",
+  "begin": "1926-01-03",
+  "end": "2016-03-08",
+  "ended": true,
+  "aliases": [
+    {
+      "name": "George Henry Martin",
+      "sort_name": "Martin, George Henry",
+      "locale": "en",
+      "primary": false,
+      "type": "Legal name",
+      "ended": false
+    },
+    {
+      "name": "Мартин",
+      "sort_name": "Мартин",
+      "locale": "ru",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Джордж Мартин",
+      "sort_name": "Джордж Мартин",
+      "locale": "ru_RU",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Graham Fisher",
+      "sort_name": "Fisher, Graham",
+      "primary": false,
+      "type": "Artist name",
+      "ended": false
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "mbid": "068632ae-2db3-4817-be30-f035fdc2478b",
+  "name": "Scottish Chamber Orchestra",
+  "sort_name": "Scottish Chamber Orchestra",
+  "type": "Orchestra",
+  "area": "Scotland",
+  "begin": "1974",
+  "ended": false,
+  "aliases": [
+    {
+      "name": "Members Of Scottish Chamber Orchestra",
+      "sort_name": "Members Of Scottish Chamber Orchestra",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "The Scottish Chamber Orchestra",
+      "sort_name": "The Scottish Chamber Orchestra",
+      "primary": false,
+      "ended": false
+    }
+  ]
+}

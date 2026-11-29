@@ -1,0 +1,77 @@
+{
+  "mbid": "8caa39b7-c25a-446d-8660-09b10d63a418",
+  "name": "Romances sans paroles, op. 19: no. 1 en mi majeur: Andante con moto",
+  "length_ms": 186000,
+  "video": false,
+  "artist_credit": [
+    {
+      "artist": "fac566b2-7a0e-4977-ad92-533f43420975",
+      "name": "Daniel Barenboim",
+      "join_phrase": ""
+    }
+  ],
+  "relationships": [
+    {
+      "type": "balance",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "88a5c251-3e44-44a9-a7c6-d216869d5eaf",
+      "attributes": [],
+      "begin": "1973-06",
+      "end": "1973-06",
+      "ended": true
+    },
+    {
+      "type": "instrument",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "fac566b2-7a0e-4977-ad92-533f43420975",
+      "attributes": [
+        {
+          "name": "piano"
+        }
+      ],
+      "begin": "1973-06",
+      "end": "1973-06",
+      "ended": true
+    },
+    {
+      "type": "performance",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "a2b4ca7d-475e-3674-ab61-6b1c0135acc1",
+      "attributes": [],
+      "begin": "1973-06",
+      "end": "1973-06",
+      "ended": true
+    },
+    {
+      "type": "producer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "4597dded-bc51-4d06-92b7-a61d6ddc09e3",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "producer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "5c6b2546-8220-40ca-890d-efe5fd615242",
+      "attributes": [
+        {
+          "name": "executive"
+        }
+      ],
+      "ended": false
+    },
+    {
+      "type": "recording",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "ac1b3506-062f-48e0-9069-332ceaa09af7",
+      "attributes": [],
+      "ended": false
+    }
+  ]
+}

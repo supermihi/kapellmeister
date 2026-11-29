@@ -1,0 +1,223 @@
+{
+  "mbid": "913bc84d-158b-3ac3-821e-6cc5e46c9bb5",
+  "name": "Concerto for Piano and Orchestra no. 5 in E-flat major, op. 73 “Emperor”: I. Allegro",
+  "languages": [
+    "zxx"
+  ],
+  "attributes": [
+    {
+      "type": "Key",
+      "value": "E-flat major"
+    }
+  ],
+  "iswcs": [],
+  "aliases": [
+    {
+      "name": "Allegro (1.Satz) 'Kaiserkonzert' aus Konzert für Klavier und Orchester No. 5 Es-Dur, Op. 73",
+      "sort_name": "Allegro (1.Satz) 'Kaiserkonzert' aus Konzert für Klavier und Orchester No. 5 Es-Dur, Op. 73",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Concerto No. 5 em mi bemol maior, Op. 73 'Imperador': I. Allegro",
+      "sort_name": "Concerto No. 5 em mi bemol maior, Op. 73 'Imperador': I. Allegro",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Concerto No. 5 for Piano and Orchestra in E-flat major, Op. 73 \"Emperor\": I. Allegro",
+      "sort_name": "Concerto No. 5 for Piano and Orchestra in E-flat major, Op. 73 \"Emperor\": I. Allegro",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Concerto No. 5 in E-flat major for Piano and Orchestra, Op. 73 \"Emperor\": I. Allegro",
+      "sort_name": "Concerto No. 5 in E-flat major for Piano and Orchestra, Op. 73 \"Emperor\": I. Allegro",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Concerto No. 5 in E-flat major, Op. 73 \"Emperor\": I. Allegro",
+      "sort_name": "Concerto No. 5 in E-flat major, Op. 73 \"Emperor\": I. Allegro",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Concerto No. 5 in E-flat major, Op. 73: I. Allegro",
+      "sort_name": "Concerto No. 5 in E-flat major, Op. 73: I. Allegro",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Concerto for Piano No. 5 in E-flat major, Op. 73 \"Emperor\": I. Allegro",
+      "sort_name": "Concerto for Piano No. 5 in E-flat major, Op. 73 \"Emperor\": I. Allegro",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Concerto for Piano No. 5 in E-flat major, Op. 73 \"The Emperor\": I. Allegro",
+      "sort_name": "Concerto for Piano No. 5 in E-flat major, Op. 73 \"The Emperor\": I. Allegro",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Concerto for Piano and Orchestra No. 5 in E-flat major, Op. 73: I. Allegro",
+      "sort_name": "Concerto for Piano and Orchestra No. 5 in E-flat major, Op. 73: I. Allegro",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Concerto for Piano and Orchestra No. 5 in E-flat major, Op. 73: I. Allegro",
+      "sort_name": "Concerto for Piano and Orchestra No. 5 in E-flat major, Op. 73: I. Allegro",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Concerto pour piano No. 5 en Mi bémol majeur, Op. 73 \"L'Empereur\": I. Allegro",
+      "sort_name": "Concerto pour piano No. 5 en Mi bémol majeur, Op. 73 \"L'Empereur\": I. Allegro",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Concerto pour piano No. 5 en mi bémol majeur, Op. 73 \"Empereur\": I. Allegro",
+      "sort_name": "Concerto pour piano No. 5 en mi bémol majeur, Op. 73 \"Empereur\": I. Allegro",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Concerto pour piano No. 5: I. Allegro",
+      "sort_name": "Concerto pour piano No. 5: I. Allegro",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Concerto pour piano et orchestre No. 5 en mi bémol majeur, Op. 73 \"L'Empereur\": I. Allegro",
+      "sort_name": "Concerto pour piano et orchestre No. 5 en mi bémol majeur, Op. 73 \"L'Empereur\": I. Allegro",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Klavierkonzert Nr. 5 Es-Dur, Op. 73 \"Emperor\": I. Allegro",
+      "sort_name": "Klavierkonzert Nr. 5 Es-Dur, Op. 73 \"Emperor\": I. Allegro",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Klavierkonzert Nr. 5 Es-Dur, Op. 73 \"Emperor\": I. Allegro con brio",
+      "sort_name": "Klavierkonzert Nr. 5 Es-Dur, Op. 73 \"Emperor\": I. Allegro con brio",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Klavierkonzert Nr. 5 Es-Dur, Op. 73: I. Allegro",
+      "sort_name": "Klavierkonzert Nr. 5 Es-Dur, Op. 73: I. Allegro",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Klavierkonzert Nr. 5 in Es-Dur, Op. 73 \"Emperor\": I. Allegro",
+      "sort_name": "Klavierkonzert Nr. 5 in Es-Dur, Op. 73 \"Emperor\": I. Allegro",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Konzert für Klavier und Orchester Nr. 5 Es-Dur, Op. 73: I. Allegro",
+      "sort_name": "Konzert für Klavier und Orchester Nr. 5 Es-Dur, Op. 73: I. Allegro",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Piano Concerto No. 5 \"Emperor\": Allegro",
+      "sort_name": "Piano Concerto No. 5 \"Emperor\": Allegro",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Piano Concerto No. 5 in E-flat major, Op. 73 \"Emperor Concerto\": I. Allegro",
+      "sort_name": "Piano Concerto No. 5 in E-flat major, Op. 73 \"Emperor Concerto\": I. Allegro",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Piano Concerto No. 5 in E-flat major, Op. 73 \"Emperor\": Allegro",
+      "sort_name": "Piano Concerto No. 5 in E-flat major, Op. 73 \"Emperor\": Allegro",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Piano Concerto No. 5 in E-flat major, Op. 73 \"Emperor\": I. Allegro",
+      "sort_name": "Piano Concerto No. 5 in E-flat major, Op. 73 \"Emperor\": I. Allegro",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Piano Concerto No. 5 in E-flat major, Op. 73 \"Emperor\": I. Allegro",
+      "sort_name": "Piano Concerto No. 5 in E-flat major, Op. 73 \"Emperor\": I. Allegro",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Piano Concerto No. 5 in E-flat major, Op. 73 \"Emperor\": I. Allegro moderato",
+      "sort_name": "Piano Concerto No. 5 in E-flat major, Op. 73 \"Emperor\": I. Allegro moderato",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Piano Concerto No. 5 in E-flat major, Op. 73: I. Allegro",
+      "sort_name": "Piano Concerto No. 5 in E-flat major, Op. 73: I. Allegro",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Piano Concerto No. 5, Op. 73 \"Emperor\": I. Allegro",
+      "sort_name": "Piano Concerto No. 5, Op. 73 \"Emperor\": I. Allegro",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Piano Concerto No. 5, Op. 73: I. Allegro",
+      "sort_name": "Piano Concerto No. 5, Op. 73: I. Allegro",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "for Piano No. 5 in E-flat major, Op. 73 \"Emperor\": I. Allegro",
+      "sort_name": "for Piano No. 5 in E-flat major, Op. 73 \"Emperor\": I. Allegro",
+      "primary": false,
+      "ended": false
+    }
+  ],
+  "relationships": [
+    {
+      "type": "arrangement",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "70571fb1-1e6b-4eee-b240-99467d4aef31",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "composer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "1f9df192-a621-4f54-8850-2c5373b7eac9",
+      "attributes": [],
+      "begin": "1809",
+      "end": "1809",
+      "ended": true
+    },
+    {
+      "type": "parts",
+      "direction": "backward",
+      "target_type": "work",
+      "target": "e5cfd8b5-74c2-3330-9ca4-42ecd22dffef",
+      "attributes": [
+        {
+          "name": "movement"
+        }
+      ],
+      "ended": false,
+      "link_order": 1
+    }
+  ]
+}

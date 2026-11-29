@@ -1,0 +1,39 @@
+{
+  "mbid": "aaa3619a-dd18-4294-a982-82d88de2c5a5",
+  "name": "Piano Sonata in A major, D 959: IV. Rondo (Allegretto)",
+  "length_ms": 706000,
+  "video": false,
+  "artist_credit": [
+    {
+      "artist": "3905011f-ac59-4d50-9095-1545a9944de8",
+      "name": "Claudio Arrau",
+      "join_phrase": ""
+    }
+  ],
+  "relationships": [
+    {
+      "type": "instrument",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "3905011f-ac59-4d50-9095-1545a9944de8",
+      "attributes": [
+        {
+          "name": "piano"
+        }
+      ],
+      "begin": "1982-08",
+      "end": "1982-08",
+      "ended": true
+    },
+    {
+      "type": "performance",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "d262764f-6879-3f3b-9070-e9f2a7011184",
+      "attributes": [],
+      "begin": "1982-08",
+      "end": "1982-08",
+      "ended": true
+    }
+  ]
+}

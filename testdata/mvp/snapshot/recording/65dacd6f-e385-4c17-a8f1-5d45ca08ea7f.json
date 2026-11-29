@@ -1,0 +1,77 @@
+{
+  "mbid": "65dacd6f-e385-4c17-a8f1-5d45ca08ea7f",
+  "name": "Romances sans paroles, op. 19: no. 3 en la majeur \"La chasse\": Molto allegro e vivace",
+  "length_ms": 129000,
+  "video": false,
+  "artist_credit": [
+    {
+      "artist": "fac566b2-7a0e-4977-ad92-533f43420975",
+      "name": "Daniel Barenboim",
+      "join_phrase": ""
+    }
+  ],
+  "relationships": [
+    {
+      "type": "balance",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "88a5c251-3e44-44a9-a7c6-d216869d5eaf",
+      "attributes": [],
+      "begin": "1973-06",
+      "end": "1973-06",
+      "ended": true
+    },
+    {
+      "type": "instrument",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "fac566b2-7a0e-4977-ad92-533f43420975",
+      "attributes": [
+        {
+          "name": "piano"
+        }
+      ],
+      "begin": "1973-06",
+      "end": "1973-06",
+      "ended": true
+    },
+    {
+      "type": "performance",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "394cb933-4c33-3dad-87f6-7c6100a7681c",
+      "attributes": [],
+      "begin": "1973-06",
+      "end": "1973-06",
+      "ended": true
+    },
+    {
+      "type": "producer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "4597dded-bc51-4d06-92b7-a61d6ddc09e3",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "producer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "5c6b2546-8220-40ca-890d-efe5fd615242",
+      "attributes": [
+        {
+          "name": "executive"
+        }
+      ],
+      "ended": false
+    },
+    {
+      "type": "recording",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "ac1b3506-062f-48e0-9069-332ceaa09af7",
+      "attributes": [],
+      "ended": false
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "mbid": "f1f9dd88-facb-3a82-b119-a86b05621efd",
+  "name": "Piano Concerto no. 3 in C major, op. 26: III. Allegro ma non troppo",
+  "languages": [
+    "zxx"
+  ],
+  "attributes": [],
+  "iswcs": [],
+  "aliases": [
+    {
+      "name": "Concerto for Piano and Orchestra No. 3 in C major, Op. 26: III. Allegro ma non troppo",
+      "sort_name": "Concerto for Piano and Orchestra No. 3 in C major, Op. 26: III. Allegro ma non troppo",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Piano Concerto No. 3 in C major: III. Allegro ma non troppo",
+      "sort_name": "Piano Concerto No. 3 in C major: III. Allegro ma non troppo",
+      "primary": false,
+      "ended": false
+    }
+  ],
+  "relationships": [
+    {
+      "type": "composer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "0e43fe9d-c472-4b62-be9e-55f971a023e1",
+      "attributes": [],
+      "begin": "1917",
+      "end": "1921",
+      "ended": true
+    },
+    {
+      "type": "parts",
+      "direction": "backward",
+      "target_type": "work",
+      "target": "7598a5f7-825a-42ee-8641-3ed34fcf08fc",
+      "attributes": [
+        {
+          "name": "movement"
+        }
+      ],
+      "ended": false,
+      "link_order": 4
+    }
+  ]
+}

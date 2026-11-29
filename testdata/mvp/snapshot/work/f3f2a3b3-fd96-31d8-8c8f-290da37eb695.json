@@ -1,0 +1,70 @@
+{
+  "mbid": "f3f2a3b3-fd96-31d8-8c8f-290da37eb695",
+  "name": "Carnaval, op. 9: XVI. Valse allemande",
+  "languages": [
+    "zxx"
+  ],
+  "attributes": [],
+  "iswcs": [],
+  "aliases": [
+    {
+      "name": "Carnaval, Op. 9: Valse Allemande",
+      "sort_name": "Carnaval, Op. 9: Valse Allemande",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Carnaval, Op. 9: Valse Allemande (German Waltz)",
+      "sort_name": "Carnaval, Op. 9: Valse Allemande (German Waltz)",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Carnaval, Op. 9: XVIa Valse allemande",
+      "sort_name": "Carnaval, Op. 9: XVIa Valse allemande",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Carnaval, op. 9: Valse allemande - Paganini - Tempo I ma più vivo",
+      "sort_name": "Carnaval, op. 9: Valse allemande - Paganini - Tempo I ma più vivo",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Carnaval, op. 9: XVI. Valse allemande - Intermezzo - Paganini - Valse allemande reprise",
+      "sort_name": "Carnaval, op. 9: XVI. Valse allemande - Intermezzo - Paganini - Valse allemande reprise",
+      "primary": false,
+      "ended": false
+    }
+  ],
+  "relationships": [
+    {
+      "type": "arrangement",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "0cf04a1b-bb77-495e-830d-7dd133ba941c",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "composer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "3cd3882c-00f8-4362-a0c2-ad89ed248533",
+      "attributes": [],
+      "begin": "1834",
+      "end": "1835",
+      "ended": true
+    },
+    {
+      "type": "parts",
+      "direction": "backward",
+      "target_type": "work",
+      "target": "20cb8152-c2ad-3e20-a818-bc32624b1838",
+      "attributes": [],
+      "ended": false,
+      "link_order": 17
+    }
+  ]
+}

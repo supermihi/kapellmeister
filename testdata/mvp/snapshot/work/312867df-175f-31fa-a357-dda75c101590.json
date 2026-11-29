@@ -1,0 +1,86 @@
+{
+  "mbid": "312867df-175f-31fa-a357-dda75c101590",
+  "name": "33 Variations for Piano in C major on a Waltz by Anton Diabelli, op. 120: Var. V. Allegro vivace",
+  "languages": [
+    "zxx"
+  ],
+  "attributes": [],
+  "iswcs": [],
+  "aliases": [
+    {
+      "name": "33 Variations for Piano in C major on a Waltz by Anton Diabelli, Op. 120: Var. 5. Allegro vivace",
+      "sort_name": "33 Variations for Piano in C major on a Waltz by Anton Diabelli, Op. 120: Var. 5. Allegro vivace",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "33 Variations in C on a Waltz by Anton Diabelli, Op. 120: Var. V. Allegro vivace",
+      "sort_name": "33 Variations in C on a Waltz by Anton Diabelli, Op. 120: Var. V. Allegro vivace",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "33 Variations on a Waltz by Anton Diabelli in C major, Op. 120: Variation V. Allegro vivace",
+      "sort_name": "33 Variations on a Waltz by Anton Diabelli in C major, Op. 120: Variation V. Allegro vivace",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "33 Variations on a Waltz by Diabelli, Op. 120: Variation 5: Vivace",
+      "sort_name": "33 Variations on a Waltz by Diabelli, Op. 120: Variation 5: Vivace",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Diabelli Variations, Op. 120: V. Allegro vivace",
+      "sort_name": "Diabelli Variations, Op. 120: V. Allegro vivace",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Piano Variations in C on a Waltz by Anton Diabelli, Op. 120: Variation V, Allegro vivace",
+      "sort_name": "Piano Variations in C on a Waltz by Anton Diabelli, Op. 120: Variation V, Allegro vivace",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Thirty-Three Variations on a Waltz by Anton Diabelli in C major, Op. 120: Variation 5: Allegro vivace",
+      "sort_name": "Thirty-Three Variations on a Waltz by Anton Diabelli in C major, Op. 120: Variation 5: Allegro vivace",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Variation V: Allegro vivace",
+      "sort_name": "Variation V: Allegro vivace",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Variations Diabelli, Op. 120: VI. Var. V",
+      "sort_name": "Variations Diabelli, Op. 120: VI. Var. V",
+      "primary": false,
+      "ended": false
+    }
+  ],
+  "relationships": [
+    {
+      "type": "composer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "1f9df192-a621-4f54-8850-2c5373b7eac9",
+      "attributes": [],
+      "begin": "1819",
+      "end": "1823",
+      "ended": true
+    },
+    {
+      "type": "parts",
+      "direction": "backward",
+      "target_type": "work",
+      "target": "1c9f6dbc-ea30-4a2c-b775-db345d277d96",
+      "attributes": [],
+      "ended": false,
+      "link_order": 6
+    }
+  ]
+}

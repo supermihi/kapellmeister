@@ -1,0 +1,81 @@
+{
+  "mbid": "394cd887-b3a5-49cd-b712-77c5a6ae3361",
+  "name": "Piano Sonata no. 50 in D major, Hob. XVI:37",
+  "type": "Sonata",
+  "languages": [
+    "zxx"
+  ],
+  "attributes": [
+    {
+      "type": "Key",
+      "value": "D major"
+    }
+  ],
+  "iswcs": [],
+  "aliases": [],
+  "relationships": [
+    {
+      "type": "composer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "c130b0fb-5dce-449d-9f40-1437f889f7fe",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "dedication",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "68aebd0a-3a19-4cc4-be52-6bd8d89b32f3",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "dedication",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "87f73185-41ce-4f6c-b253-aa3fb061ecac",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "parts",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "05d3cd18-2eb7-332a-b8fa-a5006be270fd",
+      "attributes": [
+        {
+          "name": "movement"
+        }
+      ],
+      "ended": false,
+      "link_order": 2
+    },
+    {
+      "type": "parts",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "8e20c0e2-dd84-3aab-8a9d-d2a7a85cae89",
+      "attributes": [
+        {
+          "name": "movement"
+        }
+      ],
+      "ended": false,
+      "link_order": 1
+    },
+    {
+      "type": "parts",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "efeea6ed-6778-348f-bd44-31d91f738df7",
+      "attributes": [
+        {
+          "name": "movement"
+        }
+      ],
+      "ended": false,
+      "link_order": 3
+    }
+  ]
+}

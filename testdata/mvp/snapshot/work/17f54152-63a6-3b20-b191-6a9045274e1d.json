@@ -1,0 +1,121 @@
+{
+  "mbid": "17f54152-63a6-3b20-b191-6a9045274e1d",
+  "name": "Waltz no. 2 in A‐flat major, op. 34 no. 1",
+  "languages": [
+    "zxx"
+  ],
+  "attributes": [
+    {
+      "type": "Key",
+      "value": "A-flat major"
+    }
+  ],
+  "iswcs": [],
+  "aliases": [
+    {
+      "name": "\"Grande valse brillante\" No. 1 en La bémol majeur, Op. 34",
+      "sort_name": "\"Grande valse brillante\" No. 1 en La bémol majeur, Op. 34",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Grand Valse Brillante No. 2 in A-flat major, Op. 34 No. 1",
+      "sort_name": "Grand Valse Brillante No. 2 in A-flat major, Op. 34 No. 1",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Grande Valse Brillante Op.34 No.1",
+      "sort_name": "Grande Valse Brillante Op.34 No.1",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Grande Valse Brillante in A-flat major, Op. 34 No. 1",
+      "sort_name": "Grande Valse Brillante in A-flat major, Op. 34 No. 1",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "No. 2 in A-flat major, Op. 34 No. 1 \"Valse Brilliante\"",
+      "sort_name": "No. 2 in A-flat major, Op. 34 No. 1 \"Valse Brilliante\"",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Waltz No. 1 in A flat major, Op. 34: Vivace",
+      "sort_name": "Waltz No. 1 in A flat major, Op. 34: Vivace",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Waltz No. 2 in A-flat major, Op. 34 \"Valse Brilliante\" No. 1",
+      "sort_name": "Waltz No. 2 in A-flat major, Op. 34 \"Valse Brilliante\" No. 1",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Waltz No. 2 in A-flat major, Op. 34 No. 1 (piano: Jean-Marc Luisada)",
+      "sort_name": "Waltz No. 2 in A-flat major, Op. 34 No. 1 (piano: Jean-Marc Luisada)",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Waltz for piano No. 2 in A-flat major, Op. 34 No. 1 CT. 208",
+      "sort_name": "Waltz for piano No. 2 in A-flat major, Op. 34 No. 1 CT. 208",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Waltz for piano in A-flat major, Op. 34 No. 1",
+      "sort_name": "Waltz for piano in A-flat major, Op. 34 No. 1",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Waltz in A-flat major, Op. 34 No. 1",
+      "sort_name": "Waltz in A-flat major, Op. 34 No. 1",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Waltz in A-flat major, Op. 34 No. 1 ''Valse Brillante''",
+      "sort_name": "Waltz in A-flat major, Op. 34 No. 1 ''Valse Brillante''",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Waltz in A-flat major, Op. 34 No. 1 'Valse brillante'",
+      "sort_name": "Waltz in A-flat major, Op. 34 No. 1 'Valse brillante'",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Waltz in A-flat major, Op. 34 No. 1 Valse brillante",
+      "sort_name": "Waltz in A-flat major, Op. 34 No. 1 Valse brillante",
+      "primary": false,
+      "ended": false
+    }
+  ],
+  "relationships": [
+    {
+      "type": "composer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "09ff1fe8-d61c-4b98-bb82-18487c74d7b7",
+      "attributes": [],
+      "begin": "1835",
+      "end": "1838",
+      "ended": true
+    },
+    {
+      "type": "parts",
+      "direction": "backward",
+      "target_type": "work",
+      "target": "91029a84-8965-4b2d-8f1d-c9ff23e15ced",
+      "attributes": [],
+      "ended": false,
+      "link_order": 1
+    }
+  ]
+}

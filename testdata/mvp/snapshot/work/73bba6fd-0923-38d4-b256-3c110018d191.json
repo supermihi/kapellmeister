@@ -1,0 +1,58 @@
+{
+  "mbid": "73bba6fd-0923-38d4-b256-3c110018d191",
+  "name": "Carnaval, op. 9: IV. Valse noble",
+  "languages": [
+    "zxx"
+  ],
+  "attributes": [],
+  "iswcs": [],
+  "aliases": [
+    {
+      "name": "Carnaval, Op. 9: Valse Noble",
+      "sort_name": "Carnaval, Op. 9: Valse Noble",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Carnaval, Op. 9: Valse Noble (Noble Waltz)",
+      "sort_name": "Carnaval, Op. 9: Valse Noble (Noble Waltz)",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Carnaval, Op. 9: Valse noble",
+      "sort_name": "Carnaval, Op. 9: Valse noble",
+      "primary": false,
+      "ended": false
+    }
+  ],
+  "relationships": [
+    {
+      "type": "arrangement",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "97b2fc92-271d-4128-b08d-aa152a70cecd",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "composer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "3cd3882c-00f8-4362-a0c2-ad89ed248533",
+      "attributes": [],
+      "begin": "1834",
+      "end": "1835",
+      "ended": true
+    },
+    {
+      "type": "parts",
+      "direction": "backward",
+      "target_type": "work",
+      "target": "20cb8152-c2ad-3e20-a818-bc32624b1838",
+      "attributes": [],
+      "ended": false,
+      "link_order": 4
+    }
+  ]
+}

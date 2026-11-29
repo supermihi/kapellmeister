@@ -1,0 +1,39 @@
+{
+  "mbid": "ee444169-3529-4464-a568-582e48f4ab4f",
+  "name": "Piano Sonata no. 23 in F minor, op. 57 \"Appassionata\": II. Andante con moto",
+  "length_ms": 360000,
+  "video": false,
+  "artist_credit": [
+    {
+      "artist": "3b3d28fa-caaf-46ed-a545-29558adf25ec",
+      "name": "Artur Schnabel",
+      "join_phrase": ""
+    }
+  ],
+  "relationships": [
+    {
+      "type": "instrument",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "3b3d28fa-caaf-46ed-a545-29558adf25ec",
+      "attributes": [
+        {
+          "name": "piano"
+        }
+      ],
+      "begin": "1933-04-11",
+      "end": "1933-04-11",
+      "ended": true
+    },
+    {
+      "type": "performance",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "8f061e0c-fd76-36ff-8ea0-5c6671e0a183",
+      "attributes": [],
+      "begin": "1933-04-11",
+      "end": "1933-04-11",
+      "ended": true
+    }
+  ]
+}

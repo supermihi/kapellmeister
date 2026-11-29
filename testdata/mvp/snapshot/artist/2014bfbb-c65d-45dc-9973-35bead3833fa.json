@@ -1,0 +1,115 @@
+{
+  "mbid": "2014bfbb-c65d-45dc-9973-35bead3833fa",
+  "name": "Святослав Рихтер",
+  "sort_name": "Richter, Sviatoslav",
+  "comment": "pianist",
+  "type": "Person",
+  "gender": "Male",
+  "area": "Russia",
+  "begin": "1915-03-20",
+  "end": "1997-08-01",
+  "ended": true,
+  "aliases": [
+    {
+      "name": "Swjatoslaw Richter",
+      "sort_name": "Richter, Swjatoslaw",
+      "locale": "de",
+      "primary": false,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "Swjatoslaw Teofilowitsch Richter",
+      "sort_name": "Richter, Swjatoslaw Teofilowitsch",
+      "locale": "de",
+      "primary": true,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "Sviatoslav Richter",
+      "sort_name": "Richter, Sviatoslav",
+      "locale": "en",
+      "primary": true,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "Sviatoslav Teofilovich Richter",
+      "sort_name": "Richter, Sviatoslav Teofilovich",
+      "locale": "en",
+      "primary": false,
+      "type": "Legal name",
+      "ended": false
+    },
+    {
+      "name": "Svjatoslav Richter",
+      "sort_name": "Richter, Svjatoslav",
+      "locale": "nl",
+      "primary": true,
+      "ended": false
+    },
+    {
+      "name": "Святослав Теофилович Рихтер",
+      "sort_name": "Рихтер, Святослав Теофилович",
+      "locale": "ru",
+      "primary": false,
+      "type": "Legal name",
+      "ended": false
+    },
+    {
+      "name": "Richter",
+      "sort_name": "Richter",
+      "primary": false,
+      "type": "Search hint",
+      "ended": false
+    },
+    {
+      "name": "Richter, Sviatoslav",
+      "sort_name": "Richter, Sviatoslav",
+      "primary": false,
+      "type": "Search hint",
+      "ended": false
+    },
+    {
+      "name": "S. Richter",
+      "sort_name": "Richter, S.",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Sviatoslav Rihter",
+      "sort_name": "Sviatoslav Rihter",
+      "primary": false,
+      "type": "Search hint",
+      "ended": false
+    },
+    {
+      "name": "Sviatoslov Richter",
+      "sort_name": "Sviatoslov Richter",
+      "primary": false,
+      "type": "Search hint",
+      "ended": false
+    },
+    {
+      "name": "Sviatsolan Richter",
+      "sort_name": "Sviatsolan Richter",
+      "primary": false,
+      "type": "Search hint",
+      "ended": false
+    },
+    {
+      "name": "Svjatoslav Richter",
+      "sort_name": "Svjatoslav Richter",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Swatjoslaw Richter",
+      "sort_name": "Swatjoslaw Richter",
+      "primary": false,
+      "type": "Search hint",
+      "ended": false
+    }
+  ]
+}

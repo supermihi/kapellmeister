@@ -1,0 +1,211 @@
+{
+  "mbid": "f30cac97-ead5-3450-b26e-6dc1d9080ba7",
+  "name": "Étude in G‐flat major, op. 10 no. 5 “Black Keys”: Vivace",
+  "type": "Étude",
+  "languages": [
+    "zxx"
+  ],
+  "attributes": [
+    {
+      "type": "Key",
+      "value": "G-flat major"
+    }
+  ],
+  "iswcs": [],
+  "aliases": [
+    {
+      "name": "Etüde Nr. 5 Ges-Dur \"Schwarze Tasten\". op 10- Nr.5. BI. 57 Nr. 1: Vivace",
+      "sort_name": "Etüde Nr. 5 Ges-Dur \"Schwarze Tasten\". op 10- Nr.5. BI. 57 Nr. 1: Vivace",
+      "locale": "de",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "12 Études Op. 10: No. 5 in G-flat major",
+      "sort_name": "12 Études Op. 10: No. 5 in G-flat major",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Black Keys - Study",
+      "sort_name": "Black Keys - Study",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Etude No. 5 in G Flat Major, Op. 10 No. 5 \"Black Keys\"",
+      "sort_name": "Etude No. 5 in G Flat Major, Op. 10 No. 5 \"Black Keys\"",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Etude No. 5 in G flat major \"Black Key\", Op. 10 No. 5 (piano: Krzysztof Jablonski)",
+      "sort_name": "Etude No. 5 in G flat major \"Black Key\", Op. 10 No. 5 (piano: Krzysztof Jablonski)",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Etude No. 5 in G flat major \"Black Keys\", Op. 10 No. 5",
+      "sort_name": "Etude No. 5 in G flat major \"Black Keys\", Op. 10 No. 5",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Etude No. 5 in G flat major Op. 10 No. 5 \"Black Keys\" (piano: Krzysztof Jablonski)",
+      "sort_name": "Etude No. 5 in G flat major Op. 10 No. 5 \"Black Keys\" (piano: Krzysztof Jablonski)",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Etude Nr. 5 Opus 10",
+      "sort_name": "Etude Nr. 5 Opus 10",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Etude in G-flat major, Op. 10 No. 5",
+      "sort_name": "Etude in G-flat major, Op. 10 No. 5",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Etude in G-flat major, Op. 10 No. 5 \"Black Key\"",
+      "sort_name": "Etude in G-flat major, Op. 10 No. 5 \"Black Key\"",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Etude in G-flat major, Op. 10 No. 5 \"Black Keys\"",
+      "sort_name": "Etude in G-flat major, Op. 10 No. 5 \"Black Keys\"",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Etude, Op. 10 No. 5 in G-flat major \"Black Keys\"",
+      "sort_name": "Etude, Op. 10 No. 5 in G-flat major \"Black Keys\"",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Etudes Op. 10 No. 5 in G-flat major \"Black keys\"",
+      "sort_name": "Etudes Op. 10 No. 5 in G-flat major \"Black keys\"",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Etudes in G-flat minor, Op. 10 No. 5",
+      "sort_name": "Etudes in G-flat minor, Op. 10 No. 5",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Etüde No. 5 Ges-dur, Op. 10 No. 5",
+      "sort_name": "Etüde No. 5 Ges-dur, Op. 10 No. 5",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Étude in G-flat major, Op. 10 No. 5",
+      "sort_name": "Étude in G-flat major, Op. 10 No. 5",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Étude in G-flat major, Op. 10 No. 5 \"Black Key\"",
+      "sort_name": "Étude in G-flat major, Op. 10 No. 5 \"Black Key\"",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Étude in G-flat major, Op. 10 No. 5: Vivace",
+      "sort_name": "Étude in G-flat major, Op. 10 No. 5: Vivace",
+      "primary": false,
+      "ended": false
+    }
+  ],
+  "relationships": [
+    {
+      "type": "based on",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "2533c823-5095-452d-84b5-b0abd1638236",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "based on",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "2e5760d2-a688-4235-99ad-f9d5a39e45a1",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "based on",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "2e6d53bb-0f92-4736-bc80-d83ad0185e25",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "based on",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "389539cf-ebf6-4586-a2dc-8d3b79f10769",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "based on",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "4a7ed56c-56de-4b40-89b2-3d3d1db4d9da",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "based on",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "8848c4b7-0932-43e3-9045-76be5ace0bc6",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "based on",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "ac45a604-f317-4c77-bea9-80b5207528dd",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "based on",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "fcb29f1a-6292-455d-be23-7da90024a911",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "composer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "09ff1fe8-d61c-4b98-bb82-18487c74d7b7",
+      "attributes": [],
+      "begin": "1830",
+      "end": "1830",
+      "ended": true
+    },
+    {
+      "type": "parts",
+      "direction": "backward",
+      "target_type": "work",
+      "target": "09fb2287-f5d3-4bf6-aa2d-ae6b07352b68",
+      "attributes": [],
+      "ended": false,
+      "link_order": 5
+    }
+  ]
+}

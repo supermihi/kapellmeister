@@ -1,0 +1,49 @@
+{
+  "mbid": "915d1a6f-4817-48ae-91fa-c56bbff0c0e7",
+  "name": "3 intermezzi, op. 117",
+  "languages": [
+    "zxx"
+  ],
+  "attributes": [],
+  "iswcs": [],
+  "aliases": [],
+  "relationships": [
+    {
+      "type": "composer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "c70d12a2-24fe-4f83-a6e6-57d84f8efb51",
+      "attributes": [],
+      "begin": "1892",
+      "end": "1892",
+      "ended": true
+    },
+    {
+      "type": "parts",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "22a3877a-4db2-360a-9ce5-2430b49a61c1",
+      "attributes": [],
+      "ended": false,
+      "link_order": 2
+    },
+    {
+      "type": "parts",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "391c0980-a704-30d0-81a3-24f4d9b6c655",
+      "attributes": [],
+      "ended": false,
+      "link_order": 1
+    },
+    {
+      "type": "parts",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "fd07e878-2d9c-3d2d-9111-ca65c7c0de74",
+      "attributes": [],
+      "ended": false,
+      "link_order": 3
+    }
+  ]
+}

@@ -1,0 +1,149 @@
+{
+  "mbid": "f37476cb-7795-3554-88e4-79154d188def",
+  "name": "Impromptu in E‐flat major, op. 90, D. 899: No. 2. Allegro",
+  "languages": [
+    "zxx"
+  ],
+  "attributes": [
+    {
+      "type": "Key",
+      "value": "E-flat major"
+    }
+  ],
+  "iswcs": [],
+  "aliases": [
+    {
+      "name": "4 Impromptus for Piano, D 899/Op. 90 No. 2 in E-flat major: Allegro",
+      "sort_name": "4 Impromptus for Piano, D 899/Op. 90 No. 2 in E-flat major: Allegro",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "4 Impromptus, D 899 No. 2 in E flat major",
+      "sort_name": "4 Impromptus, D 899 No. 2 in E flat major",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Impromptu No. 2 en mi bémol majeur, D. 899, Op. 90",
+      "sort_name": "Impromptu No. 2 en mi bémol majeur, D. 899, Op. 90",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Impromptu No. 2 in E-flat major, D.899-2",
+      "sort_name": "Impromptu No. 2 in E-flat major, D.899-2",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Impromptu No. 2 in E-flat major, Op. 90 D. 899: Allegro",
+      "sort_name": "Impromptu No. 2 in E-flat major, Op. 90 D. 899: Allegro",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Impromptu Op. 90 No. 2. Allegro",
+      "sort_name": "Impromptu Op. 90 No. 2. Allegro",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Impromptu in E-flat major, D 899 No. 2",
+      "sort_name": "Impromptu in E-flat major, D 899 No. 2",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Impromptu in E-flat major, Op. 90 No. 2",
+      "sort_name": "Impromptu in E-flat major, Op. 90 No. 2",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Impromptu in E-flat major, Op. 90 No. 2: Allegro",
+      "sort_name": "Impromptu in E-flat major, Op. 90 No. 2: Allegro",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Impromptus No. 2 in E-flat major, D.899",
+      "sort_name": "Impromptus No. 2 in E-flat major, D.899",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Impromptus Nr. 2 in Es-Dur, D 899: Allegro",
+      "sort_name": "Impromptus Nr. 2 in Es-Dur, D 899: Allegro",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Impromptus für Klavier in Es-Dur, D 899 Nr. 2: Allegro",
+      "sort_name": "Impromptus für Klavier in Es-Dur, D 899 Nr. 2: Allegro",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Impromptus in Op. 90, D. 899-2 E-flat major",
+      "sort_name": "Impromptus in Op. 90, D. 899-2 E-flat major",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Impromptus, D 899 No. 2 Es-dur: Allegro",
+      "sort_name": "Impromptus, D 899 No. 2 Es-dur: Allegro",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Impromptus, D 899: No. 2 in E-flat major",
+      "sort_name": "Impromptus, D 899: No. 2 in E-flat major",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Impromptus, Op. 90 D. 899: No. 2 in E-flat major",
+      "sort_name": "Impromptus, Op. 90 D. 899: No. 2 in E-flat major",
+      "primary": false,
+      "ended": false
+    }
+  ],
+  "relationships": [
+    {
+      "type": "arrangement",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "2b53accb-a1d0-3733-899f-ef34dafd0976",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "arrangement",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "5072638f-8606-401f-8bce-6f50d03fe322",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "composer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "f91e3a88-24ee-4563-8963-fab73d2765ed",
+      "attributes": [],
+      "begin": "1827",
+      "end": "1827",
+      "ended": true
+    },
+    {
+      "type": "parts",
+      "direction": "backward",
+      "target_type": "work",
+      "target": "9d1fcbf9-9bd2-427b-9abb-e550c24052f8",
+      "attributes": [],
+      "ended": false,
+      "link_order": 2
+    }
+  ]
+}

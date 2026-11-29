@@ -1,0 +1,69 @@
+{
+  "mbid": "2ff924ee-c163-4c60-972d-81fa5c5584d2",
+  "name": "Piano Concerto no. 1 in D minor, op. 15: II. Adagio",
+  "length_ms": 807000,
+  "video": false,
+  "artist_credit": [
+    {
+      "artist": "7cc89d05-3db5-4d08-bea0-9c328aa56c39",
+      "name": "Arthur Rubinstein",
+      "join_phrase": ", "
+    },
+    {
+      "artist": "6ed6a493-0300-428d-82da-91c62b4d50aa",
+      "name": "Boston Symphony Orchestra",
+      "join_phrase": ", "
+    },
+    {
+      "artist": "2c145d01-a05a-4b68-9bf8-06c949df66ea",
+      "name": "Erich Leinsdorf",
+      "join_phrase": ""
+    }
+  ],
+  "relationships": [
+    {
+      "type": "conductor",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "2c145d01-a05a-4b68-9bf8-06c949df66ea",
+      "attributes": [],
+      "begin": "1964-04-21",
+      "end": "1964-04-22",
+      "ended": true
+    },
+    {
+      "type": "instrument",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "7cc89d05-3db5-4d08-bea0-9c328aa56c39",
+      "attributes": [
+        {
+          "name": "piano"
+        }
+      ],
+      "begin": "1964-04-21",
+      "end": "1964-04-22",
+      "ended": true
+    },
+    {
+      "type": "performance",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "74be1e9c-d879-3cc3-8d3b-a8a0436ebbc8",
+      "attributes": [],
+      "begin": "1964-04-21",
+      "end": "1964-04-22",
+      "ended": true
+    },
+    {
+      "type": "performing orchestra",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "6ed6a493-0300-428d-82da-91c62b4d50aa",
+      "attributes": [],
+      "begin": "1964-04-21",
+      "end": "1964-04-22",
+      "ended": true
+    }
+  ]
+}

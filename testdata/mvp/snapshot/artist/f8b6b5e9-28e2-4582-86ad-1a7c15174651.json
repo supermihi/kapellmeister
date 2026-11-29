@@ -1,0 +1,21 @@
+{
+  "mbid": "f8b6b5e9-28e2-4582-86ad-1a7c15174651",
+  "name": "Sidney Sax",
+  "sort_name": "Sax, Sidney",
+  "comment": "violinist and concertmaster",
+  "type": "Person",
+  "gender": "Male",
+  "area": "United Kingdom",
+  "begin": "1913",
+  "end": "2005",
+  "ended": true,
+  "aliases": [
+    {
+      "name": "Sydney Sax",
+      "sort_name": "Sax, Sydney",
+      "primary": false,
+      "type": "Artist name",
+      "ended": false
+    }
+  ]
+}

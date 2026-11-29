@@ -1,0 +1,189 @@
+{
+  "mbid": "9054fc6b-c402-49ef-bc13-c16770c48996",
+  "name": "Pictures at an Exhibition: No. 5 “Балетъ невылупившихся птенцовъ” [Balet nevylupivshikhsya ptentsov]",
+  "comment": "original piano version",
+  "languages": [
+    "zxx"
+  ],
+  "attributes": [],
+  "iswcs": [],
+  "aliases": [
+    {
+      "name": "Bilder einer Ausstellung: Ballett der Küklein",
+      "sort_name": "Bilder einer Ausstellung: Ballett der Küklein",
+      "locale": "de_DE",
+      "primary": false,
+      "type": "Work name",
+      "ended": false
+    },
+    {
+      "name": "Bilder einer Ausstellung: IX. Ballet der Küken in ihren Eierschalen",
+      "sort_name": "Bilder einer Ausstellung: IX. Ballet der Küken in ihren Eierschalen",
+      "locale": "de_DE",
+      "primary": true,
+      "type": "Work name",
+      "ended": false
+    },
+    {
+      "name": "Pictures at an Exhibition: Ballet of the unhatched chicks",
+      "sort_name": "Pictures at an Exhibition: Ballet of the unhatched chicks",
+      "locale": "en",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Pictures at an Exhibition: IX. No. 5 \"Ballet of the Unhatched Chicks\"",
+      "sort_name": "Pictures at an Exhibition: IX. No. 5 \"Ballet of the Unhatched Chicks\"",
+      "locale": "en",
+      "primary": true,
+      "ended": false
+    },
+    {
+      "name": "Pictures at an Exhibition: V. Ballet of the Unhatched Chickens",
+      "sort_name": "Pictures at an Exhibition: V. Ballet of the Unhatched Chickens",
+      "locale": "en",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Ballet of the Chicks in Their Shells",
+      "sort_name": "Ballet of the Chicks in Their Shells",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Bilder einer Ausstellung: IX. Ballet des petits poussins dans leur coque",
+      "sort_name": "Bilder einer Ausstellung: IX. Ballet des petits poussins dans leur coque",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Pictures at an Exhibition: IX. 5. Ballet of the Chickens in their Shells",
+      "sort_name": "Pictures at an Exhibition: IX. 5. Ballet of the Chickens in their Shells",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Pictures at an Exhibition: IX. Ballet of the chickens in their shells",
+      "sort_name": "Pictures at an Exhibition: IX. Ballet of the chickens in their shells",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Tableaux d'une Exposition: Ballet de poussins dans leur coque",
+      "sort_name": "Tableaux d'une Exposition: Ballet de poussins dans leur coque",
+      "primary": false,
+      "ended": false
+    }
+  ],
+  "relationships": [
+    {
+      "type": "arrangement",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "287a424a-5c94-4b00-b863-5010cdf7e383",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "arrangement",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "2adb004b-8930-4db4-8a14-8d9e2d362bd3",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "arrangement",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "74f92700-53ca-4450-93cd-3fc75dc03843",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "arrangement",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "9b444833-e849-4e95-ada9-bb107c4f96e9",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "arrangement",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "ebfa1c5d-2043-4773-879a-5ee9c1c686dc",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "composer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "c1380b12-3909-47d8-a5fd-d20e76123310",
+      "attributes": [],
+      "begin": "1874-06-02",
+      "end": "1874-06-22",
+      "ended": true
+    },
+    {
+      "type": "dedication",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "6518cda2-3b5f-4f4c-9015-be045d2d65d0",
+      "target_credit": "Viktor Hartmann",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "orchestration",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "46306628-3fab-4935-9962-7a0fc545bf42",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "orchestration",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "c20c7ec5-a1df-46d7-a9ee-c6e3ec19f3b4",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "orchestration",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "d85b72cb-beea-44ac-94d6-1a1fc947fa10",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "orchestration",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "e2927e8b-33a6-4dc3-a5cd-ce0cb295a79e",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "orchestration",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "f9cb2345-7aa7-3173-ae2f-a336c5c58990",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "parts",
+      "direction": "backward",
+      "target_type": "work",
+      "target": "fef21cee-269d-45cb-b41e-f90980979aca",
+      "attributes": [],
+      "ended": false,
+      "link_order": 9
+    }
+  ]
+}

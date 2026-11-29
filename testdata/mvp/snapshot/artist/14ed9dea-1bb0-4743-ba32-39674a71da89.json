@@ -1,0 +1,45 @@
+{
+  "mbid": "14ed9dea-1bb0-4743-ba32-39674a71da89",
+  "name": "Marianne Faithfull",
+  "sort_name": "Faithfull, Marianne",
+  "type": "Person",
+  "gender": "Female",
+  "area": "United Kingdom",
+  "begin": "1946-12-29",
+  "end": "2025-01-30",
+  "ended": true,
+  "aliases": [
+    {
+      "name": "Marian Evelyn Faithfull",
+      "sort_name": "Faithfull, Marian Evelyn",
+      "primary": false,
+      "type": "Legal name",
+      "ended": false
+    },
+    {
+      "name": "Marianne Evelyn Faithfull",
+      "sort_name": "Faithfull, Marianne Evelyn",
+      "primary": false,
+      "type": "Legal name",
+      "ended": false
+    },
+    {
+      "name": "Marianne Failthful",
+      "sort_name": "Marianne Failthful",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Marianne Faithful",
+      "sort_name": "Marianne Faithful",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Marianne Faithfull's",
+      "sort_name": "Marianne Faithfull's",
+      "primary": false,
+      "ended": false
+    }
+  ]
+}

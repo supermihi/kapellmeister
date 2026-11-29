@@ -1,0 +1,41 @@
+{
+  "mbid": "672de28e-4930-3701-9afc-7227b1cd9a25",
+  "name": "Rondo in A minor, K. 511. Andante",
+  "languages": [
+    "zxx"
+  ],
+  "attributes": [
+    {
+      "type": "Key",
+      "value": "A minor"
+    }
+  ],
+  "iswcs": [],
+  "aliases": [
+    {
+      "name": "Rondo for Piano No. 3 in A minor, K. 511",
+      "sort_name": "Rondo for Piano No. 3 in A minor, K. 511",
+      "primary": false,
+      "ended": false
+    }
+  ],
+  "relationships": [
+    {
+      "type": "based on",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "c5149dbd-c5f1-451d-9730-294bf7aa2ba6",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "composer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "b972f589-fb0e-474e-b64a-803b0364fa75",
+      "attributes": [],
+      "end": "1787-03-11",
+      "ended": true
+    }
+  ]
+}

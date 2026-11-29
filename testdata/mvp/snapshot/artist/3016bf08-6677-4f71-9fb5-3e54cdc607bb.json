@@ -1,0 +1,20 @@
+{
+  "mbid": "3016bf08-6677-4f71-9fb5-3e54cdc607bb",
+  "name": "Dame Myra Hess",
+  "sort_name": "Hess, Myra, Dame",
+  "comment": "pianist",
+  "type": "Person",
+  "gender": "Female",
+  "area": "United Kingdom",
+  "begin": "1890-02-25",
+  "end": "1965-11-25",
+  "ended": true,
+  "aliases": [
+    {
+      "name": "Myra Hess",
+      "sort_name": "Hess, Myra",
+      "primary": false,
+      "ended": false
+    }
+  ]
+}

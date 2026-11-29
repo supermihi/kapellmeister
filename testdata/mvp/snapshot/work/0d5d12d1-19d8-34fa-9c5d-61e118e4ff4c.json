@@ -1,0 +1,110 @@
+{
+  "mbid": "0d5d12d1-19d8-34fa-9c5d-61e118e4ff4c",
+  "name": "Barcarolle in F‐sharp major, op. 60",
+  "languages": [
+    "zxx"
+  ],
+  "attributes": [
+    {
+      "type": "Key",
+      "value": "F-sharp major"
+    }
+  ],
+  "iswcs": [],
+  "aliases": [
+    {
+      "name": "Barcarolle in F sharp Op. 60",
+      "sort_name": "Barcarolle in F sharp Op. 60",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Barcarolle in F sharp Op.60",
+      "sort_name": "Barcarolle in F sharp Op.60",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Barcarolle in F sharp major Op.60",
+      "sort_name": "Barcarolle in F sharp major Op.60",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Barcarolle in F sharp major, Op. 60",
+      "sort_name": "Barcarolle in F sharp major, Op. 60",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Barcarolle in F sharp, Op. 60",
+      "sort_name": "Barcarolle in F sharp, Op. 60",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Barcarolle in F-Sharp, Op. 60",
+      "sort_name": "Barcarolle in F-Sharp, Op. 60",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Barcarolle in F-sharp",
+      "sort_name": "Barcarolle in F-sharp",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Barcarolle in F-sharp major, Op. 60: Allegretto",
+      "sort_name": "Barcarolle in F-sharp major, Op. 60: Allegretto",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Barcarolle in F-sharp, Op. 60",
+      "sort_name": "Barcarolle in F-sharp, Op. 60",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Barcarolle in F-sharp, op. 3, no. 2",
+      "sort_name": "Barcarolle in F-sharp, op. 3, no. 2",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Barcaroole in F-sharp major Op. 60",
+      "sort_name": "Barcaroole in F-sharp major Op. 60",
+      "primary": false,
+      "ended": false
+    }
+  ],
+  "relationships": [
+    {
+      "type": "based on",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "fac19df9-c8bc-4a6c-a53a-b5e3e378f45a",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "composer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "09ff1fe8-d61c-4b98-bb82-18487c74d7b7",
+      "attributes": [],
+      "begin": "1845",
+      "end": "1846",
+      "ended": true
+    },
+    {
+      "type": "dedication",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "c091e615-7d5c-4bae-a666-ab84079c482e",
+      "attributes": [],
+      "ended": false
+    }
+  ]
+}

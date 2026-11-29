@@ -1,0 +1,43 @@
+{
+  "mbid": "bba653d6-a6cf-4844-b7e3-5c846ea14fcf",
+  "name": "Piano Sonata no. 7 in B-flat, op. 83: I. Allegro inquieto - Andantino",
+  "length_ms": 425000,
+  "video": false,
+  "artist_credit": [
+    {
+      "artist": "3bb8b89e-5700-4d7a-aa0b-d48f8706831d",
+      "name": "Martha Argerich",
+      "join_phrase": ""
+    }
+  ],
+  "relationships": [
+    {
+      "type": "instrument",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "3bb8b89e-5700-4d7a-aa0b-d48f8706831d",
+      "attributes": [
+        {
+          "name": "piano"
+        }
+      ],
+      "begin": "1979-04-22",
+      "end": "1979-04-22",
+      "ended": true
+    },
+    {
+      "type": "performance",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "1f2e7664-2ff3-36b1-a799-bdbc9cce8f39",
+      "attributes": [
+        {
+          "name": "live"
+        }
+      ],
+      "begin": "1979-04-22",
+      "end": "1979-04-22",
+      "ended": true
+    }
+  ]
+}

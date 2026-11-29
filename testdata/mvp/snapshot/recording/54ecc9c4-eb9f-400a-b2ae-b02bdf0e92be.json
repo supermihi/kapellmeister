@@ -1,0 +1,43 @@
+{
+  "mbid": "54ecc9c4-eb9f-400a-b2ae-b02bdf0e92be",
+  "name": "Klaviersonate f-moll, L. 189: Allegro",
+  "length_ms": 124000,
+  "video": false,
+  "artist_credit": [
+    {
+      "artist": "81269a28-c616-4e87-8942-a6f8e59b68e4",
+      "name": "Vladimir Horowitz",
+      "join_phrase": ""
+    }
+  ],
+  "relationships": [
+    {
+      "type": "instrument",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "81269a28-c616-4e87-8942-a6f8e59b68e4",
+      "attributes": [
+        {
+          "name": "piano"
+        }
+      ],
+      "begin": "1981",
+      "end": "1981",
+      "ended": true
+    },
+    {
+      "type": "performance",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "800bae29-ceda-4778-a567-a98b67a30f95",
+      "attributes": [
+        {
+          "name": "live"
+        }
+      ],
+      "begin": "1981",
+      "end": "1981",
+      "ended": true
+    }
+  ]
+}

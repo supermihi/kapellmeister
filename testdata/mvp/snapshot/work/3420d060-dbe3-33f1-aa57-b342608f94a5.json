@@ -1,0 +1,90 @@
+{
+  "mbid": "3420d060-dbe3-33f1-aa57-b342608f94a5",
+  "name": "Étude in E minor, op. 25 no. 5: Vivace",
+  "type": "Étude",
+  "languages": [
+    "zxx"
+  ],
+  "attributes": [
+    {
+      "type": "JASRAC ID",
+      "value": "0O5-1321-2"
+    },
+    {
+      "type": "Key",
+      "value": "E minor"
+    }
+  ],
+  "iswcs": [],
+  "aliases": [
+    {
+      "name": "12 Études Op. 25: No. 5 in E minor",
+      "sort_name": "12 Études Op. 25: No. 5 in E minor",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Etude No. 17 in E minor, Op. 25 No. 5",
+      "sort_name": "Etude No. 17 in E minor, Op. 25 No. 5",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Etude, Op. 25 No. 5 in E minor",
+      "sort_name": "Etude, Op. 25 No. 5 in E minor",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Etudes Op. 24 No. 5 in E minor",
+      "sort_name": "Etudes Op. 24 No. 5 in E minor",
+      "primary": false,
+      "ended": false
+    }
+  ],
+  "relationships": [
+    {
+      "type": "based on",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "6f066b80-386c-4395-a192-fd81b4a3f1d0",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "based on",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "959e2b62-c404-404c-99b4-216aae70d644",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "based on",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "bbebe83b-56cb-413a-8952-a95b6db43881",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "composer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "09ff1fe8-d61c-4b98-bb82-18487c74d7b7",
+      "attributes": [],
+      "begin": "1837",
+      "end": "1837",
+      "ended": true
+    },
+    {
+      "type": "parts",
+      "direction": "backward",
+      "target_type": "work",
+      "target": "4e2cd2d3-52bc-4031-bce7-caccaa9b52fa",
+      "attributes": [],
+      "ended": false,
+      "link_order": 5
+    }
+  ]
+}

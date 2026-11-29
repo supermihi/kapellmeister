@@ -1,0 +1,96 @@
+{
+  "mbid": "67a9794c-153a-4a24-82ec-9eace7e208f2",
+  "name": "Blue in Green",
+  "comment": "stereo",
+  "length_ms": 328666,
+  "video": false,
+  "artist_credit": [
+    {
+      "artist": "561d854a-6a28-4aa7-8c99-323e6ce46c2a",
+      "name": "Miles Davis",
+      "join_phrase": ""
+    }
+  ],
+  "relationships": [
+    {
+      "type": "instrument",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "561d854a-6a28-4aa7-8c99-323e6ce46c2a",
+      "attributes": [
+        {
+          "name": "trumpet"
+        }
+      ],
+      "begin": "1959-03-02",
+      "end": "1959-03-02",
+      "ended": true
+    },
+    {
+      "type": "instrument",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "8247a3f2-3a8e-4256-b322-6c57b03a4e36",
+      "attributes": [
+        {
+          "name": "piano"
+        }
+      ],
+      "begin": "1959-03-02",
+      "end": "1959-03-02",
+      "ended": true
+    },
+    {
+      "type": "instrument",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "b625448e-bf4a-41c3-a421-72ad46cdb831",
+      "attributes": [
+        {
+          "name": "tenor saxophone"
+        }
+      ],
+      "begin": "1959-03-02",
+      "end": "1959-03-02",
+      "ended": true
+    },
+    {
+      "type": "instrument",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "b6ff4fd0-03ae-41a6-942e-7de13124b970",
+      "attributes": [
+        {
+          "name": "double bass"
+        }
+      ],
+      "begin": "1959-03-02",
+      "end": "1959-03-02",
+      "ended": true
+    },
+    {
+      "type": "instrument",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "d0cbf65a-541b-476a-996c-fe2cd264bbd0",
+      "attributes": [
+        {
+          "name": "drums (drum set)"
+        }
+      ],
+      "begin": "1959-03-02",
+      "end": "1959-03-02",
+      "ended": true
+    },
+    {
+      "type": "performance",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "54d591f2-e928-3263-b963-d7943efb9a03",
+      "attributes": [],
+      "begin": "1959-03-02",
+      "end": "1959-03-02",
+      "ended": true
+    }
+  ]
+}

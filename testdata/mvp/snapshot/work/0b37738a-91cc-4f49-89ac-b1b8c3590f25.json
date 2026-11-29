@@ -1,0 +1,192 @@
+{
+  "mbid": "0b37738a-91cc-4f49-89ac-b1b8c3590f25",
+  "name": "Pictures at an Exhibition: No. 2 “Il vecchio castello”",
+  "comment": "original piano version",
+  "languages": [
+    "zxx"
+  ],
+  "attributes": [],
+  "iswcs": [],
+  "aliases": [
+    {
+      "name": "Bilder einer Ausstellung: Das alte Schloss",
+      "sort_name": "Bilder einer Ausstellung: Das alte Schloss",
+      "locale": "de",
+      "primary": false,
+      "type": "Work name",
+      "ended": false
+    },
+    {
+      "name": "Bilder einer Ausstellung: IV. Il vecchio castello",
+      "sort_name": "Bilder einer Ausstellung: IV. Il vecchio castello",
+      "locale": "de",
+      "primary": false,
+      "type": "Work name",
+      "ended": false
+    },
+    {
+      "name": "Pictures at an Exhibition: The Old Castle",
+      "sort_name": "Pictures at an Exhibition: The Old Castle",
+      "locale": "en",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Pictures at an Exhibition: The old castle",
+      "sort_name": "Pictures at an Exhibition: The old castle",
+      "locale": "en",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Pictures at an Exhibition: IV. 2. The Old Castle",
+      "sort_name": "Pictures at an Exhibition: IV. 2. The Old Castle",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Pictures at an Exhibition: IV. No. 2 \"The Old Castle\"",
+      "sort_name": "Pictures at an Exhibition: IV. No. 2 \"The Old Castle\"",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Pictures at an Exhibition: IV. The old castle, andantino molto cantabile e con dolore",
+      "sort_name": "Pictures at an Exhibition: IV. The old castle, andantino molto cantabile e con dolore",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Tableaux d'une Exposition: Il vecchio castello",
+      "sort_name": "Tableaux d'une Exposition: Il vecchio castello",
+      "primary": false,
+      "ended": false
+    }
+  ],
+  "relationships": [
+    {
+      "type": "arrangement",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "394f64bf-3b62-4f95-b6b8-16ec3cb8e580",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "arrangement",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "429a6ad9-c28c-4e91-849f-2b797765ee5c",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "arrangement",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "53e9f83a-65c0-3d73-8554-dd6f6b610efb",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "arrangement",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "a2a08a3d-a742-465b-9f11-72606ef89004",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "arrangement",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "a40a9e60-68cb-405f-a6c5-b91c60e81ad3",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "based on",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "547e4198-fb57-4110-b818-a24ff138c613",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "based on",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "6a1d8444-fafe-4b71-9f5b-de1ef2154bb1",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "composer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "c1380b12-3909-47d8-a5fd-d20e76123310",
+      "attributes": [],
+      "begin": "1874-06-02",
+      "end": "1874-06-22",
+      "ended": true
+    },
+    {
+      "type": "dedication",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "6518cda2-3b5f-4f4c-9015-be045d2d65d0",
+      "target_credit": "Viktor Hartmann",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "orchestration",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "090fb9cc-4f06-3e0e-92e9-6730e2216cbc",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "orchestration",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "0a2ce702-3292-40df-9302-aed84ceb2e2e",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "orchestration",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "33631d73-7225-4bd4-913c-c4b4c7481fb8",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "orchestration",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "4b96926d-5a83-449a-8bb8-497152f90917",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "orchestration",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "ce09225b-58a8-3f1a-a624-694331d8d154",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "parts",
+      "direction": "backward",
+      "target_type": "work",
+      "target": "fef21cee-269d-45cb-b41e-f90980979aca",
+      "attributes": [],
+      "ended": false,
+      "link_order": 4
+    }
+  ]
+}

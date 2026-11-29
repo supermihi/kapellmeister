@@ -1,0 +1,46 @@
+{
+  "mbid": "2e135f5d-e8f7-478e-94b5-e43cb0a30b4e",
+  "name": "Rough Rider",
+  "languages": [
+    "eng"
+  ],
+  "attributes": [],
+  "iswcs": [
+    "T-010.110.294-6"
+  ],
+  "aliases": [],
+  "relationships": [
+    {
+      "type": "writer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "0cf0583a-fcfd-4f07-b573-95273ec4bdb5",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "writer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "16c532e0-1cc8-4585-9465-5b0b36d55d95",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "writer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "68bd40c2-3068-4cb4-8697-de65bf83dd91",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "writer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "792c45b1-938e-4618-b120-4b9ec8d9032c",
+      "attributes": [],
+      "ended": false
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "mbid": "50cb441e-0734-382a-a8b1-5c948ec7aafd",
+  "name": "Lied ohne Worte c-Moll, op. 38 Nr. 2",
+  "languages": [
+    "zxx"
+  ],
+  "attributes": [],
+  "iswcs": [],
+  "aliases": [
+    {
+      "name": "Song Without Words in C minor, Op. 38 No. 2",
+      "sort_name": "Song Without Words in C minor, Op. 38 No. 2",
+      "locale": "en",
+      "primary": true,
+      "ended": false
+    },
+    {
+      "name": "Song Without Words Book Three, op. 38: No. 2 in C minor - Allegro non troppo",
+      "sort_name": "Song Without Words Book Three, op. 38: No. 2 in C minor - Allegro non troppo",
+      "primary": false,
+      "ended": false
+    }
+  ],
+  "relationships": [
+    {
+      "type": "arrangement",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "781c6412-d99d-4881-92e2-5b9f59003c3e",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "composer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "0e85eb79-1c05-44ba-827c-7b259a3d941a",
+      "attributes": [],
+      "begin": "1836",
+      "end": "1837",
+      "ended": true
+    },
+    {
+      "type": "parts",
+      "direction": "backward",
+      "target_type": "work",
+      "target": "04254138-1984-4cee-a085-7440a527aab2",
+      "attributes": [],
+      "ended": false,
+      "link_order": 2
+    }
+  ]
+}

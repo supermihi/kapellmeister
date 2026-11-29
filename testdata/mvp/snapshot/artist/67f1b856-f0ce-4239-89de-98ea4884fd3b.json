@@ -1,0 +1,27 @@
+{
+  "mbid": "67f1b856-f0ce-4239-89de-98ea4884fd3b",
+  "name": "Raymond Moore",
+  "sort_name": "Moore, Raymond",
+  "comment": "engineer, 1957–1995",
+  "type": "Person",
+  "gender": "Male",
+  "area": "United States",
+  "begin": "1932",
+  "end": "2019-02-08",
+  "ended": true,
+  "aliases": [
+    {
+      "name": "Ray Moore",
+      "sort_name": "Moore, Ray",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Raymond L. Moore",
+      "sort_name": "Moore, Raymond L.",
+      "primary": false,
+      "type": "Legal name",
+      "ended": false
+    }
+  ]
+}

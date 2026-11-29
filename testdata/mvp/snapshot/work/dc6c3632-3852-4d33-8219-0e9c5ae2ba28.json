@@ -1,0 +1,56 @@
+{
+  "mbid": "dc6c3632-3852-4d33-8219-0e9c5ae2ba28",
+  "name": "Nocturnes, op. 27",
+  "languages": [
+    "zxx"
+  ],
+  "attributes": [],
+  "iswcs": [],
+  "aliases": [],
+  "relationships": [
+    {
+      "type": "composer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "09ff1fe8-d61c-4b98-bb82-18487c74d7b7",
+      "attributes": [],
+      "begin": "1836",
+      "end": "1836",
+      "ended": true
+    },
+    {
+      "type": "dedication",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "2125015b-49aa-41a2-9fd1-529f103126e6",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "parts",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "02d4d111-1a4c-38f0-b599-a2f92f9810d2",
+      "attributes": [
+        {
+          "name": "part of collection"
+        }
+      ],
+      "ended": false,
+      "link_order": 1
+    },
+    {
+      "type": "parts",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "db13a2b1-1bce-3cfa-945d-1cf4df7eeccf",
+      "attributes": [
+        {
+          "name": "part of collection"
+        }
+      ],
+      "ended": false,
+      "link_order": 2
+    }
+  ]
+}

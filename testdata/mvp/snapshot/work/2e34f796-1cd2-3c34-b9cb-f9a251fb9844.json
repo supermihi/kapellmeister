@@ -1,0 +1,86 @@
+{
+  "mbid": "2e34f796-1cd2-3c34-b9cb-f9a251fb9844",
+  "name": "33 Variations for Piano in C major on a Waltz by Anton Diabelli, op. 120: Var. XXVII. Vivace",
+  "languages": [
+    "zxx"
+  ],
+  "attributes": [],
+  "iswcs": [],
+  "aliases": [
+    {
+      "name": "33 Variations for Piano in C major on a Waltz by Anton Diabelli, Op. 120: Var. 27. Vivace",
+      "sort_name": "33 Variations for Piano in C major on a Waltz by Anton Diabelli, Op. 120: Var. 27. Vivace",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "33 Variations in C on a Waltz by Anton Diabelli, Op. 120: Var. XXVII. Vivace",
+      "sort_name": "33 Variations in C on a Waltz by Anton Diabelli, Op. 120: Var. XXVII. Vivace",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "33 Variations on a Waltz by Anton Diabelli in C major, Op. 120: Variation XXVII. Vivace",
+      "sort_name": "33 Variations on a Waltz by Anton Diabelli in C major, Op. 120: Variation XXVII. Vivace",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "33 Variations on a Waltz by Diabelli, Op. 120: Variation 27: Vivace",
+      "sort_name": "33 Variations on a Waltz by Diabelli, Op. 120: Variation 27: Vivace",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Diabelli Variations, Op. 120: XXVII. Vivace",
+      "sort_name": "Diabelli Variations, Op. 120: XXVII. Vivace",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Piano Variations in C on a Waltz by Anton Diabelli, Op. 120: Variation XXVII, Vivace",
+      "sort_name": "Piano Variations in C on a Waltz by Anton Diabelli, Op. 120: Variation XXVII, Vivace",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Thirty-Three Variations on a Waltz by Anton Diabelli in C major, Op. 120: Variation 27: Vivace",
+      "sort_name": "Thirty-Three Variations on a Waltz by Anton Diabelli in C major, Op. 120: Variation 27: Vivace",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Variation XXVII: Vivace",
+      "sort_name": "Variation XXVII: Vivace",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Variations Diabelli, Op. 120: XXVIII. Var. XXVII",
+      "sort_name": "Variations Diabelli, Op. 120: XXVIII. Var. XXVII",
+      "primary": false,
+      "ended": false
+    }
+  ],
+  "relationships": [
+    {
+      "type": "composer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "1f9df192-a621-4f54-8850-2c5373b7eac9",
+      "attributes": [],
+      "begin": "1819",
+      "end": "1823",
+      "ended": true
+    },
+    {
+      "type": "parts",
+      "direction": "backward",
+      "target_type": "work",
+      "target": "1c9f6dbc-ea30-4a2c-b775-db345d277d96",
+      "attributes": [],
+      "ended": false,
+      "link_order": 28
+    }
+  ]
+}

@@ -1,0 +1,95 @@
+{
+  "mbid": "fcc92a2e-b431-4e60-a4e8-b6da3eae679a",
+  "name": "Piano Concerto no. 2 in C minor, op. 18: III. Allegro scherzando",
+  "length_ms": 702000,
+  "video": false,
+  "artist_credit": [
+    {
+      "artist": "2014bfbb-c65d-45dc-9973-35bead3833fa",
+      "name": "Sviatoslav Richter",
+      "join_phrase": ", "
+    },
+    {
+      "artist": "093c5e3b-2c96-485c-a345-237a5ed53ac7",
+      "name": "Warsaw Philharmonic Orchestra",
+      "join_phrase": ", "
+    },
+    {
+      "artist": "661f4239-b745-4240-921b-10597af60519",
+      "name": "Stanisław Wisłocki",
+      "join_phrase": ""
+    }
+  ],
+  "relationships": [
+    {
+      "type": "balance",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "b424c64e-7ec7-42cd-bd0d-d70ac18c9409",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "conductor",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "661f4239-b745-4240-921b-10597af60519",
+      "attributes": [],
+      "begin": "1959-04-26",
+      "end": "1959-05-02",
+      "ended": true
+    },
+    {
+      "type": "editor",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "4c3c6b8e-fb48-4d7e-aa49-580e271920e7",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "instrument",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "2014bfbb-c65d-45dc-9973-35bead3833fa",
+      "target_credit": "Sviatoslav Richter",
+      "attributes": [
+        {
+          "name": "piano"
+        }
+      ],
+      "begin": "1959-04-26",
+      "end": "1959-05-02",
+      "ended": true
+    },
+    {
+      "type": "performance",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "f06a3c2f-ae0d-30d0-b108-c8cf8af6fc33",
+      "attributes": [],
+      "begin": "1959-04-26",
+      "end": "1959-05-02",
+      "ended": true
+    },
+    {
+      "type": "performing orchestra",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "093c5e3b-2c96-485c-a345-237a5ed53ac7",
+      "target_credit": "Warsaw National Philharmonic Orchestra",
+      "attributes": [],
+      "begin": "1959-04-26",
+      "end": "1959-05-02",
+      "ended": true
+    },
+    {
+      "type": "producer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "96c1ae3f-3de7-4f1b-8008-558de81451c9",
+      "attributes": [],
+      "ended": false
+    }
+  ]
+}

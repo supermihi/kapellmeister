@@ -1,0 +1,157 @@
+{
+  "mbid": "2cd475bb-1abd-40c4-9904-6d4b691c752c",
+  "name": "Franz Liszt",
+  "sort_name": "Liszt, Franz",
+  "comment": "Hungarian composer, pianist and conductor",
+  "type": "Person",
+  "gender": "Male",
+  "area": "Hungary",
+  "begin": "1811-10-22",
+  "end": "1886-07-31",
+  "ended": true,
+  "aliases": [
+    {
+      "name": "Liszt Ferenc",
+      "sort_name": "Liszt, Ferenc",
+      "locale": "hu",
+      "primary": true,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "Liszt Ferencz",
+      "sort_name": "Liszt, Ferencz",
+      "locale": "hu",
+      "primary": false,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "リスト",
+      "sort_name": "リスト",
+      "locale": "ja",
+      "primary": false,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "Ференц Лист",
+      "sort_name": "Лист, Ференц",
+      "locale": "ru",
+      "primary": false,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "Франц Лист",
+      "sort_name": "Франц Лист",
+      "locale": "ru",
+      "primary": true,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "Ференц Ліст",
+      "sort_name": "Liszt, Ferenc",
+      "locale": "uk",
+      "primary": true,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "Франц Ліст",
+      "sort_name": "Liszt, Franz",
+      "locale": "uk",
+      "primary": false,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "F. List",
+      "sort_name": "F. List",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "F. Liszt",
+      "sort_name": "F. Liszt",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Ferenc Liszt",
+      "sort_name": "Ferenc Liszt",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Ferenc Liszt",
+      "sort_name": "Liszt, Ferenc",
+      "primary": false,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "Ferencz Liszt",
+      "sort_name": "Liszt, Ferencz",
+      "primary": false,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "Frank Liszt",
+      "sort_name": "Frank Liszt",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Frans Liszt",
+      "sort_name": "Frans Liszt",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Franz List",
+      "sort_name": "Franz List",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Franz von Liszt",
+      "sort_name": "Franz von Liszt",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Listz",
+      "sort_name": "Listz",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Liszt",
+      "sort_name": "Liszt",
+      "primary": false,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "Liszt Franz",
+      "sort_name": "Liszt Franz",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Liszt, Franz",
+      "sort_name": "Liszt, Franz",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Lizt",
+      "sort_name": "Franz Liszt",
+      "primary": false,
+      "ended": false
+    }
+  ]
+}

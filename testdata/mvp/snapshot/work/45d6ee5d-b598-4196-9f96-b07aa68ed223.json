@@ -1,0 +1,62 @@
+{
+  "mbid": "45d6ee5d-b598-4196-9f96-b07aa68ed223",
+  "name": "Piano Sonata no. 7 in B-flat major, op. 83",
+  "type": "Sonata",
+  "languages": [
+    "zxx"
+  ],
+  "attributes": [
+    {
+      "type": "Key",
+      "value": "B-flat major"
+    }
+  ],
+  "iswcs": [],
+  "aliases": [
+    {
+      "name": "Piano Sonata no. 7 Op. 83",
+      "sort_name": "Piano Sonata no. 7 Op. 83",
+      "primary": false,
+      "ended": false
+    }
+  ],
+  "relationships": [
+    {
+      "type": "composer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "0e43fe9d-c472-4b62-be9e-55f971a023e1",
+      "attributes": [],
+      "begin": "1939",
+      "end": "1942",
+      "ended": true
+    },
+    {
+      "type": "parts",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "1f2e7664-2ff3-36b1-a799-bdbc9cce8f39",
+      "attributes": [],
+      "ended": false,
+      "link_order": 1
+    },
+    {
+      "type": "parts",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "e4dc664d-4767-3ac9-9b43-2a69adcc16fd",
+      "attributes": [],
+      "ended": false,
+      "link_order": 2
+    },
+    {
+      "type": "parts",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "f0c557ad-95ab-38cd-8c4e-238a9caccbd8",
+      "attributes": [],
+      "ended": false,
+      "link_order": 3
+    }
+  ]
+}

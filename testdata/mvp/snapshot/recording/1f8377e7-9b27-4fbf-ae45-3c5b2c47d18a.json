@@ -1,0 +1,39 @@
+{
+  "mbid": "1f8377e7-9b27-4fbf-ae45-3c5b2c47d18a",
+  "name": "Sonata no. 29 in B‐flat major, op. 106 “Hammerklavier”: III. Adagio e sostenuto",
+  "length_ms": 1340066,
+  "video": false,
+  "artist_credit": [
+    {
+      "artist": "06b6282e-812f-48b6-b14e-4a75de493fc9",
+      "name": "Solomon",
+      "join_phrase": ""
+    }
+  ],
+  "relationships": [
+    {
+      "type": "instrument",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "06b6282e-812f-48b6-b14e-4a75de493fc9",
+      "attributes": [
+        {
+          "name": "piano"
+        }
+      ],
+      "begin": "1952-09-15",
+      "end": "1952-11-22",
+      "ended": true
+    },
+    {
+      "type": "performance",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "7d110747-f011-41d4-9ce5-a1fad9abed2f",
+      "attributes": [],
+      "begin": "1952-09-15",
+      "end": "1952-11-22",
+      "ended": true
+    }
+  ]
+}

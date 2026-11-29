@@ -1,0 +1,45 @@
+{
+  "mbid": "b5c2fdfc-d037-45b8-84f9-09ebb7ff8aa1",
+  "name": "Cliff Richard",
+  "sort_name": "Richard, Cliff",
+  "type": "Person",
+  "gender": "Male",
+  "area": "United Kingdom",
+  "begin": "1940-10-14",
+  "ended": false,
+  "aliases": [
+    {
+      "name": "クリフ・リチャード",
+      "sort_name": "クリフ・リチャード",
+      "locale": "ja",
+      "primary": false,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "Cliff Richards",
+      "sort_name": "Cliff Richards",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Harry Rodger Webb",
+      "sort_name": "Webb, Harry Rodger",
+      "primary": false,
+      "type": "Legal name",
+      "ended": false
+    },
+    {
+      "name": "Harry Webb",
+      "sort_name": "Harry Webb",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Richard, Cliff",
+      "sort_name": "Richard, Cliff",
+      "primary": false,
+      "ended": false
+    }
+  ]
+}

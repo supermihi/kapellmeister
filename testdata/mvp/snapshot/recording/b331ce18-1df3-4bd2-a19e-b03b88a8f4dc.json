@@ -1,0 +1,39 @@
+{
+  "mbid": "b331ce18-1df3-4bd2-a19e-b03b88a8f4dc",
+  "name": "Klaviersonate Nr. 27 e-moll, Op. 90: II. Nicht zu geschwind und sehr singbar vorzutragen",
+  "length_ms": 486000,
+  "video": false,
+  "artist_credit": [
+    {
+      "artist": "fac566b2-7a0e-4977-ad92-533f43420975",
+      "name": "Daniel Barenboim",
+      "join_phrase": ""
+    }
+  ],
+  "relationships": [
+    {
+      "type": "instrument",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "fac566b2-7a0e-4977-ad92-533f43420975",
+      "attributes": [
+        {
+          "name": "piano"
+        }
+      ],
+      "begin": "1984",
+      "end": "1984",
+      "ended": true
+    },
+    {
+      "type": "performance",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "56e36407-22ba-3a74-9a37-75c3b1d0baea",
+      "attributes": [],
+      "begin": "1984",
+      "end": "1984",
+      "ended": true
+    }
+  ]
+}

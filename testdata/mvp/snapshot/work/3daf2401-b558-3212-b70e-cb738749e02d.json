@@ -1,0 +1,133 @@
+{
+  "mbid": "3daf2401-b558-3212-b70e-cb738749e02d",
+  "name": "Piano Concerto no. 3 in D minor, op. 30: II. Intermezzo. Adagio",
+  "languages": [],
+  "attributes": [],
+  "iswcs": [],
+  "aliases": [
+    {
+      "name": "Konzert für Klavier und Orchester Nr. 3 D-Moll, Op. 30: II. Intermezzo. Adagio",
+      "sort_name": "Konzert für Klavier und Orchester Nr. 3 D-Moll, Op. 30: II. Intermezzo. Adagio",
+      "locale": "de",
+      "primary": true,
+      "type": "Work name",
+      "ended": false
+    },
+    {
+      "name": "Concerto No. 3 D minor II. Intermezzo: Adagio",
+      "sort_name": "Concerto No. 3 D minor II. Intermezzo: Adagio",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Concerto for Piano and Orchestra No. 3 in D minor, Op. 30: II. Intermezzo",
+      "sort_name": "Concerto for Piano and Orchestra No. 3 in D minor, Op. 30: II. Intermezzo",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Concerto for Piano and Orchestra No. 3 in D minor, Op. 30: II. Intermezzo. Adagio",
+      "sort_name": "Concerto for Piano and Orchestra No. 3 in D minor, Op. 30: II. Intermezzo. Adagio",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Piano Concerto No. 3 in D minor Op. 30: Intermezzo: Adagio",
+      "sort_name": "Piano Concerto No. 3 in D minor Op. 30: Intermezzo: Adagio",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Piano Concerto No. 3 in D minor, Op. 30 II. Intermezzo: Adagio",
+      "sort_name": "Piano Concerto No. 3 in D minor, Op. 30 II. Intermezzo: Adagio",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Piano Concerto No. 3 in D minor, Op. 30: II. Intermezzo",
+      "sort_name": "Piano Concerto No. 3 in D minor, Op. 30: II. Intermezzo",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Piano Concerto No. 3 in D minor, Op. 30: II. Intermezzo (Adagio)",
+      "sort_name": "Piano Concerto No. 3 in D minor, Op. 30: II. Intermezzo (Adagio)",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Piano Concerto No. 3 in D minor, Op. 30: II. Intermezzo, Adagio",
+      "sort_name": "Piano Concerto No. 3 in D minor, Op. 30: II. Intermezzo, Adagio",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Piano Concerto No. 3 in D minor, Op. 30: II. Intermezzo. Adagio",
+      "sort_name": "Piano Concerto No. 3 in D minor, Op. 30: II. Intermezzo. Adagio",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Piano Concerto No. 3 in D minor, Op. 30: II. Intermezzo. Adagio -",
+      "sort_name": "Piano Concerto No. 3 in D minor, Op. 30: II. Intermezzo. Adagio -",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Piano Concerto No. 3 in D-minor, Op. 30: II. Intermezzo: Adagio",
+      "sort_name": "Piano Concerto No. 3 in D-minor, Op. 30: II. Intermezzo: Adagio",
+      "primary": false,
+      "ended": false
+    }
+  ],
+  "relationships": [
+    {
+      "type": "arrangement",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "1486349d-794c-4f59-8736-252f76fce901",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "arrangement",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "39ea5c38-d4b5-4f92-adc2-273fa9aabc97",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "arrangement",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "fb5a8244-b132-43b7-8418-68ac9a7ceb0d",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "composer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "44b16e44-da77-4580-b851-0d765904573e",
+      "target_credit": "Sergei Rachmaninov",
+      "attributes": [],
+      "begin": "1909",
+      "end": "1909-09-23",
+      "ended": true
+    },
+    {
+      "type": "parts",
+      "direction": "backward",
+      "target_type": "work",
+      "target": "21b5596b-5b70-320c-bf3f-c7285f770783",
+      "attributes": [
+        {
+          "name": "movement"
+        }
+      ],
+      "ended": false,
+      "link_order": 2
+    }
+  ]
+}

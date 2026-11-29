@@ -1,0 +1,349 @@
+{
+  "mbid": "1c9f6dbc-ea30-4a2c-b775-db345d277d96",
+  "name": "33 Variations for Piano in C major on a Waltz by Anton Diabelli, op. 120",
+  "languages": [
+    "zxx"
+  ],
+  "attributes": [
+    {
+      "type": "Key",
+      "value": "C major"
+    }
+  ],
+  "iswcs": [],
+  "aliases": [],
+  "relationships": [
+    {
+      "type": "based on",
+      "direction": "backward",
+      "target_type": "work",
+      "target": "e384a7de-3f57-418a-9265-4aa689193e9f",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "composer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "1f9df192-a621-4f54-8850-2c5373b7eac9",
+      "attributes": [],
+      "begin": "1819",
+      "end": "1823",
+      "ended": true
+    },
+    {
+      "type": "dedication",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "14c8c1e8-51b6-4e4c-9381-ef4e5f8a17e8",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "parts",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "04b99638-a2b9-35f8-9494-11eb992cb0a5",
+      "attributes": [],
+      "ended": false,
+      "link_order": 9
+    },
+    {
+      "type": "parts",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "0980e219-b3fe-382d-81a5-8e71deb4c664",
+      "attributes": [],
+      "ended": false,
+      "link_order": 24
+    },
+    {
+      "type": "parts",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "0cad48e1-2abe-3077-9934-4a6d886d593d",
+      "attributes": [],
+      "ended": false,
+      "link_order": 11
+    },
+    {
+      "type": "parts",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "17eadc7c-6547-3a8d-a085-3aa1ef89673e",
+      "attributes": [],
+      "ended": false,
+      "link_order": 20
+    },
+    {
+      "type": "parts",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "1db01cea-98cf-3584-a562-b9e47a9fd712",
+      "attributes": [],
+      "ended": false,
+      "link_order": 15
+    },
+    {
+      "type": "parts",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "1e07d033-69c3-3a54-8d92-af098de2e17e",
+      "attributes": [],
+      "ended": false,
+      "link_order": 23
+    },
+    {
+      "type": "parts",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "1f745e77-2e53-3fb7-be2e-8be4e9d31565",
+      "attributes": [],
+      "ended": false,
+      "link_order": 3
+    },
+    {
+      "type": "parts",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "2e34f796-1cd2-3c34-b9cb-f9a251fb9844",
+      "attributes": [],
+      "ended": false,
+      "link_order": 28
+    },
+    {
+      "type": "parts",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "312867df-175f-31fa-a357-dda75c101590",
+      "attributes": [],
+      "ended": false,
+      "link_order": 6
+    },
+    {
+      "type": "parts",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "31394ac9-6986-314b-b2f6-743921f5144f",
+      "attributes": [],
+      "ended": false,
+      "link_order": 31
+    },
+    {
+      "type": "parts",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "327f4b14-b1a5-38f2-bd4e-aae189c3aadc",
+      "attributes": [],
+      "ended": false,
+      "link_order": 4
+    },
+    {
+      "type": "parts",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "3ab39cfc-51d2-3921-bd97-cf3b5d665787",
+      "attributes": [],
+      "ended": false,
+      "link_order": 34
+    },
+    {
+      "type": "parts",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "3ad34e8d-f2be-3966-81d4-39de3f60e5a8",
+      "attributes": [],
+      "ended": false,
+      "link_order": 10
+    },
+    {
+      "type": "parts",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "3d761a25-8dd2-38b9-936b-6d6d3b8fa37c",
+      "attributes": [],
+      "ended": false,
+      "link_order": 29
+    },
+    {
+      "type": "parts",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "44c5d803-5a9e-337c-9e90-00ae043d6db6",
+      "attributes": [],
+      "ended": false,
+      "link_order": 2
+    },
+    {
+      "type": "parts",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "48647375-dfa2-31da-a669-a6bc99471fe9",
+      "attributes": [],
+      "ended": false,
+      "link_order": 12
+    },
+    {
+      "type": "parts",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "4ee894a4-1156-34ea-966b-cdbc3e9153dd",
+      "attributes": [],
+      "ended": false,
+      "link_order": 26
+    },
+    {
+      "type": "parts",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "4efaabd8-0ec7-39fa-8767-4dbb91b72fd4",
+      "attributes": [],
+      "ended": false,
+      "link_order": 7
+    },
+    {
+      "type": "parts",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "58fefe67-b193-3e66-b9ab-336744cee2e3",
+      "attributes": [],
+      "ended": false,
+      "link_order": 8
+    },
+    {
+      "type": "parts",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "70b7501c-469b-3245-b89b-b40661edf2e3",
+      "attributes": [],
+      "ended": false,
+      "link_order": 32
+    },
+    {
+      "type": "parts",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "8bea9d8a-6781-30a5-b1d0-e3ea2f9f950d",
+      "attributes": [],
+      "ended": false,
+      "link_order": 1
+    },
+    {
+      "type": "parts",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "9e347e86-64ee-373e-8642-eb0eff870f1e",
+      "attributes": [],
+      "ended": false,
+      "link_order": 30
+    },
+    {
+      "type": "parts",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "9ea1fa0f-b8e9-384f-a4f3-07e4692df967",
+      "attributes": [],
+      "ended": false,
+      "link_order": 25
+    },
+    {
+      "type": "parts",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "b86bb783-2770-3234-b0ff-4cb34488ab8b",
+      "attributes": [],
+      "ended": false,
+      "link_order": 17
+    },
+    {
+      "type": "parts",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "bfbb9473-0a16-383e-91ab-340146c23c46",
+      "attributes": [],
+      "ended": false,
+      "link_order": 19
+    },
+    {
+      "type": "parts",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "c275c2f1-ed83-3d8b-8c58-d8b4dae8a01e",
+      "attributes": [],
+      "ended": false,
+      "link_order": 5
+    },
+    {
+      "type": "parts",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "c417ed20-b436-3a1f-8ae6-041cd58f3254",
+      "attributes": [],
+      "ended": false,
+      "link_order": 18
+    },
+    {
+      "type": "parts",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "c9d4dac4-f67d-329a-a53d-00ae22cc8f96",
+      "attributes": [],
+      "ended": false,
+      "link_order": 14
+    },
+    {
+      "type": "parts",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "d00324e7-64d0-3195-8079-861f2b954b33",
+      "attributes": [],
+      "ended": false,
+      "link_order": 22
+    },
+    {
+      "type": "parts",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "dfb28f0e-1102-33d8-b177-1a4786be3121",
+      "attributes": [],
+      "ended": false,
+      "link_order": 16
+    },
+    {
+      "type": "parts",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "edfcbfac-02e3-346e-8c6d-84aa3ebe038a",
+      "attributes": [],
+      "ended": false,
+      "link_order": 33
+    },
+    {
+      "type": "parts",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "f38f0c9d-e463-350e-ad53-afe98b9b2f16",
+      "attributes": [],
+      "ended": false,
+      "link_order": 27
+    },
+    {
+      "type": "parts",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "f6053e30-08ee-3380-a96d-e789ef8aa97c",
+      "attributes": [],
+      "ended": false,
+      "link_order": 21
+    },
+    {
+      "type": "parts",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "fc509a13-be92-3bcf-b379-05ab1487ed22",
+      "attributes": [],
+      "ended": false,
+      "link_order": 13
+    }
+  ]
+}

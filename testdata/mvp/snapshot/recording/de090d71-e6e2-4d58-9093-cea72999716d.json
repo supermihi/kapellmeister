@@ -1,0 +1,31 @@
+{
+  "mbid": "de090d71-e6e2-4d58-9093-cea72999716d",
+  "name": "Foggy Eyes",
+  "length_ms": 161080,
+  "video": false,
+  "artist_credit": [
+    {
+      "artist": "449e44cb-bcae-4c48-a1af-5d8df0f81456",
+      "name": "Beat Happening",
+      "join_phrase": ""
+    }
+  ],
+  "relationships": [
+    {
+      "type": "performance",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "815a8fdd-637c-4649-ad12-56c92b020430",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "producer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "275a4de2-cdc4-445b-b17a-501b0f75e460",
+      "attributes": [],
+      "ended": false
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "mbid": "12bf9214-d021-4f15-9ca0-8e9876df09e0",
+  "name": "Bruce Welch",
+  "sort_name": "Welch, Bruce",
+  "comment": "English guitarist, singer, songwriter and producer",
+  "type": "Person",
+  "gender": "Male",
+  "area": "United Kingdom",
+  "begin": "1941-11-02",
+  "ended": false,
+  "aliases": [
+    {
+      "name": "Bruce Cripps",
+      "sort_name": "Cripps, Bruce",
+      "primary": false,
+      "type": "Legal name",
+      "ended": false
+    }
+  ]
+}

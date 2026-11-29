@@ -1,0 +1,188 @@
+{
+  "mbid": "b9a2e7d4-f1e4-4d18-a730-d98ccb43c12a",
+  "name": "Beat Happening",
+  "status": "Official",
+  "artist_credit": [
+    {
+      "artist": "449e44cb-bcae-4c48-a1af-5d8df0f81456",
+      "name": "Beat Happening",
+      "join_phrase": ""
+    }
+  ],
+  "release_group": {
+    "mbid": "24f4578d-856d-3d84-804e-abff91ce3ac8",
+    "name": "Beat Happening",
+    "primary_type": "Album",
+    "secondary_types": [],
+    "first_release_date": "1985",
+    "artist_credit": [
+      {
+        "artist": "449e44cb-bcae-4c48-a1af-5d8df0f81456",
+        "name": "Beat Happening",
+        "join_phrase": ""
+      }
+    ]
+  },
+  "events": [
+    {
+      "date": "1985",
+      "country": "United States"
+    }
+  ],
+  "labels": [
+    {
+      "label": "K",
+      "catalog_number": "WISH"
+    }
+  ],
+  "medium_count": 1,
+  "relationships": [],
+  "media": [
+    {
+      "position": 1,
+      "format": "12\" Vinyl",
+      "tracks": [
+        {
+          "mbid": "88129a43-3b40-34f5-827b-34c6ed153947",
+          "position": 1,
+          "number": "A1",
+          "name": "Foggy Eyes",
+          "artist_credit": [
+            {
+              "artist": "449e44cb-bcae-4c48-a1af-5d8df0f81456",
+              "name": "Beat Happening",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "de090d71-e6e2-4d58-9093-cea72999716d"
+        },
+        {
+          "mbid": "20fb08ec-6a4b-3006-8df7-0025224c6861",
+          "position": 2,
+          "number": "A2",
+          "name": "Bad Seeds",
+          "artist_credit": [
+            {
+              "artist": "449e44cb-bcae-4c48-a1af-5d8df0f81456",
+              "name": "Beat Happening",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "a168cd08-63e7-4fc6-8dca-d52ca47d4420"
+        },
+        {
+          "mbid": "67cbde5f-1041-340d-8e65-c37a1c1356fe",
+          "position": 3,
+          "number": "A3",
+          "name": "I Let Him Get to Me",
+          "artist_credit": [
+            {
+              "artist": "449e44cb-bcae-4c48-a1af-5d8df0f81456",
+              "name": "Beat Happening",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "24aa39cf-a3fa-4b16-84c8-e1e6e5865f8b"
+        },
+        {
+          "mbid": "fbdd5417-cb60-35f9-ac6c-921999d5cf7b",
+          "position": 4,
+          "number": "A4",
+          "name": "I Spy",
+          "artist_credit": [
+            {
+              "artist": "449e44cb-bcae-4c48-a1af-5d8df0f81456",
+              "name": "Beat Happening",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "913d80fa-366b-4d38-9fd9-08e21b9558c1"
+        },
+        {
+          "mbid": "f17abffa-3acc-3a54-84d9-f72d4fd03115",
+          "position": 5,
+          "number": "A5",
+          "name": "Run Down the Stairs",
+          "artist_credit": [
+            {
+              "artist": "449e44cb-bcae-4c48-a1af-5d8df0f81456",
+              "name": "Beat Happening",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "547a864c-7cc1-4d10-a257-73b4042008f5"
+        },
+        {
+          "mbid": "51e6abff-13bd-35ad-a52c-e766b5f0873e",
+          "position": 6,
+          "number": "B1",
+          "name": "In Love With You Thing",
+          "artist_credit": [
+            {
+              "artist": "449e44cb-bcae-4c48-a1af-5d8df0f81456",
+              "name": "Beat Happening",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "a994008a-cb91-4f07-8b8d-1917dbcdc2f2"
+        },
+        {
+          "mbid": "f902a444-4eba-324d-a900-25dc06bdcbf2",
+          "position": 7,
+          "number": "B2",
+          "name": "I Love You",
+          "artist_credit": [
+            {
+              "artist": "449e44cb-bcae-4c48-a1af-5d8df0f81456",
+              "name": "Beat Happening",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "ed17a6fd-b340-4264-9345-2da76ce95f49"
+        },
+        {
+          "mbid": "7ae2cc29-3bfc-328d-b72f-90d4d51531f7",
+          "position": 8,
+          "number": "B3",
+          "name": "Down at the Sea",
+          "artist_credit": [
+            {
+              "artist": "449e44cb-bcae-4c48-a1af-5d8df0f81456",
+              "name": "Beat Happening",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "e1819c08-94d1-4790-9bba-04ef41cde707"
+        },
+        {
+          "mbid": "871d76a4-abd7-31e9-a785-78558d0f1f51",
+          "position": 9,
+          "number": "B4",
+          "name": "Fourteen",
+          "artist_credit": [
+            {
+              "artist": "449e44cb-bcae-4c48-a1af-5d8df0f81456",
+              "name": "Beat Happening",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "fc84a555-e94d-4fba-9fcf-2b42eb826791"
+        },
+        {
+          "mbid": "8329c4e4-2439-348b-893c-7a7801641842",
+          "position": 10,
+          "number": "B5",
+          "name": "Bad Seeds (live)",
+          "artist_credit": [
+            {
+              "artist": "449e44cb-bcae-4c48-a1af-5d8df0f81456",
+              "name": "Beat Happening",
+              "join_phrase": ""
+            }
+          ],
+          "recording": "38d89294-0f34-40af-93ad-c1dd6b7a60b6"
+        }
+      ]
+    }
+  ]
+}

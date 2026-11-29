@@ -1,0 +1,26 @@
+{
+  "mbid": "abf43eeb-ba07-483e-92c1-f56a7b17cc86",
+  "name": "Christopher Parker",
+  "sort_name": "Parker, Christopher",
+  "comment": "classical recording and balance engineer, active from 1950s",
+  "type": "Person",
+  "gender": "Male",
+  "area": "United Kingdom",
+  "ended": false,
+  "aliases": [
+    {
+      "name": "Chistopher Parker",
+      "sort_name": "Chistopher Parker",
+      "primary": false,
+      "type": "Search hint",
+      "ended": false
+    },
+    {
+      "name": "Chris Parker",
+      "sort_name": "Parker, Chris",
+      "primary": false,
+      "type": "Artist name",
+      "ended": false
+    }
+  ]
+}

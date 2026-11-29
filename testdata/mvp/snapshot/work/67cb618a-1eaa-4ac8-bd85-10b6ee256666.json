@@ -1,0 +1,27 @@
+{
+  "mbid": "67cb618a-1eaa-4ac8-bd85-10b6ee256666",
+  "name": "Sonata in A-flat major, K 127, L 186: Allegro",
+  "type": "Sonata",
+  "languages": [],
+  "attributes": [],
+  "iswcs": [],
+  "aliases": [
+    {
+      "name": "Klaviersonate As-dur, L. 186 (K. 127): Allegro",
+      "sort_name": "Klaviersonate As-dur, L. 186 (K. 127): Allegro",
+      "locale": "de",
+      "primary": true,
+      "ended": false
+    }
+  ],
+  "relationships": [
+    {
+      "type": "composer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "95c7a1d1-5cfd-41d5-99f9-0611262de8e1",
+      "attributes": [],
+      "ended": false
+    }
+  ]
+}

@@ -1,0 +1,153 @@
+{
+  "mbid": "bda52c5e-065d-3f44-a157-50acd7f8f34f",
+  "name": "Mirror in the Bathroom",
+  "type": "Song",
+  "languages": [
+    "eng"
+  ],
+  "attributes": [
+    {
+      "type": "AGADU ID",
+      "value": "6239492"
+    },
+    {
+      "type": "AKM ID",
+      "value": "65494901"
+    },
+    {
+      "type": "APA ID",
+      "value": "5258982"
+    },
+    {
+      "type": "APDAYC ID",
+      "value": "2440249"
+    },
+    {
+      "type": "APRA ID",
+      "value": "GW00265498"
+    },
+    {
+      "type": "ASCAP ID",
+      "value": "884376418"
+    },
+    {
+      "type": "BUMA/STEMRA ID",
+      "value": "W-000048210"
+    },
+    {
+      "type": "COMPASS ID",
+      "value": "270303"
+    },
+    {
+      "type": "GEMA ID",
+      "value": "1147728-001"
+    },
+    {
+      "type": "JASRAC ID",
+      "value": "0M1-9445-4"
+    },
+    {
+      "type": "OSA ID",
+      "value": "I000.73.88.66"
+    },
+    {
+      "type": "PRS tune code",
+      "value": "381828J"
+    },
+    {
+      "type": "PRS tune code",
+      "value": "4877LU"
+    },
+    {
+      "type": "SABAM ID",
+      "value": "055816500"
+    },
+    {
+      "type": "SACEM ID",
+      "value": "80 164 843 11"
+    },
+    {
+      "type": "SACM ID",
+      "value": "064506093"
+    },
+    {
+      "type": "SADAIC ID",
+      "value": "749911"
+    },
+    {
+      "type": "SAYCE ID",
+      "value": "2511374"
+    },
+    {
+      "type": "SAYCO ID",
+      "value": "2511374"
+    },
+    {
+      "type": "SGAE ID",
+      "value": "536.661"
+    },
+    {
+      "type": "SIAE ID",
+      "value": "80347028000"
+    },
+    {
+      "type": "SOCAN ID",
+      "value": "10908708"
+    },
+    {
+      "type": "SPA ID",
+      "value": "14525"
+    },
+    {
+      "type": "SUISA ID",
+      "value": "000617 787 53"
+    }
+  ],
+  "iswcs": [
+    "T-070.270.283-7"
+  ],
+  "aliases": [],
+  "relationships": [
+    {
+      "type": "writer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "3d6e9a6f-b94a-4243-adb4-450fdd1d5f38",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "writer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "6356a56d-ce24-48aa-9d40-48613627bad1",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "writer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "85990bba-e011-4f52-bed1-d279761edd35",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "writer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "d3e55cec-f046-4abf-9b2c-36dc657bc9d4",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "writer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "ebd6c658-2347-452f-921f-c14fc0d4675a",
+      "target_credit": "Roger Charlery",
+      "attributes": [],
+      "ended": false
+    }
+  ]
+}

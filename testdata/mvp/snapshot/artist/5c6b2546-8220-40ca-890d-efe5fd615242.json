@@ -1,0 +1,18 @@
+{
+  "mbid": "5c6b2546-8220-40ca-890d-efe5fd615242",
+  "name": "Günther Breest",
+  "sort_name": "Breest, Günther",
+  "comment": "producer for classical music",
+  "type": "Person",
+  "gender": "Male",
+  "area": "Germany",
+  "ended": false,
+  "aliases": [
+    {
+      "name": "Guenther Breest",
+      "sort_name": "Guenther Breest",
+      "primary": false,
+      "ended": false
+    }
+  ]
+}

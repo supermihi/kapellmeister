@@ -1,0 +1,26 @@
+{
+  "mbid": "2c145d01-a05a-4b68-9bf8-06c949df66ea",
+  "name": "Erich Leinsdorf",
+  "sort_name": "Leinsdorf, Erich",
+  "comment": "conductor",
+  "type": "Person",
+  "gender": "Male",
+  "area": "Austria",
+  "begin": "1912-02-04",
+  "end": "1993-09-11",
+  "ended": true,
+  "aliases": [
+    {
+      "name": "Eric Leinsdorf",
+      "sort_name": "Eric Leinsdorf",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Erich Leisdorf",
+      "sort_name": "Erich Leisdorf",
+      "primary": false,
+      "ended": false
+    }
+  ]
+}

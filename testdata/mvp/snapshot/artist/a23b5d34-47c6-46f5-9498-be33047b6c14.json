@@ -1,0 +1,20 @@
+{
+  "mbid": "a23b5d34-47c6-46f5-9498-be33047b6c14",
+  "name": "Harry Edgington",
+  "sort_name": "Edgington, Harry",
+  "type": "Person",
+  "gender": "Male",
+  "area": "United Kingdom",
+  "begin": "1919",
+  "end": "1993",
+  "ended": true,
+  "aliases": [
+    {
+      "name": "Harry Alfred Edgington",
+      "sort_name": "Edgington, Harry Alfred",
+      "primary": false,
+      "type": "Legal name",
+      "ended": false
+    }
+  ]
+}

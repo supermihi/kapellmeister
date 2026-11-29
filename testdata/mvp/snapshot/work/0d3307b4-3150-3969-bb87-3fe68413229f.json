@@ -1,0 +1,159 @@
+{
+  "mbid": "0d3307b4-3150-3969-bb87-3fe68413229f",
+  "name": "What the World Needs Now Is Love",
+  "type": "Song",
+  "languages": [
+    "eng"
+  ],
+  "attributes": [
+    {
+      "type": "APDAYC ID",
+      "value": "2350853"
+    },
+    {
+      "type": "ASCAP ID",
+      "value": "530135756"
+    },
+    {
+      "type": "BUMA/STEMRA ID",
+      "value": "W-000116798"
+    },
+    {
+      "type": "COMPASS ID",
+      "value": "201473"
+    },
+    {
+      "type": "COMPASS ID",
+      "value": "9911445"
+    },
+    {
+      "type": "COMPASS ID",
+      "value": "9960783"
+    },
+    {
+      "type": "ECAD ID",
+      "value": "6109781"
+    },
+    {
+      "type": "JASRAC ID",
+      "value": "0W0-7720-0"
+    },
+    {
+      "type": "PRS tune code",
+      "value": "01132V"
+    },
+    {
+      "type": "SABAM ID",
+      "value": "A07AASQ00"
+    },
+    {
+      "type": "SACEM ID",
+      "value": "68 890 016 11"
+    },
+    {
+      "type": "SACM ID",
+      "value": "013588880"
+    },
+    {
+      "type": "SADAIC ID",
+      "value": "212719"
+    },
+    {
+      "type": "SOCAN ID",
+      "value": "10823542"
+    },
+    {
+      "type": "SPA ID",
+      "value": "3115937"
+    }
+  ],
+  "iswcs": [
+    "T-070.050.171-8",
+    "T-070.201.472-9"
+  ],
+  "aliases": [
+    {
+      "name": "What the World Needs Now",
+      "sort_name": "What the World Needs Now",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "What the World Needs Now (Is Love)",
+      "sort_name": "What the World Needs Now (Is Love)",
+      "primary": false,
+      "ended": false
+    }
+  ],
+  "relationships": [
+    {
+      "type": "composer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "2882ffa3-dec9-4055-a842-a950728bcb02",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "lyricist",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "41f5d2cd-672b-460e-8ab6-e29db2f1e088",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "medley",
+      "direction": "backward",
+      "target_type": "work",
+      "target": "9e2f3eb5-15a2-41a9-95bc-5e3392ceff4d",
+      "attributes": [],
+      "ended": false,
+      "link_order": 1
+    },
+    {
+      "type": "other version",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "63a13399-925c-45d9-b860-94ec9e11f637",
+      "attributes": [
+        {
+          "name": "translated"
+        }
+      ],
+      "ended": false
+    },
+    {
+      "type": "other version",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "7118e091-9099-45fa-9f4d-efd8e49d6dc5",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "other version",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "ae036c99-0c4a-4a1e-a38d-360157b24be1",
+      "attributes": [
+        {
+          "name": "translated"
+        }
+      ],
+      "ended": false
+    },
+    {
+      "type": "other version",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "e9df27e8-6b04-4428-b812-455cbde8e631",
+      "attributes": [
+        {
+          "name": "translated"
+        }
+      ],
+      "ended": false
+    }
+  ]
+}

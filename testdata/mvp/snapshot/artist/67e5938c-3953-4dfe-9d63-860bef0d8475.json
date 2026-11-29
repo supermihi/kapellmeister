@@ -1,0 +1,208 @@
+{
+  "mbid": "67e5938c-3953-4dfe-9d63-860bef0d8475",
+  "name": "Государственный академический симфонический оркестр России",
+  "sort_name": "State Academic Symphony Orchestra of the Russian Federation",
+  "comment": "“Evgeny Svetlanov” / GASO",
+  "type": "Orchestra",
+  "area": "Russia",
+  "begin": "1936",
+  "ended": false,
+  "aliases": [
+    {
+      "name": "State Academic Symphony Orchestra of Russia “Evgeny Svetlanov”",
+      "sort_name": "State Academic Symphony Orchestra of Russia “Evgeny Svetlanov”",
+      "locale": "en",
+      "primary": true,
+      "type": "Artist name",
+      "begin": "2005-10-27",
+      "ended": false
+    },
+    {
+      "name": "State Academic Symphony Orchestra of the Russian Federation",
+      "sort_name": "Russian Federation, State Academic Symphony Orchestra of the",
+      "locale": "en",
+      "primary": false,
+      "type": "Artist name",
+      "begin": "1991-12-26",
+      "end": "2005-10-26",
+      "ended": true
+    },
+    {
+      "name": "State Academic Symphony Orchestra “Evgeny Svetlanov”",
+      "sort_name": "State Academic Symphony Orchestra “Evgeny Svetlanov”",
+      "locale": "en",
+      "primary": false,
+      "type": "Artist name",
+      "begin": "2005-10-27",
+      "ended": false
+    },
+    {
+      "name": "State Symphony Orchestra of Russian Federation",
+      "sort_name": "Russian Federation, State Symphony Orchestra of",
+      "locale": "en",
+      "primary": false,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "Svetlanov Symphony Orchestra",
+      "sort_name": "Svetlanov Symphony Orchestra",
+      "locale": "en",
+      "primary": false,
+      "type": "Artist name",
+      "begin": "2005-10-27",
+      "ended": false
+    },
+    {
+      "name": "USSR State Symphony Orchestra",
+      "sort_name": "USSR State Symphony Orchestra",
+      "locale": "en",
+      "primary": false,
+      "type": "Artist name",
+      "begin": "1936",
+      "end": "1991-12-25",
+      "ended": true
+    },
+    {
+      "name": "Orchestre symphonique d'État de l'URSS",
+      "sort_name": "Orchestre symphonique d'État de l'URSS",
+      "locale": "fr",
+      "primary": false,
+      "type": "Artist name",
+      "begin": "1936",
+      "end": "1991-12-25",
+      "ended": true
+    },
+    {
+      "name": "Orchestre symphonique de la fédération de Russie",
+      "sort_name": "Orchestre symphonique de la fédération de Russie",
+      "locale": "fr",
+      "primary": false,
+      "type": "Artist name",
+      "begin": "1991-12-26",
+      "end": "2005-10-26",
+      "ended": true
+    },
+    {
+      "name": "Academisch Symfonieorkest van de Russische Federatie",
+      "sort_name": "Academisch Symfonieorkest van de Russische Federatie",
+      "locale": "nl",
+      "primary": false,
+      "begin": "1991-12-26",
+      "end": "2005-10-26",
+      "ended": true
+    },
+    {
+      "name": "GASO",
+      "sort_name": "GASO",
+      "locale": "ru",
+      "primary": false,
+      "type": "Artist name",
+      "begin": "1936",
+      "ended": false
+    },
+    {
+      "name": "Gosorkestr",
+      "sort_name": "Gosorkestr",
+      "locale": "ru",
+      "primary": false,
+      "type": "Artist name",
+      "begin": "1936",
+      "ended": false
+    },
+    {
+      "name": "ГАСО",
+      "sort_name": "ГАСО",
+      "locale": "ru",
+      "primary": false,
+      "type": "Artist name",
+      "begin": "1936",
+      "ended": false
+    },
+    {
+      "name": "Госоркестр",
+      "sort_name": "Госоркестр",
+      "locale": "ru",
+      "primary": false,
+      "type": "Artist name",
+      "begin": "1936",
+      "ended": false
+    },
+    {
+      "name": "Государственный Академический Симфонический Оркестр России",
+      "sort_name": "Государственный Академический Симфонический Оркестр России",
+      "locale": "ru",
+      "primary": false,
+      "type": "Artist name",
+      "begin": "1991-12-26",
+      "end": "2005-10-26",
+      "ended": true
+    },
+    {
+      "name": "Государственный Симфонический Оркестр СССР",
+      "sort_name": "Государственный Симфонический Оркестр СССР",
+      "locale": "ru",
+      "primary": false,
+      "type": "Artist name",
+      "begin": "1936",
+      "end": "1991-12-25",
+      "ended": true
+    },
+    {
+      "name": "Государственный академический симфонический оркестр России имени Е.Ф. Светланова",
+      "sort_name": "Государственный академический симфонический оркестр России имени Е.Ф. Светланова",
+      "locale": "ru",
+      "primary": true,
+      "type": "Artist name",
+      "begin": "2005-10-27",
+      "ended": false
+    },
+    {
+      "name": "Orchestre symphonique de l'URSS",
+      "sort_name": "Orchestre symphonique de l'URSS",
+      "primary": false,
+      "type": "Search hint",
+      "ended": false
+    },
+    {
+      "name": "Russian State Brass Orchestra",
+      "sort_name": "Russian State Brass Orchestra",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Russian State Symphony Orchestra",
+      "sort_name": "Russian State Symphony Orchestra",
+      "primary": false,
+      "type": "Search hint",
+      "ended": false
+    },
+    {
+      "name": "Russian Symphony Orchestra",
+      "sort_name": "Russian Symphony Orchestra",
+      "primary": false,
+      "type": "Search hint",
+      "ended": false
+    },
+    {
+      "name": "Soviet State Orchestra",
+      "sort_name": "Soviet State Orchestra",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "State Academic Symphony Orchestra",
+      "sort_name": "State Academic Symphony Orchestra",
+      "primary": false,
+      "type": "Search hint",
+      "ended": false
+    },
+    {
+      "name": "USSR Symphony Orchestra",
+      "sort_name": "USSR Symphony Orchestra",
+      "primary": false,
+      "type": "Search hint",
+      "ended": false
+    }
+  ]
+}

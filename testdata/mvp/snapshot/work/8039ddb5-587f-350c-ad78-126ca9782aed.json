@@ -1,0 +1,179 @@
+{
+  "mbid": "8039ddb5-587f-350c-ad78-126ca9782aed",
+  "name": "Concerto for Piano and Orchestra no. 4 in G major, op. 58: III. Rondo. Vivace",
+  "languages": [
+    "zxx"
+  ],
+  "attributes": [
+    {
+      "type": "Key",
+      "value": "G major"
+    }
+  ],
+  "iswcs": [],
+  "aliases": [
+    {
+      "name": "Klavierkonzert Nr. 4, G-Dur, op. 58: III. Rondo. Vivace",
+      "sort_name": "Klavierkonzert Nr. 4, G-Dur, op. 58: III. Rondo. Vivace",
+      "locale": "de",
+      "primary": true,
+      "type": "Work name",
+      "ended": false
+    },
+    {
+      "name": "Concerto No. 4 for Piano and Orchestra in G major, Op. 58: III. Rondo. Vivace",
+      "sort_name": "Concerto No. 4 for Piano and Orchestra in G major, Op. 58: III. Rondo. Vivace",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Concerto for Piano & Orchestra No. 4 in G major, Op. 58: III. Rondo. Vivace",
+      "sort_name": "Concerto for Piano & Orchestra No. 4 in G major, Op. 58: III. Rondo. Vivace",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Concerto for Piano and Orchestra No. 4 in G major, Op. 58: III. Rondo. Vivace",
+      "sort_name": "Concerto for Piano and Orchestra No. 4 in G major, Op. 58: III. Rondo. Vivace",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Concerto pour piano No. 4 en sol majeur, Op. 58: III. Rondo. Vivace",
+      "sort_name": "Concerto pour piano No. 4 en sol majeur, Op. 58: III. Rondo. Vivace",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Concerto pour piano No. 4 en sol majeur, Op. 58: III. Rondo: Vivace",
+      "sort_name": "Concerto pour piano No. 4 en sol majeur, Op. 58: III. Rondo: Vivace",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Klavierkonzert Nr. 4 G-Dur, Op. 58: III. Rondo. Vivace",
+      "sort_name": "Klavierkonzert Nr. 4 G-Dur, Op. 58: III. Rondo. Vivace",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Klavierkonzert Nr. 4 G-Dur, Op. 58: III. Rondo/Vivace",
+      "sort_name": "Klavierkonzert Nr. 4 G-Dur, Op. 58: III. Rondo/Vivace",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Klavierkonzert Nr. 4 G-Dur, Op. 58: III. Rondo: Vivace",
+      "sort_name": "Klavierkonzert Nr. 4 G-Dur, Op. 58: III. Rondo: Vivace",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Konzert für Klavier und Orchester Nr. 4 G-Dur, Op. 58: III. Rondo. Vivace",
+      "sort_name": "Konzert für Klavier und Orchester Nr. 4 G-Dur, Op. 58: III. Rondo. Vivace",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Konzert für Klavier und Orchester Nr. 4 in G-Dur, Op. 58: III. Rondo: Vivace",
+      "sort_name": "Konzert für Klavier und Orchester Nr. 4 in G-Dur, Op. 58: III. Rondo: Vivace",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Piano Concerto No. 4 in G major, Op. 58: III. Rondo (Vivace)",
+      "sort_name": "Piano Concerto No. 4 in G major, Op. 58: III. Rondo (Vivace)",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Piano Concerto No. 4 in G major, Op. 58: III. Rondo vivace",
+      "sort_name": "Piano Concerto No. 4 in G major, Op. 58: III. Rondo vivace",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Piano Concerto No. 4 in G major, Op. 58: III. Rondo. Vivace",
+      "sort_name": "Piano Concerto No. 4 in G major, Op. 58: III. Rondo. Vivace",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Piano Concerto No. 4 in G major, Op. 58: III. Rondo: Vivace",
+      "sort_name": "Piano Concerto No. 4 in G major, Op. 58: III. Rondo: Vivace",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Piano Concerto No. 4, Op. 58: III. Rondo. Vivace",
+      "sort_name": "Piano Concerto No. 4, Op. 58: III. Rondo. Vivace",
+      "primary": false,
+      "ended": false
+    }
+  ],
+  "relationships": [
+    {
+      "type": "arrangement",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "e4ea3b20-578c-43d2-8b1e-edef8d712674",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "based on",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "5bd7bb92-c10c-4cac-9602-d2f2cb304fdd",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "based on",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "bde4ba5e-c918-402c-b3e5-919c80bbd76c",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "based on",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "e69f59c9-817d-4a19-93a9-5ea7e2fb508b",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "based on",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "f211db7d-31d3-4b7e-a781-00715045fc18",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "composer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "1f9df192-a621-4f54-8850-2c5373b7eac9",
+      "attributes": [],
+      "begin": "1804",
+      "end": "1807",
+      "ended": true
+    },
+    {
+      "type": "parts",
+      "direction": "backward",
+      "target_type": "work",
+      "target": "2dd17c0c-8b35-41a3-b23d-e47786277fb4",
+      "attributes": [
+        {
+          "name": "movement"
+        }
+      ],
+      "ended": false,
+      "link_order": 3
+    }
+  ]
+}

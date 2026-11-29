@@ -1,0 +1,102 @@
+{
+  "mbid": "6a9152e1-c75f-310c-afa5-2e2d1b8d99c9",
+  "name": "Scherzo no. 3 in C‐sharp minor, op. 39",
+  "languages": [
+    "zxx"
+  ],
+  "attributes": [
+    {
+      "type": "Key",
+      "value": "C-sharp minor"
+    }
+  ],
+  "iswcs": [],
+  "aliases": [
+    {
+      "name": "Scherzo No. 3 In C Sharp Minor, Op. 39",
+      "sort_name": "Scherzo No. 3 In C Sharp Minor, Op. 39",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Scherzo No. 3 cis-moll/C-sharp minor, Op. 39",
+      "sort_name": "Scherzo No. 3 cis-moll/C-sharp minor, Op. 39",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Scherzo No. 3 in C sharp minor, Op. 39",
+      "sort_name": "Scherzo No. 3 in C sharp minor, Op. 39",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Scherzo No. 3 in C-Sharp Minor, Op. 39",
+      "sort_name": "Scherzo No. 3 in C-Sharp Minor, Op. 39",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Scherzo No. 3 in C-sharp minor, Op. 39",
+      "sort_name": "Scherzo No. 3 in C-sharp minor, Op. 39",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Scherzo No. 3, Op. 39 in C-sharp minor",
+      "sort_name": "Scherzo No. 3, Op. 39 in C-sharp minor",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Scherzo in C sharp minor, Op.39",
+      "sort_name": "Scherzo in C sharp minor, Op.39",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Scherzo in C-sharp minor, Op. 39",
+      "sort_name": "Scherzo in C-sharp minor, Op. 39",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Scherzo in G-sharp minor, No. 3, Op. 39",
+      "sort_name": "Scherzo in G-sharp minor, No. 3, Op. 39",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Scherzo no. 3 in C sharp minor op. 39",
+      "sort_name": "Scherzo no. 3 in C sharp minor op. 39",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Scherzo, No. 3 in C-sharp minor, Op. 39",
+      "sort_name": "Scherzo, No. 3 in C-sharp minor, Op. 39",
+      "primary": false,
+      "ended": false
+    }
+  ],
+  "relationships": [
+    {
+      "type": "composer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "09ff1fe8-d61c-4b98-bb82-18487c74d7b7",
+      "attributes": [],
+      "begin": "1839",
+      "end": "1839",
+      "ended": true
+    },
+    {
+      "type": "dedication",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "7aae8e78-ed0e-46ac-a96d-071ab00667c3",
+      "attributes": [],
+      "ended": false
+    }
+  ]
+}

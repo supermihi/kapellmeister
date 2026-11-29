@@ -1,0 +1,39 @@
+{
+  "mbid": "28b915fe-8ae7-4728-9b0a-7ee228c5b46c",
+  "name": "Lieder ohne Worte Auswahl aus Op. 67: Nr. 4 C-dur \"Spinnerlied\"",
+  "length_ms": 114000,
+  "video": false,
+  "artist_credit": [
+    {
+      "artist": "fac566b2-7a0e-4977-ad92-533f43420975",
+      "name": "Daniel Barenboim",
+      "join_phrase": ""
+    }
+  ],
+  "relationships": [
+    {
+      "type": "instrument",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "fac566b2-7a0e-4977-ad92-533f43420975",
+      "attributes": [
+        {
+          "name": "piano"
+        }
+      ],
+      "begin": "1974",
+      "end": "1974",
+      "ended": true
+    },
+    {
+      "type": "performance",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "fa5ca3e5-9b31-3e0d-b5c9-55b26a0ee28e",
+      "attributes": [],
+      "begin": "1974",
+      "end": "1974",
+      "ended": true
+    }
+  ]
+}

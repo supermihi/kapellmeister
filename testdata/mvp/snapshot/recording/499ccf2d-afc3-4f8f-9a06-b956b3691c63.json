@@ -1,0 +1,39 @@
+{
+  "mbid": "499ccf2d-afc3-4f8f-9a06-b956b3691c63",
+  "name": "Sonate für Klavier no. 62 in Es-dur, Hob. XVI:52: III. Finale. Presto",
+  "length_ms": 323173,
+  "video": false,
+  "artist_credit": [
+    {
+      "artist": "4a37c64f-4151-4c4b-ab69-a58450f9967e",
+      "name": "Alfred Brendel",
+      "join_phrase": ""
+    }
+  ],
+  "relationships": [
+    {
+      "type": "instrument",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "4a37c64f-4151-4c4b-ab69-a58450f9967e",
+      "attributes": [
+        {
+          "name": "piano"
+        }
+      ],
+      "begin": "1985-07",
+      "end": "1985-07",
+      "ended": true
+    },
+    {
+      "type": "performance",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "cc00e5b7-e863-32fa-b1b1-7ca8713b5004",
+      "attributes": [],
+      "begin": "1985-07",
+      "end": "1985-07",
+      "ended": true
+    }
+  ]
+}

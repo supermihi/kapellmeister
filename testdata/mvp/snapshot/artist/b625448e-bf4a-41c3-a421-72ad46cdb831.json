@@ -1,0 +1,68 @@
+{
+  "mbid": "b625448e-bf4a-41c3-a421-72ad46cdb831",
+  "name": "John Coltrane",
+  "sort_name": "Coltrane, John",
+  "type": "Person",
+  "gender": "Male",
+  "area": "United States",
+  "begin": "1926-09-23",
+  "end": "1967-07-17",
+  "ended": true,
+  "aliases": [
+    {
+      "name": "Coltrane",
+      "sort_name": "Coltrane",
+      "locale": "en",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "ジョン・コルトレーン",
+      "sort_name": "ジョン・コルトレーン",
+      "locale": "ja",
+      "primary": true,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "Blue Train",
+      "sort_name": "Blue Train",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "J. Coltrane",
+      "sort_name": "J. Coltrane",
+      "primary": false,
+      "type": "Search hint",
+      "ended": false
+    },
+    {
+      "name": "J.Coltrane",
+      "sort_name": "J.Coltrane",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "John Coltraine",
+      "sort_name": "John Coltraine",
+      "primary": false,
+      "type": "Search hint",
+      "ended": false
+    },
+    {
+      "name": "John William Coltrane",
+      "sort_name": "Coltrane, John William",
+      "primary": false,
+      "type": "Legal name",
+      "ended": false
+    },
+    {
+      "name": "Trane",
+      "sort_name": "Trane",
+      "primary": false,
+      "type": "Artist name",
+      "ended": false
+    }
+  ]
+}

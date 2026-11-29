@@ -1,0 +1,44 @@
+{
+  "mbid": "7b196690-b77f-43ee-85cf-22e9e63a99a8",
+  "name": "Hungarian Rhapsody no. 2 (arranged by Vladimir Horowitz)",
+  "length_ms": 541000,
+  "video": false,
+  "artist_credit": [
+    {
+      "artist": "81269a28-c616-4e87-8942-a6f8e59b68e4",
+      "name": "Vladimir Horowitz",
+      "join_phrase": ""
+    }
+  ],
+  "relationships": [
+    {
+      "type": "instrument",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "81269a28-c616-4e87-8942-a6f8e59b68e4",
+      "target_credit": "Vladimir Horowitz",
+      "attributes": [
+        {
+          "name": "piano"
+        }
+      ],
+      "begin": "1953-02-25",
+      "end": "1953-02-25",
+      "ended": true
+    },
+    {
+      "type": "performance",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "d23ccbb1-d6b1-45fb-99b9-e709179a1a1e",
+      "attributes": [
+        {
+          "name": "live"
+        }
+      ],
+      "begin": "1953-02-25",
+      "end": "1953-02-25",
+      "ended": true
+    }
+  ]
+}

@@ -1,0 +1,127 @@
+{
+  "mbid": "c70d12a2-24fe-4f83-a6e6-57d84f8efb51",
+  "name": "Johannes Brahms",
+  "sort_name": "Brahms, Johannes",
+  "comment": "German composer",
+  "type": "Person",
+  "gender": "Male",
+  "area": "Germany",
+  "begin": "1833-05-07",
+  "end": "1897-04-03",
+  "ended": true,
+  "aliases": [
+    {
+      "name": "Johannes Brahms",
+      "sort_name": "Brahms, Johannes",
+      "locale": "en",
+      "primary": true,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "Иоганнес Брамс",
+      "sort_name": "Brahms, Johannes",
+      "locale": "ru",
+      "primary": true,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "Brahams",
+      "sort_name": "Brahams",
+      "primary": false,
+      "type": "Search hint",
+      "ended": false
+    },
+    {
+      "name": "Brahms",
+      "sort_name": "Brahms",
+      "primary": false,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "Brahms Johannes",
+      "sort_name": "Brahms Johannes",
+      "primary": false,
+      "type": "Search hint",
+      "ended": false
+    },
+    {
+      "name": "Brahms, Johannes (1833 - 1897)",
+      "sort_name": "Brahms, Johannes (1833 - 1897)",
+      "primary": false,
+      "type": "Search hint",
+      "ended": false
+    },
+    {
+      "name": "J Brahm",
+      "sort_name": "J Brahm",
+      "primary": false,
+      "type": "Search hint",
+      "ended": false
+    },
+    {
+      "name": "J. Brahms",
+      "sort_name": "Brahms, J.",
+      "primary": false,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "Johannes Brahm",
+      "sort_name": "Johannes Brahm",
+      "primary": false,
+      "type": "Search hint",
+      "ended": false
+    },
+    {
+      "name": "Johanness Brāmss",
+      "sort_name": "Johanness Brāmss",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "ヨハネス・ブラームス",
+      "sort_name": "ヨハネス・ブラームス",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "布拉姆斯",
+      "sort_name": "布拉姆斯",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "約翰內斯·布拉姆斯",
+      "sort_name": "約翰內斯·布拉姆斯",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "約翰尼斯·布拉姆斯",
+      "sort_name": "約翰尼斯·布拉姆斯",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "约翰内斯·勃拉姆斯",
+      "sort_name": "约翰内斯·勃拉姆斯",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "约翰内斯·布拉姆斯",
+      "sort_name": "约翰内斯·布拉姆斯",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "브람스",
+      "sort_name": "브람스",
+      "primary": false,
+      "ended": false
+    }
+  ]
+}

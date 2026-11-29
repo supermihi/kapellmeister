@@ -1,0 +1,107 @@
+{
+  "mbid": "17721f18-c6bf-4ce4-a87e-6bd1711a0cea",
+  "name": "Scherzo no. 3 in C-sharp minor, op. 39: Presto con fuoco",
+  "length_ms": 390828,
+  "video": false,
+  "artist_credit": [
+    {
+      "artist": "3bb8b89e-5700-4d7a-aa0b-d48f8706831d",
+      "name": "Martha Argerich",
+      "join_phrase": ""
+    }
+  ],
+  "relationships": [
+    {
+      "type": "balance",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "b424c64e-7ec7-42cd-bd0d-d70ac18c9409",
+      "attributes": [],
+      "begin": "1960-07",
+      "end": "1960-07",
+      "ended": true
+    },
+    {
+      "type": "instrument",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "3bb8b89e-5700-4d7a-aa0b-d48f8706831d",
+      "attributes": [
+        {
+          "name": "piano"
+        }
+      ],
+      "begin": "1960-07",
+      "end": "1960-07",
+      "ended": true
+    },
+    {
+      "type": "instrument",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "3bb8b89e-5700-4d7a-aa0b-d48f8706831d",
+      "attributes": [
+        {
+          "name": "piano"
+        }
+      ],
+      "begin": "1960",
+      "end": "1960",
+      "ended": true
+    },
+    {
+      "type": "instrument",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "3bb8b89e-5700-4d7a-aa0b-d48f8706831d",
+      "attributes": [
+        {
+          "name": "solo"
+        }
+      ],
+      "begin": "1960-07-04",
+      "end": "1960-07-08",
+      "ended": true
+    },
+    {
+      "type": "performance",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "6a9152e1-c75f-310c-afa5-2e2d1b8d99c9",
+      "attributes": [],
+      "begin": "1960-07",
+      "end": "1960-07",
+      "ended": true
+    },
+    {
+      "type": "performance",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "6a9152e1-c75f-310c-afa5-2e2d1b8d99c9",
+      "attributes": [],
+      "begin": "1960",
+      "end": "1960",
+      "ended": true
+    },
+    {
+      "type": "producer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "2a5634a2-2962-4a5d-b71f-8b437f9919cc",
+      "attributes": [
+        {
+          "name": "executive"
+        }
+      ],
+      "ended": false
+    },
+    {
+      "type": "producer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "6f4de7ee-6dee-4335-a509-6e7714b3f54d",
+      "attributes": [],
+      "ended": false
+    }
+  ]
+}

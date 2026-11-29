@@ -1,0 +1,100 @@
+{
+  "mbid": "97a2c256-65d3-4da7-a633-6624261a7cf4",
+  "name": "Italienisches Konzert F-Dur, BWV 971",
+  "type": "Concerto",
+  "languages": [
+    "zxx"
+  ],
+  "attributes": [
+    {
+      "type": "Key",
+      "value": "F major"
+    }
+  ],
+  "iswcs": [],
+  "aliases": [
+    {
+      "name": "Italian Concerto in F major, BWV 971",
+      "sort_name": "Italian Concerto in F major, BWV 971",
+      "locale": "en",
+      "primary": true,
+      "type": "Work name",
+      "ended": false
+    }
+  ],
+  "relationships": [
+    {
+      "type": "arrangement",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "63e8fe39-8cb6-3aa4-b725-3706563794f6",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "arrangement",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "bdc9b1b7-529f-40d1-a76a-78d8360343c8",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "composer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "24f1766e-9635-4d58-a4d4-9413f9f98a4c",
+      "attributes": [],
+      "begin": "1735",
+      "end": "1735",
+      "ended": true
+    },
+    {
+      "type": "orchestration",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "f7f6c913-796a-4b5a-8439-43e93eabc162",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "parts",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "556b2cff-c431-3052-a5c1-91da91162e09",
+      "attributes": [
+        {
+          "name": "movement"
+        }
+      ],
+      "ended": false,
+      "link_order": 1
+    },
+    {
+      "type": "parts",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "82f2d45c-e4fc-3a02-9337-c39a38e7eeab",
+      "attributes": [
+        {
+          "name": "movement"
+        }
+      ],
+      "ended": false,
+      "link_order": 3
+    },
+    {
+      "type": "parts",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "ce540b99-1141-3436-9e95-6db739298497",
+      "attributes": [
+        {
+          "name": "movement"
+        }
+      ],
+      "ended": false,
+      "link_order": 2
+    }
+  ]
+}

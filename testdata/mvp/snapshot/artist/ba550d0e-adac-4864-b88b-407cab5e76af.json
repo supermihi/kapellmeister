@@ -1,0 +1,137 @@
+{
+  "mbid": "ba550d0e-adac-4864-b88b-407cab5e76af",
+  "name": "Paul McCartney",
+  "sort_name": "McCartney, Paul",
+  "comment": "The Beatles",
+  "type": "Person",
+  "gender": "Male",
+  "area": "United Kingdom",
+  "begin": "1942-06-18",
+  "ended": false,
+  "aliases": [
+    {
+      "name": "Paul McCartney",
+      "sort_name": "McCartney, Paul",
+      "locale": "en",
+      "primary": true,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "ポール・マッカートニー",
+      "sort_name": "ポール・マッカートニー",
+      "locale": "ja_JP",
+      "primary": true,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "P.Makartnijs",
+      "sort_name": "Makartnijs, P.",
+      "locale": "lv",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Пол Маккартни",
+      "sort_name": "Маккартни, Пол",
+      "locale": "ru",
+      "primary": true,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "A. Smith",
+      "sort_name": "A. Smith",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Apollo C. Vermouth",
+      "sort_name": "Apollo C. Vermouth",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Bernard Webb",
+      "sort_name": "Webb, Bernard",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "James Paul McCartney",
+      "sort_name": "McCartney, James Paul",
+      "primary": false,
+      "type": "Legal name",
+      "ended": false
+    },
+    {
+      "name": "McCARTNEY, Paul",
+      "sort_name": "McCARTNEY, Paul",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Paul Mac Cartney",
+      "sort_name": "Paul Mac Cartney",
+      "primary": false,
+      "type": "Search hint",
+      "ended": false
+    },
+    {
+      "name": "Paul MacCartney",
+      "sort_name": "Paul MacCartney",
+      "primary": false,
+      "type": "Search hint",
+      "ended": false
+    },
+    {
+      "name": "Paul Mc Cartney",
+      "sort_name": "Paul Mc Cartney",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Paul Ramon",
+      "sort_name": "Ramon, Paul",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Pecan Army Cult",
+      "sort_name": "Pecan Army Cult",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Pete Mitchell",
+      "sort_name": "Mitchell, Pete",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Racy Tune Clamp",
+      "sort_name": "Racy Tune Clamp",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Sir James Paul McCartney",
+      "sort_name": "Sir James Paul McCartney",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Superweed",
+      "sort_name": "Superweed",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Tuna Cycle Pram",
+      "sort_name": "Tuna Cycle Pram",
+      "primary": false,
+      "ended": false
+    }
+  ]
+}

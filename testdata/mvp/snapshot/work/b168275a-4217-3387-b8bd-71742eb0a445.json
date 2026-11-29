@@ -1,0 +1,176 @@
+{
+  "mbid": "b168275a-4217-3387-b8bd-71742eb0a445",
+  "name": "I Want to Tell You",
+  "type": "Song",
+  "languages": [
+    "eng"
+  ],
+  "attributes": [
+    {
+      "type": "AACIMH ID",
+      "value": "5020597"
+    },
+    {
+      "type": "ACAM ID",
+      "value": "5020597"
+    },
+    {
+      "type": "AEI ID",
+      "value": "5020597"
+    },
+    {
+      "type": "AGADU ID",
+      "value": "6352785"
+    },
+    {
+      "type": "AKM ID",
+      "value": "10788601"
+    },
+    {
+      "type": "APA ID",
+      "value": "5243520"
+    },
+    {
+      "type": "APA ID",
+      "value": "5244709"
+    },
+    {
+      "type": "APDAYC ID",
+      "value": "3325399"
+    },
+    {
+      "type": "APRA ID",
+      "value": "GW03047043"
+    },
+    {
+      "type": "ASCAP ID",
+      "value": "390211564"
+    },
+    {
+      "type": "BUMA/STEMRA ID",
+      "value": "W-000340935"
+    },
+    {
+      "type": "COMPASS ID",
+      "value": "10608863"
+    },
+    {
+      "type": "COMPASS ID",
+      "value": "3628638"
+    },
+    {
+      "type": "ECAD ID",
+      "value": "64008"
+    },
+    {
+      "type": "GEMA ID",
+      "value": "528254-001"
+    },
+    {
+      "type": "NICAUTOR ID",
+      "value": "5020597"
+    },
+    {
+      "type": "PRS tune code",
+      "value": "3536LQ"
+    },
+    {
+      "type": "SABAM ID",
+      "value": "014406500"
+    },
+    {
+      "type": "SACEM ID",
+      "value": "64 352 761 11"
+    },
+    {
+      "type": "SACIM ID",
+      "value": "5020597"
+    },
+    {
+      "type": "SACM ID",
+      "value": "009874656"
+    },
+    {
+      "type": "SACVEN ID",
+      "value": "3863379"
+    },
+    {
+      "type": "SADAIC ID",
+      "value": "214953"
+    },
+    {
+      "type": "SADAIC ID",
+      "value": "231960"
+    },
+    {
+      "type": "SAYCE ID",
+      "value": "1346067"
+    },
+    {
+      "type": "SAYCO ID",
+      "value": "1346067"
+    },
+    {
+      "type": "SGACEDOM ID",
+      "value": "5020597"
+    },
+    {
+      "type": "SGAE ID",
+      "value": "4.678.144"
+    },
+    {
+      "type": "SIAE ID",
+      "value": "75101250000"
+    },
+    {
+      "type": "SOBODAYCOM ID",
+      "value": "5020597"
+    },
+    {
+      "type": "SOCAN ID",
+      "value": "12223122"
+    },
+    {
+      "type": "SPA ID",
+      "value": "1385732"
+    },
+    {
+      "type": "SPA ID",
+      "value": "5481"
+    },
+    {
+      "type": "SPAC ID",
+      "value": "5020597"
+    },
+    {
+      "type": "SUISA ID",
+      "value": "000160 115 41"
+    }
+  ],
+  "iswcs": [
+    "T-010.158.853-7"
+  ],
+  "aliases": [],
+  "relationships": [
+    {
+      "type": "composer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "42a8f507-8412-4611-854f-926571049fa0",
+      "attributes": [],
+      "begin": "1966",
+      "end": "1966",
+      "ended": true
+    },
+    {
+      "type": "lyricist",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "42a8f507-8412-4611-854f-926571049fa0",
+      "attributes": [],
+      "begin": "1966",
+      "end": "1966",
+      "ended": true
+    }
+  ]
+}

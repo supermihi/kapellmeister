@@ -1,0 +1,100 @@
+{
+  "mbid": "b078677e-f408-4c95-9d48-62cbb3f6f6e1",
+  "name": "Concerto for Piano and Orchestra no. 1 in D minor, op. 15",
+  "type": "Concerto",
+  "languages": [
+    "zxx"
+  ],
+  "attributes": [
+    {
+      "type": "Key",
+      "value": "D minor"
+    }
+  ],
+  "iswcs": [],
+  "aliases": [
+    {
+      "name": "Klavierkonzert Nr. 1 d-Moll, op. 15",
+      "sort_name": "Klavierkonzert Nr. 1 d-Moll, op. 15",
+      "locale": "de",
+      "primary": false,
+      "type": "Work name",
+      "ended": false
+    },
+    {
+      "name": "Piano Concerto no. 1 in D minor, op. 15",
+      "sort_name": "Piano Concerto no. 1 in D minor, op. 15",
+      "locale": "en",
+      "primary": false,
+      "type": "Work name",
+      "ended": false
+    }
+  ],
+  "relationships": [
+    {
+      "type": "arrangement",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "0b2b0ea3-601b-4da1-a46f-2af48c49ce55",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "arrangement",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "9ee8fd61-ca69-44a1-984a-01d8c290a261",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "composer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "c70d12a2-24fe-4f83-a6e6-57d84f8efb51",
+      "attributes": [],
+      "begin": "1854",
+      "end": "1859",
+      "ended": true
+    },
+    {
+      "type": "parts",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "44e246ce-3b61-30db-982c-b4f16d749ed6",
+      "attributes": [
+        {
+          "name": "movement"
+        }
+      ],
+      "ended": false,
+      "link_order": 3
+    },
+    {
+      "type": "parts",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "74be1e9c-d879-3cc3-8d3b-a8a0436ebbc8",
+      "attributes": [
+        {
+          "name": "movement"
+        }
+      ],
+      "ended": false,
+      "link_order": 2
+    },
+    {
+      "type": "parts",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "fc3f2e7d-e90e-3897-bc3f-43726b5fcf35",
+      "attributes": [
+        {
+          "name": "movement"
+        }
+      ],
+      "ended": false,
+      "link_order": 1
+    }
+  ]
+}

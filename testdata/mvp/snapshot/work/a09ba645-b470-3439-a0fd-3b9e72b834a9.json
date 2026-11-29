@@ -1,0 +1,61 @@
+{
+  "mbid": "a09ba645-b470-3439-a0fd-3b9e72b834a9",
+  "name": "Ballades, op. 10: No. 3 in B minor. Intermezzo. Allegro",
+  "languages": [
+    "zxx"
+  ],
+  "attributes": [
+    {
+      "type": "Key",
+      "value": "B minor"
+    }
+  ],
+  "iswcs": [],
+  "aliases": [
+    {
+      "name": "Ballade in B minor, Op. 10 No. 3 \"Intermezzo\": Allegro",
+      "sort_name": "Ballade in B minor, Op. 10 No. 3 \"Intermezzo\": Allegro",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Balladen op. 10 - Intermezzo. Allegro",
+      "sort_name": "Balladen op. 10 - Intermezzo. Allegro",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Ballades, Op. 10 No. 3: Intermezzo, allegro",
+      "sort_name": "Ballades, Op. 10 No. 3: Intermezzo, allegro",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Ballades, Op. 10: III. Intermezzo. Allegro",
+      "sort_name": "Ballades, Op. 10: III. Intermezzo. Allegro",
+      "primary": false,
+      "ended": false
+    }
+  ],
+  "relationships": [
+    {
+      "type": "composer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "c70d12a2-24fe-4f83-a6e6-57d84f8efb51",
+      "attributes": [],
+      "begin": "1854",
+      "end": "1854",
+      "ended": true
+    },
+    {
+      "type": "parts",
+      "direction": "backward",
+      "target_type": "work",
+      "target": "168a76c9-0ef7-4e82-ad3b-8d894cb5d8dd",
+      "attributes": [],
+      "ended": false,
+      "link_order": 3
+    }
+  ]
+}

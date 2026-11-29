@@ -1,0 +1,132 @@
+{
+  "mbid": "9e87795e-dca9-3d97-8597-55d89eceb4e4",
+  "name": "Polythene Pam",
+  "type": "Song",
+  "languages": [
+    "eng"
+  ],
+  "attributes": [
+    {
+      "type": "AGADU ID",
+      "value": "6281693"
+    },
+    {
+      "type": "AKM ID",
+      "value": "47245001"
+    },
+    {
+      "type": "APA ID",
+      "value": "5243806"
+    },
+    {
+      "type": "APDAYC ID",
+      "value": "8938518"
+    },
+    {
+      "type": "APRA ID",
+      "value": "GW00337009"
+    },
+    {
+      "type": "ASCAP ID",
+      "value": "460127166"
+    },
+    {
+      "type": "BMI ID",
+      "value": "1187743"
+    },
+    {
+      "type": "BUMA/STEMRA ID",
+      "value": "W-000183054"
+    },
+    {
+      "type": "COMPASS ID",
+      "value": "10252869"
+    },
+    {
+      "type": "COMPASS ID",
+      "value": "6965943"
+    },
+    {
+      "type": "ECAD ID",
+      "value": "34624"
+    },
+    {
+      "type": "GEMA ID",
+      "value": "635487-001"
+    },
+    {
+      "type": "JASRAC ID",
+      "value": "0P1-4790-2"
+    },
+    {
+      "type": "PRS tune code",
+      "value": "36583N"
+    },
+    {
+      "type": "SABAM ID",
+      "value": "004965600"
+    },
+    {
+      "type": "SACEM ID",
+      "value": "67 147 930 11"
+    },
+    {
+      "type": "SACM ID",
+      "value": "017153410"
+    },
+    {
+      "type": "SACVEN ID",
+      "value": "3966185"
+    },
+    {
+      "type": "SADAIC ID",
+      "value": "220324"
+    },
+    {
+      "type": "SAYCE ID",
+      "value": "6424176"
+    },
+    {
+      "type": "SAYCO ID",
+      "value": "6424176"
+    },
+    {
+      "type": "SGAE ID",
+      "value": "62.914"
+    },
+    {
+      "type": "SIAE ID",
+      "value": "75100282300"
+    },
+    {
+      "type": "SOCAN ID",
+      "value": "12377427"
+    },
+    {
+      "type": "SUISA ID",
+      "value": "000015 250 47"
+    }
+  ],
+  "iswcs": [
+    "T-010.436.507-2"
+  ],
+  "aliases": [],
+  "relationships": [
+    {
+      "type": "writer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "4d5447d7-c61c-4120-ba1b-d7f471d385b9",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "writer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "ba550d0e-adac-4864-b88b-407cab5e76af",
+      "attributes": [],
+      "ended": false
+    }
+  ]
+}

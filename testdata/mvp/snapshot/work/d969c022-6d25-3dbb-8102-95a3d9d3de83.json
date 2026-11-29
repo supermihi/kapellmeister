@@ -1,0 +1,180 @@
+{
+  "mbid": "d969c022-6d25-3dbb-8102-95a3d9d3de83",
+  "name": "Concerto for Piano and Orchestra no. 1 in E minor, op. 11: I. Allegro maestoso",
+  "languages": [
+    "zxx"
+  ],
+  "attributes": [],
+  "iswcs": [],
+  "aliases": [
+    {
+      "name": "Allegro maestoso from Piano Concerto No. 1",
+      "sort_name": "Allegro maestoso from Piano Concerto No. 1",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Concerto No. 1 for Piano & Orchestra in E minor, Op. 11: I. Allegro maestoso",
+      "sort_name": "Concerto No. 1 for Piano & Orchestra in E minor, Op. 11: I. Allegro maestoso",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Concerto No. 1 for Piano & Orchestra, Op. 11: I. Allegro maestoso",
+      "sort_name": "Concerto No. 1 for Piano & Orchestra, Op. 11: I. Allegro maestoso",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Concerto Pour Piano No. 1: I. Allegro maestoso",
+      "sort_name": "Concerto Pour Piano No. 1: I. Allegro maestoso",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Concerto for Piano and Orchestra No. 1 in E minor, Op. 11: I. Allegro",
+      "sort_name": "Concerto for Piano and Orchestra No. 1 in E minor, Op. 11: I. Allegro",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Concerto para Piano e Orquestra No. 1 em Mi menor op. 11: I. Allegro Maestoso",
+      "sort_name": "Concerto para Piano e Orquestra No. 1 em Mi menor op. 11: I. Allegro Maestoso",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Concerto para piano e orquestra No. 1 em mi menor, Op. 11: I. Allegro maestoso",
+      "sort_name": "Concerto para piano e orquestra No. 1 em mi menor, Op. 11: I. Allegro maestoso",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Concerto per pianoforte e orchestra in mi minore No. 1, Op. 11: Allegro maestoso",
+      "sort_name": "Concerto per pianoforte e orchestra in mi minore No. 1, Op. 11: Allegro maestoso",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Concerto pour piano et orchestre No. 1 en Mi mineur, Op. 11: I. Allegro maestoso",
+      "sort_name": "Concerto pour piano et orchestre No. 1 en Mi mineur, Op. 11: I. Allegro maestoso",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Concerto pour piano et orchestre No. 1 en mi mineur, Op. 11: I. Allegro maestoso",
+      "sort_name": "Concerto pour piano et orchestre No. 1 en mi mineur, Op. 11: I. Allegro maestoso",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Klavierkonzert Nr. 1 e-Moll, Op. 11: I. Allegro maestoso",
+      "sort_name": "Klavierkonzert Nr. 1 e-Moll, Op. 11: I. Allegro maestoso",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Klavierkonzert Nr. 1: Allegro maestoso",
+      "sort_name": "Klavierkonzert Nr. 1: Allegro maestoso",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Konzert für Klavier und Orchester No. 1 in E-moll, Op. 11: I. Allegro maestoso",
+      "sort_name": "Konzert für Klavier und Orchester No. 1 in E-moll, Op. 11: I. Allegro maestoso",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Piano Concerto No. 1 in E minor, Op. 11: I. Allegro maestoso",
+      "sort_name": "Piano Concerto No. 1 in E minor, Op. 11: I. Allegro maestoso",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Piano Concerto No. 1 in E minor, Op. 11: I. Allegro maestoso",
+      "sort_name": "Piano Concerto No. 1 in E minor, Op. 11: I. Allegro maestoso",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Piano Concerto No. 1 in E minor, Op. 11: I. Allegro maestoso risoluto",
+      "sort_name": "Piano Concerto No. 1 in E minor, Op. 11: I. Allegro maestoso risoluto",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Piano Concerto No. 1, Op. 11: I. Allegro maestoso",
+      "sort_name": "Piano Concerto No. 1, Op. 11: I. Allegro maestoso",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Piano Concerto No. 1, Op. 11: I. Allegro maestoso",
+      "sort_name": "Piano Concerto No. 1, Op. 11: I. Allegro maestoso",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Piano Concerto No. 1, Op. 11: I. Allegro maestoso risoluto",
+      "sort_name": "Piano Concerto No. 1, Op. 11: I. Allegro maestoso risoluto",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Piano concerto N°1 - MI mineur, op.11 / 1er mouvement",
+      "sort_name": "Piano concerto N°1 - MI mineur, op.11 / 1er mouvement",
+      "primary": false,
+      "ended": false
+    }
+  ],
+  "relationships": [
+    {
+      "type": "arrangement",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "13d9b8d3-97c4-45d6-b5a6-d3dc834f3422",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "arrangement",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "9c638d6d-e95c-4de4-bc5a-9ac98783ea0b",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "arrangement",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "bef6510e-1dd3-47f1-9f23-d213bab08d02",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "composer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "09ff1fe8-d61c-4b98-bb82-18487c74d7b7",
+      "attributes": [],
+      "begin": "1830-04",
+      "end": "1830-09",
+      "ended": true
+    },
+    {
+      "type": "parts",
+      "direction": "backward",
+      "target_type": "work",
+      "target": "5f7ded0a-9869-38e5-a9fd-8612919f1a94",
+      "attributes": [
+        {
+          "name": "movement"
+        }
+      ],
+      "ended": false,
+      "link_order": 1
+    }
+  ]
+}

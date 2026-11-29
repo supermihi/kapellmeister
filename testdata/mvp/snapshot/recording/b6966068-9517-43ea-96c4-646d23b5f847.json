@@ -1,0 +1,39 @@
+{
+  "mbid": "b6966068-9517-43ea-96c4-646d23b5f847",
+  "name": "Sonata no. 29 in B‐flat major, op. 106 “Hammerklavier”: I. Allegro",
+  "length_ms": 607333,
+  "video": false,
+  "artist_credit": [
+    {
+      "artist": "06b6282e-812f-48b6-b14e-4a75de493fc9",
+      "name": "Solomon",
+      "join_phrase": ""
+    }
+  ],
+  "relationships": [
+    {
+      "type": "instrument",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "06b6282e-812f-48b6-b14e-4a75de493fc9",
+      "attributes": [
+        {
+          "name": "piano"
+        }
+      ],
+      "begin": "1952-09-15",
+      "end": "1952-11-22",
+      "ended": true
+    },
+    {
+      "type": "performance",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "80cbaf7b-a1da-3fc5-b650-6eb72a803980",
+      "attributes": [],
+      "begin": "1952-09-15",
+      "end": "1952-11-22",
+      "ended": true
+    }
+  ]
+}

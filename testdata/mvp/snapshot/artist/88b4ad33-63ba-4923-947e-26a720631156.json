@@ -1,0 +1,75 @@
+{
+  "mbid": "88b4ad33-63ba-4923-947e-26a720631156",
+  "name": "Эмиль Гилельс",
+  "sort_name": "Gilels, Emil",
+  "comment": "pianist",
+  "type": "Person",
+  "gender": "Male",
+  "area": "Soviet Union",
+  "begin": "1916-10-19",
+  "end": "1985-10-14",
+  "ended": true,
+  "aliases": [
+    {
+      "name": "Emil Gilels",
+      "sort_name": "Gilels, Emil",
+      "locale": "en",
+      "primary": true,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "Emil Grigoryevich Gilels",
+      "sort_name": "Gilels, Emil Grigoryevich",
+      "locale": "en",
+      "primary": false,
+      "type": "Legal name",
+      "ended": false
+    },
+    {
+      "name": "Emil Gilels",
+      "sort_name": "Gilels, Emil",
+      "locale": "fr",
+      "primary": false,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "Emil Gilels",
+      "sort_name": "Gilels, Emil",
+      "locale": "nl",
+      "primary": true,
+      "ended": false
+    },
+    {
+      "name": "Эмиль Григорьевич Гилельс",
+      "sort_name": "Гилельс, Эмиль Григорьевич",
+      "locale": "ru",
+      "primary": false,
+      "type": "Legal name",
+      "ended": false
+    },
+    {
+      "name": "Emil Gilels",
+      "sort_name": "Gilels, Emil",
+      "locale": "sv",
+      "primary": true,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "Emil Grigorevitj Gilels",
+      "sort_name": "Gilels, Emil Grigorevitj",
+      "locale": "sv",
+      "primary": false,
+      "type": "Legal name",
+      "ended": false
+    },
+    {
+      "name": "Emil Guilels",
+      "sort_name": "Guilels, Emil",
+      "primary": false,
+      "ended": false
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "mbid": "800bae29-ceda-4778-a567-a98b67a30f95",
+  "name": "Sonata in F minor, K 184, L 189: Allegro",
+  "type": "Sonata",
+  "languages": [],
+  "attributes": [],
+  "iswcs": [],
+  "aliases": [
+    {
+      "name": "Klaviersonate f-moll, L. 189 (K. 184): Allegro",
+      "sort_name": "Klaviersonate f-moll, L. 189 (K. 184): Allegro",
+      "locale": "de",
+      "primary": true,
+      "ended": false
+    }
+  ],
+  "relationships": [
+    {
+      "type": "composer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "95c7a1d1-5cfd-41d5-99f9-0611262de8e1",
+      "attributes": [],
+      "ended": false
+    }
+  ]
+}

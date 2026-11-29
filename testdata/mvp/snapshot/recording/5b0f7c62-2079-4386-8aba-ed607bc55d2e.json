@@ -1,0 +1,39 @@
+{
+  "mbid": "5b0f7c62-2079-4386-8aba-ed607bc55d2e",
+  "name": "Lieder ohne Worte Auswahl aus Op. 53: Nr. 5 a-moll \"Volkslied\"",
+  "length_ms": 164000,
+  "video": false,
+  "artist_credit": [
+    {
+      "artist": "fac566b2-7a0e-4977-ad92-533f43420975",
+      "name": "Daniel Barenboim",
+      "join_phrase": ""
+    }
+  ],
+  "relationships": [
+    {
+      "type": "instrument",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "fac566b2-7a0e-4977-ad92-533f43420975",
+      "attributes": [
+        {
+          "name": "piano"
+        }
+      ],
+      "begin": "1974",
+      "end": "1974",
+      "ended": true
+    },
+    {
+      "type": "performance",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "5b875b3e-1a60-3ff4-b1eb-a80cd1d0714b",
+      "attributes": [],
+      "begin": "1974",
+      "end": "1974",
+      "ended": true
+    }
+  ]
+}

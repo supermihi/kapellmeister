@@ -1,0 +1,71 @@
+{
+  "mbid": "842bc3d6-af14-4dfa-9114-df849a1d9a1c",
+  "name": "Piano Sonata no. 19 in C minor, D. 958: III. Menuetto: Allegro",
+  "length_ms": 193000,
+  "video": false,
+  "artist_credit": [
+    {
+      "artist": "4a37c64f-4151-4c4b-ab69-a58450f9967e",
+      "name": "Alfred Brendel",
+      "join_phrase": ""
+    }
+  ],
+  "relationships": [
+    {
+      "type": "balance",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "77daabd0-0987-4b29-98cc-ff945adff1c1",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "instrument",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "4a37c64f-4151-4c4b-ab69-a58450f9967e",
+      "attributes": [
+        {
+          "name": "piano"
+        }
+      ],
+      "begin": "1987-09",
+      "end": "1987-09",
+      "ended": true
+    },
+    {
+      "type": "performance",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "53f5478f-204e-315d-a778-521a0c26bead",
+      "attributes": [],
+      "begin": "1987-09",
+      "end": "1987-09",
+      "ended": true
+    },
+    {
+      "type": "producer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "77daabd0-0987-4b29-98cc-ff945adff1c1",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "recording",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "478c7add-60fe-4a11-ba24-b1faf8cd4f83",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "recording",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "904ec849-bd38-48a4-b5bd-21bd10776f2d",
+      "attributes": [],
+      "ended": false
+    }
+  ]
+}

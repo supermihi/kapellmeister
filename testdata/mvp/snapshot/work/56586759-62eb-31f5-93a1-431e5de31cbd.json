@@ -1,0 +1,183 @@
+{
+  "mbid": "56586759-62eb-31f5-93a1-431e5de31cbd",
+  "name": "Can’t Get Used to Losing You",
+  "type": "Song",
+  "languages": [
+    "eng"
+  ],
+  "attributes": [
+    {
+      "type": "ACDAM ID",
+      "value": "250424"
+    },
+    {
+      "type": "AGADU ID",
+      "value": "5251039"
+    },
+    {
+      "type": "AMRA ID",
+      "value": "AWK1579915"
+    },
+    {
+      "type": "APA ID",
+      "value": "5846303"
+    },
+    {
+      "type": "APDAYC ID",
+      "value": "2462351"
+    },
+    {
+      "type": "APRA ID",
+      "value": "GW00312936"
+    },
+    {
+      "type": "BMI ID",
+      "value": "175591"
+    },
+    {
+      "type": "BUMA/STEMRA ID",
+      "value": "W-000013525"
+    },
+    {
+      "type": "COMPASS ID",
+      "value": "12089874"
+    },
+    {
+      "type": "COMPASS ID",
+      "value": "16895037"
+    },
+    {
+      "type": "COMPASS ID",
+      "value": "1975164"
+    },
+    {
+      "type": "COMPASS ID",
+      "value": "944045"
+    },
+    {
+      "type": "COMPASS ID",
+      "value": "9916856"
+    },
+    {
+      "type": "GEMA ID",
+      "value": "731741-001"
+    },
+    {
+      "type": "JASRAC ID",
+      "value": "0C0-0750-2"
+    },
+    {
+      "type": "PRS tune code",
+      "value": "3406EV"
+    },
+    {
+      "type": "SABAM ID",
+      "value": "704530700"
+    },
+    {
+      "type": "SACM ID",
+      "value": "010253545"
+    },
+    {
+      "type": "SACVEN ID",
+      "value": "2031643"
+    },
+    {
+      "type": "SADAIC ID",
+      "value": "211923"
+    },
+    {
+      "type": "SAYCE ID",
+      "value": "1056311"
+    },
+    {
+      "type": "SAYCO ID",
+      "value": "1056311"
+    },
+    {
+      "type": "SGAE ID",
+      "value": "2.060.653"
+    },
+    {
+      "type": "SOCAN ID",
+      "value": "12059393"
+    },
+    {
+      "type": "SPA ID",
+      "value": "14547"
+    },
+    {
+      "type": "SUISA ID",
+      "value": "000096 437 79"
+    }
+  ],
+  "iswcs": [
+    "T-070.880.999-7"
+  ],
+  "aliases": [
+    {
+      "name": "Can't Get Use to Losing You",
+      "sort_name": "Can't Get Use to Losing You",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Can't Get Used to Losin' You",
+      "sort_name": "Can't Get Used to Losin' You",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Can't Get to Losing You",
+      "sort_name": "Can't Get to Losing You",
+      "primary": false,
+      "ended": false
+    }
+  ],
+  "relationships": [
+    {
+      "type": "based on",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "5c25bbdf-a64f-4e55-b19e-e948cb7eaeaf",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "based on",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "be37fc2a-01f5-416d-ab65-5358344af369",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "other version",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "7eec3ea1-42ae-41d1-927d-6a111b6bd2df",
+      "attributes": [
+        {
+          "name": "translated"
+        }
+      ],
+      "ended": false
+    },
+    {
+      "type": "writer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "1226cb0d-03d3-4021-801a-a74408575abf",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "writer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "5780ff53-6dfa-4835-80dc-71c7316208a5",
+      "attributes": [],
+      "ended": false
+    }
+  ]
+}

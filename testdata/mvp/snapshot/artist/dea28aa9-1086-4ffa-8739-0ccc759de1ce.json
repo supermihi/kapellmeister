@@ -1,0 +1,96 @@
+{
+  "mbid": "dea28aa9-1086-4ffa-8739-0ccc759de1ce",
+  "name": "Berliner Philharmoniker",
+  "sort_name": "Berliner Philharmoniker",
+  "type": "Orchestra",
+  "area": "Berlin",
+  "begin": "1882",
+  "ended": false,
+  "aliases": [
+    {
+      "name": "Berliner Philharmoniker",
+      "sort_name": "Berliner Philharmoniker",
+      "locale": "de",
+      "primary": true,
+      "ended": false
+    },
+    {
+      "name": "Berliner Philharmonisches Orchester",
+      "sort_name": "Berliner Philharmonisches Orchester",
+      "locale": "de",
+      "primary": false,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "Berlin Philharmonic",
+      "sort_name": "Berlin Philharmonic",
+      "locale": "en",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Berlin Philharmonic Orchestra",
+      "sort_name": "Berlin Philharmonic Orchestra",
+      "locale": "en",
+      "primary": true,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "The Berlin Philharmonic Orchestra",
+      "sort_name": "Berlin Philharmonic Orchestra, The",
+      "locale": "en",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Orquesta filarmónica de Berlín",
+      "sort_name": "Orquesta filarmónica de Berlín",
+      "locale": "es",
+      "primary": true,
+      "ended": false
+    },
+    {
+      "name": "Berliini Filharmoonia Orkester",
+      "sort_name": "Berliini Filharmoonia Orkester",
+      "locale": "et",
+      "primary": true,
+      "ended": false
+    },
+    {
+      "name": "Orchestre philharmonique de Berlin",
+      "sort_name": "Orchestre philharmonique de Berlin",
+      "locale": "fr",
+      "primary": true,
+      "ended": false
+    },
+    {
+      "name": "ベルリン・フィルハーモニー・ブラスオルケスター",
+      "sort_name": "ベルリン・フィルハーモニー・ブラスオルケスター",
+      "locale": "ja",
+      "primary": false,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "ベルリン・フィルハーモニー管弦楽団",
+      "sort_name": "ベルリン・フィルハーモニーかんげんがくだん",
+      "locale": "ja",
+      "primary": true,
+      "ended": false
+    },
+    {
+      "name": "BPO",
+      "sort_name": "BPO",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Berlin Philharmoniker",
+      "sort_name": "Berlin Philharmoniker",
+      "primary": false,
+      "ended": false
+    }
+  ]
+}

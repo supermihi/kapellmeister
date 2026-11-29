@@ -1,0 +1,57 @@
+{
+  "mbid": "23f2acec-a6b2-4a68-a054-66a95fcefa5c",
+  "name": "Images 1: I. Reflets dans l'Eau. Andantino molto",
+  "length_ms": 294000,
+  "video": false,
+  "artist_credit": [
+    {
+      "artist": "f0eca52a-cece-4844-9902-46c55f82aa5a",
+      "name": "Arturo Benedetti Michelangeli",
+      "join_phrase": ""
+    }
+  ],
+  "relationships": [
+    {
+      "type": "balance",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "b424c64e-7ec7-42cd-bd0d-d70ac18c9409",
+      "attributes": [],
+      "begin": "1971-07-25",
+      "end": "1971-08-03",
+      "ended": true
+    },
+    {
+      "type": "instrument",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "f0eca52a-cece-4844-9902-46c55f82aa5a",
+      "attributes": [
+        {
+          "name": "piano"
+        }
+      ],
+      "begin": "1971-07-25",
+      "end": "1971-08-03",
+      "ended": true
+    },
+    {
+      "type": "performance",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "eb7155d9-3bba-34da-bbf6-6ff2584e2d4b",
+      "attributes": [],
+      "begin": "1971-07-25",
+      "end": "1971-08-03",
+      "ended": true
+    },
+    {
+      "type": "producer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "db0f70dc-798f-4c86-91b1-d394807703c1",
+      "attributes": [],
+      "ended": false
+    }
+  ]
+}

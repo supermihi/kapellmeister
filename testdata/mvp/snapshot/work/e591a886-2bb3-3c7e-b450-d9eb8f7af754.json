@@ -1,0 +1,19 @@
+{
+  "mbid": "e591a886-2bb3-3c7e-b450-d9eb8f7af754",
+  "name": "Sonata in E major, K 135, L 224: Allegro",
+  "type": "Sonata",
+  "languages": [],
+  "attributes": [],
+  "iswcs": [],
+  "aliases": [],
+  "relationships": [
+    {
+      "type": "composer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "95c7a1d1-5cfd-41d5-99f9-0611262de8e1",
+      "attributes": [],
+      "ended": false
+    }
+  ]
+}

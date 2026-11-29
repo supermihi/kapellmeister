@@ -1,0 +1,50 @@
+{
+  "mbid": "f0a2c2c9-a6ae-378d-b7ea-038b40858c56",
+  "name": "Humoreske, op. 20: II. Hastig - Nach und nach immer lebhafter und starker - Wie vorher - Adagio",
+  "languages": [
+    "zxx"
+  ],
+  "attributes": [],
+  "iswcs": [],
+  "aliases": [
+    {
+      "name": "Humoreske, Op. 20: IV. Hastig",
+      "sort_name": "Humoreske, Op. 20: IV. Hastig",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Humoreske, op. 20: III. Hastig",
+      "sort_name": "Humoreske, op. 20: III. Hastig",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Humoreske, op. 20: Nach und nach immer lebhafter und stärker",
+      "sort_name": "Humoreske, op. 20: Nach und nach immer lebhafter und stärker",
+      "primary": false,
+      "ended": false
+    }
+  ],
+  "relationships": [
+    {
+      "type": "composer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "3cd3882c-00f8-4362-a0c2-ad89ed248533",
+      "attributes": [],
+      "begin": "1839",
+      "end": "1839",
+      "ended": true
+    },
+    {
+      "type": "parts",
+      "direction": "backward",
+      "target_type": "work",
+      "target": "f28c047f-c0be-43b6-b1bf-4ca19c033487",
+      "attributes": [],
+      "ended": false,
+      "link_order": 2
+    }
+  ]
+}

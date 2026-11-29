@@ -1,0 +1,40 @@
+{
+  "mbid": "bf0f7e29-dfe1-416c-b5c6-f9ebc19ea810",
+  "name": "Bee Gees",
+  "sort_name": "Bee Gees",
+  "type": "Group",
+  "area": "United Kingdom",
+  "begin": "1958",
+  "end": "2003",
+  "ended": true,
+  "aliases": [
+    {
+      "name": "The Bee Gees",
+      "sort_name": "Bee Gees, The",
+      "locale": "en",
+      "primary": false,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "Би Джиз",
+      "sort_name": "Bi Dzhiz",
+      "locale": "ru",
+      "primary": false,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "Bee Gees, The",
+      "sort_name": "Bee Gees, The",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "BeeGees",
+      "sort_name": "BeeGees",
+      "primary": false,
+      "ended": false
+    }
+  ]
+}

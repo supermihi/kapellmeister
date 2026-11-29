@@ -1,0 +1,83 @@
+{
+  "mbid": "f839f497-443a-4056-9526-86ce87a9f7a3",
+  "name": "Lieder ohne Worte, op. 30",
+  "languages": [
+    "zxx"
+  ],
+  "attributes": [],
+  "iswcs": [],
+  "aliases": [
+    {
+      "name": "Songs Without Words, op. 30",
+      "sort_name": "Songs Without Words, op. 30",
+      "locale": "en",
+      "primary": true,
+      "type": "Work name",
+      "ended": false
+    }
+  ],
+  "relationships": [
+    {
+      "type": "composer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "0e85eb79-1c05-44ba-827c-7b259a3d941a",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "parts",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "01523bcb-9599-336e-a159-d8018f15fedd",
+      "attributes": [],
+      "ended": false,
+      "link_order": 5
+    },
+    {
+      "type": "parts",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "0f72f716-4855-37dd-be95-604ab2add215",
+      "attributes": [],
+      "ended": false,
+      "link_order": 1
+    },
+    {
+      "type": "parts",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "518fa612-ad9a-3013-a4ef-c657fd472589",
+      "attributes": [],
+      "ended": false,
+      "link_order": 4
+    },
+    {
+      "type": "parts",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "5f4648f8-9499-38c9-ad81-9b8834271850",
+      "attributes": [],
+      "ended": false,
+      "link_order": 2
+    },
+    {
+      "type": "parts",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "7665af43-a9f8-3876-bb06-93ad18581ea2",
+      "attributes": [],
+      "ended": false,
+      "link_order": 6
+    },
+    {
+      "type": "parts",
+      "direction": "forward",
+      "target_type": "work",
+      "target": "fbaddaa7-dfdd-3257-9b5c-add7b28cdd47",
+      "attributes": [],
+      "ended": false,
+      "link_order": 3
+    }
+  ]
+}

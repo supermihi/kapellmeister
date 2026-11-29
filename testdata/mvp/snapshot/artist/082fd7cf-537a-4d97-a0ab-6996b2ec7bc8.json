@@ -1,0 +1,23 @@
+{
+  "mbid": "082fd7cf-537a-4d97-a0ab-6996b2ec7bc8",
+  "name": "Stanley Tonkell",
+  "sort_name": "Tonkell, Stanley",
+  "comment": "engineer",
+  "type": "Person",
+  "gender": "Male",
+  "ended": false,
+  "aliases": [
+    {
+      "name": "Stan Tonkel",
+      "sort_name": "Stan Tonkel",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Stanley Tonkel",
+      "sort_name": "Tonkel, Stanley",
+      "primary": false,
+      "ended": false
+    }
+  ]
+}

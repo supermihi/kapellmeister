@@ -1,0 +1,136 @@
+{
+  "mbid": "a4eba7b5-aceb-4acf-b297-3c0a3cd42757",
+  "name": "Александр Николаевич Скрябин",
+  "sort_name": "Scriabin, Alexander Nikolayevich",
+  "comment": "pianist and composer",
+  "type": "Person",
+  "gender": "Male",
+  "area": "Russia",
+  "begin": "1872-01-06",
+  "end": "1915-04-27",
+  "ended": true,
+  "aliases": [
+    {
+      "name": "Alexander Scriabin",
+      "sort_name": "Scriabin, Alexander",
+      "locale": "en",
+      "primary": true,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "Alexandre Scriabine",
+      "sort_name": "Scriabine, Alexandre",
+      "locale": "fr",
+      "primary": true,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "アレクサンドル・スクリャービン",
+      "sort_name": "すくりやひん あれくさんとる",
+      "locale": "ja",
+      "primary": true,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "Aleksandr Skrjabin",
+      "sort_name": "Skrjabin, Aleksandr",
+      "locale": "nl",
+      "primary": true,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "Александр Николаевич Скрябин",
+      "sort_name": "Скрябин, Александр Николаевич",
+      "locale": "ru",
+      "primary": true,
+      "type": "Legal name",
+      "ended": false
+    },
+    {
+      "name": "Aleksandr Nikolajevitj Skrjabin",
+      "sort_name": "Skrjabin, Aleksandr Nikolajevitj",
+      "locale": "sv",
+      "primary": false,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "Aleksandr Skrjabin",
+      "sort_name": "Skrjabin, Aleksandr",
+      "locale": "sv",
+      "primary": true,
+      "type": "Artist name",
+      "ended": false
+    },
+    {
+      "name": "A. Scriabin",
+      "sort_name": "A. Scriabin",
+      "primary": false,
+      "type": "Search hint",
+      "ended": false
+    },
+    {
+      "name": "Aleksandr Nikoláyevich Skriabin",
+      "sort_name": "Aleksandr Nikoláyevich Skriabin",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Alexander Nikolajewitsch Skrjabin",
+      "sort_name": "Alexander Nikolajewitsch Skrjabin",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Alexander Nikolayevich Scriabin",
+      "sort_name": "Alexander Nikolayevich Scriabin",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Alexander Skrjabin",
+      "sort_name": "Alexander Skrjabin",
+      "primary": false,
+      "type": "Search hint",
+      "ended": false
+    },
+    {
+      "name": "Alexander Skryabin",
+      "sort_name": "Alexander Skryabin",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Scriabin",
+      "sort_name": "Scriabin",
+      "primary": false,
+      "type": "Search hint",
+      "ended": false
+    },
+    {
+      "name": "Scriabine",
+      "sort_name": "Scriabine",
+      "primary": false,
+      "type": "Search hint",
+      "ended": false
+    },
+    {
+      "name": "Skrjabin",
+      "sort_name": "Skrjabin",
+      "primary": false,
+      "type": "Search hint",
+      "ended": false
+    },
+    {
+      "name": "Skryabin",
+      "sort_name": "Skryabin",
+      "primary": false,
+      "type": "Search hint",
+      "ended": false
+    }
+  ]
+}

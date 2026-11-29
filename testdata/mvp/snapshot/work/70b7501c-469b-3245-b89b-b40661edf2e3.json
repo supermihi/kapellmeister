@@ -1,0 +1,86 @@
+{
+  "mbid": "70b7501c-469b-3245-b89b-b40661edf2e3",
+  "name": "33 Variations for Piano in C major on a Waltz by Anton Diabelli, op. 120: Var. XXXI. Largo, molto espressivo",
+  "languages": [
+    "zxx"
+  ],
+  "attributes": [],
+  "iswcs": [],
+  "aliases": [
+    {
+      "name": "33 Variations for Piano in C major on a Waltz by Anton Diabelli, Op. 120: Var. 31. Largo, Molto espressivo",
+      "sort_name": "33 Variations for Piano in C major on a Waltz by Anton Diabelli, Op. 120: Var. 31. Largo, Molto espressivo",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "33 Variations in C on a Waltz by Anton Diabelli, Op. 120: Var. XXXI31. Largo, molto espressivo",
+      "sort_name": "33 Variations in C on a Waltz by Anton Diabelli, Op. 120: Var. XXXI31. Largo, molto espressivo",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "33 Variations on a Waltz by Anton Diabelli in C major, Op. 120: Variation XXXI. Largo, molto espressivo",
+      "sort_name": "33 Variations on a Waltz by Anton Diabelli in C major, Op. 120: Variation XXXI. Largo, molto espressivo",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "33 Variations on a Waltz by Diabelli, Op. 120: Variation 31: Largo molto espressivo",
+      "sort_name": "33 Variations on a Waltz by Diabelli, Op. 120: Variation 31: Largo molto espressivo",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Diabelli Variations, Op. 120: XXXI. Largo, molto espressivo",
+      "sort_name": "Diabelli Variations, Op. 120: XXXI. Largo, molto espressivo",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Piano Variations in C on a Waltz by Anton Diabelli, Op. 120: Variation XXXI, Largo, Molto Espressivo",
+      "sort_name": "Piano Variations in C on a Waltz by Anton Diabelli, Op. 120: Variation XXXI, Largo, Molto Espressivo",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Thirty-Three Variations on a Waltz by Anton Diabelli in C major, Op. 120: Variation 31: Largo, molto espressivo",
+      "sort_name": "Thirty-Three Variations on a Waltz by Anton Diabelli in C major, Op. 120: Variation 31: Largo, molto espressivo",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Variation XXXI: Largo, molto espressivo",
+      "sort_name": "Variation XXXI: Largo, molto espressivo",
+      "primary": false,
+      "ended": false
+    },
+    {
+      "name": "Variations Diabelli, Op. 120: XXXII. Var. XXXI",
+      "sort_name": "Variations Diabelli, Op. 120: XXXII. Var. XXXI",
+      "primary": false,
+      "ended": false
+    }
+  ],
+  "relationships": [
+    {
+      "type": "composer",
+      "direction": "backward",
+      "target_type": "artist",
+      "target": "1f9df192-a621-4f54-8850-2c5373b7eac9",
+      "attributes": [],
+      "begin": "1819",
+      "end": "1823",
+      "ended": true
+    },
+    {
+      "type": "parts",
+      "direction": "backward",
+      "target_type": "work",
+      "target": "1c9f6dbc-ea30-4a2c-b775-db345d277d96",
+      "attributes": [],
+      "ended": false,
+      "link_order": 32
+    }
+  ]
+}
