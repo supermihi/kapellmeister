@@ -17,5 +17,80 @@
       "type": "Legal name",
       "ended": false
     }
+  ],
+  "relationships": [
+    {
+      "type": "member of band",
+      "direction": "forward",
+      "target_type": "artist",
+      "target": "18b60be3-6b62-48b3-b1eb-4cb46d7cca9d",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "member of band",
+      "direction": "forward",
+      "target_type": "artist",
+      "target": "b071f9fa-14b0-4217-8e97-eb41da73f598",
+      "attributes": [
+        {
+          "name": "accordion"
+        },
+        {
+          "name": "acoustic guitar"
+        },
+        {
+          "name": "autoharp"
+        },
+        {
+          "name": "background vocals"
+        },
+        {
+          "name": "bass guitar"
+        },
+        {
+          "name": "cello"
+        },
+        {
+          "name": "electric guitar"
+        },
+        {
+          "name": "hammered dulcimer"
+        },
+        {
+          "name": "harmonica"
+        },
+        {
+          "name": "keyboard"
+        },
+        {
+          "name": "mandolin"
+        },
+        {
+          "name": "marimba"
+        },
+        {
+          "name": "original"
+        },
+        {
+          "name": "percussion"
+        },
+        {
+          "name": "recorder"
+        },
+        {
+          "name": "saxophone"
+        },
+        {
+          "name": "sitar"
+        },
+        {
+          "name": "slide guitar"
+        }
+      ],
+      "begin": "1962-04",
+      "end": "1969-07",
+      "ended": true
+    }
   ]
 }

@@ -40,5 +40,103 @@
       "type": "Legal name",
       "ended": false
     }
+  ],
+  "relationships": [
+    {
+      "type": "member of band",
+      "direction": "forward",
+      "target_type": "artist",
+      "target": "0c2d6201-85d8-4ec8-83d1-d6a0a45b213b",
+      "attributes": [
+        {
+          "name": "drums (drum set)"
+        }
+      ],
+      "ended": false
+    },
+    {
+      "type": "member of band",
+      "direction": "forward",
+      "target_type": "artist",
+      "target": "2f2c6e36-2d20-44ed-839e-65135c91fd06",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "member of band",
+      "direction": "forward",
+      "target_type": "artist",
+      "target": "654a4482-9d73-42b3-93f3-a4e94459b98e",
+      "attributes": [
+        {
+          "name": "eponymous"
+        },
+        {
+          "name": "original"
+        }
+      ],
+      "ended": false
+    },
+    {
+      "type": "member of band",
+      "direction": "forward",
+      "target_type": "artist",
+      "target": "6d4d4350-b274-40c1-b8d0-8302981ba0a8",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "member of band",
+      "direction": "forward",
+      "target_type": "artist",
+      "target": "88340287-db10-4dcc-a39d-84b3d3b40089",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "member of band",
+      "direction": "forward",
+      "target_type": "artist",
+      "target": "89ecc2b7-6365-44e5-b650-f5005356066c",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "member of band",
+      "direction": "forward",
+      "target_type": "artist",
+      "target": "bb51c8a3-5e48-4e00-8990-8ae6e508403f",
+      "attributes": [],
+      "begin": "1992",
+      "ended": false
+    },
+    {
+      "type": "member of band",
+      "direction": "forward",
+      "target_type": "artist",
+      "target": "c7cf4584-bfb1-4cf5-be41-aef384310bbb",
+      "attributes": [
+        {
+          "name": "drums (drum set)"
+        },
+        {
+          "name": "original"
+        }
+      ],
+      "begin": "1961-10",
+      "ended": false
+    },
+    {
+      "type": "member of band",
+      "direction": "forward",
+      "target_type": "artist",
+      "target": "d5089ac2-6a55-4ee6-b1fe-86d733451b26",
+      "attributes": [
+        {
+          "name": "drums (drum set)"
+        }
+      ],
+      "ended": false
+    }
   ]
 }

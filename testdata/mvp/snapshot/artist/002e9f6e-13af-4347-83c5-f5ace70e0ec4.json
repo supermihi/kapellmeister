@@ -22,5 +22,23 @@
       "type": "Legal name",
       "ended": false
     }
+  ],
+  "relationships": [
+    {
+      "type": "member of band",
+      "direction": "forward",
+      "target_type": "artist",
+      "target": "595db212-a0b5-4c4f-a0b7-c07d2edd79f5",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "member of band",
+      "direction": "forward",
+      "target_type": "artist",
+      "target": "85aefc0a-a3ba-4524-8664-ec89bf42146e",
+      "attributes": [],
+      "ended": false
+    }
   ]
 }

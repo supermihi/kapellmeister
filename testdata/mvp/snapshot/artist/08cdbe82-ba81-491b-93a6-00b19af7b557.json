@@ -16,5 +16,21 @@
       "primary": false,
       "ended": false
     }
+  ],
+  "relationships": [
+    {
+      "type": "member of band",
+      "direction": "forward",
+      "target_type": "artist",
+      "target": "5610302e-bfd9-421c-80e2-03d790a0f5e5",
+      "attributes": [
+        {
+          "name": "original"
+        }
+      ],
+      "begin": "1945",
+      "end": "1945",
+      "ended": true
+    }
   ]
 }

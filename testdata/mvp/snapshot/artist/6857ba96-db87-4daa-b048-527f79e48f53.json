@@ -6,5 +6,25 @@
   "gender": "Female",
   "area": "United States",
   "ended": false,
-  "aliases": []
+  "aliases": [],
+  "relationships": [
+    {
+      "type": "member of band",
+      "direction": "forward",
+      "target_type": "artist",
+      "target": "449e44cb-bcae-4c48-a1af-5d8df0f81456",
+      "attributes": [
+        {
+          "name": "drums (drum set)"
+        },
+        {
+          "name": "guitar"
+        },
+        {
+          "name": "lead vocals"
+        }
+      ],
+      "ended": false
+    }
+  ]
 }

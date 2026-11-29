@@ -130,13 +130,24 @@ pub enum Role {
     Ensemble,
     Soloist,
     Performer,
+    /// A performer of a recording who is neither in its artist credit nor a
+    /// member of a group in it (a guest, session player or sideman, D32).
+    Side,
     /// Named in the artist credit of a recording or album.
     Credited,
 }
 
 impl Role {
-    pub const ALL: [Role; 7] =
-        [Role::Composer, Role::Lyricist, Role::Conductor, Role::Ensemble, Role::Soloist, Role::Performer, Role::Credited];
+    pub const ALL: [Role; 8] = [
+        Role::Composer,
+        Role::Lyricist,
+        Role::Conductor,
+        Role::Ensemble,
+        Role::Soloist,
+        Role::Performer,
+        Role::Side,
+        Role::Credited,
+    ];
 
     pub fn as_str(self) -> &'static str {
         match self {
@@ -146,6 +157,7 @@ impl Role {
             Role::Ensemble => "ensemble",
             Role::Soloist => "soloist",
             Role::Performer => "performer",
+            Role::Side => "side",
             Role::Credited => "credited",
         }
     }
@@ -197,8 +209,10 @@ pub struct PerformanceRow {
     pub id: String,
     /// The work's display name; the first recording's name if it has no work.
     pub work: String,
-    /// Everyone the performance credits (D13, D15), composers included; the
-    /// client chooses whom to show.
+    /// Everyone the performance credits (D13, D15), composers included, in
+    /// display order (D32): main performers in artist-credit order, then side
+    /// performers, then composers and lyricists. The client chooses whom to
+    /// show.
     pub credits: Vec<Credit>,
     #[cfg_attr(feature = "openapi", schema(required = true))]
     pub year: Option<i32>,
@@ -324,18 +338,35 @@ impl PerformanceRow {
         if composers.is_empty() { self.work.clone() } else { format!("{}: {}", names(&composers, ", "), self.work) }
     }
 
-    /// The performing artists: soloists, conductors, ensembles, other
-    /// performers, then the artist credit minus composers and lyricists
-    /// (classical artist credits often name the composer).
+    /// The main performers (D32), in the server's order (artist-credit
+    /// order), each once. Leaves out side performers and artists that are only
+    /// credited as well as composer or lyricist (classical artist credits
+    /// often name the composer).
     pub fn performers(&self) -> Vec<&ArtistRef> {
-        let mut out = self.artists(&[Role::Soloist, Role::Conductor, Role::Ensemble, Role::Performer]);
         let writers = self.artists(&[Role::Composer, Role::Lyricist]);
-        for a in self.artists(&[Role::Credited]) {
-            if !out.iter().any(|o| o.id == a.id) && !writers.iter().any(|w| w.id == a.id) {
-                out.push(a);
+        let performs = |a: &ArtistRef| {
+            self.credits.iter().any(|c| {
+                c.artist.id == a.id && matches!(c.role, Role::Conductor | Role::Ensemble | Role::Soloist | Role::Performer)
+            })
+        };
+        let mut out: Vec<&ArtistRef> = vec![];
+        for c in &self.credits {
+            let main = match c.role {
+                Role::Composer | Role::Lyricist | Role::Side => false,
+                Role::Credited => !writers.iter().any(|w| w.id == c.artist.id) || performs(&c.artist),
+                Role::Conductor | Role::Ensemble | Role::Soloist | Role::Performer => true,
+            };
+            if main && !out.iter().any(|o| o.id == c.artist.id) {
+                out.push(&c.artist);
             }
         }
         out
+    }
+
+    /// The side performers (D32): guests, session players, sidemen, in the
+    /// server's order, each once.
+    pub fn side_performers(&self) -> Vec<&ArtistRef> {
+        self.artists(&[Role::Side])
     }
 }
 

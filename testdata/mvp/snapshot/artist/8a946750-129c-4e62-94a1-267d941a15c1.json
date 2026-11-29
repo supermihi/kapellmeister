@@ -7,5 +7,6 @@
   "gender": "Male",
   "area": "Canada",
   "ended": false,
-  "aliases": []
+  "aliases": [],
+  "relationships": []
 }

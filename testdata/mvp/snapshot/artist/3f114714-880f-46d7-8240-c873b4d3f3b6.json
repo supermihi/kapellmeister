@@ -16,5 +16,52 @@
       "type": "Artist name",
       "ended": false
     }
+  ],
+  "relationships": [
+    {
+      "type": "member of band",
+      "direction": "forward",
+      "target_type": "artist",
+      "target": "0663c2de-16ec-4637-a759-2c31c553c554",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "member of band",
+      "direction": "forward",
+      "target_type": "artist",
+      "target": "06b6f280-8787-4a3d-8ab6-c6487b465320",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "member of band",
+      "direction": "forward",
+      "target_type": "artist",
+      "target": "0dbb8dd7-e245-4e86-9583-904d33bb99ed",
+      "attributes": [
+        {
+          "name": "eponymous"
+        },
+        {
+          "name": "original"
+        }
+      ],
+      "ended": false
+    },
+    {
+      "type": "member of band",
+      "direction": "forward",
+      "target_type": "artist",
+      "target": "84f81b32-8b3a-4914-9cff-017a52f9d16b",
+      "attributes": [
+        {
+          "name": "bass guitar"
+        }
+      ],
+      "begin": "1969-09",
+      "end": "1974",
+      "ended": true
+    }
   ]
 }

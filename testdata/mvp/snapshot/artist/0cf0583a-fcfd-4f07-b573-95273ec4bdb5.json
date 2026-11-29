@@ -45,5 +45,19 @@
       "primary": false,
       "ended": false
     }
+  ],
+  "relationships": [
+    {
+      "type": "member of band",
+      "direction": "forward",
+      "target_type": "artist",
+      "target": "efe5c081-3a3d-4730-9669-c3eec3018989",
+      "attributes": [
+        {
+          "name": "guitar"
+        }
+      ],
+      "ended": false
+    }
   ]
 }

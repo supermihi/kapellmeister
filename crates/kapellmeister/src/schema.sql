@@ -113,13 +113,16 @@ CREATE TABLE performance_recording (
     PRIMARY KEY (performance, recording)
 );
 
--- One credit table for all grains (D13); roles are a closed set.
+-- One credit table for all grains (D13); roles are a closed set. A
+-- performance's credits are inserted in display order (D32): main performers
+-- in artist-credit order, then side performers, then composers/lyricists;
+-- readers order by rowid.
 CREATE TABLE credit (
     subject_kind TEXT NOT NULL CHECK (subject_kind IN ('work', 'performance', 'album')),
     subject_id   TEXT NOT NULL,
     artist       TEXT NOT NULL REFERENCES artist(id),
     role         TEXT NOT NULL CHECK (role IN
-                   ('composer', 'lyricist', 'conductor', 'ensemble', 'soloist', 'performer', 'credited')),
+                   ('composer', 'lyricist', 'conductor', 'ensemble', 'soloist', 'performer', 'side', 'credited')),
     instrument   TEXT,
     UNIQUE (subject_kind, subject_id, artist, role, instrument)
 );

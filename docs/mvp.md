@@ -97,7 +97,7 @@ Terms are added and refined as walkthroughs need them. Each term is a control or
 **Result list** — The flat list of results for the current pills, free-text words and result type. Updates live as they change. With several result types, rows are ordered by type: works, then performances, then albums. Sortable within a type.
 
 **Result row** — One entry in the result list. Its layout depends on the result type:
-- *performance row*: composer and work title, performers (soloists, conductor, ensemble, …), year, total length, owned-on badge.
+- *performance row*: composer and work title, main performers in artist-credit order, side performers at most as a count "+N" ([D32](./decisions.md)), year, total length, owned-on badge.
 - *album row*: title, credited artist, year, owned-via badge if applicable.
 - *work row*: title, composer.
 

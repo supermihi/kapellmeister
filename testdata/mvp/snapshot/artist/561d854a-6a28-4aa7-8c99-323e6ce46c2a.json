@@ -50,5 +50,153 @@
       "primary": false,
       "ended": false
     }
+  ],
+  "relationships": [
+    {
+      "type": "member of band",
+      "direction": "forward",
+      "target_type": "artist",
+      "target": "03606dee-b333-48fe-b9af-d671c837d40f",
+      "attributes": [
+        {
+          "name": "eponymous"
+        },
+        {
+          "name": "original"
+        }
+      ],
+      "ended": false
+    },
+    {
+      "type": "member of band",
+      "direction": "forward",
+      "target_type": "artist",
+      "target": "16d2b8e6-8930-4c9e-856f-e6d096479350",
+      "attributes": [
+        {
+          "name": "eponymous"
+        },
+        {
+          "name": "original"
+        },
+        {
+          "name": "trumpet"
+        }
+      ],
+      "ended": false
+    },
+    {
+      "type": "member of band",
+      "direction": "forward",
+      "target_type": "artist",
+      "target": "5464e03d-32be-4e9a-bf74-2567f560df6f",
+      "attributes": [
+        {
+          "name": "eponymous"
+        }
+      ],
+      "ended": false
+    },
+    {
+      "type": "member of band",
+      "direction": "forward",
+      "target_type": "artist",
+      "target": "55920730-831f-431f-80f7-539a2bf83f98",
+      "attributes": [
+        {
+          "name": "eponymous"
+        }
+      ],
+      "ended": false
+    },
+    {
+      "type": "member of band",
+      "direction": "forward",
+      "target_type": "artist",
+      "target": "607d7275-2b92-49e5-a7ee-32f9cc29b076",
+      "attributes": [
+        {
+          "name": "eponymous"
+        }
+      ],
+      "ended": false
+    },
+    {
+      "type": "member of band",
+      "direction": "forward",
+      "target_type": "artist",
+      "target": "88130878-7ee9-4ce2-b24b-1dd9da898030",
+      "attributes": [
+        {
+          "name": "eponymous"
+        },
+        {
+          "name": "original"
+        }
+      ],
+      "ended": false
+    },
+    {
+      "type": "member of band",
+      "direction": "forward",
+      "target_type": "artist",
+      "target": "8d63d8f8-e743-48af-b45e-5d9639edcd1b",
+      "attributes": [],
+      "ended": true
+    },
+    {
+      "type": "member of band",
+      "direction": "forward",
+      "target_type": "artist",
+      "target": "c52ff92e-b338-4815-bd63-4e9b89795e84",
+      "attributes": [
+        {
+          "name": "eponymous"
+        }
+      ],
+      "ended": false
+    },
+    {
+      "type": "member of band",
+      "direction": "forward",
+      "target_type": "artist",
+      "target": "e02d4f5a-8bcf-4fd3-8410-57c680389748",
+      "attributes": [
+        {
+          "name": "original"
+        }
+      ],
+      "ended": false
+    },
+    {
+      "type": "member of band",
+      "direction": "forward",
+      "target_type": "artist",
+      "target": "f137837b-fa55-48d1-8c85-f13961b3ac77",
+      "attributes": [
+        {
+          "name": "eponymous"
+        },
+        {
+          "name": "original"
+        }
+      ],
+      "ended": false
+    },
+    {
+      "type": "member of band",
+      "direction": "forward",
+      "target_type": "artist",
+      "target": "fe7245e7-d734-4ca1-8e26-691883f58201",
+      "attributes": [
+        {
+          "name": "eponymous"
+        },
+        {
+          "name": "original"
+        }
+      ],
+      "ended": false
+    }
   ]
 }

@@ -8,5 +8,54 @@
   "area": "United Kingdom",
   "begin": "1956-01-25",
   "ended": false,
-  "aliases": []
+  "aliases": [],
+  "relationships": [
+    {
+      "type": "member of band",
+      "direction": "forward",
+      "target_type": "artist",
+      "target": "1b8bcb6d-d01a-403a-b563-9d8e0b0d7e0d",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "member of band",
+      "direction": "forward",
+      "target_type": "artist",
+      "target": "23b0f3d6-ba54-4597-a1c7-24c6dd348ef7",
+      "attributes": [
+        {
+          "name": "guitar"
+        },
+        {
+          "name": "keyboard"
+        }
+      ],
+      "ended": false
+    },
+    {
+      "type": "member of band",
+      "direction": "forward",
+      "target_type": "artist",
+      "target": "9727e632-c228-47f8-a7ae-398df94f00c7",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "member of band",
+      "direction": "forward",
+      "target_type": "artist",
+      "target": "a9d1b9de-d0d9-4dc9-ae1d-05c98c26e55c",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "member of band",
+      "direction": "forward",
+      "target_type": "artist",
+      "target": "e9f7d23c-7171-40b4-ba50-9cdbdbaa832d",
+      "attributes": [],
+      "ended": false
+    }
+  ]
 }

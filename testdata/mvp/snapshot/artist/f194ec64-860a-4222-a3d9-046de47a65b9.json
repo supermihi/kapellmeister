@@ -6,5 +6,6 @@
   "type": "Person",
   "gender": "Female",
   "ended": false,
-  "aliases": []
+  "aliases": [],
+  "relationships": []
 }

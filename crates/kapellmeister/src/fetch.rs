@@ -7,7 +7,8 @@
 //! - recordings of their tracks
 //! - works linked to those recordings, plus all their `parts` ancestors
 //! - every artist referenced from any of the above (credits and
-//!   relationships), with all aliases
+//!   relationships), with all aliases and their `member of band`
+//!   relationships (as members; D32)
 //!
 //! Other relationships are kept as references (target MBID) without fetching
 //! the target entity.
@@ -194,6 +195,8 @@ struct RelSide<'a> {
     l_table: &'a str,
     self_side: u8,
     target_table: &'a str,
+    /// Only these link types; empty means all.
+    types: &'a [&'a str],
 }
 
 fn relationships(self_id: &str, sides: &[RelSide]) -> String {
@@ -202,6 +205,12 @@ fn relationships(self_id: &str, sides: &[RelSide]) -> String {
         .map(|s| {
             let (me, other) = if s.self_side == 0 { (0, 1) } else { (1, 0) };
             let dir = if s.self_side == 0 { "forward" } else { "backward" };
+            let types = if s.types.is_empty() {
+                String::new()
+            } else {
+                let names: Vec<String> = s.types.iter().map(|t| format!("'{t}'")).collect();
+                format!(" AND rl_t.name IN ({})", names.join(", "))
+            };
             format!(
                 "SELECT rl_t.name AS k1, rl_o.gid::text AS k2, rl_l.link_order AS k3, '{dir}' AS k4, rl_l.id AS k5,
                         json_strip_nulls(json_build_object(
@@ -220,7 +229,7 @@ fn relationships(self_id: &str, sides: &[RelSide]) -> String {
                    JOIN musicbrainz.link rl_k ON rl_k.id = rl_l.link
                    JOIN musicbrainz.link_type rl_t ON rl_t.id = rl_k.link_type
                    JOIN musicbrainz.{target} rl_o ON rl_o.id = rl_l.entity{other}
-                  WHERE rl_l.entity{me} = {self_id}",
+                  WHERE rl_l.entity{me} = {self_id}{types}",
                 l = s.l_table,
                 target = s.target_table,
                 attrs = link_attributes("rl_k.id"),
@@ -317,9 +326,9 @@ fn release_sql() -> String {
         rels = relationships(
             "r.id",
             &[
-                RelSide { l_table: "l_artist_release", self_side: 1, target_table: "artist" },
-                RelSide { l_table: "l_release_release", self_side: 0, target_table: "release" },
-                RelSide { l_table: "l_release_release", self_side: 1, target_table: "release" },
+                RelSide { l_table: "l_artist_release", self_side: 1, target_table: "artist", types: &[] },
+                RelSide { l_table: "l_release_release", self_side: 0, target_table: "release", types: &[] },
+                RelSide { l_table: "l_release_release", self_side: 1, target_table: "release", types: &[] },
             ]
         ),
     )
@@ -341,8 +350,8 @@ fn recording_sql() -> String {
         rels = relationships(
             "rec.id",
             &[
-                RelSide { l_table: "l_artist_recording", self_side: 1, target_table: "artist" },
-                RelSide { l_table: "l_recording_work", self_side: 0, target_table: "work" },
+                RelSide { l_table: "l_artist_recording", self_side: 1, target_table: "artist", types: &[] },
+                RelSide { l_table: "l_recording_work", self_side: 0, target_table: "work", types: &[] },
             ]
         ),
     )
@@ -379,9 +388,9 @@ fn work_sql() -> String {
         rels = relationships(
             "w.id",
             &[
-                RelSide { l_table: "l_artist_work", self_side: 1, target_table: "artist" },
-                RelSide { l_table: "l_work_work", self_side: 0, target_table: "work" },
-                RelSide { l_table: "l_work_work", self_side: 1, target_table: "work" },
+                RelSide { l_table: "l_artist_work", self_side: 1, target_table: "artist", types: &[] },
+                RelSide { l_table: "l_work_work", self_side: 0, target_table: "work", types: &[] },
+                RelSide { l_table: "l_work_work", self_side: 1, target_table: "work", types: &[] },
             ]
         ),
     )
@@ -400,7 +409,8 @@ fn artist_sql() -> String {
             'begin', {begin},
             'end', {end},
             'ended', a.ended,
-            'aliases', {aliases}))
+            'aliases', {aliases},
+            'relationships', {rels}))
            FROM musicbrainz.artist a
            LEFT JOIN musicbrainz.artist_type at ON at.id = a.type
            LEFT JOIN musicbrainz.gender g ON g.id = a.gender
@@ -409,5 +419,9 @@ fn artist_sql() -> String {
         begin = date("a.begin_date"),
         end = date("a.end_date"),
         aliases = aliases("artist_alias", "artist", "a.id"),
+        rels = relationships(
+            "a.id",
+            &[RelSide { l_table: "l_artist_artist", self_side: 0, target_table: "artist", types: &["member of band"] }]
+        ),
     )
 }

@@ -5,5 +5,19 @@
   "type": "Person",
   "gender": "Male",
   "ended": false,
-  "aliases": []
+  "aliases": [],
+  "relationships": [
+    {
+      "type": "member of band",
+      "direction": "forward",
+      "target_type": "artist",
+      "target": "7c87d80c-830a-4842-b16d-42d482d081b3",
+      "attributes": [
+        {
+          "name": "viola"
+        }
+      ],
+      "ended": false
+    }
+  ]
 }

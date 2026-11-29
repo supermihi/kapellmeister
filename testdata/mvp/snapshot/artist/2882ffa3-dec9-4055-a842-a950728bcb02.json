@@ -44,5 +44,15 @@
       "type": "Legal name",
       "ended": false
     }
+  ],
+  "relationships": [
+    {
+      "type": "member of band",
+      "direction": "forward",
+      "target_type": "artist",
+      "target": "9be3c606-16e6-4907-8388-b55fd49e19f7",
+      "attributes": [],
+      "ended": false
+    }
   ]
 }

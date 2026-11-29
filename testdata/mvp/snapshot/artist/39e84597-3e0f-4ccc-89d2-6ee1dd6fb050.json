@@ -9,5 +9,19 @@
   "begin": "1933-06-26",
   "end": "2014-01-20",
   "ended": true,
-  "aliases": []
+  "aliases": [],
+  "relationships": [
+    {
+      "type": "member of band",
+      "direction": "forward",
+      "target_type": "artist",
+      "target": "744b6526-77ce-484e-8816-d06aaebccfa1",
+      "attributes": [
+        {
+          "name": "original"
+        }
+      ],
+      "ended": false
+    }
+  ]
 }

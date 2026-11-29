@@ -7,5 +7,6 @@
   "gender": "Female",
   "area": "Montréal",
   "ended": false,
-  "aliases": []
+  "aliases": [],
+  "relationships": []
 }

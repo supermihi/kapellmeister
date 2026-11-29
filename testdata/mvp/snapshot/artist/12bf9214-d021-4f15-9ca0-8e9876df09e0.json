@@ -16,5 +16,27 @@
       "type": "Legal name",
       "ended": false
     }
+  ],
+  "relationships": [
+    {
+      "type": "member of band",
+      "direction": "forward",
+      "target_type": "artist",
+      "target": "4d455e73-57d7-4c15-8abe-169f6aa29f76",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "member of band",
+      "direction": "forward",
+      "target_type": "artist",
+      "target": "c7cf4584-bfb1-4cf5-be41-aef384310bbb",
+      "attributes": [
+        {
+          "name": "original"
+        }
+      ],
+      "ended": false
+    }
   ]
 }

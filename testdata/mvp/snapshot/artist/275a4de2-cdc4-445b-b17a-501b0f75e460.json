@@ -7,5 +7,33 @@
   "area": "Phoenix",
   "begin": "1952",
   "ended": false,
-  "aliases": []
+  "aliases": [],
+  "relationships": [
+    {
+      "type": "member of band",
+      "direction": "forward",
+      "target_type": "artist",
+      "target": "65aac2dc-216c-4b1a-8501-45567c901c0e",
+      "attributes": [
+        {
+          "name": "bass guitar"
+        },
+        {
+          "name": "guitar"
+        },
+        {
+          "name": "lead vocals"
+        },
+        {
+          "name": "original"
+        },
+        {
+          "name": "principal"
+        }
+      ],
+      "begin": "1977",
+      "end": "2001",
+      "ended": true
+    }
+  ]
 }

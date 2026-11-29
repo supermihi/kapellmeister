@@ -8,5 +8,27 @@
   "begin": "1950-04-05",
   "end": "2021-10-09",
   "ended": true,
-  "aliases": []
+  "aliases": [],
+  "relationships": [
+    {
+      "type": "member of band",
+      "direction": "forward",
+      "target_type": "artist",
+      "target": "9727e632-c228-47f8-a7ae-398df94f00c7",
+      "attributes": [
+        {
+          "name": "drums (drum set)"
+        }
+      ],
+      "ended": false
+    },
+    {
+      "type": "member of band",
+      "direction": "forward",
+      "target_type": "artist",
+      "target": "df2eb717-e81c-417b-a014-071914023aca",
+      "attributes": [],
+      "ended": false
+    }
+  ]
 }

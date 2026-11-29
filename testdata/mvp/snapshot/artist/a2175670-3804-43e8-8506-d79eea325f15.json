@@ -22,5 +22,24 @@
       "type": "Legal name",
       "ended": false
     }
+  ],
+  "relationships": [
+    {
+      "type": "member of band",
+      "direction": "forward",
+      "target_type": "artist",
+      "target": "a88d1829-5b05-4d44-9fc7-83e2f75fe2ba",
+      "attributes": [
+        {
+          "name": "original"
+        },
+        {
+          "name": "spoken vocals"
+        }
+      ],
+      "begin": "1951",
+      "end": "1972",
+      "ended": true
+    }
   ]
 }

@@ -7,5 +7,6 @@
   "gender": "Male",
   "area": "Germany",
   "ended": false,
-  "aliases": []
+  "aliases": [],
+  "relationships": []
 }

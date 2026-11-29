@@ -239,8 +239,12 @@ impl Session {
                 Row::Performance(p) => {
                     let mut parts = vec![c.bold(&p.title(&pills))];
                     let performers = without_pills(p.performers(), &pills);
-                    if !performers.is_empty() {
-                        parts.push(names(&performers, " / "));
+                    let side = without_pills(p.side_performers(), &pills).len();
+                    match (performers.is_empty(), side) {
+                        (false, 0) => parts.push(names(&performers, " / ")),
+                        (false, n) => parts.push(format!("{} {}", names(&performers, " / "), c.dim(&format!("+{n}")))),
+                        (true, 0) => {}
+                        (true, n) => parts.push(c.dim(&format!("+{n}"))),
                     }
                     parts.push(c.dim(&p.year.map_or("?".into(), |y| y.to_string())));
                     if let Some(l) = p.length_ms {
@@ -296,6 +300,10 @@ impl Session {
             Row::Performance(p) => {
                 let p = self.client.performance(&p.id)?;
                 println!("{}", self.c.bold(&row_title(row)));
+                let side = p.summary.side_performers();
+                if !side.is_empty() {
+                    println!("  {} {}", self.c.dim("with"), names(&side, ", "));
+                }
                 for r in &p.recordings {
                     println!("    {}  {}", r.title, self.c.dim(&dur(r.length_ms)));
                 }

@@ -23,5 +23,15 @@
       "type": "Artist name",
       "ended": false
     }
+  ],
+  "relationships": [
+    {
+      "type": "member of band",
+      "direction": "forward",
+      "target_type": "artist",
+      "target": "9727e632-c228-47f8-a7ae-398df94f00c7",
+      "attributes": [],
+      "ended": false
+    }
   ]
 }

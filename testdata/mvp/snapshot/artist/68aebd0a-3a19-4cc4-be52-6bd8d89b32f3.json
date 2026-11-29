@@ -6,5 +6,6 @@
   "gender": "Female",
   "area": "Austria",
   "ended": false,
-  "aliases": []
+  "aliases": [],
+  "relationships": []
 }

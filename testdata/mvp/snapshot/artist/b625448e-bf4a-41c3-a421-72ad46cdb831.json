@@ -64,5 +64,343 @@
       "type": "Artist name",
       "ended": false
     }
+  ],
+  "relationships": [
+    {
+      "type": "member of band",
+      "direction": "forward",
+      "target_type": "artist",
+      "target": "17df697d-197e-4a20-85a1-e09438305f5c",
+      "attributes": [
+        {
+          "name": "alto saxophone"
+        }
+      ],
+      "begin": "1950",
+      "end": "1951",
+      "ended": true
+    },
+    {
+      "type": "member of band",
+      "direction": "forward",
+      "target_type": "artist",
+      "target": "17df697d-197e-4a20-85a1-e09438305f5c",
+      "attributes": [
+        {
+          "name": "tenor saxophone"
+        }
+      ],
+      "begin": "1950",
+      "end": "1951",
+      "ended": true
+    },
+    {
+      "type": "member of band",
+      "direction": "forward",
+      "target_type": "artist",
+      "target": "1cbe3eea-4671-452a-9265-7ef1ef9d8d2e",
+      "attributes": [
+        {
+          "name": "tenor saxophone"
+        }
+      ],
+      "begin": "1957",
+      "end": "1957",
+      "ended": true
+    },
+    {
+      "type": "member of band",
+      "direction": "forward",
+      "target_type": "artist",
+      "target": "2529b6d1-2bd5-4a57-b119-db4402ebd0c4",
+      "attributes": [
+        {
+          "name": "tenor saxophone"
+        }
+      ],
+      "begin": "1954",
+      "end": "1954",
+      "ended": true
+    },
+    {
+      "type": "member of band",
+      "direction": "forward",
+      "target_type": "artist",
+      "target": "29ac7528-400f-4773-a461-0d38f73451e5",
+      "attributes": [
+        {
+          "name": "eponymous"
+        },
+        {
+          "name": "soprano saxophone"
+        }
+      ],
+      "ended": false
+    },
+    {
+      "type": "member of band",
+      "direction": "forward",
+      "target_type": "artist",
+      "target": "29ac7528-400f-4773-a461-0d38f73451e5",
+      "attributes": [
+        {
+          "name": "eponymous"
+        },
+        {
+          "name": "tenor saxophone"
+        }
+      ],
+      "ended": false
+    },
+    {
+      "type": "member of band",
+      "direction": "forward",
+      "target_type": "artist",
+      "target": "2a784762-f782-4b7c-b2a5-a5941ac9d5dc",
+      "attributes": [
+        {
+          "name": "eponymous"
+        },
+        {
+          "name": "soprano saxophone"
+        }
+      ],
+      "ended": false
+    },
+    {
+      "type": "member of band",
+      "direction": "forward",
+      "target_type": "artist",
+      "target": "2a784762-f782-4b7c-b2a5-a5941ac9d5dc",
+      "attributes": [
+        {
+          "name": "eponymous"
+        },
+        {
+          "name": "tenor saxophone"
+        }
+      ],
+      "ended": false
+    },
+    {
+      "type": "member of band",
+      "direction": "forward",
+      "target_type": "artist",
+      "target": "51fe321e-5ad0-4dd1-a5c3-3e773688cdf8",
+      "attributes": [
+        {
+          "name": "tenor saxophone"
+        }
+      ],
+      "begin": "1957",
+      "end": "1957",
+      "ended": true
+    },
+    {
+      "type": "member of band",
+      "direction": "forward",
+      "target_type": "artist",
+      "target": "616d142c-5e6e-4851-a81b-32d65412c295",
+      "attributes": [
+        {
+          "name": "eponymous"
+        },
+        {
+          "name": "saxophone"
+        }
+      ],
+      "ended": false
+    },
+    {
+      "type": "member of band",
+      "direction": "forward",
+      "target_type": "artist",
+      "target": "929d17e0-6589-400a-9d4c-1f0557db9cc3",
+      "target_credit": "The Good Humor Six",
+      "attributes": [
+        {
+          "name": "alto saxophone"
+        }
+      ],
+      "begin": "1952",
+      "end": "1952",
+      "ended": true
+    },
+    {
+      "type": "member of band",
+      "direction": "forward",
+      "target_type": "artist",
+      "target": "929d17e0-6589-400a-9d4c-1f0557db9cc3",
+      "target_credit": "The Good Humor Six",
+      "attributes": [
+        {
+          "name": "tenor saxophone"
+        }
+      ],
+      "begin": "1952",
+      "end": "1952",
+      "ended": true
+    },
+    {
+      "type": "member of band",
+      "direction": "forward",
+      "target_type": "artist",
+      "target": "93a7ed83-4497-4e38-bedf-d4d57b4eba1d",
+      "attributes": [
+        {
+          "name": "tenor saxophone"
+        }
+      ],
+      "begin": "1956",
+      "end": "1957",
+      "ended": true
+    },
+    {
+      "type": "member of band",
+      "direction": "forward",
+      "target_type": "artist",
+      "target": "93ea2964-cb0b-43f0-a36b-80eccc235dc3",
+      "attributes": [
+        {
+          "name": "tenor saxophone"
+        }
+      ],
+      "begin": "1957-12",
+      "end": "1957-12",
+      "ended": true
+    },
+    {
+      "type": "member of band",
+      "direction": "forward",
+      "target_type": "artist",
+      "target": "9fb7dbc9-76cf-412d-91cf-79ae97d8ace2",
+      "attributes": [
+        {
+          "name": "tenor saxophone"
+        }
+      ],
+      "begin": "1956",
+      "end": "1956",
+      "ended": true
+    },
+    {
+      "type": "member of band",
+      "direction": "forward",
+      "target_type": "artist",
+      "target": "a43270af-bc4a-4552-847e-617b11f38d7b",
+      "attributes": [
+        {
+          "name": "eponymous"
+        },
+        {
+          "name": "soprano saxophone"
+        },
+        {
+          "name": "tenor saxophone"
+        }
+      ],
+      "begin": "1959",
+      "end": "1965",
+      "ended": true
+    },
+    {
+      "type": "member of band",
+      "direction": "forward",
+      "target_type": "artist",
+      "target": "a5944490-231e-485a-9baf-6d056a9733a3",
+      "attributes": [
+        {
+          "name": "tenor saxophone"
+        }
+      ],
+      "begin": "1957",
+      "end": "1957",
+      "ended": true
+    },
+    {
+      "type": "member of band",
+      "direction": "forward",
+      "target_type": "artist",
+      "target": "c5e20057-447c-41ae-90a2-ce119dcb5e8b",
+      "attributes": [
+        {
+          "name": "alto saxophone"
+        }
+      ],
+      "begin": "1946",
+      "end": "1946",
+      "ended": true
+    },
+    {
+      "type": "member of band",
+      "direction": "forward",
+      "target_type": "artist",
+      "target": "c718232d-5c58-474f-b770-a581977fb5c8",
+      "source_credit": "“Blue Train”",
+      "attributes": [
+        {
+          "name": "tenor saxophone"
+        }
+      ],
+      "begin": "1958",
+      "end": "1958",
+      "ended": true
+    },
+    {
+      "type": "member of band",
+      "direction": "forward",
+      "target_type": "artist",
+      "target": "e1f3d4a1-e009-4911-a7a9-6e50a02a73d9",
+      "attributes": [
+        {
+          "name": "alto saxophone"
+        }
+      ],
+      "begin": "1949",
+      "end": "1950",
+      "ended": true
+    },
+    {
+      "type": "member of band",
+      "direction": "forward",
+      "target_type": "artist",
+      "target": "f137837b-fa55-48d1-8c85-f13961b3ac77",
+      "attributes": [
+        {
+          "name": "tenor saxophone"
+        }
+      ],
+      "begin": "1958-01",
+      "end": "1960-04",
+      "ended": true
+    },
+    {
+      "type": "member of band",
+      "direction": "forward",
+      "target_type": "artist",
+      "target": "f3b0ddec-da41-442f-8b89-4f150e834d4c",
+      "attributes": [
+        {
+          "name": "tenor saxophone"
+        }
+      ],
+      "begin": "1958-09",
+      "end": "1958-09",
+      "ended": true
+    },
+    {
+      "type": "member of band",
+      "direction": "forward",
+      "target_type": "artist",
+      "target": "fe7245e7-d734-4ca1-8e26-691883f58201",
+      "attributes": [
+        {
+          "name": "tenor saxophone"
+        }
+      ],
+      "begin": "1955",
+      "end": "1961",
+      "ended": true
+    }
   ]
 }

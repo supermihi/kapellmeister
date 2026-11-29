@@ -6,5 +6,63 @@
   "type": "Person",
   "gender": "Male",
   "ended": false,
-  "aliases": []
+  "aliases": [],
+  "relationships": [
+    {
+      "type": "member of band",
+      "direction": "forward",
+      "target_type": "artist",
+      "target": "5610302e-bfd9-421c-80e2-03d790a0f5e5",
+      "attributes": [
+        {
+          "name": "cello"
+        }
+      ],
+      "ended": true
+    },
+    {
+      "type": "member of band",
+      "direction": "forward",
+      "target_type": "artist",
+      "target": "8d7d1658-c90a-4139-b0f7-b3628a95b1f9",
+      "attributes": [
+        {
+          "name": "cello"
+        }
+      ],
+      "ended": true
+    },
+    {
+      "type": "member of band",
+      "direction": "forward",
+      "target_type": "artist",
+      "target": "93035d44-fff9-4ba7-a4e4-7062a85e042d",
+      "attributes": [
+        {
+          "name": "cello"
+        }
+      ],
+      "ended": false
+    },
+    {
+      "type": "member of band",
+      "direction": "forward",
+      "target_type": "artist",
+      "target": "d8fbd94c-cd06-4e8b-a559-761ad969d07e",
+      "attributes": [
+        {
+          "name": "cello"
+        }
+      ],
+      "ended": false
+    },
+    {
+      "type": "member of band",
+      "direction": "forward",
+      "target_type": "artist",
+      "target": "e3eeb61f-4928-437e-9877-b93e0b4cacac",
+      "attributes": [],
+      "ended": false
+    }
+  ]
 }

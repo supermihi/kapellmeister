@@ -48,5 +48,80 @@
       "type": "Artist name",
       "ended": false
     }
+  ],
+  "relationships": [
+    {
+      "type": "member of band",
+      "direction": "forward",
+      "target_type": "artist",
+      "target": "19a4c591-7a8d-4792-b465-6955346be1df",
+      "attributes": [
+        {
+          "name": "eponymous"
+        }
+      ],
+      "ended": false
+    },
+    {
+      "type": "member of band",
+      "direction": "forward",
+      "target_type": "artist",
+      "target": "2c0f3197-b906-4d44-98d2-99d20db45506",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "member of band",
+      "direction": "forward",
+      "target_type": "artist",
+      "target": "93be8f4b-f0d2-464d-aea0-3ddfc7c4456b",
+      "attributes": [
+        {
+          "name": "eponymous"
+        },
+        {
+          "name": "original"
+        }
+      ],
+      "ended": false
+    },
+    {
+      "type": "member of band",
+      "direction": "forward",
+      "target_type": "artist",
+      "target": "b3efcf41-d753-4a6a-b4f2-62e7580b1d9a",
+      "attributes": [
+        {
+          "name": "eponymous"
+        }
+      ],
+      "ended": false
+    },
+    {
+      "type": "member of band",
+      "direction": "forward",
+      "target_type": "artist",
+      "target": "d0bbc1e1-4324-41b2-8e64-99dedf1e34a7",
+      "attributes": [
+        {
+          "name": "eponymous"
+        }
+      ],
+      "ended": false
+    },
+    {
+      "type": "member of band",
+      "direction": "forward",
+      "target_type": "artist",
+      "target": "f137837b-fa55-48d1-8c85-f13961b3ac77",
+      "attributes": [
+        {
+          "name": "alto saxophone"
+        }
+      ],
+      "begin": "1958-09",
+      "end": "1959-09",
+      "ended": true
+    }
   ]
 }

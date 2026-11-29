@@ -127,9 +127,11 @@ pub fn run(args: impl IntoIterator<Item = impl Into<OsString> + Clone>) -> Resul
         Command::Performance { id } => {
             let p = connect()?.performance(&id)?;
             emit(cli.json, &p, |p| {
+                let side = p.summary.side_performers();
+                let side = (!side.is_empty()).then(|| format!("  with: {}", names(&side, ", ")));
                 let recs = p.recordings.iter().map(|r| format!("  {}", r.title));
                 let owned = p.owned_on.iter().map(|c| format!("  owned on: {} ({})", c.album, c.track_ranges()));
-                recs.chain(owned).collect()
+                side.into_iter().chain(recs).chain(owned).collect()
             })
         }
         Command::Album { id } => {
@@ -168,9 +170,13 @@ fn row_line(r: &Row) -> String {
     let year = |y: Option<i32>| y.map_or("?".into(), |y| y.to_string());
     match r {
         Row::Performance(p) => format!(
-            "{} — {} — {} — owned on {} album(s)  [{}]",
+            "{} — {}{} — {} — owned on {} album(s)  [{}]",
             p.title(&[]),
             names(&p.performers(), " / "),
+            match p.side_performers().len() {
+                0 => String::new(),
+                n => format!(" +{n}"),
+            },
             year(p.year),
             p.owned_on.len(),
             p.id

@@ -109,11 +109,24 @@ impl Engine {
                       hit(kind, id) AS (SELECT DISTINCT entity_kind, entity_id FROM name_fts WHERE name_fts MATCH ?)
                  SELECT a.pill_kind, a.pill_id, count(*) AS n,
                         coalesce((SELECT display_name FROM artist WHERE id = a.pill_id AND a.pill_kind = 'artist'),
-                                 (SELECT display_name FROM work WHERE id = a.pill_id AND a.pill_kind = 'work')) AS name
+                                 (SELECT display_name FROM work WHERE id = a.pill_id AND a.pill_kind = 'work')) AS name,
+                        -- Side-only matches rank below main credits (D32): an
+                        -- artist matches as main if it has a non-side credit on
+                        -- the result, or on a performance of the album.
+                        max(a.pill_kind <> 'artist' OR m.kind = 'work'
+                            OR EXISTS (SELECT 1 FROM credit c
+                                        WHERE c.subject_kind = m.kind AND c.subject_id = m.id
+                                          AND c.artist = a.pill_id AND c.role <> 'side')
+                            OR (m.kind = 'album' AND EXISTS (
+                                  SELECT 1 FROM release rl
+                                    JOIN track t ON t.release = rl.id
+                                    JOIN performance_recording pr ON pr.recording = t.recording
+                                    JOIN credit c ON c.subject_kind = 'performance' AND c.subject_id = pr.performance
+                                   WHERE rl.album = m.id AND c.artist = a.pill_id AND c.role <> 'side'))) AS main
                    FROM m JOIN about a ON a.result_kind = m.kind AND a.result_id = m.id
                    JOIN hit h ON h.kind = a.pill_kind AND h.id = a.pill_id
                   GROUP BY a.pill_kind, a.pill_id
-                  ORDER BY n DESC, name"
+                  ORDER BY main DESC, n DESC, name"
             );
             params.push(project::fts_query(&folded[split..]));
             let remaining_text = text[..words[split].0].trim_end_matches(|c: char| !c.is_alphanumeric()).to_string();

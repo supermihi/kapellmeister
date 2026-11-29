@@ -8,5 +8,15 @@
   "begin": "1930-02-23",
   "end": "2007-10-30",
   "ended": true,
-  "aliases": []
+  "aliases": [],
+  "relationships": [
+    {
+      "type": "member of band",
+      "direction": "forward",
+      "target_type": "artist",
+      "target": "f1d96fdb-cf71-4a9c-880a-75aa60dc86da",
+      "attributes": [],
+      "ended": false
+    }
+  ]
 }

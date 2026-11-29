@@ -9,5 +9,138 @@
   "begin": "1935-04-22",
   "end": "1969-01-04",
   "ended": true,
-  "aliases": []
+  "aliases": [],
+  "relationships": [
+    {
+      "type": "member of band",
+      "direction": "forward",
+      "target_type": "artist",
+      "target": "03606dee-b333-48fe-b9af-d671c837d40f",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "member of band",
+      "direction": "forward",
+      "target_type": "artist",
+      "target": "2c0f3197-b906-4d44-98d2-99d20db45506",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "member of band",
+      "direction": "forward",
+      "target_type": "artist",
+      "target": "607d7275-2b92-49e5-a7ee-32f9cc29b076",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "member of band",
+      "direction": "forward",
+      "target_type": "artist",
+      "target": "8218b061-2d51-4375-affd-2e272083d12a",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "member of band",
+      "direction": "forward",
+      "target_type": "artist",
+      "target": "9248942d-0d1f-4885-8f42-759755061080",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "member of band",
+      "direction": "forward",
+      "target_type": "artist",
+      "target": "9d0dadd8-bd09-4a16-97d2-dab5bd3ce61c",
+      "attributes": [
+        {
+          "name": "eponymous"
+        },
+        {
+          "name": "original"
+        }
+      ],
+      "ended": false
+    },
+    {
+      "type": "member of band",
+      "direction": "forward",
+      "target_type": "artist",
+      "target": "9fb7dbc9-76cf-412d-91cf-79ae97d8ace2",
+      "attributes": [
+        {
+          "name": "double bass"
+        }
+      ],
+      "ended": false
+    },
+    {
+      "type": "member of band",
+      "direction": "forward",
+      "target_type": "artist",
+      "target": "a43270af-bc4a-4552-847e-617b11f38d7b",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "member of band",
+      "direction": "forward",
+      "target_type": "artist",
+      "target": "b2c51717-f8f8-49f4-aac2-7b84f5899618",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "member of band",
+      "direction": "forward",
+      "target_type": "artist",
+      "target": "d0bbc1e1-4324-41b2-8e64-99dedf1e34a7",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "member of band",
+      "direction": "forward",
+      "target_type": "artist",
+      "target": "eca1dddb-0083-46c7-9b07-a63d29af1028",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "member of band",
+      "direction": "forward",
+      "target_type": "artist",
+      "target": "f137837b-fa55-48d1-8c85-f13961b3ac77",
+      "attributes": [
+        {
+          "name": "double bass"
+        }
+      ],
+      "begin": "1955",
+      "end": "1963",
+      "ended": true
+    },
+    {
+      "type": "member of band",
+      "direction": "forward",
+      "target_type": "artist",
+      "target": "fd0e891f-7bcd-4fcd-8d11-29c712d23539",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "member of band",
+      "direction": "forward",
+      "target_type": "artist",
+      "target": "fe7245e7-d734-4ca1-8e26-691883f58201",
+      "attributes": [],
+      "begin": "1955",
+      "end": "1963",
+      "ended": true
+    }
+  ]
 }

@@ -8,5 +8,20 @@
   "begin": "1942-06-16",
   "end": "1973-11-26",
   "ended": true,
-  "aliases": []
+  "aliases": [],
+  "relationships": [
+    {
+      "type": "member of band",
+      "direction": "forward",
+      "target_type": "artist",
+      "target": "c7cf4584-bfb1-4cf5-be41-aef384310bbb",
+      "attributes": [
+        {
+          "name": "bass"
+        }
+      ],
+      "begin": "1963-12",
+      "ended": true
+    }
+  ]
 }

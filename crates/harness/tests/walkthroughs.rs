@@ -9,7 +9,7 @@
 use std::sync::OnceLock;
 
 use kapellmeister_api::client::Client;
-use kapellmeister_api::{PerformanceRow, Pill, Query, ResultType, Row, Suggestion};
+use kapellmeister_api::{PerformanceRow, Pill, Query, ResultType, Role, Row, Suggestion};
 
 const RACHMANINOV: &str = "44b16e44-da77-4580-b851-0d765904573e";
 const RACH_PC3: &str = "21b5596b-5b70-320c-bf3f-c7285f770783";
@@ -23,6 +23,11 @@ const CHOPIN_PC1: &str = "5f7ded0a-9869-38e5-a9fd-8612919f1a94";
 const ARGERICH: &str = "3bb8b89e-5700-4d7a-aa0b-d48f8706831d";
 const RACH_PRELUDES_OP23: &str = "820e42e0-a3ea-4d23-981b-16e20ccd87e9";
 const RACH_PRELUDES_OP32: &str = "b1fc68bd-e444-40d7-b019-5623cce498dd";
+const HARRISON: &str = "42a8f507-8412-4611-854f-926571049fa0";
+const LENNON: &str = "4d5447d7-c61c-4120-ba1b-d7f471d385b9";
+const NORMAN_JONES: &str = "17ee462b-d251-40f6-96dd-8605114e851a";
+const MILES_DAVIS: &str = "561d854a-6a28-4aa7-8c99-323e6ce46c2a";
+const COLTRANE: &str = "b625448e-bf4a-41c3-a421-72ad46cdb831";
 /// Release group "Rachmaninoff 3 / Tchaikovsky 1" (Argerich, Philips).
 const PHILIPS_ALBUM: &str = "a298c867-56c2-30d3-a7d8-3957db844a38";
 
@@ -302,6 +307,62 @@ fn pop_alb_expanding_abbey_road_shows_its_tracks() {
         .expect("Abbey Road row");
     let x = e.album(&abbey.id).unwrap();
     assert_eq!(x.tracks.len(), 17, "{x:#?}");
+}
+
+// --- Main and side performers (D32) ------------------------------------------
+
+/// The performance row whose work (or recording name) is `name`, found by
+/// typing it.
+fn performance_named(name: &str) -> PerformanceRow {
+    let rows = performances(client().results(&typed(&query(&[ResultType::Performance], &[]), name)).unwrap());
+    rows.into_iter().find(|r| r.work == name).unwrap_or_else(|| panic!("no performance {name}"))
+}
+
+fn roles_of(row: &PerformanceRow, artist: &str) -> Vec<Role> {
+    row.credits.iter().filter(|c| c.artist.id == artist).map(|c| c.role).collect()
+}
+
+#[test]
+fn band_members_are_folded_into_the_credited_band() {
+    let row = performance_named("Yellow Submarine");
+    assert_eq!(row.performers().first().map(|a| a.id.as_str()), Some(BEATLES), "{row:#?}");
+    assert!(roles_of(&row, HARRISON).is_empty(), "Harrison plays as a Beatle, not individually: {row:#?}");
+}
+
+#[test]
+fn session_players_are_side_performers() {
+    let row = performance_named("Eleanor Rigby");
+    assert_eq!(roles_of(&row, NORMAN_JONES), [Role::Side], "{row:#?}");
+    assert!(row.side_performers().iter().any(|a| a.id == NORMAN_JONES));
+    assert!(row.performers().iter().all(|a| a.id != NORMAN_JONES));
+}
+
+#[test]
+fn jazz_sidemen_stay_searchable_as_side_performers() {
+    let row = performance_named("So What");
+    assert_eq!(row.performers().first().map(|a| a.id.as_str()), Some(MILES_DAVIS), "{row:#?}");
+    assert_eq!(roles_of(&row, COLTRANE), [Role::Side], "{row:#?}");
+    let rows = performances(client().results(&query(&[ResultType::Performance], &[artist(COLTRANE)])).unwrap());
+    assert!(rows.iter().any(|r| r.id == row.id), "a side performer is still a pill: {rows:#?}");
+}
+
+#[test]
+fn classical_main_performers_in_credit_order() {
+    let rows = performances(
+        client().results(&query(&[ResultType::Performance], &[work(RACH_PC3), artist(ARGERICH)])).unwrap(),
+    );
+    let [row] = rows.as_slice() else { panic!("one Argerich Rach 3: {rows:#?}") };
+    let performers = row.performers();
+    assert_eq!(performers.first().map(|a| a.id.as_str()), Some(ARGERICH), "{row:#?}");
+    assert!(performers.iter().any(|a| a.name.contains("Chailly")), "{row:#?}");
+    assert!(row.side_performers().is_empty(), "{row:#?}");
+}
+
+#[test]
+fn side_only_matches_rank_below_main_credits() {
+    let s = suggested(&client(), &query(&[], &[]), "jo");
+    let pos = |id: &str| s.iter().position(|p| *p == artist(id)).unwrap_or_else(|| panic!("{id} suggested: {s:?}"));
+    assert!(pos(LENNON) < pos(COLTRANE), "{s:?}");
 }
 
 // --- ALIAS ------------------------------------------------------------------

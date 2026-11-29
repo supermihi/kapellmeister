@@ -8,5 +8,15 @@
   "begin": "1928-02-22",
   "end": "2017-08-18",
   "ended": true,
-  "aliases": []
+  "aliases": [],
+  "relationships": [
+    {
+      "type": "member of band",
+      "direction": "forward",
+      "target_type": "artist",
+      "target": "fa250809-838f-4ab0-9ea9-fece3f8065f5",
+      "attributes": [],
+      "ended": false
+    }
+  ]
 }

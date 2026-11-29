@@ -74,6 +74,19 @@ pub struct Artist {
     pub kind: Option<String>,
     #[serde(default)]
     pub aliases: Vec<Alias>,
+    /// Only `member of band`, as a member (D32).
+    #[serde(default)]
+    pub relationships: Vec<Rel>,
+}
+
+impl Artist {
+    /// The groups this artist is (or was) a member of.
+    pub fn groups(&self) -> impl Iterator<Item = &str> {
+        self.relationships
+            .iter()
+            .filter(|r| r.kind == "member of band" && r.direction.as_deref() == Some("forward"))
+            .map(|r| r.target.as_str())
+    }
 }
 
 #[derive(Debug, Clone, Deserialize)]

@@ -9,5 +9,27 @@
   "begin": "1929-06-13",
   "end": "1989-03-19",
   "ended": true,
-  "aliases": []
+  "aliases": [],
+  "relationships": [
+    {
+      "type": "member of band",
+      "direction": "forward",
+      "target_type": "artist",
+      "target": "426cf24d-6d8a-4a93-bc48-9992b8786b70",
+      "attributes": [
+        {
+          "name": "French horn"
+        }
+      ],
+      "ended": true
+    },
+    {
+      "type": "member of band",
+      "direction": "forward",
+      "target_type": "artist",
+      "target": "5610302e-bfd9-421c-80e2-03d790a0f5e5",
+      "attributes": [],
+      "ended": false
+    }
+  ]
 }

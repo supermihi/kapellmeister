@@ -23,5 +23,39 @@
       "type": "Search hint",
       "ended": false
     }
+  ],
+  "relationships": [
+    {
+      "type": "member of band",
+      "direction": "forward",
+      "target_type": "artist",
+      "target": "23922271-fe9a-4ad9-bf2a-d68c32982774",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "member of band",
+      "direction": "forward",
+      "target_type": "artist",
+      "target": "a40f7bd3-7e3f-417f-90fb-5198145e3b47",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "member of band",
+      "direction": "forward",
+      "target_type": "artist",
+      "target": "a7ce7790-8e49-4f60-bbc0-a9aa6779354f",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "member of band",
+      "direction": "forward",
+      "target_type": "artist",
+      "target": "c8a5c8b4-be76-402c-9dc5-f82934fd31d2",
+      "attributes": [],
+      "ended": false
+    }
   ]
 }

@@ -9,5 +9,23 @@
   "begin": "1928-03-29",
   "end": "2007-06-22",
   "ended": true,
-  "aliases": []
+  "aliases": [],
+  "relationships": [
+    {
+      "type": "member of band",
+      "direction": "forward",
+      "target_type": "artist",
+      "target": "88f8221d-8713-4070-b417-e33afe434485",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "member of band",
+      "direction": "forward",
+      "target_type": "artist",
+      "target": "bc6cebc8-6e51-464e-8589-6ae1c498f5d9",
+      "attributes": [],
+      "ended": false
+    }
+  ]
 }

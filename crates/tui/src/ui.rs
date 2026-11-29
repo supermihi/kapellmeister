@@ -167,8 +167,12 @@ fn row_line(row: &Row, expanded: bool, pills: &[Pill]) -> Line<'static> {
             }
             s.push(Span::styled(p.work.clone(), Style::new().bold()));
             let performers = without_pills(p.performers(), pills);
+            let side = without_pills(p.side_performers(), pills).len();
             if !performers.is_empty() {
                 s.extend([sep(), Span::raw(names(&performers, " / "))]);
+            }
+            if side > 0 {
+                s.push(dim(format!(" +{side}")));
             }
             s.extend([sep(), dim(year(p.year))]);
             if let Some(l) = p.length_ms {
@@ -205,6 +209,10 @@ fn expansion_lines(e: &Expansion) -> Vec<Line<'static>> {
     let len = |ms: Option<i64>| ms.map_or(String::new(), duration);
     match e {
         Expansion::Performance(p) => {
+            let side = p.summary.side_performers();
+            if !side.is_empty() {
+                out.push(Line::from(vec![Span::raw("      "), dim("with "), Span::raw(names(&side, ", "))]));
+            }
             for r in &p.recordings {
                 out.push(Line::from(vec![Span::raw("        "), Span::raw(r.title.clone()), Span::raw("  "), dim(len(r.length_ms))]));
             }

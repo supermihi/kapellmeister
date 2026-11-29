@@ -23,5 +23,16 @@
       "type": "Legal name",
       "ended": false
     }
+  ],
+  "relationships": [
+    {
+      "type": "member of band",
+      "direction": "forward",
+      "target_type": "artist",
+      "target": "3717a82b-fc1d-4020-8e90-807b3dd29d13",
+      "source_credit": "Christopher Thomas",
+      "attributes": [],
+      "ended": false
+    }
   ]
 }

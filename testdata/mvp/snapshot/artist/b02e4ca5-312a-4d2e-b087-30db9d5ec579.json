@@ -35,5 +35,47 @@
       "type": "Search hint",
       "ended": false
     }
+  ],
+  "relationships": [
+    {
+      "type": "member of band",
+      "direction": "forward",
+      "target_type": "artist",
+      "target": "444d4dbc-cf85-4f1c-9932-9f3dc6ef59e2",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "member of band",
+      "direction": "forward",
+      "target_type": "artist",
+      "target": "bf0f7e29-dfe1-416c-b5c6-f9ebc19ea810",
+      "attributes": [
+        {
+          "name": "guitar"
+        },
+        {
+          "name": "lead vocals"
+        },
+        {
+          "name": "original"
+        }
+      ],
+      "begin": "1958",
+      "end": "2003",
+      "ended": true
+    },
+    {
+      "type": "member of band",
+      "direction": "forward",
+      "target_type": "artist",
+      "target": "ddad6df1-c069-41b1-8733-91df6e763a40",
+      "attributes": [
+        {
+          "name": "lead vocals"
+        }
+      ],
+      "ended": false
+    }
   ]
 }

@@ -133,5 +133,153 @@
       "primary": false,
       "ended": false
     }
+  ],
+  "relationships": [
+    {
+      "type": "member of band",
+      "direction": "forward",
+      "target_type": "artist",
+      "target": "0663c2de-16ec-4637-a759-2c31c553c554",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "member of band",
+      "direction": "forward",
+      "target_type": "artist",
+      "target": "1400bb71-35c3-4610-9818-eeba54665cd7",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "member of band",
+      "direction": "forward",
+      "target_type": "artist",
+      "target": "23466b9d-f57a-4e73-906f-c11dca8b3723",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "member of band",
+      "direction": "forward",
+      "target_type": "artist",
+      "target": "74c2a2c5-5337-4e98-ab16-1f6463b77478",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "member of band",
+      "direction": "forward",
+      "target_type": "artist",
+      "target": "9fcc463b-7cfc-4ea4-a65e-bab77fc78e9a",
+      "attributes": [
+        {
+          "name": "guitar"
+        }
+      ],
+      "begin": "1957",
+      "end": "1960",
+      "ended": true
+    },
+    {
+      "type": "member of band",
+      "direction": "forward",
+      "target_type": "artist",
+      "target": "b06f5860-ce8f-4d8f-92ee-6c6f165ef8ef",
+      "attributes": [
+        {
+          "name": "lead vocals"
+        }
+      ],
+      "begin": "1960-01",
+      "end": "1960-08",
+      "ended": true
+    },
+    {
+      "type": "member of band",
+      "direction": "forward",
+      "target_type": "artist",
+      "target": "b06f5860-ce8f-4d8f-92ee-6c6f165ef8ef",
+      "attributes": [
+        {
+          "name": "guitar"
+        }
+      ],
+      "begin": "1960-01",
+      "end": "1960-08",
+      "ended": true
+    },
+    {
+      "type": "member of band",
+      "direction": "forward",
+      "target_type": "artist",
+      "target": "b10bbbfc-cf9e-42e0-be17-e2c3e1d2600d",
+      "attributes": [
+        {
+          "name": "bass guitar"
+        },
+        {
+          "name": "lead vocals"
+        },
+        {
+          "name": "original"
+        }
+      ],
+      "begin": "1960",
+      "end": "1970-04-10",
+      "ended": true
+    },
+    {
+      "type": "member of band",
+      "direction": "forward",
+      "target_type": "artist",
+      "target": "b9a9487b-abf6-4a95-a8fd-238cc093e99b",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "member of band",
+      "direction": "forward",
+      "target_type": "artist",
+      "target": "bb85b2d0-7c62-4389-8564-5eeadacd09bb",
+      "attributes": [],
+      "begin": "1961",
+      "end": "1962",
+      "ended": true
+    },
+    {
+      "type": "member of band",
+      "direction": "forward",
+      "target_type": "artist",
+      "target": "d922d727-240a-4432-9a88-05a7cf9bc403",
+      "attributes": [
+        {
+          "name": "original"
+        }
+      ],
+      "begin": "1971",
+      "end": "1981",
+      "ended": true
+    },
+    {
+      "type": "member of band",
+      "direction": "forward",
+      "target_type": "artist",
+      "target": "dce02d78-ec77-416a-ac25-50dfc045fc7c",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "member of band",
+      "direction": "forward",
+      "target_type": "artist",
+      "target": "e517e974-533e-43da-a75e-433ac8319c23",
+      "attributes": [
+        {
+          "name": "original"
+        }
+      ],
+      "ended": false
+    }
   ]
 }

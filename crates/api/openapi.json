@@ -505,7 +505,7 @@
             "items": {
               "$ref": "#/components/schemas/Credit"
             },
-            "description": "Everyone the performance credits (D13, D15), composers included; the\nclient chooses whom to show."
+            "description": "Everyone the performance credits (D13, D15), composers included, in\ndisplay order (D32): main performers in artist-credit order, then side\nperformers, then composers and lyricists. The client chooses whom to\nshow."
           },
           "id": {
             "type": "string"
@@ -625,6 +625,7 @@
           "ensemble",
           "soloist",
           "performer",
+          "side",
           "credited"
         ]
       },

@@ -6,5 +6,6 @@
   "gender": "Male",
   "area": "United Kingdom",
   "ended": false,
-  "aliases": []
+  "aliases": [],
+  "relationships": []
 }

@@ -8,5 +8,19 @@
   "begin": "1860-07-17",
   "end": "1939",
   "ended": true,
-  "aliases": []
+  "aliases": [],
+  "relationships": [
+    {
+      "type": "member of band",
+      "direction": "forward",
+      "target_type": "artist",
+      "target": "974ece80-c031-4dbd-9b2a-bbe7f95281e3",
+      "attributes": [
+        {
+          "name": "viola"
+        }
+      ],
+      "ended": true
+    }
+  ]
 }

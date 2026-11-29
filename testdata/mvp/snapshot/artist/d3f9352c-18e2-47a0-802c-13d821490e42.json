@@ -8,5 +8,73 @@
   "begin": "1931-12-02",
   "end": "1971-04-12",
   "ended": true,
-  "aliases": []
+  "aliases": [],
+  "relationships": [
+    {
+      "type": "member of band",
+      "direction": "forward",
+      "target_type": "artist",
+      "target": "00eccbbe-6444-43b5-b3f1-505eee6f13ec",
+      "attributes": [
+        {
+          "name": "piano"
+        }
+      ],
+      "ended": false
+    },
+    {
+      "type": "member of band",
+      "direction": "forward",
+      "target_type": "artist",
+      "target": "34c81ce1-c05e-4dd3-a865-1e09f0aa456a",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "member of band",
+      "direction": "forward",
+      "target_type": "artist",
+      "target": "7ef9b12c-c68d-41c1-9f42-d6d98358b3d7",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "member of band",
+      "direction": "forward",
+      "target_type": "artist",
+      "target": "8218b061-2d51-4375-affd-2e272083d12a",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "member of band",
+      "direction": "forward",
+      "target_type": "artist",
+      "target": "d0bbc1e1-4324-41b2-8e64-99dedf1e34a7",
+      "attributes": [],
+      "ended": false
+    },
+    {
+      "type": "member of band",
+      "direction": "forward",
+      "target_type": "artist",
+      "target": "f137837b-fa55-48d1-8c85-f13961b3ac77",
+      "attributes": [
+        {
+          "name": "piano"
+        }
+      ],
+      "begin": "1959-01",
+      "end": "1963-03",
+      "ended": true
+    },
+    {
+      "type": "member of band",
+      "direction": "forward",
+      "target_type": "artist",
+      "target": "fd0e891f-7bcd-4fcd-8d11-29c712d23539",
+      "attributes": [],
+      "ended": false
+    }
+  ]
 }

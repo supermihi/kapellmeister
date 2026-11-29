@@ -15,5 +15,27 @@
       "primary": false,
       "ended": false
     }
+  ],
+  "relationships": [
+    {
+      "type": "member of band",
+      "direction": "forward",
+      "target_type": "artist",
+      "target": "2f9d2129-ed94-4b38-b546-e2185467c2c8",
+      "attributes": [
+        {
+          "name": "trumpet"
+        }
+      ],
+      "ended": true
+    },
+    {
+      "type": "member of band",
+      "direction": "forward",
+      "target_type": "artist",
+      "target": "5b820e7a-7cb1-4d85-b495-f65158897d3a",
+      "attributes": [],
+      "ended": true
+    }
   ]
 }
