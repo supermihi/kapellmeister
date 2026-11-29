@@ -110,5 +110,17 @@ A *row* is not a data-model entity: it is the summary of one result (performance
 **Why:** both planned clients (D24) need the API, so it is the one increment that is not throwaway for either. The first draft had `POST /api/expand {row_id}`, mirroring the engine's `expand`: that put a UI concept (row, expander) into the API, guessed the entity kind from a bare id, and forced performance recordings and album tracks into one type with kind-specific optional fields. An entity's contents do not depend on the query, so they are a resource (GET, cacheable); queries stay POST because pills nest. mvp.md's "lightweight client library for acceptance tests" is the `client` feature.
 
 ### D24 — UI roadmap: a TUI and a web frontend, both over HTTP (revises D19 and mvp.md's "Graphical UI" exclusion)
-Mid-term there are two clients, both talking only to the HTTP API (D23): (1) a keyboard-driven TUI (`km tui`, ratatui + the blocking API client; mouse support optional), connecting to `--server <url>` or, without it, starting an in-process server on a random localhost port — still real HTTP; (2) a full frontend project (TypeScript, a modern framework, build setup) using types generated from `kapellmeister-api`. Order: API → TUI → web. No throwaway UI code: everything built must evolve into one of these two. `km repl` stays as an in-process developer tool. Keyboard model for the TUI (to be confirmed when built): typing shows live suggestions, ↑/↓ + Enter picks one into a pill, Backspace in an empty field drops the last pill, Tab/↓ moves into the result list, →/Enter expands, ← collapses, Esc returns to the search field.
+Mid-term there are two clients, both talking only to the HTTP API (D23): (1) a keyboard-driven TUI (ratatui + the blocking API client; mouse support optional); (2) a full frontend project (TypeScript, a modern framework, build setup) using types generated from `kapellmeister-api`. Order: API → TUI → web. No throwaway UI code: everything built must evolve into one of these two. `km repl` stays as an in-process developer tool.
+
+**TUI crate and process model (approved):** own crate `crates/tui` (`kapellmeister-tui`), binary `km-tui` — not a `km` subcommand, since `kapellmeister` would then depend on the TUI crate while the TUI needs `serve::spawn` from it (cycle). `km-tui --server <url>` connects to a running `km serve`; without it, `km-tui --db <path>` (or `KM_DB`) starts an in-process server via `serve::spawn` on a random localhost port — still real HTTP. The dependency on `kapellmeister` is for that spawn only: all data goes through `kapellmeister_api::client::Client`, never `Engine`. A harness entry (e.g. `cargo harness tui`, against the instance database) to be added with it.
+
+**TUI keyboard model (approved):** the search field has focus at start.
+- Typing shows live suggestions (consistent with the pills, D15); ↑/↓ moves through them, Enter picks one into a pill and clears the text.
+- Backspace in an empty search field drops the last pill.
+- Tab or ↓ (when no suggestion list is open) moves focus into the result list; ↑/↓ moves between rows.
+- → or Enter expands a row in place (GET its entity, D23), ← collapses it. Work rows are not expandable yet.
+- `p` triggers the play action (stub) on the row.
+- Esc returns focus to the search field.
+- The result list updates live as pills change.
+
 **Why:** the user wants a realistic feel of the later app now. The TUI comes first because it is cheaper, stays in Rust, exercises the API with a real client before committing to type generation, and defers the framework choice until the API has settled. A web UI was estimated as less work only when mouse support was required in the TUI.

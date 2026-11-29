@@ -21,7 +21,7 @@ Rewritten at the end of every iteration. A fresh session starts here (after AGEN
 - `cargo harness km -- serve`, then e.g. `curl -s localhost:7878/api/suggest -H 'content-type: application/json' -d '{"query":{"result_types":["performance"]},"text":"rachma"}' | jq`
 
 ## Next increment
-Planned (D24): the TUI, `km tui` — ratatui, keyboard-driven, talking to the API through `kapellmeister_api::client::Client`; `--server <url>` or an in-process server via `serve::spawn` on port 0. Confirm the keyboard model in D24 and the crate placement (own crate vs. module in `kapellmeister`) with the user first. After that: the web frontend project (framework choice open). Other candidates: the remaining walkthroughs (WP-ONE, WP-ARTIST, WORKS-COMPOSER, BOX-ALBUM, POP-SNG are TODO in mvp.md).
+The TUI, as specified and approved in D24: crate `crates/tui`, binary `km-tui`, ratatui, keyboard model as listed there, data only through `kapellmeister_api::client::Client`; `--server <url>` or an in-process server via `serve::spawn` on port 0. Open details to settle while building (escalate if they touch D24): layout (where pills, suggestions, results and expansions sit), how free text not turned into a pill becomes the term, result-type switch key. After that: the web frontend project (framework choice open). Other candidates: the remaining walkthroughs (WP-ONE, WP-ARTIST, WORKS-COMPOSER, BOX-ALBUM, POP-SNG are TODO in mvp.md).
 
 ## Known limitations / observations
 - Excerpts are performances of the root work: a single Chopin étude row is titled "Études, Op. 10". Coverage / excerpt display is not modelled yet.
