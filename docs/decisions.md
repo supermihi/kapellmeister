@@ -95,3 +95,8 @@ The row expander of a performance lists each of its recordings once, however man
 ### D21 — Part names relative to an ancestor are derived in projection (supersedes the title rule of D20)
 `work_closure.relative_name` holds, per (ancestor, descendant), the descendant's display name without a leading name of the ancestor (any of its names — display, MB, configured-language aliases — case-insensitive, longest first, only at a word boundary, never to nothing; otherwise the display name unchanged). NULL for the work itself. Nested parts keep the intermediate level: under the concerto a variation would read "II. Tema con variazioni: Variazione I". The expander reads `relative_name` under the performance's root work; recordings without a work show their recording name.
 **Why:** what a movement is called within its work is a property of the work hierarchy, not of a client; one derivation for REPL, tests and the later HTTP API. Note: the snapshot holds only linked works and their ancestors (D5), so the mvp instance has no nesting below movements to show it.
+
+### D22 — `km repl`: a bare number refers to the list printed last
+Amends D19. A bare `<n>` picks suggestion n if a suggestion list was printed last, otherwise expands result row n. Listing results discards pending suggestions, so a stale suggestion list can no longer be picked from. Expanding a work row errors ("not implemented yet"): mvp.md does not define a work-row expander.
+**Why:** after `term 30` the user typed `3` against the result list and got "no suggestion 3"; numbers should mean what is on screen.
+

@@ -12,7 +12,7 @@ Rewritten at the end of every iteration. A fresh session starts here (after AGEN
 - `cargo test -p harness`: all WP-ALL, POP-ALB and ALIAS walkthrough tests pass (11), plus 4 ALIAS walkthrough tests.
 
 **Try it**
-- `cargo harness km -- repl` — interactive session (D19): type `rachma`, `1`, `concerto`, `1`, `e 2`; `help` lists commands
+- `cargo harness km -- repl` — interactive session (D19): type `rachma`, `1`, `concerto`, `1`, `e 2`; `help` lists commands; a bare number acts on the last list (pick a suggestion / expand a row, D22)
 - `cargo harness km -- suggest --type performance rachma`
 - `cargo harness km -- results --type performance --pill artist:44b16e44-da77-4580-b851-0d765904573e --pill work:21b5596b-5b70-320c-bf3f-c7285f770783`
 - `cargo harness km -- expand <performance id from the row>`
@@ -26,6 +26,8 @@ For the user to name. Candidates: write the remaining walkthroughs (WP-ONE, WP-A
 - Work display names follow D8, so with `de, en` the Rach 3 row reads "Konzert für Klavier und Orchester Nr. 3 D-Moll, Op. 30".
 - Name matching (D17) is word-prefix and diacritic-insensitive, but not typo-tolerant; `oe` for `ö` only works where MB has such an alias.
 - Album expansion shows the earliest owned product only (D10).
+- Work rows cannot be expanded yet (`e <n>` on one errors); what a work expander shows is undefined in mvp.md.
+- After schema changes, `cargo harness rebuild` is needed: a stale `km.sqlite` fails with SQL errors such as `no such column`.
 - Pre-existing: 3 clippy `collapsible_if` warnings in `fetch.rs`; the repo is not `cargo fmt`-clean (no rustfmt.toml), so nothing has been reformatted.
 
 ## Known facts worth remembering
