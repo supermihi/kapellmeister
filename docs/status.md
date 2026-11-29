@@ -2,7 +2,7 @@
 
 Rewritten at the end of every iteration. A fresh session starts here (after AGENTS.md).
 
-## Current state: TUI done (2026-11-29)
+## Current state: TUI done, README, run commands simplified (2026-11-29)
 
 **Works**
 - Data model D10–D16 implemented as a projection (`crates/kapellmeister/src/project.rs`, schema in `schema.sql`, typed snapshot view in `mb.rs`). Layers: source (artist, work, album = release group, release, track, recording), derived (work closure, performance, credit), query bridge (`about`).
@@ -10,22 +10,24 @@ Rewritten at the end of every iteration. A fresh session starts here (after AGEN
 - Query engine (`query.rs`): `suggest` and `results` for performance / album / work rows over `about`, `performance(id)` / `album(id)` for an entity's contents (the row expander); free-text `--term` is a naive substring filter on the row text.
 - Name search: FTS5 index, word prefixes, case/diacritic-insensitive (D17).
 - HTTP API (D23): `km serve` (`crates/kapellmeister/src/serve.rs`), `POST /api/{suggest,results}` with JSON bodies carrying the full query, `GET /api/performances/{id}` and `/api/albums/{id}`. Wire types + blocking client in the new crate `crates/api` (`kapellmeister-api`), re-exported by `query.rs`.
-- TUI (D24, D25): `km-tui` in `crates/tui` (`kapellmeister-tui`), ratatui 0.30; `app.rs` holds state and the keyboard model, `ui.rs` draws. Data only through the API client: `--server <url>`, or `--db` / `KM_DB` with an in-process server on a random port. `cargo harness tui` runs it on the instance database.
+- TUI (D24, D25): `km-tui` in `crates/tui` (`kapellmeister-tui`), ratatui 0.30; `app.rs` holds state and the keyboard model, `ui.rs` draws. Data only through the API client: `--server <url>`, or `--db` / `KM_DB` with an in-process server on a random port. `cargo tui` runs it on the instance database.
+- Running (D26): top-level `README.md`; cargo aliases `cargo km` / `cargo tui` run the binaries from source, the database from `--db` or `KM_DB` (`.envrc` → mvp instance, overrides in untracked `.envrc.local`). `cargo harness` is fetch/rebuild only.
 - `cargo test -p harness`: 11 walkthrough tests (WP-ALL, POP-ALB, ALIAS) in `tests/walkthroughs.rs`, 5 API tests in `tests/api.rs`, 3 TUI tests in `tests/tui.rs` (key events → `TestBackend` screen).
 
-**Try it**
-- `cargo harness tui` — Ctrl-T to `performance`, type `rachma`, Enter, `concerto`, ↓ to No. 3, Enter, Tab, → on the Argerich row, `p`; Esc back to the search field, Backspace drops a pill
-- `cargo harness km -- repl` — interactive session (D19): type `rachma`, `1`, `concerto`, `1`, `e 2`; `help` lists commands; a bare number acts on the last list (pick a suggestion / expand a row, D22)
-- `cargo harness km -- suggest --type performance rachma`
-- `cargo harness km -- results --type performance --pill artist:44b16e44-da77-4580-b851-0d765904573e --pill work:21b5596b-5b70-320c-bf3f-c7285f770783`
-- `cargo harness km -- performance <id from the row>`, `cargo harness km -- album <id>`
-- `cargo harness km -- results --type album --pill artist:b10bbbfc-cf9e-42e0-be17-e2c3e1d2600d`
-- `cargo harness km -- serve`, then e.g. `curl -s localhost:7878/api/suggest -H 'content-type: application/json' -d '{"query":{"result_types":["performance"]},"text":"rachma"}' | jq`
+**Try it** (after `cargo harness rebuild`, with direnv loaded or `KM_DB` set)
+- `cargo tui` — Ctrl-T to `performance`, type `rachma`, Enter, `concerto`, ↓ to No. 3, Enter, Tab, → on the Argerich row, `p`; Esc back to the search field, Backspace drops a pill
+- `cargo km repl` — interactive session (D19): type `rachma`, `1`, `concerto`, `1`, `e 2`; `help` lists commands; a bare number acts on the last list (pick a suggestion / expand a row, D22)
+- `cargo km suggest --type performance rachma`
+- `cargo km results --type performance --pill artist:44b16e44-da77-4580-b851-0d765904573e --pill work:21b5596b-5b70-320c-bf3f-c7285f770783`
+- `cargo km performance <id from the row>`, `cargo km album <id>`
+- `cargo km results --type album --pill artist:b10bbbfc-cf9e-42e0-be17-e2c3e1d2600d`
+- `cargo km serve`, then e.g. `curl -s localhost:7878/api/suggest -H 'content-type: application/json' -d '{"query":{"result_types":["performance"]},"text":"rachma"}' | jq`
 
 ## Next increment
 User testing of the TUI; adjust its layout and keys (D25) from that. Then the web frontend project (framework choice open, TypeScript types generated from `kapellmeister-api`, D24). Other candidates: the remaining walkthroughs (WP-ONE, WP-ARTIST, WORKS-COMPOSER, BOX-ALBUM, POP-SNG are TODO in mvp.md).
 
 ## Known limitations / observations
+- No default database: without `--db` / `KM_DB` both binaries error. A personal-collection default (e.g. an XDG data dir) comes with real ingestion (D26).
 - Excerpts are performances of the root work: a single Chopin étude row is titled "Études, Op. 10". Coverage / excerpt display is not modelled yet.
 - Work display names follow D8, so with `de, en` the Rach 3 row reads "Konzert für Klavier und Orchester Nr. 3 D-Moll, Op. 30".
 - Name matching (D17) is word-prefix and diacritic-insensitive, but not typo-tolerant; `oe` for `ö` only works where MB has such an alias.

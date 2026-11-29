@@ -3,13 +3,12 @@ name = "harness"
 version = "0.0.0"
 edition.workspace = true
 publish.workspace = true
-description = "Test-instance harness: fetch snapshots, rebuild databases, run km against them"
+description = "Test-instance harness: fetch snapshots, rebuild databases; walkthrough acceptance tests"
 
 [dependencies]
 anyhow.workspace = true
 clap.workspace = true
 kapellmeister = { path = "../kapellmeister" }
-kapellmeister-tui = { path = "../tui" }
 postgres.workspace = true
 serde.workspace = true
 serde_yaml.workspace = true
@@ -17,5 +16,6 @@ serde_yaml.workspace = true
 [dev-dependencies]
 ratatui.workspace = true
 kapellmeister-api = { path = "../api", features = ["client"] }
+kapellmeister-tui = { path = "../tui" }
 serde_json.workspace = true
 ureq.workspace = true

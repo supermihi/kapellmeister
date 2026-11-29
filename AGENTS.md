@@ -21,10 +21,13 @@ Local musicbrainz mirror lives in ../musicbrainz-docker. Do not start it yoursel
 
 ## Test instances and harness
 
-A test instance is `testdata/<name>/instance.yaml` (owned releases + settings) plus its committed MB `snapshot/`. `cargo harness` (default instance `mvp`):
+A test instance is `testdata/<name>/instance.yaml` (owned releases + settings) plus its committed MB `snapshot/`. `cargo harness` (default instance `mvp`, `--instance <name>` for another) is test-data tooling:
 
 - `cargo harness fetch` — re-fetch the snapshot from the MB mirror (only on purpose; diff the result)
 - `cargo harness rebuild` — rebuild `target/instances/<name>/km.sqlite` from the snapshot, from scratch
-- `cargo harness km -- <km args>` — run the CLI against that database, e.g. `cargo harness km -- suggest --type performance rachma`; `cargo harness km -- serve` serves the HTTP API on it
-- `cargo harness tui` — the TUI (`km-tui`) on that database, with an in-process server (`-- --server <url>` for a running `km serve`)
 - `cargo test -p harness` — the walkthroughs from docs/mvp.md as acceptance tests (assert only stable properties)
+
+The binaries run from source via cargo aliases; their database is `--db` or `KM_DB`, which `.envrc` points at the `mvp` instance (local overrides in the untracked `.envrc.local`):
+
+- `cargo km <km args>` — the CLI, e.g. `cargo km suggest --type performance rachma`; `cargo km serve` serves the HTTP API
+- `cargo tui` — the TUI (`km-tui`) with an in-process server (`cargo tui --server <url>` for a running `km serve`)

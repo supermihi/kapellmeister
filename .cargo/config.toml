@@ -1,3 +1,6 @@
 [alias]
-# cargo harness <fetch|rebuild|km> [--instance NAME] ...
+# Test-data tooling: cargo harness <fetch|rebuild> [--instance NAME] ...
 harness = "run -q -p harness --"
+# The binaries from source. The database comes from --db or KM_DB (.envrc).
+km = "run -q --bin km --"
+tui = "run -q --bin km-tui --"
