@@ -1,0 +1,18 @@
+[package]
+name = "kapellmeister-tui"
+version = "0.0.0"
+edition.workspace = true
+publish.workspace = true
+description = "Kapellmeister keyboard-driven terminal UI over the HTTP API"
+
+[[bin]]
+name = "km-tui"
+path = "src/bin/km-tui.rs"
+
+[dependencies]
+anyhow.workspace = true
+clap.workspace = true
+# For `serve::spawn` only (D24): all data goes through the API client.
+kapellmeister = { path = "../kapellmeister" }
+kapellmeister-api = { path = "../api", features = ["client"] }
+ratatui.workspace = true

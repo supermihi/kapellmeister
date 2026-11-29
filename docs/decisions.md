@@ -124,3 +124,14 @@ Mid-term there are two clients, both talking only to the HTTP API (D23): (1) a k
 - The result list updates live as pills change.
 
 **Why:** the user wants a realistic feel of the later app now. The TUI comes first because it is cheaper, stays in Rust, exercises the API with a real client before committing to type generation, and defers the framework choice until the API has settled. A web UI was estimated as less work only when mouse support was required in the TUI.
+
+### D25 — TUI: layout, free-text term, result-type switch (details of D24)
+`km-tui` / `cargo harness tui` (crate `crates/tui`: `app.rs` state and keyboard model, `ui.rs` drawing; ratatui 0.30 with crossterm). Settled while building, within D24:
+- **Layout**, top to bottom: the search field (bordered; pills as `artist`/`work`-tagged chips, then the typed text); the result-type switch (one line, `all performance album work`, current one highlighted); the result list (bordered, title "Results: n", plus the applied term); a footer with the keys of the focused area, or a one-line message (play stub, errors) until the next key. The suggestion list pops up over the result list right below the search field. Expanded rows show their contents indented below the row (▸/▾ marks expandable rows); only the selected row is highlighted, and only while the result list has focus.
+- **Free-text term:** the search field's text becomes the term when it is committed: focus leaves the field (Tab, or ↓ without a suggestion list), or Enter without a suggestion list. Typing alone only refreshes suggestions, so `rachma` does not empty the result list on the way to the pill. Picking a suggestion clears text and term; emptying the field (Backspace, Ctrl-U) drops the term. Suggestions ignore the term (it is the text being edited). The results title shows the applied term.
+- **Result-type switch:** Ctrl-T, in either focus, cycles all → performance → album → work → all. Single choice for now; mvp.md's multiple choice is not needed by any walkthrough.
+- **Further keys:** Esc in the search field closes the suggestion list; printable keys in the result list (other than `p`) and Backspace go to the search field; PgUp/PgDn/Home/End in the result list; Ctrl-C or Ctrl-Q quits.
+- Every request is synchronous on the UI thread (local server, no debouncing). Entity details are cached per row (kind + id); expanded rows and the selected row survive result refreshes. Pills cannot be given on the command line yet (no pill-name endpoint).
+- Acceptance tests `crates/harness/tests/tui.rs` drive `App::handle_key` and render to ratatui's `TestBackend` against an in-process server.
+**Why:** committing the term on leaving the field keeps the mvp.md rule "text not turned into a pill is a free-text term" without live substring filtering fighting the suggestion flow. A control-key switch works in both focuses without stealing printable keys from the search field.
+

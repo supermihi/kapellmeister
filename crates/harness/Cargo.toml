@@ -9,11 +9,13 @@ description = "Test-instance harness: fetch snapshots, rebuild databases, run km
 anyhow.workspace = true
 clap.workspace = true
 kapellmeister = { path = "../kapellmeister" }
+kapellmeister-tui = { path = "../tui" }
 postgres.workspace = true
 serde.workspace = true
 serde_yaml.workspace = true
 
 [dev-dependencies]
+ratatui.workspace = true
 kapellmeister-api = { path = "../api", features = ["client"] }
 serde_json.workspace = true
 ureq.workspace = true

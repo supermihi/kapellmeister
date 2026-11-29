@@ -1,6 +1,6 @@
 [workspace]
 resolver = "3"
-members = ["crates/api", "crates/kapellmeister", "crates/harness"]
+members = ["crates/api", "crates/kapellmeister", "crates/harness", "crates/tui"]
 # The `mb` inspection tool keeps its own target dir (see .envrc).
 exclude = ["tools/musicbrainz"]
 
@@ -13,6 +13,7 @@ anyhow = "1"
 axum = "0.8"
 clap = { version = "4", features = ["derive", "env"] }
 postgres = { version = "0.19", features = ["with-serde_json-1"] }
+ratatui = "0.30"
 rustyline = "17"
 rusqlite = { version = "0.37", features = ["bundled"] }
 serde = { version = "1", features = ["derive"] }

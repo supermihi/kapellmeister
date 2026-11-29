@@ -2,16 +2,17 @@
 //! types, shared by the server (`km serve`), its clients and tests.
 //!
 //! The API is stateless (docs/mvp.md §1): every request carries the whole
-//! selection state and gets complete results. Endpoints, all `POST` with a
-//! JSON body:
+//! selection state and gets complete results. Queries are `POST`ed with a
+//! JSON body, entities are `GET` by kind and id:
 //!
-//! | path           | body              | response          |
-//! |----------------|-------------------|-------------------|
-//! | `/api/suggest` | [`SuggestRequest`] | `[Suggestion]`   |
-//! | `/api/results` | [`Query`]          | `[Row]`          |
-//! | `/api/expand`  | [`ExpandRequest`]  | [`Expansion`]    |
+//! | endpoint                      | body               | response              |
+//! |-------------------------------|--------------------|-----------------------|
+//! | `POST /api/suggest`           | [`SuggestRequest`] | `[Suggestion]`        |
+//! | `POST /api/results`           | [`Query`]          | `[Row]`               |
+//! | `GET /api/performances/{id}`  |                    | [`PerformanceDetail`] |
+//! | `GET /api/albums/{id}`        |                    | [`AlbumDetail`]       |
 //!
-//! Errors carry an [`ErrorBody`]: 404 for an unknown row, 4xx for malformed
+//! Errors carry an [`ErrorBody`]: 404 for an unknown entity, 4xx for malformed
 //! requests, 500 otherwise.
 
 use std::fmt;

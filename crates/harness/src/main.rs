@@ -33,6 +33,12 @@ enum Command {
         #[arg(trailing_var_arg = true, allow_hyphen_values = true)]
         args: Vec<String>,
     },
+    /// Run the TUI (`km-tui`) on the instance's database, with an in-process
+    /// server; or against a running `km serve` with `-- --server <url>`.
+    Tui {
+        #[arg(trailing_var_arg = true, allow_hyphen_values = true)]
+        args: Vec<String>,
+    },
 }
 
 fn main() -> Result<()> {
@@ -62,14 +68,27 @@ fn main() -> Result<()> {
             );
         }
         Command::Km { args } => {
-            let db = instance.default_db();
-            if !db.exists() {
-                anyhow::bail!("{} missing: run `cargo harness rebuild` first", db.display());
-            }
+            let db = existing_db(&instance)?;
             let mut argv = vec!["km".to_string(), "--db".to_string(), db.display().to_string()];
             argv.extend(args);
             kapellmeister::cli::run(argv)?;
         }
+        Command::Tui { args } => {
+            let mut argv = vec!["km-tui".to_string()];
+            if !args.iter().any(|a| a == "--server" || a.starts_with("--server=")) {
+                argv.extend(["--db".to_string(), existing_db(&instance)?.display().to_string()]);
+            }
+            argv.extend(args);
+            kapellmeister_tui::run(argv)?;
+        }
     }
     Ok(())
+}
+
+fn existing_db(instance: &Instance) -> Result<PathBuf> {
+    let db = instance.default_db();
+    if !db.exists() {
+        anyhow::bail!("{} missing: run `cargo harness rebuild` first", db.display());
+    }
+    Ok(db)
 }
