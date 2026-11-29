@@ -21,13 +21,20 @@ Rewritten at the end of every iteration. A fresh session starts here (after AGEN
 - `cargo km results --text "rach 3 arge"`, `cargo km suggest "rach 3 arge"`, `cargo km suggest --type performance --pill artist:44b16e44-da77-4580-b851-0d765904573e "concerto 3"`
 
 ## Next increment
-**Pending on the user:** add a `de` alias containing "Klavierkonzert" to the Rach 3 (`21b5596b…`) in MB (MB has only "Konzert für Klavier und Orchester Nr. 3 D-Moll, Op. 30"; word-prefix matching cannot find `klavierkonzert` in it). Then `cargo harness fetch`, diff the snapshot, and assert in an ALIAS test that `klavierkonzert` suggests the Rach 3.
+**Main and side performers (D32)**, triggered by `beatles` in the TUI (all types): 32 performance rows, each listing composers and every band member and session player before the band. Plan:
+1. Fetch: add the performers' `member of band` artist-artist relationships to the snapshot (references only; today artist `relations` are `null`). `cargo harness fetch`, diff.
+2. Projection (`project.rs`, one clearly named place for the heuristic): main performers = recording artist credit, in credit order; members of a credited group who are not credited themselves are folded (no credit); other performers get the new role `side` (D13 enum + CHECK); fallback: credit names none of the performers → all main. Keep `side` in `about`.
+3. Engine/API: suggestions rank side-only matches below main credits; performance credits ordered main (credit order) then side; regenerate the spec. Clients: show main performers in server order, side ones at most as "+N", in the expander.
+4. Tests: Yellow Submarine credits The Beatles first and not Harrison individually; Eleanor Rigby's string players are `side`; Rach 3 credits unchanged (Argerich / orchestra / Chailly, credit order); Kind of Blue keeps Coltrane as `side`.
+5. Then subsumption (deferred in D32) once the cleaner rows have been seen.
+
+**Also pending on the user:** add a `de` alias containing "Klavierkonzert" to the Rach 3 (`21b5596b…`) in MB (MB has only "Konzert für Klavier und Orchester Nr. 3 D-Moll, Op. 30"; word-prefix matching cannot find `klavierkonzert` in it). Then `cargo harness fetch`, diff the snapshot, and assert in an ALIAS test that `klavierkonzert` suggests the Rach 3.
 
 Then: user testing of the TUI with free text; adjust its layout and keys (`crates/tui/src/app.rs`). Then the web frontend project: framework choice open, TypeScript types from the spec (e.g. openapi-typescript, D28); the server needs CORS or static file serving for it. Other candidates: the remaining walkthroughs (WP-ARTIST, WORKS-COMPOSER, BOX-ALBUM, POP-SNG are TODO in mvp.md).
 
 ## Known limitations / observations
 - No default database: without `--db` / `KM_DB` both binaries error. A personal-collection default (e.g. an XDG data dir) comes with real ingestion (D26).
-- Performance rows list every performing credit, so pop rows show all band members and guests before the band (the artist credit comes last). Dropping minor performers is a relationship-filtering question for projection (D30), not yet addressed. The client role order (soloist, conductor, ensemble, performer, credited) is a first guess.
+- Performance rows list every performing credit, so pop rows show all band members and guests before the band (the artist credit comes last). Addressed by the next increment (D32).
 - Suggestions complete trailing words only, not the word under a cursor mid-text. A short last word can bring in weak suggestions (`piano concerto e minor` also suggests the Rach 3 via `minor`, below Chopin's PC1, which matches all four words).
 - Free words are matched per word against any entity, so short words (`e`, `no`) match almost everything; harmless so far.
 - The TUI refreshes results synchronously on every keystroke; fine against a local server.

@@ -74,10 +74,11 @@ How search behaves, in the terms a user would understand. Walkthroughs must be c
 The following open questions will be decided based on real data durch MVP or later iteration.
 
 - **Upward (children → container):** a container is credited with what its children share. MVP: strict intersection plus the MB release-group credit ([D15](./decisions.md)). How tolerant is "share"? E.g. does a Chopin recital with one Liszt encore still credit Chopin?
-- **Recordings → performance:** a performance's credits are the union of its recordings' credits (decided). Role mapping: [D13](./decisions.md). Needs heuristics to identify performers reliably, e.g. Domingo in a *Tannhäuser* recording.
+- **Recordings → performance:** a performance's credits are the union of its recordings' credits (decided). Role mapping: [D13](./decisions.md). Main vs. side performers: the recording's artist credit decides; band members are folded into their credited group ([D32](./decisions.md)). Still open: e.g. Domingo in a *Tannhäuser* recording, if not credited.
 - **Downward (container → children):** performance credits may inherit album credits "in some way". Limits needed: an album "Argerich and Friends" must not make Argerich soloist on tracks she does not play. Candidate: inherit only where the child has no credit in that role.
 - **Children without a value** (applause tracks, spoken intros, missing dates): ignore them when deriving container properties, but require at least one child with a value. Deferred.
 - **Partially owned albums:** not a feature.
+- **Subsumption:** should a performance get its own row when an album in the same results consists entirely of matching performances? Deferred ([D32](./decisions.md)).
 
 ## 4. Glossary of UI concepts
 
