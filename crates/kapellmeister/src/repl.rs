@@ -14,16 +14,26 @@ use crate::query::{Engine, Expansion, Pill, Query, ResultType, Row, Suggestion};
 /// Result rows listed by default.
 const MAX_ROWS: usize = 20;
 
-const HELP: &str = "\
-  <text>            suggestions for the typed text
-  <n> | pick <n>    turn suggestion n into a pill (shows results)
-  x [<n>]           remove pill n (default: the last one); `clear` removes all
-  type <t>…         result types: perf, album, work, all (prefixes are fine)
-  term [<text>]     set / clear the free-text term
-  r | <enter>       show results (`r all`: without the 20-row cap)
-  expand <n> | e <n>  expand result row n
-  play <n>          play result row n (stub)
-  help | ?          this help;  quit | q | Ctrl-D  leave";
+const HELP: [(&str, &str); 10] = [
+    ("<text>", "suggestions for the typed text"),
+    ("<n> | pick <n>", "turn suggestion n into a pill (shows results)"),
+    ("x [<n>]", "remove pill n (default: the last one)"),
+    ("clear", "remove all pills and the free-text term"),
+    ("type <t>…", "result types: perf, album, work, all (prefixes are fine)"),
+    ("term [<text>]", "set / clear the free-text term"),
+    ("r | <enter>", "show results (`r all`: without the 20-row cap)"),
+    ("e <n> | expand <n>", "expand result row n"),
+    ("play <n>", "play result row n (stub)"),
+    ("q | quit | Ctrl-D", "leave;  `help` / `?` shows this"),
+];
+
+fn help(c: &Colors) {
+    let width = HELP.iter().map(|(cmd, _)| cmd.chars().count()).max().unwrap_or(0);
+    for (cmd, desc) in HELP {
+        let pad = " ".repeat(width - cmd.chars().count());
+        println!("  {}{pad}  {desc}", c.bold(cmd));
+    }
+}
 
 pub fn run(engine: Engine, initial: Query) -> Result<()> {
     let mut s = Session::new(engine, initial)?;
@@ -92,7 +102,7 @@ impl Session {
         let num = rest.parse::<usize>().ok();
         match (cmd, num) {
             ("quit" | "q" | "exit", _) if rest.is_empty() => return Ok(false),
-            ("help" | "?", _) if rest.is_empty() => println!("{HELP}"),
+            ("help" | "?", _) if rest.is_empty() => help(&self.c),
             ("" | "r" | "results", _) if rest.is_empty() => self.show_results()?,
             ("r" | "results", _) if rest == "all" => self.list_results(usize::MAX)?,
             (_, _) if rest.is_empty() && cmd.parse::<usize>().is_ok() => self.pick(cmd.parse()?)?,
@@ -107,17 +117,14 @@ impl Session {
             ("clear", None) if rest.is_empty() => {
                 self.pills.clear();
                 self.term = None;
-                self.status();
                 self.show_results()?;
             }
             ("type" | "t", None) if !rest.is_empty() => {
                 self.types = parse_types(rest)?;
-                self.status();
                 self.show_results()?;
             }
             ("term", _) => {
                 self.term = (!rest.is_empty()).then(|| rest.to_string());
-                self.status();
                 self.show_results()?;
             }
             _ => self.suggest(line)?,
@@ -165,7 +172,6 @@ impl Session {
             .clone();
         self.pills.push((s.pill, s.name));
         self.suggestions.clear();
-        self.status();
         self.show_results()
     }
 
@@ -176,7 +182,6 @@ impl Session {
             _ => anyhow::bail!("no such pill"),
         };
         self.pills.remove(i);
-        self.status();
         self.show_results()
     }
 
@@ -184,7 +189,9 @@ impl Session {
         self.list_results(MAX_ROWS)
     }
 
+    /// The state line, then the result list.
     fn list_results(&mut self, max: usize) -> Result<()> {
+        self.status();
         self.rows = self.engine.results(&self.query())?;
         let c = &self.c;
         if self.rows.is_empty() {
