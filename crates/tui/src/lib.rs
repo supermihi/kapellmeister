@@ -1,4 +1,4 @@
-//! `km-tui`: the keyboard-driven terminal UI (decisions D24, D25). All data
+//! `km-tui`: the keyboard-driven terminal UI (decision D24). All data
 //! comes from the HTTP API (D23) through [`kapellmeister_api::client::Client`]:
 //! from `--server <url>`, or from an in-process server on a random localhost
 //! port started via `kapellmeister::serve::spawn`.

@@ -21,7 +21,7 @@ pub struct Engine {
     conn: Connection,
 }
 
-/// How many performers a performance row shows (D16).
+/// How many performers a performance row shows (D18).
 const MAX_PERFORMERS: usize = 4;
 
 impl Engine {
@@ -153,7 +153,7 @@ impl Engine {
             }
             out
         };
-        // Key performers (D16): soloist, conductor, ensemble; else the
+        // Key performers (D18): soloist, conductor, ensemble; else the
         // artist credit; else whoever performs.
         let mut performers = names(&["soloist", "conductor", "ensemble"]);
         if performers.is_empty() {

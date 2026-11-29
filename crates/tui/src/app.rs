@@ -1,5 +1,15 @@
-//! TUI state and the keyboard model (decisions D24, D25). Talks to the server
-//! only through [`Client`]; drawing lives in `ui.rs`.
+//! TUI state and the keyboard model (decision D24). Talks to the server only
+//! through [`Client`]; drawing lives in `ui.rs`.
+//!
+//! The search field has focus at start. Typing refreshes suggestions only;
+//! the text becomes the free-text term when committed (Enter without a
+//! suggestion list, or leaving the field), so a half-typed `rachma` does not
+//! empty the results on the way to the pill. Picking a suggestion clears text
+//! and term; Backspace in an empty field drops the last pill. Ctrl-T cycles
+//! the result type (all → performance → album → work) in either focus.
+//! Tab/↓ moves into the results, →/Enter expands a row (GET its entity, cached
+//! per kind + id), ← collapses, `p` plays (stub), Esc/Tab returns; printable
+//! keys there go to the search field. Requests are synchronous (local server).
 
 use std::collections::{HashMap, HashSet};
 

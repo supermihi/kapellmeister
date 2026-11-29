@@ -1,4 +1,4 @@
-//! Drawing (layout of D25): search field with pills, result-type switch,
+//! Drawing: search field with pills, result-type switch,
 //! result list with expanded rows in place, footer with hints or a message;
 //! the suggestion list pops up below the search field.
 
