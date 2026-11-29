@@ -167,6 +167,11 @@ impl Session {
             let k = if k == "artist" { self.c.cyan(k) } else { self.c.yellow(k) };
             println!("{} {}  {}", self.c.dim(&format!("{:>3}.", i + 1)), s.name, k);
         }
+        if !self.suggestions.is_empty() {
+            let n = self.suggestions.len();
+            let hint = format!("enter {} to add {} as a pill", range(n), if n == 1 { "it" } else { "one" });
+            println!("  {}", self.c.dim(&hint));
+        }
         Ok(())
     }
 
@@ -240,6 +245,12 @@ impl Session {
         if self.rows.len() > max {
             println!("{}", c.dim(&format!("  … {} more (`r all` lists all)", self.rows.len() - max)));
         }
+        let narrow = if self.pills.is_empty() { "type text to narrow down" } else { "type text to narrow down, `x` drops the last pill" };
+        if self.rows.is_empty() {
+            println!("  {}", c.dim(narrow));
+        } else {
+            println!("  {}", c.dim(&format!("enter {} to expand a row; {narrow}", range(self.rows.len()))));
+        }
         Ok(())
     }
 
@@ -266,6 +277,11 @@ impl Session {
         }
         Ok(())
     }
+}
+
+/// "1" or "1–n": the numbers a list of n items accepts.
+fn range(n: usize) -> String {
+    if n == 1 { "1".into() } else { format!("1–{n}") }
 }
 
 fn parse_types(s: &str) -> Result<Vec<ResultType>> {
