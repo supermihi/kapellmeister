@@ -59,9 +59,36 @@ impl Role {
     }
 }
 
-/// Search key of a name: what typed text is matched against.
-pub fn normalize(s: &str) -> String {
-    s.to_lowercase()
+/// Lowercases and folds the letters that FTS5's `remove_diacritics` cannot
+/// (they have no Unicode decomposition). Applied identically to indexed names
+/// and typed text (D17).
+pub fn fold(s: &str) -> String {
+    let mut out = String::with_capacity(s.len());
+    for c in s.chars().flat_map(char::to_lowercase) {
+        match c {
+            'ł' => out.push('l'),
+            'ß' => out.push_str("ss"),
+            'ø' => out.push('o'),
+            'æ' => out.push_str("ae"),
+            'œ' => out.push_str("oe"),
+            'đ' | 'ð' => out.push('d'),
+            'þ' => out.push_str("th"),
+            'ı' => out.push('i'),
+            c => out.push(c),
+        }
+    }
+    out
+}
+
+/// FTS5 query for typed text: every word must be the prefix of a word of
+/// the name. `None` if the text has no words.
+pub fn fts_query(text: &str) -> Option<String> {
+    let words: Vec<String> = fold(text)
+        .split(|c: char| !c.is_alphanumeric())
+        .filter(|w| !w.is_empty())
+        .map(|w| format!("\"{w}\"*"))
+        .collect();
+    (!words.is_empty()).then(|| words.join(" "))
 }
 
 pub fn project(snapshot: &Snapshot, settings: &Settings, db_path: &Path) -> Result<Stats> {
@@ -83,7 +110,7 @@ pub fn project(snapshot: &Snapshot, settings: &Settings, db_path: &Path) -> Resu
     let tx = conn.transaction()?;
     {
         let mut put = tx.prepare("INSERT INTO meta (key, value) VALUES (?1, ?2)")?;
-        put.execute(("schema", "iteration-1"))?;
+        put.execute(("schema", "iteration-1.1"))?;
         put.execute(("settings", serde_json::to_string(settings)?))?;
         put.execute(("snapshot_manifest", serde_json::to_string(&manifest)?))?;
     }
@@ -619,15 +646,17 @@ impl<'a> Projection<'a> {
 
         // --- searchable names (D9), for entities we have
         {
-            let mut ins =
-                tx.prepare("INSERT INTO name (entity_kind, entity_id, name, norm) VALUES (?1, ?2, ?3, ?4)")?;
+            let mut ins = tx.prepare("INSERT INTO name (entity_kind, entity_id, name) VALUES (?1, ?2, ?3)")?;
+            let mut ins_fts =
+                tx.prepare("INSERT INTO name_fts (norm, entity_kind, entity_id) VALUES (?1, ?2, ?3)")?;
             for (kind, id, name) in &names {
                 let known = match *kind {
                     "artist" => known_artist(id),
                     _ => src.works.contains_key(id),
                 };
                 if known {
-                    ins.execute((kind, id, name, normalize(name)))?;
+                    ins.execute((kind, id, name))?;
+                    ins_fts.execute((fold(name), kind, id))?;
                 }
             }
         }

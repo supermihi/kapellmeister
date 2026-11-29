@@ -177,19 +177,20 @@ impl Engine {
 
     /// Suggestion list for `text`, consistent with the query's pills.
     pub fn suggest(&self, query: &Query, text: &str) -> Result<Vec<Suggestion>> {
+        let Some(fts) = crate::project::fts_query(text) else { return Ok(vec![]) };
         let (matching, mut params) = Self::matching(query);
         let sql = format!(
-            "WITH m(kind, id) AS ({matching})
+            "WITH m(kind, id) AS ({matching}),
+                  hit(kind, id) AS (SELECT DISTINCT entity_kind, entity_id FROM name_fts WHERE name_fts MATCH ?)
              SELECT a.pill_kind, a.pill_id, count(*) AS n,
                     coalesce((SELECT display_name FROM artist WHERE id = a.pill_id AND a.pill_kind = 'artist'),
                              (SELECT display_name FROM work WHERE id = a.pill_id AND a.pill_kind = 'work')) AS name
                FROM m JOIN about a ON a.result_kind = m.kind AND a.result_id = m.id
-              WHERE EXISTS (SELECT 1 FROM name WHERE entity_kind = a.pill_kind AND entity_id = a.pill_id
-                              AND instr(norm, ?) > 0)
+               JOIN hit h ON h.kind = a.pill_kind AND h.id = a.pill_id
               GROUP BY a.pill_kind, a.pill_id
               ORDER BY n DESC, name"
         );
-        params.push(crate::project::normalize(text.trim()));
+        params.push(fts);
         let mut stmt = self.conn.prepare(&sql)?;
         let rows = stmt.query_map(params_from_iter(&params), |r| {
             Ok((r.get::<_, String>(0)?, r.get::<_, String>(1)?, r.get::<_, String>(3)?))
@@ -231,8 +232,8 @@ impl Engine {
             .chain(albums.into_iter().map(Row::Album))
             .chain(works.into_iter().map(Row::Work))
             .collect();
-        if let Some(term) = query.text.as_deref().map(crate::project::normalize) {
-            rows.retain(|r| crate::project::normalize(&row_text(r)).contains(&term));
+        if let Some(term) = query.text.as_deref().map(crate::project::fold) {
+            rows.retain(|r| crate::project::fold(&row_text(r)).contains(&term));
         }
         Ok(rows)
     }

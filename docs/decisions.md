@@ -75,3 +75,7 @@ Results = rows with an `about` entry for every pill; suggestions = pill entities
 ### D16 — Performance row performers (provisional)
 Soloists, conductor, ensemble (in that order, display names); if none, the performers; if none, the credited artists; at most 4.
 **Why:** answers the WP-ALL open question well enough; not the focus of this phase.
+
+### D17 — Name matching: FTS5 word prefixes, diacritic-insensitive
+Searchable names (D9) are indexed in an FTS5 table (`unicode61 remove_diacritics 2`). Typed text is split into words; each must be a prefix of some word of the same name, in any order (`rachm serg` → Sergei Rachmaninow). Case and diacritics are ignored (`dvorak` → Dvořák); letters without a Unicode decomposition (`ł ß ø æ œ đ ð þ ı`) are folded in Rust, identically for names and typed text. Replaces the lowercase substring match of iteration 1, so mid-word fragments (`maninov`) no longer match. Not covered: typo tolerance, and transliteration conventions (`oe` for `ö`) beyond what MB aliases provide.
+**Why:** fixes diacritics with SQLite's own machinery; word-prefix is how a search field is typed.

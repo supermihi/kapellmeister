@@ -16,13 +16,21 @@ CREATE TABLE work (
     display_name TEXT NOT NULL
 );
 
--- Every searchable name of an artist or work (D9); `norm` is the match key.
+-- Every searchable name of an artist or work (D9).
 CREATE TABLE name (
     entity_kind TEXT NOT NULL CHECK (entity_kind IN ('artist', 'work')),
     entity_id   TEXT NOT NULL,
     name        TEXT NOT NULL,
-    norm        TEXT NOT NULL,
     PRIMARY KEY (entity_kind, entity_id, name)
+);
+
+-- Full-text index over `name` (D17): word-prefix matching, case- and
+-- diacritic-insensitive. `norm` is the name after `project::fold`.
+CREATE VIRTUAL TABLE name_fts USING fts5(
+    norm,
+    entity_kind UNINDEXED,
+    entity_id UNINDEXED,
+    tokenize = 'unicode61 remove_diacritics 2'
 );
 
 -- MB `parts` links between works in the snapshot.

@@ -8,7 +8,8 @@ Rewritten at the end of every iteration. A fresh session starts here (after AGEN
 - Data model D10–D16 implemented as a projection (`crates/kapellmeister/src/project.rs`, schema in `schema.sql`, typed snapshot view in `mb.rs`). Layers: source (artist, work, album = release group, release, track, recording), derived (work closure, performance, credit), query bridge (`about`).
 - `cargo harness rebuild` on `mvp`: 11 albums, 165 performances (≈ 120 single-recording, incl. 29 work-less).
 - Query engine (`query.rs`): `suggest`, `results`, `expand` for performance / album / work rows over `about`; free-text `--term` is a naive substring filter on the row text.
-- `cargo test -p harness`: all 7 WP-ALL and POP-ALB walkthrough tests pass.
+- Name search: FTS5 index, word prefixes, case/diacritic-insensitive (D17).
+- `cargo test -p harness`: all 7 WP-ALL and POP-ALB walkthrough tests pass, plus 4 name-matching tests (`tests/search.rs`).
 
 **Try it**
 - `cargo harness km -- suggest --type performance rachma`
@@ -22,7 +23,7 @@ For the user to name. Candidates: write the remaining walkthroughs (WP-ONE, WP-A
 ## Known limitations / observations
 - Excerpts are performances of the root work: a single Chopin étude row is titled "Études, Op. 10". Coverage / excerpt display is not modelled yet.
 - Work display names follow D8, so with `de, en` the Rach 3 row reads "Konzert für Klavier und Orchester Nr. 3 D-Moll, Op. 30".
-- Name matching is lowercase substring only; no diacritic folding ("dvorak" will not find "Dvořák").
+- Name matching (D17) is word-prefix and diacritic-insensitive, but not typo-tolerant; `oe` for `ö` only works where MB has such an alias.
 - Album expansion shows the earliest owned product only (D10).
 - Pre-existing: 3 clippy `collapsible_if` warnings in `fetch.rs`; the repo is not `cargo fmt`-clean (no rustfmt.toml), so nothing has been reformatted.
 
