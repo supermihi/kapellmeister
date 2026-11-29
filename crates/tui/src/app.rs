@@ -77,8 +77,7 @@ pub fn row_key(row: &Row) -> String {
 }
 
 impl App {
-    /// Starts with the initial query's result types and term (pills are not
-    /// accepted: the API has no endpoint for their names yet).
+    /// Starts with no pills, all result types and no term.
     pub fn new(client: Client) -> Self {
         let mut app = Self {
             client,

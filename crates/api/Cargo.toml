@@ -10,9 +10,12 @@ description = "Kapellmeister HTTP API: request/response types and a blocking cli
 clap = ["dep:clap"]
 # Blocking HTTP client (tests, TUI).
 client = ["dep:ureq", "dep:serde_json"]
+# `utoipa::ToSchema` on the wire types, for the server's OpenAPI spec.
+openapi = ["dep:utoipa"]
 
 [dependencies]
 clap = { workspace = true, optional = true }
 serde.workspace = true
 serde_json = { workspace = true, optional = true }
 ureq = { workspace = true, optional = true }
+utoipa = { workspace = true, optional = true }

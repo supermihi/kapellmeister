@@ -1,4 +1,4 @@
-//! `km repl`: an interactive session over the query engine. The session holds
+//! `km repl`: an interactive session over the HTTP API (D27). The session holds
 //! the selection state (result types, pills, free-text term) and the last
 //! suggestion and result lists, so walkthroughs need no copy-pasted MBIDs:
 //! `rachma` → `1` (pick) → `concerto` → `1` → `expand 2`.
@@ -9,7 +9,8 @@ use anyhow::Result;
 use rustyline::DefaultEditor;
 use rustyline::error::ReadlineError;
 
-use crate::query::{Engine, Pill, Query, ResultType, Row, Suggestion};
+use kapellmeister_api::client::{Client, Error};
+use kapellmeister_api::{Pill, Query, ResultType, Row, Suggestion};
 
 /// Result rows listed by default.
 const MAX_ROWS: usize = 20;
@@ -36,8 +37,8 @@ fn help(c: &Colors) {
     }
 }
 
-pub fn run(engine: Engine, initial: Query) -> Result<()> {
-    let mut s = Session::new(engine, initial)?;
+pub fn run(client: Client, initial: Query) -> Result<()> {
+    let mut s = Session::new(client, initial)?;
     let mut editor = DefaultEditor::new()?;
     println!("{}", s.c.dim("Kapellmeister session. `help` lists commands."));
     s.status();
@@ -61,7 +62,7 @@ pub fn run(engine: Engine, initial: Query) -> Result<()> {
 }
 
 struct Session {
-    engine: Engine,
+    client: Client,
     types: Vec<ResultType>,
     pills: Vec<(Pill, String)>,
     term: Option<String>,
@@ -71,14 +72,22 @@ struct Session {
 }
 
 impl Session {
-    fn new(engine: Engine, q: Query) -> Result<Self> {
+    fn new(client: Client, q: Query) -> Result<Self> {
         let mut pills = vec![];
         for p in q.pills {
-            let name = engine.pill_name(&p)?.unwrap_or_else(|| p.to_string());
+            let name = match &p {
+                Pill::Artist(id) => client.artist(id).map(|a| a.name),
+                Pill::Work(id) => client.work(id).map(|w| w.name),
+            };
+            let name = match name {
+                Ok(name) => name,
+                Err(Error::Api { status: 404, .. }) => p.to_string(),
+                Err(e) => return Err(e.into()),
+            };
             pills.push((p, name));
         }
         Ok(Self {
-            engine,
+            client,
             types: q.result_types,
             pills,
             term: q.text,
@@ -158,7 +167,7 @@ impl Session {
     }
 
     fn suggest(&mut self, text: &str) -> Result<()> {
-        self.suggestions = self.engine.suggest(&self.query(), text)?;
+        self.suggestions = self.client.suggest(&self.query(), text)?;
         if self.suggestions.is_empty() {
             println!("{}", self.c.dim("  (no suggestions; `term <text>` filters results by free text)"));
         }
@@ -205,7 +214,7 @@ impl Session {
         self.status();
         // The result list is now the last list: bare numbers refer to it.
         self.suggestions.clear();
-        self.rows = self.engine.results(&self.query())?;
+        self.rows = self.client.results(&self.query())?;
         let c = &self.c;
         if self.rows.is_empty() {
             println!("{}", c.dim("  (no results)"));
@@ -263,7 +272,7 @@ impl Session {
         let dur = |ms: Option<i64>| ms.map_or(String::new(), duration);
         match row {
             Row::Performance(p) => {
-                let Some(p) = self.engine.performance(&p.id)? else { anyhow::bail!("no performance with id {}", p.id) };
+                let p = self.client.performance(&p.id)?;
                 println!("{}", self.c.bold(&row_title(row)));
                 for r in &p.recordings {
                     println!("    {}  {}", r.title, self.c.dim(&dur(r.length_ms)));
@@ -273,7 +282,7 @@ impl Session {
                 }
             }
             Row::Album(a) => {
-                let Some(a) = self.engine.album(&a.id)? else { anyhow::bail!("no album with id {}", a.id) };
+                let a = self.client.album(&a.id)?;
                 println!("{}", self.c.bold(&row_title(row)));
                 for t in &a.tracks {
                     let pos = format!("{}-{:<2} ", t.position.disc, t.position.position);

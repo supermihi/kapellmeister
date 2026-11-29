@@ -53,17 +53,19 @@ Type to get suggestions. ↑/↓ moves through them and Enter turns one into a p
 cargo km repl                                  # interactive: type `rachma`, `1`, `concerto`, `1`, `e 2`; `help`
 cargo km suggest --type performance rachma     # suggestions for typed text
 cargo km results --type album --pill artist:b10bbbfc-cf9e-42e0-be17-e2c3e1d2600d
-cargo km performance <id>                      # an entity's contents; also `album <id>`
+cargo km performance <id>                      # an entity's contents; also album, artist, work
 cargo km --json results --type work            # JSON output
 cargo km serve                                 # HTTP API on 127.0.0.1:7878
+cargo km openapi                               # its OpenAPI spec
 cargo km --help
 ```
 
-The HTTP API, e.g.:
+Both binaries are clients of the HTTP API (`km serve`). By default they start a server in-process; `--server <url>` uses a running one instead, e.g. `cargo km --server http://127.0.0.1:7878 results`.
+
+The API is specified by [crates/api/openapi.json](crates/api/openapi.json) (OpenAPI 3.1), which a running server also serves:
 
 ```sh
-curl -s localhost:7878/api/suggest -H 'content-type: application/json' \
-  -d '{"query":{"result_types":["performance"]},"text":"rachma"}' | jq
+curl -s localhost:7878/api/openapi.json | jq '.paths | keys'
 ```
 
 To get plain `km` / `km-tui` commands, install them with `cargo install --path crates/kapellmeister` and `cargo install --path crates/tui`.
@@ -71,7 +73,8 @@ To get plain `km` / `km-tui` commands, install them with `cargo install --path c
 ## Development
 
 ```sh
-cargo test -p harness       # walkthroughs from docs/mvp.md as acceptance tests
+cargo test -p harness       # walkthroughs from docs/mvp.md as acceptance tests (over HTTP)
+cargo km openapi > crates/api/openapi.json   # after API changes (a test checks it)
 cargo harness fetch         # re-fetch the snapshot from a local MusicBrainz mirror
                             # (needs MUSICBRAINZ_DATABASE_URL; only on purpose)
 ```

@@ -1,7 +1,7 @@
 //! The query engine: stateless requests in, complete results out (see the
-//! search model in docs/mvp.md). The CLI, the REPL, the HTTP API (`serve`)
-//! and tests are thin adapters over this module; the request/response types
-//! live in the `kapellmeister-api` crate.
+//! search model in docs/mvp.md). Only the HTTP API (`serve`) calls it: every
+//! client goes through the API (D27). The request/response types live in the
+//! `kapellmeister-api` crate.
 //!
 //! Results and suggestions run on the `about` bridge table: a result matches
 //! a pill iff it is entirely about it (rule 2), and suggestions are pill
@@ -13,8 +13,8 @@ use anyhow::{Context, Result};
 use rusqlite::{Connection, OpenFlags, OptionalExtension, params_from_iter};
 
 pub use kapellmeister_api::{
-    AlbumDetail, AlbumRow, OwnedCopy, PerformanceDetail, PerformanceRecording, PerformanceRow, Pill, Query,
-    ResultType, Row, Suggestion, Track, TrackPosition, WorkRow,
+    AlbumDetail, AlbumRow, ArtistDetail, OwnedCopy, PerformanceDetail, PerformanceRecording, PerformanceRow, Pill, Query,
+    ResultType, Row, Suggestion, Track, TrackPosition, WorkDetail, WorkRow,
 };
 
 pub struct Engine {
@@ -55,12 +55,22 @@ impl Engine {
     }
 
     /// Display name of a pill's entity, if it exists.
-    pub fn pill_name(&self, pill: &Pill) -> Result<Option<String>> {
+    fn pill_name(&self, pill: &Pill) -> Result<Option<String>> {
         let (kind, id) = pill.parts();
         Ok(self
             .conn
             .query_row(&format!("SELECT display_name FROM {kind} WHERE id = ?1"), [id], |r| r.get(0))
             .optional()?)
+    }
+
+    pub fn artist(&self, id: &str) -> Result<Option<ArtistDetail>> {
+        let name = self.pill_name(&Pill::Artist(id.to_string()))?;
+        Ok(name.map(|name| ArtistDetail { id: id.to_string(), name }))
+    }
+
+    pub fn work(&self, id: &str) -> Result<Option<WorkDetail>> {
+        let name = self.pill_name(&Pill::Work(id.to_string()))?;
+        Ok(name.map(|name| WorkDetail { id: id.to_string(), name }))
     }
 
     /// Suggestion list for `text`, consistent with the query's pills.

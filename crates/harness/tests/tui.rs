@@ -4,7 +4,6 @@
 
 use std::sync::OnceLock;
 
-use harness::{Instance, workspace_root};
 use kapellmeister_api::client::Client;
 use kapellmeister_api::{Pill, ResultType, Row};
 use kapellmeister_tui::app::{App, Focus, Message, row_key};
@@ -18,12 +17,7 @@ const BEATLES: &str = "b10bbbfc-cf9e-42e0-be17-e2c3e1d2600d";
 
 fn app() -> App {
     static URL: OnceLock<String> = OnceLock::new();
-    let url = URL.get_or_init(|| {
-        let db = workspace_root().join("target/instances/mvp-tui-test/km.sqlite");
-        Instance::new("mvp").rebuild(&db).expect("rebuilding the mvp instance");
-        let addr = kapellmeister::serve::spawn(&db, "127.0.0.1:0".parse().unwrap()).expect("starting the server");
-        format!("http://{addr}")
-    });
+    let url = URL.get_or_init(|| harness::serve_mvp("mvp-tui-test").1);
     App::new(Client::new(url))
 }
 

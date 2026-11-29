@@ -1,7 +1,7 @@
 //! `km-tui`: the keyboard-driven terminal UI (decision D24). All data
 //! comes from the HTTP API (D23) through [`kapellmeister_api::client::Client`]:
 //! from `--server <url>`, or from an in-process server on a random localhost
-//! port started via `kapellmeister::serve::spawn`.
+//! port (`kapellmeister::serve::connect`, as `km` does).
 
 pub mod app;
 pub mod ui;
@@ -11,7 +11,6 @@ use std::path::PathBuf;
 
 use anyhow::Result;
 use clap::Parser;
-use kapellmeister_api::client::Client;
 use ratatui::crossterm::event::{self, Event};
 
 pub use app::App;
@@ -20,8 +19,9 @@ pub use app::App;
 #[derive(Parser)]
 #[command(name = "km-tui")]
 struct Cli {
-    /// Base URL of a running `km serve`, e.g. http://127.0.0.1:7878.
-    #[arg(long, conflicts_with = "db")]
+    /// Base URL of a running `km serve` to use instead of --db,
+    /// e.g. http://127.0.0.1:7878.
+    #[arg(long)]
     server: Option<String>,
     /// Database to serve in-process when no --server is given.
     #[arg(long, env = "KM_DB")]
@@ -31,12 +31,7 @@ struct Cli {
 /// Parse the command line, connect, run the UI until the user quits.
 pub fn run(args: impl IntoIterator<Item = impl Into<OsString> + Clone>) -> Result<()> {
     let cli = Cli::parse_from(args);
-    let url = match (cli.server, cli.db) {
-        (Some(url), _) => url,
-        (None, Some(db)) => format!("http://{}", kapellmeister::serve::spawn(&db, "127.0.0.1:0".parse()?)?),
-        (None, None) => anyhow::bail!("no data: pass --server <url>, or --db <path> (or set KM_DB)"),
-    };
-    let client = Client::new(url);
+    let client = kapellmeister::serve::connect(cli.server, cli.db.as_deref())?;
     // Fail before taking over the terminal if the server is unreachable.
     client.results(&kapellmeister_api::Query::default())?;
     let mut app = App::new(client);

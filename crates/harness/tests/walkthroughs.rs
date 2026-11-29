@@ -1,15 +1,15 @@
 //! The MVP walkthroughs (docs/mvp.md §5) as acceptance tests against the
-//! `mvp` test instance.
+//! `mvp` test instance, through the HTTP API: every use case must be
+//! fulfilled by the API (D27).
 //!
 //! Assert only what the walkthrough guarantees and what should survive
 //! changes to the data and noise ("Rachmaninov is among the suggestions"),
 //! never exact lists or formatting.
 
-use std::path::PathBuf;
 use std::sync::OnceLock;
 
-use harness::{Instance, workspace_root};
-use kapellmeister::query::{Engine, PerformanceRow, Pill, Query, ResultType, Row};
+use kapellmeister_api::client::Client;
+use kapellmeister_api::{PerformanceRow, Pill, Query, ResultType, Row};
 
 const RACHMANINOV: &str = "44b16e44-da77-4580-b851-0d765904573e";
 const RACH_PC3: &str = "21b5596b-5b70-320c-bf3f-c7285f770783";
@@ -21,15 +21,11 @@ const WISLOCKI: &str = "661f4239-b745-4240-921b-10597af60519";
 const CHOPIN: &str = "09ff1fe8-d61c-4b98-bb82-18487c74d7b7";
 const CHOPIN_PC1: &str = "5f7ded0a-9869-38e5-a9fd-8612919f1a94";
 
-/// Build the database once per test run, from the committed snapshot.
-fn engine() -> Engine {
-    static DB: OnceLock<PathBuf> = OnceLock::new();
-    let db = DB.get_or_init(|| {
-        let db = workspace_root().join("target/instances/mvp-test/km.sqlite");
-        Instance::new("mvp").rebuild(&db).expect("rebuilding the mvp instance");
-        db
-    });
-    Engine::open(db).unwrap()
+/// Build the database from the committed snapshot and serve it, once per
+/// test run.
+fn client() -> Client {
+    static URL: OnceLock<String> = OnceLock::new();
+    Client::new(URL.get_or_init(|| harness::serve_mvp("mvp-test").1))
 }
 
 fn query(types: &[ResultType], pills: &[Pill]) -> Query {
@@ -44,7 +40,7 @@ fn work(id: &str) -> Pill {
     Pill::Work(id.into())
 }
 
-fn suggested(e: &Engine, q: &Query, text: &str) -> Vec<Pill> {
+fn suggested(e: &Client, q: &Query, text: &str) -> Vec<Pill> {
     e.suggest(q, text).unwrap().into_iter().map(|s| s.pill).collect()
 }
 
@@ -61,14 +57,14 @@ fn performances(rows: Vec<Row>) -> Vec<PerformanceRow> {
 
 #[test]
 fn wp_all_typing_rachma_suggests_rachmaninov() {
-    let e = engine();
+    let e = client();
     let s = suggested(&e, &query(&[ResultType::Performance], &[]), "rachma");
     assert!(s.contains(&artist(RACHMANINOV)), "suggestions: {s:?}");
 }
 
 #[test]
 fn wp_all_concerto_after_rachmaninov_pill_suggests_only_his_concertos() {
-    let e = engine();
+    let e = client();
     let s = suggested(&e, &query(&[ResultType::Performance], &[artist(RACHMANINOV)]), "concerto");
     assert!(s.contains(&work(RACH_PC3)), "suggestions: {s:?}");
     assert!(s.contains(&work(RACH_PC2)), "suggestions: {s:?}");
@@ -77,7 +73,7 @@ fn wp_all_concerto_after_rachmaninov_pill_suggests_only_his_concertos() {
 
 #[test]
 fn wp_all_rach3_has_the_two_owned_performances() {
-    let e = engine();
+    let e = client();
     let rows = performances(
         e.results(&query(&[ResultType::Performance], &[artist(RACHMANINOV), work(RACH_PC3)]))
             .unwrap(),
@@ -102,7 +98,7 @@ fn wp_all_rach3_has_the_two_owned_performances() {
 
 #[test]
 fn wp_all_expanding_argerich_shows_three_movements_on_two_albums() {
-    let e = engine();
+    let e = client();
     let rows = performances(
         e.results(&query(&[ResultType::Performance], &[artist(RACHMANINOV), work(RACH_PC3)]))
             .unwrap(),
@@ -111,7 +107,7 @@ fn wp_all_expanding_argerich_shows_three_movements_on_two_albums() {
         .iter()
         .find(|r| r.performers.iter().any(|p| p.contains("Argerich")))
         .expect("Argerich row");
-    let x = e.performance(&argerich.id).unwrap().unwrap();
+    let x = e.performance(&argerich.id).unwrap();
     assert_eq!(x.recordings.len(), 3, "each movement recording once, however many copies: {x:#?}");
     assert_eq!(x.owned_on.len(), 2, "the two albums: {x:#?}");
     for c in &x.owned_on {
@@ -129,14 +125,14 @@ fn wp_all_expanding_argerich_shows_three_movements_on_two_albums() {
 
 #[test]
 fn pop_alb_typing_beat_suggests_the_beatles() {
-    let e = engine();
+    let e = client();
     let s = suggested(&e, &query(&[ResultType::Album], &[]), "beat");
     assert!(s.contains(&artist(BEATLES)), "suggestions: {s:?}");
 }
 
 #[test]
 fn pop_alb_beatles_albums_each_once_without_compilations() {
-    let e = engine();
+    let e = client();
     let rows = e.results(&query(&[ResultType::Album], &[artist(BEATLES)])).unwrap();
     let titles: Vec<String> = rows
         .iter()
@@ -156,7 +152,7 @@ fn pop_alb_beatles_albums_each_once_without_compilations() {
 
 #[test]
 fn pop_alb_expanding_abbey_road_shows_its_tracks() {
-    let e = engine();
+    let e = client();
     let rows = e.results(&query(&[ResultType::Album], &[artist(BEATLES)])).unwrap();
     let abbey = rows
         .iter()
@@ -165,14 +161,14 @@ fn pop_alb_expanding_abbey_road_shows_its_tracks() {
             _ => None,
         })
         .expect("Abbey Road row");
-    let x = e.album(&abbey.id).unwrap().unwrap();
+    let x = e.album(&abbey.id).unwrap();
     assert_eq!(x.tracks.len(), 17, "{x:#?}");
 }
 
 // --- ALIAS ------------------------------------------------------------------
 
 fn suggests(text: &str, pill: Pill) -> bool {
-    suggested(&engine(), &query(&[], &[]), text).contains(&pill)
+    suggested(&client(), &query(&[], &[]), text).contains(&pill)
 }
 
 #[test]
@@ -198,5 +194,5 @@ fn alias_german_and_english_work_names_words_in_any_order() {
 
 #[test]
 fn alias_punctuation_only_suggests_nothing() {
-    assert!(engine().suggest(&query(&[], &[]), " - ").unwrap().is_empty());
+    assert!(client().suggest(&query(&[], &[]), " - ").unwrap().is_empty());
 }

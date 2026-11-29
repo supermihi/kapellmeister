@@ -1,5 +1,8 @@
-//! `km serve`: the stateless HTTP API over the query engine (decisions D23).
-//! Endpoints and wire types are documented in the `kapellmeister-api` crate.
+//! `km serve`: the stateless HTTP API over the query engine (decisions D23),
+//! the only way into the engine for every client (D27). The OpenAPI spec
+//! (D28) is generated from the handlers' `#[utoipa::path]` attributes and the
+//! wire types of `kapellmeister-api`; router and spec come from the same
+//! `routes!` calls, so they cannot diverge.
 //!
 //! Each request opens its own read-only `Engine` on a blocking thread: the
 //! database is never written while serving, and opening SQLite is cheap.
@@ -13,10 +16,16 @@ use axum::extract::rejection::JsonRejection;
 use axum::extract::{Json, Path as UrlPath, State};
 use axum::http::StatusCode;
 use axum::response::{IntoResponse, Response};
-use axum::routing::{get, post};
+use axum::routing::get;
 use axum::Router;
-use kapellmeister_api::{AlbumDetail, ErrorBody, PerformanceDetail, Query, Row, SuggestRequest, Suggestion};
+use kapellmeister_api::client::Client;
+use kapellmeister_api::{
+    AlbumDetail, ArtistDetail, ErrorBody, PerformanceDetail, Query, Row, SuggestRequest, Suggestion, WorkDetail,
+};
 use tokio::net::TcpListener;
+use utoipa::OpenApi;
+use utoipa_axum::router::OpenApiRouter;
+use utoipa_axum::routes;
 
 use crate::query::Engine;
 
@@ -54,6 +63,36 @@ async fn with_engine<T: Send + 'static>(
         .map_err(ApiError::from)
 }
 
+#[derive(OpenApi)]
+#[openapi(info(
+    title = "Kapellmeister API",
+    description = "The query API of Kapellmeister, the music organizer for classical nerds.
+
+Stateless: every request carries the whole selection state (result types, pills, free-text term) \
+and gets complete results; there are no sessions and no pagination. Queries are `POST`ed with a \
+JSON body because pills nest; entities are `GET` by kind and MBID-derived id, and their contents \
+do not depend on the query. Search semantics: docs/mvp.md §3.
+
+Errors carry an `ErrorBody`. This document is served at `GET /api/openapi.json`."
+))]
+struct ApiDoc;
+
+/// Suggestions for typed text.
+///
+/// The pill entities whose names match the text (every word a prefix of a
+/// word of one name, case- and diacritic-insensitive) and that co-occur with
+/// a result of the query (search-model rule 6). Pills already in the query
+/// are not suggested.
+#[utoipa::path(
+    post,
+    path = "/api/suggest",
+    request_body = SuggestRequest,
+    responses(
+        (status = 200, description = "Suggestions, most frequent first", body = Vec<Suggestion>),
+        (status = "4XX", description = "Malformed request", body = ErrorBody),
+        (status = 500, description = "Internal error", body = ErrorBody),
+    )
+)]
 async fn suggest(
     State(db): State<Arc<PathBuf>>,
     body: std::result::Result<Json<SuggestRequest>, JsonRejection>,
@@ -62,6 +101,21 @@ async fn suggest(
     Ok(Json(with_engine(db, move |e| e.suggest(&req.query, &req.text)).await?))
 }
 
+/// The result rows of a query.
+///
+/// The performances, albums and works entirely about every pill
+/// (search-model rule 2), of the query's result types, filtered by its
+/// free-text term.
+#[utoipa::path(
+    post,
+    path = "/api/results",
+    request_body = Query,
+    responses(
+        (status = 200, description = "Result rows", body = Vec<Row>),
+        (status = "4XX", description = "Malformed request", body = ErrorBody),
+        (status = 500, description = "Internal error", body = ErrorBody),
+    )
+)]
 async fn results(
     State(db): State<Arc<PathBuf>>,
     body: std::result::Result<Json<Query>, JsonRejection>,
@@ -75,22 +129,106 @@ fn found<T>(kind: &str, id: &str, entity: Option<T>) -> ApiResult<T> {
     entity.map(Json).ok_or_else(|| ApiError(StatusCode::NOT_FOUND, format!("no {kind} with id {id}")))
 }
 
+/// A performance by id.
+///
+/// Its recordings and the albums it is owned on.
+#[utoipa::path(
+    get,
+    path = "/api/performances/{id}",
+    params(("id" = String, Path, description = "Performance id, as in its result row")),
+    responses(
+        (status = 200, body = PerformanceDetail),
+        (status = 404, description = "No such performance", body = ErrorBody),
+        (status = 500, description = "Internal error", body = ErrorBody),
+    )
+)]
 async fn performance(State(db): State<Arc<PathBuf>>, UrlPath(id): UrlPath<String>) -> ApiResult<PerformanceDetail> {
     let key = id.clone();
     found("performance", &id, with_engine(db, move |e| e.performance(&key)).await?)
 }
 
+/// An album by MBID.
+///
+/// The tracklist of its earliest owned product.
+#[utoipa::path(
+    get,
+    path = "/api/albums/{id}",
+    params(("id" = String, Path, description = "Album (release group) MBID")),
+    responses(
+        (status = 200, body = AlbumDetail),
+        (status = 404, description = "No such album", body = ErrorBody),
+        (status = 500, description = "Internal error", body = ErrorBody),
+    )
+)]
 async fn album(State(db): State<Arc<PathBuf>>, UrlPath(id): UrlPath<String>) -> ApiResult<AlbumDetail> {
     let key = id.clone();
     found("album", &id, with_engine(db, move |e| e.album(&key)).await?)
 }
 
+/// An artist by MBID.
+///
+/// For instance, to show a pill restored from its id.
+#[utoipa::path(
+    get,
+    path = "/api/artists/{id}",
+    params(("id" = String, Path, description = "Artist MBID")),
+    responses(
+        (status = 200, body = ArtistDetail),
+        (status = 404, description = "No such artist", body = ErrorBody),
+        (status = 500, description = "Internal error", body = ErrorBody),
+    )
+)]
+async fn artist(State(db): State<Arc<PathBuf>>, UrlPath(id): UrlPath<String>) -> ApiResult<ArtistDetail> {
+    let key = id.clone();
+    found("artist", &id, with_engine(db, move |e| e.artist(&key)).await?)
+}
+
+/// A work by MBID.
+///
+/// For instance, to show a pill restored from its id.
+#[utoipa::path(
+    get,
+    path = "/api/works/{id}",
+    params(("id" = String, Path, description = "Work MBID")),
+    responses(
+        (status = 200, body = WorkDetail),
+        (status = 404, description = "No such work", body = ErrorBody),
+        (status = 500, description = "Internal error", body = ErrorBody),
+    )
+)]
+async fn work(State(db): State<Arc<PathBuf>>, UrlPath(id): UrlPath<String>) -> ApiResult<WorkDetail> {
+    let key = id.clone();
+    found("work", &id, with_engine(db, move |e| e.work(&key)).await?)
+}
+
+/// The API's router and spec, from the same route list.
+fn api() -> (Router<Arc<PathBuf>>, utoipa::openapi::OpenApi) {
+    OpenApiRouter::with_openapi(ApiDoc::openapi())
+        .routes(routes!(suggest))
+        .routes(routes!(results))
+        .routes(routes!(performance))
+        .routes(routes!(album))
+        .routes(routes!(artist))
+        .routes(routes!(work))
+        .split_for_parts()
+}
+
+/// The OpenAPI spec of the API, as committed in `crates/api/openapi.json`.
+pub fn openapi() -> utoipa::openapi::OpenApi {
+    api().1
+}
+
+/// [`openapi`] as the pretty-printed JSON of the committed file.
+pub fn openapi_json() -> String {
+    let mut json = openapi().to_pretty_json().expect("serializing the OpenAPI spec");
+    json.push('\n');
+    json
+}
+
 pub fn router(db: &Path) -> Router {
-    Router::new()
-        .route("/api/suggest", post(suggest))
-        .route("/api/results", post(results))
-        .route("/api/performances/{id}", get(performance))
-        .route("/api/albums/{id}", get(album))
+    let (router, spec) = api();
+    router
+        .route("/api/openapi.json", get(move || async move { Json(spec) }))
         .with_state(Arc::new(db.to_path_buf()))
 }
 
@@ -112,11 +250,23 @@ pub fn serve(db: &Path, addr: SocketAddr) -> Result<()> {
 
 /// Start serving on a background thread (lives until the process exits) and
 /// return the bound address; `addr` may use port 0. For tests and clients
-/// that bring their own server.
+/// that bring their own server (see [`connect`]).
 pub fn spawn(db: &Path, addr: SocketAddr) -> Result<SocketAddr> {
     let rt = tokio::runtime::Runtime::new()?;
     let (listener, app) = rt.block_on(bind(db, addr))?;
     let local = listener.local_addr()?;
     std::thread::spawn(move || rt.block_on(async { axum::serve(listener, app).await }));
     Ok(local)
+}
+
+/// A client for `server` (a base URL) if given, else for a server on `db`
+/// started in-process on a random localhost port: what `km` and `km-tui` do
+/// by default, so they need no running `km serve` and still go through HTTP.
+pub fn connect(server: Option<String>, db: Option<&Path>) -> Result<Client> {
+    let url = match (server, db) {
+        (Some(url), _) => url,
+        (None, Some(db)) => format!("http://{}", spawn(db, "127.0.0.1:0".parse()?)?),
+        (None, None) => anyhow::bail!("no data: pass --server <url>, or --db <path> (or set KM_DB)"),
+    };
+    Ok(Client::new(url))
 }

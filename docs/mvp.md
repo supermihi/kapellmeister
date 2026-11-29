@@ -5,13 +5,14 @@ This document defines what the MVP is: its scope, which [user stories](./user-st
 Principles:
 - Prefer simple, revisable choices: the model is a deterministic projection of the sources, so a changed heuristic means re-running the projection, not migrating data.
 - Acceptance tests run on real data: the stories' related data first, then a curated subset of my own collection.
+- **API first:** every user interaction goes through the HTTP API, so the API fulfils every use case by construction. A use case starts as an endpoint in the API's spec; clients (CLI, TUI, web) and the walkthrough tests use only the API ([D27](./decisions.md)).
 - Gaps in MusicBrainz data are not blockers. Users are assumed to complete MusicBrainz data (e.g. missing work types or `parts` attributes like *movement* / *part of collection*) *before* ingesting it. Heuristics may rely on such data being present; fallbacks for missing data are optional.
 
 ## 1. Scope
 
 ### Backend
 
-HTTP API exposing the query engine, stateless (no "session" concept or similar). Each request contains all query parameters and returns all results. No pagination.
+HTTP API exposing the query engine, stateless (no "session" concept or similar). Each request contains all query parameters and returns all results. No pagination. Its OpenAPI spec, `crates/api/openapi.json`, is the API reference ([D28](./decisions.md)).
 
 ### Clients
 
@@ -24,7 +25,7 @@ Clients keep session state to allow multi-step stories. The CLI needs to support
 
 On top, an interactive model with some color theming allows developers to walk through use cases in a flow that closely resembles the later UI. Implemented as `km repl` ([D19](./decisions.md)).
 
-UI clients over the HTTP API: a keyboard-driven TUI first, then a web frontend project ([D24](./decisions.md)). The HTTP API is `km serve` ([D23](./decisions.md)).
+UI clients over the HTTP API: a keyboard-driven TUI first, then a web frontend project ([D24](./decisions.md)). The HTTP API is `km serve` ([D23](./decisions.md)); the CLI is a client of it too ([D27](./decisions.md)).
 
 ### Devices
 

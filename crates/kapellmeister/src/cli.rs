@@ -1,7 +1,11 @@
-//! `km`: stateless batch CLI over the query engine. Every call carries the
+//! `km`: stateless batch CLI over the HTTP API (D27). Every call carries the
 //! full selection state (`--type`, `--pill`, `--term`), so multi-step
 //! walkthroughs are a sequence of self-contained calls. `km repl` is the
 //! session-stateful alternative for walking through by hand.
+//!
+//! Without `--server`, each call serves `--db` / `KM_DB` in-process on a
+//! random port ([`crate::serve::connect`]): still real HTTP, no running
+//! `km serve` needed.
 
 use std::ffi::OsString;
 use std::path::PathBuf;
@@ -10,14 +14,19 @@ use anyhow::Result;
 use clap::{Args, Parser, Subcommand};
 use serde::Serialize;
 
-use crate::query::{Engine, Pill, Query, ResultType, Row};
+use kapellmeister_api::client::Client;
+use kapellmeister_api::{Pill, Query, ResultType, Row};
 
 #[derive(Parser)]
 #[command(name = "km", about = "Kapellmeister query CLI")]
 pub struct Cli {
-    /// Kapellmeister database.
+    /// Kapellmeister database, served in-process unless --server is given.
     #[arg(long, env = "KM_DB", global = true)]
     db: Option<PathBuf>,
+    /// Base URL of a running `km serve` to use instead of --db,
+    /// e.g. http://127.0.0.1:7878.
+    #[arg(long, global = true)]
+    server: Option<String>,
     /// Print JSON instead of text.
     #[arg(long, global = true)]
     json: bool,
@@ -43,18 +52,25 @@ enum Command {
     Performance { id: String },
     /// An album by id: its tracklist.
     Album { id: String },
+    /// An artist by MBID: its display name.
+    Artist { id: String },
+    /// A work by MBID: its display name.
+    Work { id: String },
     /// Interactive session: pick suggestions and expand rows by number.
     Repl {
         /// Initial selection state.
         #[command(flatten)]
         query: QueryArgs,
     },
-    /// Serve the HTTP API (see the kapellmeister-api crate).
+    /// Serve the HTTP API on --db (spec: `km openapi`).
     Serve {
         /// Address to listen on.
         #[arg(long, default_value = "127.0.0.1:7878")]
         addr: std::net::SocketAddr,
     },
+    /// Print the OpenAPI spec of the HTTP API (as committed in
+    /// crates/api/openapi.json).
+    Openapi,
 }
 
 #[derive(Args)]
@@ -78,28 +94,26 @@ impl From<QueryArgs> for Query {
 
 pub fn run(args: impl IntoIterator<Item = impl Into<OsString> + Clone>) -> Result<()> {
     let cli = Cli::parse_from(args);
-    let open = || -> Result<Engine> {
-        let db = cli.db.clone().ok_or_else(|| anyhow::anyhow!("no database: pass --db or set KM_DB"))?;
-        Engine::open(&db)
-    };
+    let db = || cli.db.clone().ok_or_else(|| anyhow::anyhow!("no database: pass --db or set KM_DB"));
+    let connect = || -> Result<Client> { crate::serve::connect(cli.server.clone(), cli.db.as_deref()) };
     match cli.command {
         Command::Suggest { query, text } => {
-            let s = open()?.suggest(&query.into(), &text)?;
+            let s = connect()?.suggest(&query.into(), &text)?;
             emit(cli.json, &s, |s| {
                 s.iter()
                     .enumerate()
-                    .map(|(i, s)| format!("{:>3}. {} — {}", i + 1, s.name, kind(&s.pill)))
+                    .map(|(i, s)| format!("{:>3}. {} — {}", i + 1, s.name, s.pill.parts().0))
                     .collect()
             })
         }
         Command::Results { query } => {
-            let rows = open()?.results(&query.into())?;
+            let rows = connect()?.results(&query.into())?;
             emit(cli.json, &rows, |rows| {
                 rows.iter().enumerate().map(|(i, r)| format!("{:>3}. {}", i + 1, row_line(r))).collect()
             })
         }
         Command::Performance { id } => {
-            let p = open()?.performance(&id)?.ok_or_else(|| anyhow::anyhow!("no performance with id {id}"))?;
+            let p = connect()?.performance(&id)?;
             emit(cli.json, &p, |p| {
                 let recs = p.recordings.iter().map(|r| format!("  {}", r.title));
                 let owned = p.owned_on.iter().map(|c| format!("  owned on: {} ({})", c.album, c.track_ranges()));
@@ -107,15 +121,18 @@ pub fn run(args: impl IntoIterator<Item = impl Into<OsString> + Clone>) -> Resul
             })
         }
         Command::Album { id } => {
-            let a = open()?.album(&id)?.ok_or_else(|| anyhow::anyhow!("no album with id {id}"))?;
+            let a = connect()?.album(&id)?;
             emit(cli.json, &a, |a| {
                 a.tracks.iter().map(|t| format!("  {}-{} {}", t.position.disc, t.position.position, t.title)).collect()
             })
         }
-        Command::Repl { query } => crate::repl::run(open()?, query.into()),
-        Command::Serve { addr } => {
-            let db = cli.db.clone().ok_or_else(|| anyhow::anyhow!("no database: pass --db or set KM_DB"))?;
-            crate::serve::serve(&db, addr)
+        Command::Artist { id } => emit(cli.json, &connect()?.artist(&id)?, |a| vec![a.name.clone()]),
+        Command::Work { id } => emit(cli.json, &connect()?.work(&id)?, |w| vec![w.name.clone()]),
+        Command::Repl { query } => crate::repl::run(connect()?, query.into()),
+        Command::Serve { addr } => crate::serve::serve(&db()?, addr),
+        Command::Openapi => {
+            print!("{}", crate::serve::openapi_json());
+            Ok(())
         }
     }
 }
@@ -133,13 +150,6 @@ fn emit<T: Serialize>(json: bool, value: &T, text: impl Fn(&T) -> Vec<String>) -
         }
     }
     Ok(())
-}
-
-fn kind(p: &Pill) -> &'static str {
-    match p {
-        Pill::Artist(_) => "artist",
-        Pill::Work(_) => "work",
-    }
 }
 
 fn row_line(r: &Row) -> String {

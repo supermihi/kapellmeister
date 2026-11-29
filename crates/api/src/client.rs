@@ -1,11 +1,11 @@
-//! Blocking client for the HTTP API, for acceptance tests and the TUI.
+//! Blocking client for the HTTP API, for the CLI, the TUI and acceptance tests.
 
 use std::fmt;
 
 use serde::Serialize;
 use serde::de::DeserializeOwned;
 
-use crate::{AlbumDetail, ErrorBody, PerformanceDetail, Query, Row, SuggestRequest, Suggestion};
+use crate::{AlbumDetail, ArtistDetail, ErrorBody, PerformanceDetail, WorkDetail, Query, Row, SuggestRequest, Suggestion};
 
 #[derive(Debug)]
 pub enum Error {
@@ -60,6 +60,14 @@ impl Client {
 
     pub fn album(&self, id: &str) -> Result<AlbumDetail> {
         self.get(&format!("albums/{id}"))
+    }
+
+    pub fn artist(&self, id: &str) -> Result<ArtistDetail> {
+        self.get(&format!("artists/{id}"))
+    }
+
+    pub fn work(&self, id: &str) -> Result<WorkDetail> {
+        self.get(&format!("works/{id}"))
     }
 
     fn post<B: Serialize, T: DeserializeOwned>(&self, path: &str, body: &B) -> Result<T> {

@@ -1,19 +1,10 @@
 //! The Kapellmeister HTTP API (decisions D23): the request and response
 //! types, shared by the server (`km serve`), its clients and tests.
 //!
-//! The API is stateless (docs/mvp.md §1): every request carries the whole
-//! selection state and gets complete results. Queries are `POST`ed with a
-//! JSON body, entities are `GET` by kind and id:
-//!
-//! | endpoint                      | body               | response              |
-//! |-------------------------------|--------------------|-----------------------|
-//! | `POST /api/suggest`           | [`SuggestRequest`] | `[Suggestion]`        |
-//! | `POST /api/results`           | [`Query`]          | `[Row]`               |
-//! | `GET /api/performances/{id}`  |                    | [`PerformanceDetail`] |
-//! | `GET /api/albums/{id}`        |                    | [`AlbumDetail`]       |
-//!
-//! Errors carry an [`ErrorBody`]: 404 for an unknown entity, 4xx for malformed
-//! requests, 500 otherwise.
+//! The endpoints are specified in `openapi.json` next to this crate's
+//! manifest, generated from the server (`km openapi`) and the single source
+//! of truth for the API. The doc comments of these types are its schema
+//! descriptions.
 
 use std::fmt;
 use std::str::FromStr;
@@ -24,6 +15,7 @@ use serde::{Deserialize, Serialize};
 pub mod client;
 
 #[derive(Debug, Clone, Copy, PartialEq, Eq, Serialize, Deserialize)]
+#[cfg_attr(feature = "openapi", derive(utoipa::ToSchema))]
 #[cfg_attr(feature = "clap", derive(clap::ValueEnum))]
 #[serde(rename_all = "lowercase")]
 pub enum ResultType {
@@ -44,9 +36,9 @@ impl ResultType {
     }
 }
 
-/// A constraint in the selection state, identified by MBID.
-/// JSON: `{"kind": "artist", "id": "<mbid>"}`.
+/// A constraint in the selection state: an artist or work, by MBID.
 #[derive(Debug, Clone, PartialEq, Eq, Hash, Serialize, Deserialize)]
+#[cfg_attr(feature = "openapi", derive(utoipa::ToSchema))]
 #[serde(tag = "kind", content = "id", rename_all = "lowercase")]
 pub enum Pill {
     Artist(String),
@@ -86,6 +78,7 @@ impl fmt::Display for Pill {
 /// The selection state: everything a request needs. All fields are optional
 /// in JSON, so `{}` is the empty query.
 #[derive(Debug, Clone, Default, PartialEq, Eq, Serialize, Deserialize)]
+#[cfg_attr(feature = "openapi", derive(utoipa::ToSchema))]
 #[serde(default)]
 pub struct Query {
     /// Empty means all result types.
@@ -96,6 +89,7 @@ pub struct Query {
 }
 
 #[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize)]
+#[cfg_attr(feature = "openapi", derive(utoipa::ToSchema))]
 pub struct SuggestRequest {
     #[serde(default)]
     pub query: Query,
@@ -104,11 +98,13 @@ pub struct SuggestRequest {
 }
 
 #[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize)]
+#[cfg_attr(feature = "openapi", derive(utoipa::ToSchema))]
 pub struct ErrorBody {
     pub error: String,
 }
 
 #[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize)]
+#[cfg_attr(feature = "openapi", derive(utoipa::ToSchema))]
 pub struct Suggestion {
     pub pill: Pill,
     pub name: String,
@@ -116,6 +112,7 @@ pub struct Suggestion {
 
 /// Summary of one result, tagged with its entity kind (`"type"`).
 #[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize)]
+#[cfg_attr(feature = "openapi", derive(utoipa::ToSchema))]
 #[serde(tag = "type", rename_all = "lowercase")]
 pub enum Row {
     Performance(PerformanceRow),
@@ -134,6 +131,7 @@ impl Row {
 }
 
 #[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize)]
+#[cfg_attr(feature = "openapi", derive(utoipa::ToSchema))]
 pub struct PerformanceRow {
     pub id: String,
     pub work: String,
@@ -146,6 +144,7 @@ pub struct PerformanceRow {
 }
 
 #[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize)]
+#[cfg_attr(feature = "openapi", derive(utoipa::ToSchema))]
 pub struct AlbumRow {
     pub id: String,
     pub title: String,
@@ -156,15 +155,35 @@ pub struct AlbumRow {
 }
 
 #[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize)]
+#[cfg_attr(feature = "openapi", derive(utoipa::ToSchema))]
 pub struct WorkRow {
     pub id: String,
     pub title: String,
     pub composer: String,
 }
 
+/// An artist: its display name (D8).
+#[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize)]
+#[cfg_attr(feature = "openapi", derive(utoipa::ToSchema))]
+pub struct ArtistDetail {
+    pub id: String,
+    pub name: String,
+}
+
+/// A work: its display name (D8). Any work in the collection's data, not
+/// only those that are result rows; the contents of a work (its expander)
+/// are not defined yet.
+#[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize)]
+#[cfg_attr(feature = "openapi", derive(utoipa::ToSchema))]
+pub struct WorkDetail {
+    pub id: String,
+    pub name: String,
+}
+
 /// A performance: its summary, its recordings (once each, however many
 /// copies are owned) and the albums it is owned on.
 #[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize)]
+#[cfg_attr(feature = "openapi", derive(utoipa::ToSchema))]
 pub struct PerformanceDetail {
     pub summary: PerformanceRow,
     pub recordings: Vec<PerformanceRecording>,
@@ -172,6 +191,7 @@ pub struct PerformanceDetail {
 }
 
 #[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize)]
+#[cfg_attr(feature = "openapi", derive(utoipa::ToSchema))]
 pub struct PerformanceRecording {
     /// Its work's name relative to the performance's work ("I. Allegro ma
     /// non tanto", D21); the recording name if it has no work.
@@ -181,12 +201,14 @@ pub struct PerformanceRecording {
 
 /// An album: its summary and the tracklist of its earliest owned product (D10).
 #[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize)]
+#[cfg_attr(feature = "openapi", derive(utoipa::ToSchema))]
 pub struct AlbumDetail {
     pub summary: AlbumRow,
     pub tracks: Vec<Track>,
 }
 
 #[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize)]
+#[cfg_attr(feature = "openapi", derive(utoipa::ToSchema))]
 pub struct Track {
     pub position: TrackPosition,
     /// As printed on the album.
@@ -195,12 +217,14 @@ pub struct Track {
 }
 
 #[derive(Debug, Clone, Copy, PartialEq, Eq, Serialize, Deserialize)]
+#[cfg_attr(feature = "openapi", derive(utoipa::ToSchema))]
 pub struct TrackPosition {
     pub disc: i32,
     pub position: i32,
 }
 
 #[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize)]
+#[cfg_attr(feature = "openapi", derive(utoipa::ToSchema))]
 pub struct OwnedCopy {
     pub album: String,
     pub tracks: Vec<TrackPosition>,

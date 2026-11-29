@@ -12,6 +12,7 @@ An application in early implementation phase. Start every session by reading, in
 
 - Iterative: the user names the next increment, you implement it, the user tests.
 - **Escalate design decisions to the user before implementing them**, especially the data model (entities, relationships) and ingestion logic (how the model is derived from owned products + MB). Propose, recommend, wait.
+- **API first** (mvp.md principles, D27): a new use case starts as an endpoint (`#[utoipa::path]` handler in `serve.rs`, wire types in `crates/api`); clients and walkthrough tests never call `Engine`. After API changes, regenerate the spec: `cargo km openapi > crates/api/openapi.json` (a test fails while it is stale). The spec is the API reference: don't restate endpoints or wire formats in docs.
 - Acceptance tests assert stable properties only (see decisions D6); no shell scripts unless trivial.
 - End of each iteration: rewrite `docs/status.md`, append to `docs/decisions.md`, commit.
 
@@ -30,4 +31,6 @@ A test instance is `testdata/<name>/instance.yaml` (owned releases + settings) p
 The binaries run from source via cargo aliases; their database is `--db` or `KM_DB`, which `.envrc` points at the `mvp` instance (local overrides in the untracked `.envrc.local`):
 
 - `cargo km <km args>` — the CLI, e.g. `cargo km suggest --type performance rachma`; `cargo km serve` serves the HTTP API
-- `cargo tui` — the TUI (`km-tui`) with an in-process server (`cargo tui --server <url>` for a running `km serve`)
+- `cargo tui` — the TUI (`km-tui`)
+
+Both are API clients with an in-process server by default; `--server <url>` uses a running `km serve` instead.

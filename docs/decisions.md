@@ -29,9 +29,9 @@ Owned releases (after the trim), their recordings, linked works and their ancest
 Walkthrough tests check e.g. "Rachmaninov is among the suggestions", never exact lists or formatting. No golden files; no shell scripts unless trivial.
 **Why:** data, noise and heuristics change rapidly in early iterations.
 
-### D7 — Rust, single workspace, CLI in-process first
-Crates `kapellmeister` (lib + `km`), `harness` (instance tooling + tests), later `api` and `tui` (D23, D24). SQLite via `rusqlite`, bundled. The CLI calls the core in-process; the HTTP API came once walkthroughs passed (D23).
-**Why:** a strict model with closed enums benefits from the type system; HTTP from day one would tax every early increment.
+### D7 — Rust, single workspace
+Crates `kapellmeister` (lib + `km`), `harness` (instance tooling + tests), `api` (D23) and `tui` (D24). SQLite via `rusqlite`, bundled. The CLI called the core in-process until the HTTP API existed (D23); since D27 it is an API client.
+**Why:** a strict model with closed enums benefits from the type system; HTTP from day one would have taxed every early increment.
 
 ### D8 — Names: one global display name, ranked languages, no time dependence
 Settings carry a ranked language list (instance: `de, en`). Display name = primary alias of the first configured language that has one, else the MB name — global per entity, not per performance. All known names are equivalent for search; nothing depends on alias dates. An as-credited name is a possible later, display-only refinement.
@@ -80,7 +80,7 @@ Soloists, conductor, ensemble (display names); if none, the credited artists; if
 **Rejected:** performers before the artist credit: pop rows listed band members and Eleanor Rigby its string players.
 
 ### D19 — `km repl`: line-based in-process developer tool
-A session-stateful REPL (rustyline) over the same `Engine` API as tests and batch CLI, scriptable via stdin. A bare number acts on the list printed last (pick a suggestion, else expand a row). Commands: `help`.
+A session-stateful REPL (rustyline) over the HTTP API client like the batch CLI (D27), scriptable via stdin. A bare number acts on the list printed last (pick a suggestion, else expand a row). Commands: `help`.
 **Rejected:** a full-screen TUI at that stage (now D24, which keeps the REPL as a developer tool); a bare number always meaning a suggestion (after `term 30`, `3` against the result list gave "no suggestion 3").
 
 ### D21 — Expanding a performance: recordings once, titled relative to the work
@@ -88,14 +88,23 @@ A performance's expander lists each recording once, however many copies are owne
 **Rejected:** track titles (they differ per album, while a performance is the same music everywhere, D12); stripping the work name in the client (a property of the work hierarchy, needed identically by every client).
 
 ### D23 — HTTP API: stateless queries POSTed, entities GET by kind; shared types crate
-`km serve` (axum). Queries are `POST` with the whole selection state in the body (`/api/suggest`, `/api/results`); nothing is kept between requests. Entities are `GET` by kind and id (`/api/performances/{id}`, `/api/albums/{id}`), each kind with its own response type whose `summary` equals its result row. A *row* is not an entity, only a result's summary addressing one. The wire types live in `kapellmeister-api` (serde only; features `clap`, `client` for a blocking ureq client), shared by engine, server, clients and tests. Endpoint reference: the crate's module doc.
+`km serve` (axum). Queries are `POST` with the whole selection state in the body; nothing is kept between requests. Entities are `GET` by kind and id, each kind with its own response type; where the kind has result rows, its `summary` equals its row. A *row* is not an entity, only a result's summary addressing one. The wire types live in `kapellmeister-api` (serde; features `clap`, `client` for a blocking ureq client, `openapi`), shared by engine, server, clients and tests. Reference: the OpenAPI spec (D28).
 **Rejected:** `POST /api/expand {row_id}`: it put a UI concept into the API, guessed the entity kind from a bare id, and forced tracks and recordings into one type with optional fields. Entity contents do not depend on the query, so they are cacheable resources; queries stay POST because pills nest.
 
 ### D24 — UI: a TUI, then a web frontend, both only over HTTP
-Two clients, both using only the HTTP API: a keyboard-driven TUI (ratatui, crate `crates/tui`, binary `km-tui`), then a web frontend (TypeScript, types generated from `kapellmeister-api`). No throwaway UI code. `km-tui --server <url>` uses a running server; otherwise it starts one in-process (`serve::spawn`, random port), still real HTTP, and never calls `Engine` directly. Its keyboard model is documented in `crates/tui/src/app.rs`.
+Two clients, both using only the HTTP API (D27): a keyboard-driven TUI (ratatui, crate `crates/tui`, binary `km-tui`), then a web frontend (TypeScript, types generated from the OpenAPI spec, D28). No throwaway UI code. Its keyboard model is documented in `crates/tui/src/app.rs`.
 **Rejected:** `km tui` as a subcommand (dependency cycle: the TUI needs `serve::spawn` from `kapellmeister`); web first (more work unless the TUI needed mouse support; the TUI exercises the API with a real client before committing to type generation and a framework).
 
 ### D26 — Running from source: cargo aliases + `KM_DB`; harness is test-data tooling
 `cargo km …` / `cargo tui …` run the binaries from source; the committed `.envrc` sets `KM_DB` to the `mvp` instance and sources the untracked `.envrc.local` for overrides; `--db` wins per call. `cargo harness` only does `fetch` and `rebuild`.
 **Rejected:** `cargo harness km|tui` wrappers: a third entry point that only injected a `--db` path.
 **Why:** the default database lives in the environment: the dev checkout defaults to the test instance, installed binaries will default to the personal collection (data dir, decided with ingestion), never the test data.
+
+### D27 — API first: every user interaction goes through the HTTP API
+All clients (`km`, `km repl`, `km-tui`, the web frontend) and the walkthrough tests use only the HTTP API; only the server calls `Engine`. A new use case therefore starts as an endpoint, and a use case the API cannot serve is an API gap to close, not a client feature (so `km repl --pill` led to `GET /api/artists/{id}` and `/api/works/{id}`). The batch CLI and TUI keep their UX: without `--server <url>` they serve `--db` / `KM_DB` in-process on a random port (`serve::connect`), still real HTTP; `--server` wins over `KM_DB`. Principle stated in mvp.md; working rule in AGENTS.md.
+**Rejected:** the CLI calling `Engine` in-process (D7's starting point): two paths into the engine, and the API was not guaranteed to cover what the CLI could do; walkthroughs against `Engine` (they would not prove the API fulfils the use cases; `tests/api.rs` keeps an HTTP-equals-engine check); a separate CLI crate (the boundary would still be convention, since it needs `serve` for the in-process server).
+**Why:** the web frontend can only do what the API offers; with every client on the API, the API is complete for every existing use case by construction.
+
+### D28 — OpenAPI spec generated from the server, committed, single source of truth
+utoipa 6 + utoipa-axum: `ToSchema` on the wire types (feature `openapi` of `kapellmeister-api`, so the TUI does not build it), `#[utoipa::path]` on the handlers; router and spec come from the same `routes!` list, so they cannot diverge. Doc comments are the schema descriptions; the API-wide description is the spec's `info`. The spec is committed as `crates/api/openapi.json` (OpenAPI 3.1, pretty JSON), written by `km openapi`, checked by a staleness test, and served at `GET /api/openapi.json`. It is the only API reference: docs and module docs point to it instead of listing endpoints or formats. The web frontend's TypeScript types will come from it (e.g. openapi-typescript).
+**Rejected:** aide (only 0.16 alpha releases); a hand-written spec (drifts); YAML (one more dependency, JSON suits jq); an endpoint table in the api crate's module doc (the previous reference, redundant with the spec).

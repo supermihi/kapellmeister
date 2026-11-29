@@ -81,3 +81,13 @@ impl Instance {
         project::project(&self.snapshot(), &file.settings, db)
     }
 }
+
+/// For tests: rebuild the `mvp` instance into `target/instances/<db_name>/`
+/// (an own path per test binary: they run in parallel) and serve it
+/// in-process on a random port. Returns the database and the base URL.
+pub fn serve_mvp(db_name: &str) -> (PathBuf, String) {
+    let db = workspace_root().join("target/instances").join(db_name).join("km.sqlite");
+    Instance::new("mvp").rebuild(&db).expect("rebuilding the mvp instance");
+    let addr = kapellmeister::serve::spawn(&db, "127.0.0.1:0".parse().unwrap()).expect("starting the server");
+    (db, format!("http://{addr}"))
+}

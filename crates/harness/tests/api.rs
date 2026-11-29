@@ -1,10 +1,12 @@
-//! The HTTP API (decisions D23) against the `mvp` test instance: the
-//! walkthrough flow over HTTP, transparency of the HTTP layer, error statuses.
+//! The HTTP API (decisions D23) against the `mvp` test instance: what is
+//! specific to HTTP (transparency of the HTTP layer, error statuses) and the
+//! committed OpenAPI spec (D28). The walkthroughs over HTTP are in
+//! `walkthroughs.rs`.
 
 use std::path::PathBuf;
 use std::sync::OnceLock;
 
-use harness::{Instance, workspace_root};
+use harness::workspace_root;
 use kapellmeister::query::Engine;
 use kapellmeister_api::client::{Client, Error};
 use kapellmeister_api::{Pill, Query, ResultType, Row};
@@ -17,12 +19,7 @@ const BEATLES: &str = "b10bbbfc-cf9e-42e0-be17-e2c3e1d2600d";
 /// it, started once per test run.
 fn setup() -> &'static (PathBuf, String) {
     static SETUP: OnceLock<(PathBuf, String)> = OnceLock::new();
-    SETUP.get_or_init(|| {
-        let db = workspace_root().join("target/instances/mvp-api-test/km.sqlite");
-        Instance::new("mvp").rebuild(&db).expect("rebuilding the mvp instance");
-        let addr = kapellmeister::serve::spawn(&db, "127.0.0.1:0".parse().unwrap()).expect("starting the server");
-        (db, format!("http://{addr}"))
-    })
+    SETUP.get_or_init(|| harness::serve_mvp("mvp-api-test"))
 }
 
 fn client() -> Client {
@@ -35,34 +32,6 @@ fn engine() -> Engine {
 
 fn query(types: &[ResultType], pills: Vec<Pill>) -> Query {
     Query { result_types: types.to_vec(), pills, text: None }
-}
-
-#[test]
-fn wp_all_over_http() {
-    let c = client();
-    let mut q = query(&[ResultType::Performance], vec![]);
-
-    let s = c.suggest(&q, "rachma").unwrap();
-    let rach = s.iter().find(|s| s.pill == Pill::Artist(RACHMANINOV.into())).expect("Rachmaninov suggested");
-    q.pills.push(rach.pill.clone());
-
-    let s = c.suggest(&q, "concerto").unwrap();
-    let pc3 = s.iter().find(|s| s.pill == Pill::Work(RACH_PC3.into())).expect("PC3 suggested");
-    q.pills.push(pc3.pill.clone());
-
-    let rows = c.results(&q).unwrap();
-    assert_eq!(rows.len(), 2, "{rows:#?}");
-    let argerich = rows
-        .iter()
-        .find_map(|r| match r {
-            Row::Performance(p) if p.performers.iter().any(|n| n.contains("Argerich")) => Some(p),
-            _ => None,
-        })
-        .expect("Argerich row");
-    let x = c.performance(&argerich.id).unwrap();
-    assert_eq!(&x.summary, argerich);
-    assert_eq!(x.recordings.len(), 3, "{x:#?}");
-    assert_eq!(x.owned_on.len(), 2, "{x:#?}");
 }
 
 #[test]
@@ -84,9 +53,12 @@ fn http_answers_exactly_what_the_engine_answers() {
         match row {
             Row::Performance(p) => assert_eq!(c.performance(&p.id).unwrap(), e.performance(&p.id).unwrap().unwrap()),
             Row::Album(a) => assert_eq!(c.album(&a.id).unwrap(), e.album(&a.id).unwrap().unwrap()),
-            Row::Work(_) => {}
+            Row::Work(w) => assert_eq!(c.work(&w.id).unwrap(), e.work(&w.id).unwrap().unwrap()),
         }
     }
+    let a = c.artist(RACHMANINOV).unwrap();
+    assert_eq!(a, e.artist(RACHMANINOV).unwrap().unwrap());
+    assert!(a.name.contains("Rachmanin"), "{a:?}");
 }
 
 #[test]
@@ -114,6 +86,9 @@ fn unknown_entity_is_404_and_kinds_do_not_mix() {
             other => panic!("expected 404, got {other:?}"),
         }
     }
+    for result in [c.artist(RACH_PC3).map(|_| ()), c.work(RACHMANINOV).map(|_| ())] {
+        assert!(matches!(result, Err(Error::Api { status: 404, .. })), "{result:?}");
+    }
 }
 
 #[test]
@@ -122,6 +97,27 @@ fn malformed_request_is_a_client_error_with_a_message() {
     assert!((400..500).contains(&resp.0), "status {}", resp.0);
     let body: serde_json::Value = serde_json::from_str(&resp.1).expect("JSON error body");
     assert!(body["error"].as_str().is_some_and(|m| !m.is_empty()), "{body}");
+}
+
+#[test]
+fn committed_openapi_spec_is_current() {
+    let path = workspace_root().join("crates/api/openapi.json");
+    let committed = std::fs::read_to_string(&path).unwrap_or_default();
+    assert!(
+        committed == kapellmeister::serve::openapi_json(),
+        "{} is stale: run `cargo km openapi > crates/api/openapi.json`",
+        path.display()
+    );
+}
+
+#[test]
+fn served_spec_is_the_generated_one() {
+    let agent: ureq::Agent = ureq::Agent::config_builder().http_status_as_error(false).build().into();
+    let mut resp = agent.get(format!("{}/api/openapi.json", setup().1)).call().unwrap();
+    assert_eq!(resp.status().as_u16(), 200);
+    let served: serde_json::Value = resp.body_mut().read_json().unwrap();
+    let generated: serde_json::Value = serde_json::from_str(&kapellmeister::serve::openapi_json()).unwrap();
+    assert_eq!(served, generated);
 }
 
 /// Raw POST, bypassing the typed client: `(status, body)`.
