@@ -40,7 +40,7 @@ and `b3203db0-659b-47ca-a463-d4101029f1eb`, two albums I own that contains the s
 
 Like [WP-ALL](#wp-all-all-performances-of-a-work), but instead of selecting the concerto through auto-complete, I would just type `concerto` and `3` into the search as free-text terms and rely on the result set being sufficiently small. In particular, the result would still _not_ list individual movements of the concerto, because all search terms match the parent performance of the entire work.
 
-**Timeline**: Plan.
+**Timeline**: MVP.
 
 ### WP-ONE: One specific performance of a work
 

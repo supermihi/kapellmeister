@@ -47,6 +47,7 @@ Developer desktop only.
 This list is authoritative for MVP scope; the `Timeline` field in the user stories is a priority hint.
 
 - [WP-ALL](./user-stories.md#wp-all-all-performances-of-a-work)
+- [WP-ALL-FREE](./user-stories.md#wp-all-free-all-performances-of-a-work-free-text)
 - [WP-ONE](./user-stories.md#wp-one-one-specific-performance-of-a-work)
 - [WP-ARTIST](./user-stories.md#wp-artist-all-performances-of-a-given-performer--composer-combination)
 - [WORKS-COMPOSER](./user-stories.md#works-composer-all-works-of-a-composer-that-i-own-performances-of)
@@ -59,13 +60,14 @@ This list is authoritative for MVP scope; the `Timeline` field in the user stori
 
 How search behaves, in the terms a user would understand. Walkthroughs must be consistent with it; if one is not, revise the model or the story.
 
-1. **Pills combine with AND.** Every result must match all pills.
+1. **Pills and free-text words combine with AND.** Every result must match all pills and all free-text words.
 2. **A result matches only if it is *entirely* about each pill.** An album appears for "The Beatles" because it is a Beatles album, not because it contains a Beatles track. A various-artists compilation with one Beatles track does not appear.
 3. **"Entirely about" is decided by Kapellmeister's own credits, which are broader than MusicBrainz's.** A Chopin recital credits Chopin, even if MusicBrainz's album credit does not. A performance credits everyone who takes part in it, e.g. the soprano in Beethoven's 9th, even though she sings only in the last movement.
 4. **The result type decides which kind of entity is listed** (performance, album, …). The same matching rule applies to each.
 5. **Partial matches are reached explicitly via the *post-pivot*.** To find albums that merely *contain* matching performances, search performances, then pivot the result set to albums (not in MVP).
-6. **Suggestions never lead to an empty result.** The suggestion list offers only entities consistent with the current pills.
+6. **Suggestions never lead to an empty result.** The suggestion list offers only entities consistent with the current pills and free-text words.
 7. **Recordings and products are never pills.** Recordings are only results; a box set is selected as its compilation album.
+8. **A free-text word is a pill for *any* matching entity.** A result matches the word if it is entirely about (rule 2) some entity with a name containing a word that starts with it, or if the result's own name does. Names are all names of the entity (aliases, credited-as; see *Names*), not just the displayed one. Names of an entity's parts do not count (a concerto performance does not match `finale`), nor do titles of the albums a performance is owned on. A word of digits only must match a whole word (`3` matches "No. 3", not "Op. 30").
 
 ### Parking lot: credit derivation
 
@@ -81,9 +83,9 @@ The following open questions will be decided based on real data durch MVP or lat
 
 Terms are added and refined as walkthroughs need them. Each term is a control or display element, not a data-model entity.
 
-**Search field** — The single text input. Typing shows the suggestion list. Picking a suggestion is optional: text not turned into a pill is a free-text term.
+**Search field** — The single text input. Typing shows the suggestion list. Picking a suggestion is optional: words not turned into a pill are *free-text words* (search model, rule 8), and the result list updates as they are typed.
 
-**Suggestion list** — Contextual popup in the search field, showing entities that match the typed text *and* are consistent with the current pills (picking one never yields an empty result). Each suggestion shows name and entity type.
+**Suggestion list** — Contextual popup in the search field that completes the word being typed. It shows entities with a name matching the last word, or the last few words together (longer matches first), that are consistent with the current pills and the other free-text words (picking one never yields an empty result). Picking one replaces exactly the words it matched with a pill; earlier words stay free text. Each suggestion shows name and entity type. Opens only after a short typing pause (about 250 ms), so fast typing is not interrupted by popups.
 
 **Pill** — A constraint in the selection state, shown inside the search field. Created by picking a suggestion; removable with ×.
 
@@ -91,7 +93,7 @@ Terms are added and refined as walkthroughs need them. Each term is a control or
 
 **Result-type switch** — Control to change the result type. Visible near the result list.
 
-**Result list** — The flat list of results for the current pills and result type. Updates live as pills change. Sortable.
+**Result list** — The flat list of results for the current pills, free-text words and result type. Updates live as they change. With several result types, rows are ordered by type: works, then performances, then albums. Sortable within a type.
 
 **Result row** — One entry in the result list. Its layout depends on the result type:
 - *performance row*: work title, key performers (soloist / conductor / ensemble), year, total length, owned-on badge.
@@ -129,6 +131,39 @@ Decisions surfaced:
 
 REPL equivalent: `rachma` → numbered candidates → `pick 1` → `concerto` → `pick 1` → result list reprinted → `expand 1` → `play 1`.
 
+### WP-ALL-FREE: All performances of a work, free text
+
+1. As WP-ALL steps 1–4: *result type* *performance*, *pill* "Sergei Rachmaninow".
+2. User types `concerto`. The *suggestion list* offers Rachmaninov's concertos (No. 2, No. 3); the user ignores it.
+   - `concerto` is a free-text word: the *result list* shows the performances of PC2 and PC3. Richter's Preludes do not appear, although the album they are owned on is titled "Piano Concerto no. 2 / 6 Préludes" (album titles do not count for performances, rule 8).
+3. User types ` 3`, the search field reads `concerto 3`. The suggestion list offers PC3 (matched by both words or by `3` alone); the user ignores it again.
+4. *Result list* shows the same two *performance rows* as WP-ALL step 7 (Argerich 1982, Gilels 1949), and nothing else:
+   - Both match `concerto` through the work's English name, although the rows display the German one (all names count).
+   - `3` matches "No. 3" but not "Op. 30" or PC2's "op. 18"; digit words match whole words only.
+   - No rows for individual movements: results are performances of the whole concerto, and `concerto` and `3` match the concerto itself.
+
+Decisions surfaced:
+- Free-text words are matched against names, not against the displayed row text: displayed names are one language only (D8), and albums a performance is owned on are not what it is about.
+- Names of parts do not match: `concerto finale` finds nothing, although movement III of the Rach 3 is titled "Finale".
+
+REPL equivalent: `rachma` → `pick 1` → `concerto 3` (text without `pick` stays free text) → result list.
+
+### WP-ONE: One specific performance of a work
+
+1. With no pills and the default *result type* (all), user types `rach 3 arge`, without pausing for the *suggestion list*.
+2. *Result list* shows:
+   - one *performance row*: *Konzert für Klavier und Orchester Nr. 3 D-Moll, Op. 30* — Argerich / Chailly / Deutsches Symphonie-Orchester Berlin — 1982. Each word matches a different entity it is about: `rach` the composer, `3` the work, `arge` the soloist.
+   - after it (performances before albums, see *Result list*), the *album row* *Rachmaninoff 3 / Tchaikovsky 1*: an album that is entirely about Rachmaninov and Argerich, whose title has a "3".
+   - No other performances: not Gilels's Rach 3 (no `arge`), not Argerich's Prokofiev Piano Concerto No. 3 or Tchaikovsky's Op. 23 (no `rach`; `3` does not match "23"). No work rows: a work is not about its performers.
+3. Had the user paused after `arge`, the *suggestion list* would have offered *Martha Argerich — artist*. Picking her replaces `arge` with a pill and leaves `rach 3` as free text, with the same result list.
+4. User triggers the *play action* on the performance row.
+
+Decisions surfaced:
+- Every word may match through a different entity; within one entity's name, words are not required to be adjacent or ordered.
+- The album row is a correct result, not noise: users looking for one performance and getting its album too lose nothing.
+
+REPL equivalent: `rach 3 arge` → result list → `play 1`.
+
 ### POP-ALB: A plain pop album
 
 0. User selects *album* as result type through the *result type switch*
@@ -147,7 +182,7 @@ Decisions surfaced:
 
 1. User types `tschaikowski`, `tchaikovsky` or `чайковский` into the *search field*. Each time the *suggestion list* shows *Pjotr Iljitsch Tschaikowski — artist* (the display name for `de, en`).
 2. User types `wislocki`. *Suggestion list* shows *Stanisław Wisłocki — artist*. Case and diacritics never matter, in either direction (`wisłocki`, `FRÉDÉRIC`).
-3. User types `klavierkonzert e-moll` or `piano concerto e minor`. Both show Chopin's *Klavierkonzert Nr. 1 e-Moll, op. 11 — work*. Every typed word must start a word of the same name, in any order.
+3. User types `klavierkonzert e-moll` or `piano concerto e minor`. Both show Chopin's *Klavierkonzert Nr. 1 e-Moll, op. 11 — work*. Every typed word must start a word of the same name, in any order (here all typed words together match the name; see *Suggestion list*).
 
 Decisions surfaced:
 - Mid-word fragments (`maninov`) do not match; typos are not tolerated (out of MVP).
@@ -158,7 +193,6 @@ An artist (or work) has one global display name: its primary alias for the first
 
 ### Remaining walkthroughs
 
-- WP-ONE — **TODO**
 - WP-ARTIST — **TODO**
 - WORKS-COMPOSER — **TODO**
 - BOX-ALBUM — **TODO**

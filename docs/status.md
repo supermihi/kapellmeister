@@ -21,7 +21,7 @@ Rewritten at the end of every iteration. A fresh session starts here (after AGEN
 - `cargo km serve`, then `cargo km --server http://127.0.0.1:7878 results --type album` or `curl -s localhost:7878/api/openapi.json | jq '.paths | keys'`
 
 ## Next increment
-User testing of the TUI; adjust its layout and keys (`crates/tui/src/app.rs`). Then the web frontend project: framework choice open, TypeScript types from the spec (e.g. openapi-typescript, D28); the server needs CORS or static file serving for it. Other candidates: the remaining walkthroughs (WP-ONE, WP-ARTIST, WORKS-COMPOSER, BOX-ALBUM, POP-SNG are TODO in mvp.md).
+Implement D29 (walkthroughs WP-ALL-FREE and WP-ONE, written this session; search model rule 8): free-text words via `about` + name FTS (albums need names in the index for title matches), whole-word digits, suggestions on trailing words consistent with free words, API fields for free words and the word being completed, result order works > performances > albums, ~250 ms suggestion delay in the TUI. Then: user testing of the TUI; adjust its layout and keys (`crates/tui/src/app.rs`). Then the web frontend project: framework choice open, TypeScript types from the spec (e.g. openapi-typescript, D28); the server needs CORS or static file serving for it. Other candidates: the remaining walkthroughs (WP-ARTIST, WORKS-COMPOSER, BOX-ALBUM, POP-SNG are TODO in mvp.md).
 
 ## Known limitations / observations
 - No default database: without `--db` / `KM_DB` both binaries error. A personal-collection default (e.g. an XDG data dir) comes with real ingestion (D26).
