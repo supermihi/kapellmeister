@@ -110,7 +110,7 @@ pub fn project(snapshot: &Snapshot, settings: &Settings, db_path: &Path) -> Resu
     let tx = conn.transaction()?;
     {
         let mut put = tx.prepare("INSERT INTO meta (key, value) VALUES (?1, ?2)")?;
-        put.execute(("schema", "iteration-1.1"))?;
+        put.execute(("schema", "iteration-1.2"))?;
         put.execute(("settings", serde_json::to_string(settings)?))?;
         put.execute(("snapshot_manifest", serde_json::to_string(&manifest)?))?;
     }
@@ -457,11 +457,20 @@ impl<'a> Projection<'a> {
             for ((p, c), k) in &self.parts {
                 ins.execute((p, c, k.as_str()))?;
             }
-            let mut ins =
-                tx.prepare("INSERT INTO work_closure (ancestor, descendant, depth) VALUES (?1, ?2, ?3)")?;
+            let mut ins = tx.prepare(
+                "INSERT INTO work_closure (ancestor, descendant, depth, relative_name) VALUES (?1, ?2, ?3, ?4)",
+            )?;
             for (w, ancs) in &self.ancestors {
+                let work = &src.works[w];
+                let display = self.display_name(&work.name, &work.aliases);
                 for (a, d) in ancs {
-                    ins.execute((a, w, d))?;
+                    let relative = (a != w).then(|| {
+                        let anc = &src.works[a];
+                        let mut names = vec![self.display_name(&anc.name, &anc.aliases), anc.name.clone()];
+                        names.extend(self.localized(&anc.aliases).map(String::from));
+                        relative_name(&display, &names)
+                    });
+                    ins.execute((a, w, d, relative))?;
                 }
             }
         }
@@ -665,6 +674,29 @@ impl<'a> Projection<'a> {
     }
 }
 
+/// A part's name as seen from an ancestor work (D21): `title` without a
+/// leading name of the ancestor. "Piano Concerto no. 3 in D minor, op. 30: I.
+/// Allegro ma non tanto" → "I. Allegro ma non tanto". Any of the ancestor's
+/// names counts, case-insensitively, the longest first; only at a word
+/// boundary, and only if something remains. Otherwise `title` unchanged.
+fn relative_name(title: &str, ancestor_names: &[String]) -> String {
+    let lower = title.to_lowercase();
+    let mut names: Vec<&String> =
+        ancestor_names.iter().filter(|n| !n.is_empty() && lower.starts_with(&n.to_lowercase())).collect();
+    names.sort_by_key(|n| std::cmp::Reverse(n.chars().count()));
+    for n in names {
+        let rest: String = title.chars().skip(n.chars().count()).collect();
+        if rest.chars().next().is_some_and(|c| !c.is_alphanumeric()) {
+            let rest =
+                rest.trim_start_matches(|c: char| matches!(c, ':' | ',' | '-' | '–' | '—') || c.is_whitespace());
+            if !rest.is_empty() {
+                return rest.to_string();
+            }
+        }
+    }
+    title.to_string()
+}
+
 fn tracks_in_order(release: &mb::Release) -> Vec<&mb::Track> {
     let mut media: Vec<&mb::Medium> = release.media.iter().collect();
     media.sort_by_key(|m| m.position);
@@ -715,5 +747,29 @@ impl UnionFind {
             let (keep, merge) = if ra < rb { (ra, rb) } else { (rb, ra) };
             self.parent.insert(merge, keep);
         }
+    }
+}
+
+#[cfg(test)]
+mod tests {
+    use super::relative_name;
+
+    fn names(ns: &[&str]) -> Vec<String> {
+        ns.iter().map(|n| n.to_string()).collect()
+    }
+
+    #[test]
+    fn strips_any_ancestor_name_case_insensitively() {
+        let anc = names(&["Konzert für Klavier und Orchester Nr. 3 D-Moll, Op. 30", "Piano Concerto no. 3 in D minor, op. 30"]);
+        assert_eq!(relative_name("Piano Concerto No. 3 in D minor, Op. 30: I. Allegro", &anc), "I. Allegro");
+        assert_eq!(relative_name("Konzert für Klavier und Orchester Nr. 3 D-Moll, Op. 30: II. Intermezzo", &anc), "II. Intermezzo");
+    }
+
+    #[test]
+    fn only_at_a_word_boundary_and_never_to_nothing() {
+        let anc = names(&["Sonata op. 3"]);
+        assert_eq!(relative_name("Sonata op. 31: I. Allegro", &anc), "Sonata op. 31: I. Allegro");
+        assert_eq!(relative_name("Sonata op. 3", &anc), "Sonata op. 3");
+        assert_eq!(relative_name("I. Allegro", &anc), "I. Allegro");
     }
 }

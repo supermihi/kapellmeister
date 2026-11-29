@@ -41,11 +41,14 @@ CREATE TABLE work_part (
     PRIMARY KEY (parent, child)
 );
 
--- Reflexive-transitive closure over all `parts` links.
+-- Reflexive-transitive closure over all `parts` links. `relative_name` is
+-- the descendant's display name as seen from the ancestor ("I. Allegro ma
+-- non tanto" under the concerto, D21); NULL for the work itself.
 CREATE TABLE work_closure (
-    ancestor   TEXT NOT NULL REFERENCES work(id),
-    descendant TEXT NOT NULL REFERENCES work(id),
-    depth      INTEGER NOT NULL,
+    ancestor      TEXT NOT NULL REFERENCES work(id),
+    descendant    TEXT NOT NULL REFERENCES work(id),
+    depth         INTEGER NOT NULL,
+    relative_name TEXT,
     PRIMARY KEY (ancestor, descendant)
 );
 

@@ -14,9 +14,10 @@ use crate::query::{Engine, Expansion, Pill, Query, ResultType, Row, Suggestion};
 /// Result rows listed by default.
 const MAX_ROWS: usize = 20;
 
-const HELP: [(&str, &str); 10] = [
+const HELP: [(&str, &str); 11] = [
     ("<text>", "suggestions for the typed text"),
-    ("<n> | pick <n>", "turn suggestion n into a pill (shows results)"),
+    ("<n>", "act on item n of the last list: pick a suggestion / expand a row"),
+    ("pick <n>", "turn suggestion n into a pill (shows results)"),
     ("x [<n>]", "remove pill n (default: the last one)"),
     ("clear", "remove all pills and the free-text term"),
     ("type <t>…", "result types: perf, album, work, all (prefixes are fine)"),
@@ -105,7 +106,11 @@ impl Session {
             ("help" | "?", _) if rest.is_empty() => help(&self.c),
             ("" | "r" | "results", _) if rest.is_empty() => self.show_results()?,
             ("r" | "results", _) if rest == "all" => self.list_results(usize::MAX)?,
-            (_, _) if rest.is_empty() && cmd.parse::<usize>().is_ok() => self.pick(cmd.parse()?)?,
+            // A bare number refers to the list printed last (D19).
+            (_, _) if rest.is_empty() && cmd.parse::<usize>().is_ok() => {
+                let n = cmd.parse()?;
+                if self.suggestions.is_empty() { self.expand(n)? } else { self.pick(n)? }
+            }
             ("pick" | "p", Some(n)) => self.pick(n)?,
             ("expand" | "e", Some(n)) => self.expand(n)?,
             ("play", Some(n)) => {
@@ -168,7 +173,7 @@ impl Session {
         let s = self
             .suggestions
             .get(n.wrapping_sub(1))
-            .ok_or_else(|| anyhow::anyhow!("no suggestion {n}; type some text first"))?
+            .ok_or_else(|| anyhow::anyhow!("no suggestion {n}"))?
             .clone();
         self.pills.push((s.pill, s.name));
         self.suggestions.clear();
@@ -192,6 +197,8 @@ impl Session {
     /// The state line, then the result list.
     fn list_results(&mut self, max: usize) -> Result<()> {
         self.status();
+        // The result list is now the last list: bare numbers refer to it.
+        self.suggestions.clear();
         self.rows = self.engine.results(&self.query())?;
         let c = &self.c;
         if self.rows.is_empty() {
@@ -244,7 +251,7 @@ impl Session {
         let id = match row {
             Row::Performance(p) => &p.id,
             Row::Album(a) => &a.id,
-            Row::Work(w) => &w.id,
+            Row::Work(_) => anyhow::bail!("expanding a work row is not implemented yet"),
         };
         let Expansion { items, owned_on } = self.engine.expand(id)?;
         println!("{}", self.c.bold(&row_title(row)));

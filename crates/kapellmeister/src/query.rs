@@ -389,18 +389,9 @@ impl Engine {
         Ok(Expansion { items, owned_on: vec![] })
     }
 
-    /// A performance's recordings once each, titled by their works (album
-    /// independent), plus where they are owned.
+    /// A performance's recordings once each, titled by their works as seen
+    /// from the performance's work (D21), plus where they are owned.
     fn expand_performance(&self, id: &str, work: Option<&str>) -> Result<Expansion> {
-        // Every name of the performance's work, to strip from movement titles.
-        let mut root_names: Vec<String> = vec![];
-        if let Some(work) = work {
-            let mut stmt = self.conn.prepare(
-                "SELECT display_name FROM work WHERE id = ?1
-                 UNION SELECT name FROM name WHERE entity_kind = 'work' AND entity_id = ?1",
-            )?;
-            root_names = stmt.query_map([work], |r| r.get(0))?.collect::<rusqlite::Result<_>>()?;
-        }
         let mut recs = self.conn.prepare(
             "SELECT rec.id, rec.name, rec.length_ms FROM performance_recording pr
                JOIN recording rec ON rec.id = pr.recording
@@ -409,16 +400,17 @@ impl Engine {
         let recs: Vec<(String, String, Option<i64>)> =
             recs.query_map([id], |r| Ok((r.get(0)?, r.get(1)?, r.get(2)?)))?.collect::<rusqlite::Result<_>>()?;
         let mut works = self.conn.prepare(
-            "SELECT w.display_name FROM recording_work rw JOIN work w ON w.id = rw.work
-              WHERE rw.recording = ?1 ORDER BY w.display_name",
+            "SELECT coalesce(c.relative_name, w.display_name) AS title
+               FROM recording_work rw
+               JOIN work w ON w.id = rw.work
+               LEFT JOIN work_closure c ON c.ancestor = ?2 AND c.descendant = rw.work
+              WHERE rw.recording = ?1 ORDER BY title",
         )?;
         let mut items = vec![];
         for (rec, name, length_ms) in recs {
-            let titles: Vec<String> = works
-                .query_map([&rec], |r| r.get::<_, String>(0))?
-                .map(|t| t.map(|t| strip_work_name(&t, &root_names)))
-                .collect::<rusqlite::Result<_>>()?;
-            let title = if titles.is_empty() { strip_work_name(&name, &root_names) } else { titles.join(" / ") };
+            let titles: Vec<String> =
+                works.query_map((&rec, work), |r| r.get(0))?.collect::<rusqlite::Result<_>>()?;
+            let title = if titles.is_empty() { name } else { titles.join(" / ") };
             items.push(ExpandedItem { title, length_ms, position: None });
         }
 
@@ -441,27 +433,6 @@ impl Engine {
         }
         Ok(Expansion { items, owned_on })
     }
-}
-
-/// `title` without a leading name of the parent work: "Piano Concerto no. 3
-/// in D minor, op. 30: I. Allegro ma non tanto" → "I. Allegro ma non tanto".
-/// Case-insensitive; the longest matching name wins; only at a word boundary.
-fn strip_work_name(title: &str, parent_names: &[String]) -> String {
-    let lower = title.to_lowercase();
-    let best = parent_names
-        .iter()
-        .filter(|n| !n.is_empty() && lower.starts_with(&n.to_lowercase()))
-        .max_by_key(|n| n.chars().count());
-    if let Some(n) = best {
-        let rest: String = title.chars().skip(n.chars().count()).collect();
-        if rest.chars().next().is_some_and(|c| !c.is_alphanumeric()) {
-            let rest = rest.trim_start_matches(|c: char| matches!(c, ':' | ',' | '-' | '–' | '—') || c.is_whitespace());
-            if !rest.is_empty() {
-                return rest.to_string();
-            }
-        }
-    }
-    title.to_string()
 }
 
 /// The text a free-text term is matched against.

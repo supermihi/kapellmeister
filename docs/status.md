@@ -31,7 +31,7 @@ For the user to name. Candidates: write the remaining walkthroughs (WP-ONE, WP-A
 ## Known facts worth remembering
 - Argerich Rach 3 recordings: `c2f6529a…`, `dfefbce4…`, `3389fda9…` (on Philips CD `a0bd7f76…` and Klavier Kaiser disc 5); marked `live` on the work link; recording credit says "RSO Berlin".
 - Gilels Rach 3: Russian Legends disc 20; artists have Cyrillic MB names, `en` aliases only (no `de`).
-- Prokofiev PC3 mvt II has nested variation sub-parts (multi-level `parts`); detection yields one 3-movement performance.
+- Prokofiev PC3 mvt II has nested variation sub-parts in MB, but they are not in the snapshot (recordings link the movement; D5 fetches ancestors only). Detection yields one 3-movement performance.
 - MB often splits one movement over several tracks linked to the same work (Klavier Kaiser: Schumann Humoreske, Mussorgsky Bilder) — D12 handles it.
 - Pop band members are individual `instrument`/`vocal` relationships; the band itself appears only in artist credits.
 - Key MBIDs are constants at the top of `crates/harness/tests/walkthroughs.rs`.
