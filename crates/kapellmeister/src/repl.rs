@@ -246,21 +246,15 @@ impl Session {
             Row::Album(a) => &a.id,
             Row::Work(w) => &w.id,
         };
-        let Expansion { tracks } = self.engine.expand(id)?;
+        let Expansion { items, owned_on } = self.engine.expand(id)?;
         println!("{}", self.c.bold(&row_title(row)));
-        let mut album = None;
-        for t in &tracks {
-            if album != Some(&t.album) {
-                println!("  {}", self.c.green(&t.album));
-                album = Some(&t.album);
-            }
+        for t in &items {
+            let pos = t.position.map_or(String::new(), |p| format!("{}-{:<2} ", p.disc, p.position));
             let len = t.length_ms.map_or(String::new(), duration);
-            println!(
-                "    {} {}  {}",
-                self.c.dim(&format!("{}-{:<2}", t.disc, t.position)),
-                t.title,
-                self.c.dim(&len)
-            );
+            println!("    {}{}  {}", self.c.dim(&pos), t.title, self.c.dim(&len));
+        }
+        for c in &owned_on {
+            println!("  {} {} {}", self.c.dim("on"), self.c.green(&c.album), self.c.dim(&format!("({})", c.track_ranges())));
         }
         Ok(())
     }

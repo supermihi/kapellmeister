@@ -93,10 +93,12 @@ pub fn run(args: impl IntoIterator<Item = impl Into<OsString> + Clone>) -> Resul
         Command::Expand { row_id } => {
             let e = open()?.expand(&row_id)?;
             emit(cli.json, &e, |e| {
-                e.tracks
-                    .iter()
-                    .map(|t| format!("  {} — {} {}-{}", t.title, t.album, t.disc, t.position))
-                    .collect()
+                let items = e.items.iter().map(|t| match t.position {
+                    Some(p) => format!("  {}-{} {}", p.disc, p.position, t.title),
+                    None => format!("  {}", t.title),
+                });
+                let owned = e.owned_on.iter().map(|c| format!("  owned on: {} ({})", c.album, c.track_ranges()));
+                items.chain(owned).collect()
             })
         }
         Command::Repl { query } => crate::repl::run(open()?, query.into()),

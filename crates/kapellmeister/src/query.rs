@@ -105,18 +105,54 @@ pub struct WorkRow {
     pub composer: String,
 }
 
+/// What the row expander shows.
 #[derive(Debug, Clone, Serialize)]
 pub struct Expansion {
-    pub tracks: Vec<ExpandedTrack>,
+    /// The row's children: a performance's recordings (once each, however
+    /// many copies are owned), or an album's tracklist.
+    pub items: Vec<ExpandedItem>,
+    /// Performances only: the albums they are owned on, with track positions.
+    pub owned_on: Vec<OwnedCopy>,
 }
 
 #[derive(Debug, Clone, Serialize)]
-pub struct ExpandedTrack {
+pub struct ExpandedItem {
+    /// For a recording: its work's name without the performance's work
+    /// name ("I. Allegro ma non tanto"); for a track: as printed on the album.
     pub title: String,
-    pub album: String,
+    pub length_ms: Option<i64>,
+    /// Album tracks only.
+    pub position: Option<TrackPosition>,
+}
+
+#[derive(Debug, Clone, Copy, PartialEq, Eq, Serialize)]
+pub struct TrackPosition {
     pub disc: i32,
     pub position: i32,
-    pub length_ms: Option<i64>,
+}
+
+#[derive(Debug, Clone, Serialize)]
+pub struct OwnedCopy {
+    pub album: String,
+    pub tracks: Vec<TrackPosition>,
+}
+
+impl OwnedCopy {
+    /// Track positions as consecutive ranges per disc: "5-2–4, 6-1".
+    pub fn track_ranges(&self) -> String {
+        let mut ranges: Vec<(i32, i32, i32)> = vec![];
+        for t in &self.tracks {
+            match ranges.last_mut() {
+                Some((disc, _, end)) if *disc == t.disc && *end + 1 == t.position => *end = t.position,
+                _ => ranges.push((t.disc, t.position, t.position)),
+            }
+        }
+        ranges
+            .iter()
+            .map(|(d, a, b)| if a == b { format!("{d}-{a}") } else { format!("{d}-{a}–{b}") })
+            .collect::<Vec<_>>()
+            .join(", ")
+    }
 }
 
 pub struct Engine {
@@ -318,49 +354,114 @@ impl Engine {
         Ok(WorkRow { id: id.to_string(), title, composer: composers.join(", ") })
     }
 
-    /// Row expander: the tracks behind a result row (`Row` id).
+    /// Row expander: the children behind a result row (`Row` id).
     pub fn expand(&self, row_id: &str) -> Result<Expansion> {
-        let is = |table: &str| -> Result<bool> {
-            Ok(self
-                .conn
-                .query_row(&format!("SELECT 1 FROM {table} WHERE id = ?1"), [row_id], |_| Ok(()))
-                .optional()?
-                .is_some())
-        };
-        let sql = if is("performance")? {
-            // Every owned copy of the performance's recordings.
-            "SELECT t.title, al.title, t.disc, t.position, t.length_ms
-               FROM performance_recording pr
+        let work: Option<Option<String>> = self
+            .conn
+            .query_row("SELECT work FROM performance WHERE id = ?1", [row_id], |r| r.get(0))
+            .optional()?;
+        if let Some(work) = work {
+            return self.expand_performance(row_id, work.as_deref());
+        }
+        let is_album = self
+            .conn
+            .query_row("SELECT 1 FROM album WHERE id = ?1", [row_id], |_| Ok(()))
+            .optional()?
+            .is_some();
+        if !is_album {
+            bail!("no such row: {row_id}");
+        }
+        // The tracklist of one owned product: the earliest (D10).
+        let mut stmt = self.conn.prepare(
+            "SELECT t.title, t.length_ms, t.disc, t.position FROM track t
+              WHERE t.release = (SELECT id FROM release WHERE album = ?1 ORDER BY date IS NULL, date, id LIMIT 1)
+              ORDER BY t.disc, t.position",
+        )?;
+        let items = stmt
+            .query_map([row_id], |r| {
+                Ok(ExpandedItem {
+                    title: r.get(0)?,
+                    length_ms: r.get(1)?,
+                    position: Some(TrackPosition { disc: r.get(2)?, position: r.get(3)? }),
+                })
+            })?
+            .collect::<rusqlite::Result<_>>()?;
+        Ok(Expansion { items, owned_on: vec![] })
+    }
+
+    /// A performance's recordings once each, titled by their works (album
+    /// independent), plus where they are owned.
+    fn expand_performance(&self, id: &str, work: Option<&str>) -> Result<Expansion> {
+        // Every name of the performance's work, to strip from movement titles.
+        let mut root_names: Vec<String> = vec![];
+        if let Some(work) = work {
+            let mut stmt = self.conn.prepare(
+                "SELECT display_name FROM work WHERE id = ?1
+                 UNION SELECT name FROM name WHERE entity_kind = 'work' AND entity_id = ?1",
+            )?;
+            root_names = stmt.query_map([work], |r| r.get(0))?.collect::<rusqlite::Result<_>>()?;
+        }
+        let mut recs = self.conn.prepare(
+            "SELECT rec.id, rec.name, rec.length_ms FROM performance_recording pr
+               JOIN recording rec ON rec.id = pr.recording
+              WHERE pr.performance = ?1 ORDER BY pr.ord",
+        )?;
+        let recs: Vec<(String, String, Option<i64>)> =
+            recs.query_map([id], |r| Ok((r.get(0)?, r.get(1)?, r.get(2)?)))?.collect::<rusqlite::Result<_>>()?;
+        let mut works = self.conn.prepare(
+            "SELECT w.display_name FROM recording_work rw JOIN work w ON w.id = rw.work
+              WHERE rw.recording = ?1 ORDER BY w.display_name",
+        )?;
+        let mut items = vec![];
+        for (rec, name, length_ms) in recs {
+            let titles: Vec<String> = works
+                .query_map([&rec], |r| r.get::<_, String>(0))?
+                .map(|t| t.map(|t| strip_work_name(&t, &root_names)))
+                .collect::<rusqlite::Result<_>>()?;
+            let title = if titles.is_empty() { strip_work_name(&name, &root_names) } else { titles.join(" / ") };
+            items.push(ExpandedItem { title, length_ms, position: None });
+        }
+
+        let mut stmt = self.conn.prepare(
+            "SELECT al.title, t.disc, t.position FROM performance_recording pr
                JOIN track t ON t.recording = pr.recording
                JOIN release rl ON rl.id = t.release
                JOIN album al ON al.id = rl.album
               WHERE pr.performance = ?1
-              ORDER BY al.title, rl.id, t.disc, t.position"
-        } else if is("album")? {
-            // The tracklist of one owned product: the earliest (D10).
-            "SELECT t.title, al.title, t.disc, t.position, t.length_ms
-               FROM track t
-               JOIN release rl ON rl.id = t.release
-               JOIN album al ON al.id = rl.album
-              WHERE rl.id = (SELECT id FROM release WHERE album = ?1 ORDER BY date IS NULL, date, id LIMIT 1)
-              ORDER BY t.disc, t.position"
-        } else {
-            bail!("no such row: {row_id}")
-        };
-        let mut stmt = self.conn.prepare(sql)?;
-        let tracks = stmt
-            .query_map([row_id], |r| {
-                Ok(ExpandedTrack {
-                    title: r.get(0)?,
-                    album: r.get(1)?,
-                    disc: r.get(2)?,
-                    position: r.get(3)?,
-                    length_ms: r.get(4)?,
-                })
-            })?
-            .collect::<rusqlite::Result<_>>()?;
-        Ok(Expansion { tracks })
+              ORDER BY al.title, rl.id, t.disc, t.position",
+        )?;
+        let mut owned_on: Vec<OwnedCopy> = vec![];
+        for row in stmt.query_map([id], |r| Ok((r.get::<_, String>(0)?, r.get(1)?, r.get(2)?)))? {
+            let (album, disc, position) = row?;
+            let pos = TrackPosition { disc, position };
+            match owned_on.last_mut() {
+                Some(c) if c.album == album => c.tracks.push(pos),
+                _ => owned_on.push(OwnedCopy { album, tracks: vec![pos] }),
+            }
+        }
+        Ok(Expansion { items, owned_on })
     }
+}
+
+/// `title` without a leading name of the parent work: "Piano Concerto no. 3
+/// in D minor, op. 30: I. Allegro ma non tanto" → "I. Allegro ma non tanto".
+/// Case-insensitive; the longest matching name wins; only at a word boundary.
+fn strip_work_name(title: &str, parent_names: &[String]) -> String {
+    let lower = title.to_lowercase();
+    let best = parent_names
+        .iter()
+        .filter(|n| !n.is_empty() && lower.starts_with(&n.to_lowercase()))
+        .max_by_key(|n| n.chars().count());
+    if let Some(n) = best {
+        let rest: String = title.chars().skip(n.chars().count()).collect();
+        if rest.chars().next().is_some_and(|c| !c.is_alphanumeric()) {
+            let rest = rest.trim_start_matches(|c: char| matches!(c, ':' | ',' | '-' | '–' | '—') || c.is_whitespace());
+            if !rest.is_empty() {
+                return rest.to_string();
+            }
+        }
+    }
+    title.to_string()
 }
 
 /// The text a free-text term is matched against.
