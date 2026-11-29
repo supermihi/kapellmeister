@@ -9,7 +9,7 @@ Rewritten at the end of every iteration. A fresh session starts here (after AGEN
 - `cargo harness rebuild` on `mvp`: 11 albums, 165 performances (≈ 120 single-recording, incl. 29 work-less).
 - Query engine (`query.rs`): `suggest`, `results`, `expand` for performance / album / work rows over `about`; free-text `--term` is a naive substring filter on the row text.
 - Name search: FTS5 index, word prefixes, case/diacritic-insensitive (D17).
-- `cargo test -p harness`: all 7 WP-ALL and POP-ALB walkthrough tests pass, plus 4 name-matching tests (`tests/search.rs`).
+- `cargo test -p harness`: all WP-ALL, POP-ALB and ALIAS walkthrough tests pass (11), plus 4 ALIAS walkthrough tests.
 
 **Try it**
 - `cargo harness km -- suggest --type performance rachma`

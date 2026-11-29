@@ -50,6 +50,7 @@ This list is authoritative for MVP scope; the `Timeline` field in the user stori
 - [BOX-ALBUM](./user-stories.md#box-album-an-album-i-own-only-through-a-box-set) (excluding Discogs ingestion)
 - [POP-ALB](./user-stories.md#pop-alb-a-plain-pop-album)
 - [POP-SNG](./user-stories.md#pop-sng-a-single-pop-song)
+- [ALIAS](./user-stories.md#alias-support-different-spellings-of-a-name) (excluding typo tolerance)
 
 ## 3. Search model
 
@@ -138,6 +139,15 @@ REPL equivalent: `rachma` → numbered candidates → `pick 1` → `concerto` �
 
 Decisions surfaced:
 - A various-artists compilation with one Beatles track does not appear (see [search model](#3-search-model), rule 2). It is reachable via the *post-pivot*: Beatles performances → albums.
+
+### ALIAS: Different spellings of a name
+
+1. User types `tschaikowski`, `tchaikovsky` or `чайковский` into the *search field*. Each time the *suggestion list* shows *Pjotr Iljitsch Tschaikowski — artist* (the display name for `de, en`).
+2. User types `wislocki`. *Suggestion list* shows *Stanisław Wisłocki — artist*. Case and diacritics never matter, in either direction (`wisłocki`, `FRÉDÉRIC`).
+3. User types `klavierkonzert e-moll` or `piano concerto e minor`. Both show Chopin's *Klavierkonzert Nr. 1 e-Moll, op. 11 — work*. Every typed word must start a word of the same name, in any order.
+
+Decisions surfaced:
+- Mid-word fragments (`maninov`) do not match; typos are not tolerated (out of MVP).
 
 ### Names
 

@@ -16,6 +16,10 @@ const RACH_PC3: &str = "21b5596b-5b70-320c-bf3f-c7285f770783";
 const RACH_PC2: &str = "aca4167a-b927-41f5-a839-99cf9ad476cc";
 const PROKOFIEV_PC3: &str = "7598a5f7-825a-42ee-8641-3ed34fcf08fc";
 const BEATLES: &str = "b10bbbfc-cf9e-42e0-be17-e2c3e1d2600d";
+const TCHAIKOVSKY: &str = "9ddd7abc-9e1b-471d-8031-583bc6bc8be9";
+const WISLOCKI: &str = "661f4239-b745-4240-921b-10597af60519";
+const CHOPIN: &str = "09ff1fe8-d61c-4b98-bb82-18487c74d7b7";
+const CHOPIN_PC1: &str = "5f7ded0a-9869-38e5-a9fd-8612919f1a94";
 
 /// Build the database once per test run, from the committed snapshot.
 fn engine() -> Engine {
@@ -155,4 +159,36 @@ fn pop_alb_expanding_abbey_road_shows_its_tracks() {
         .expect("Abbey Road row");
     let x = e.expand(&abbey.id).unwrap();
     assert_eq!(x.tracks.len(), 17, "{x:#?}");
+}
+
+// --- ALIAS ------------------------------------------------------------------
+
+fn suggests(text: &str, pill: Pill) -> bool {
+    suggested(&engine(), &query(&[], &[]), text).contains(&pill)
+}
+
+#[test]
+fn alias_any_spelling_of_tchaikovsky() {
+    for t in ["tschaikowski", "tchaikovsky", "чайковский"] {
+        assert!(suggests(t, artist(TCHAIKOVSKY)), "{t}");
+    }
+}
+
+#[test]
+fn alias_case_and_diacritics_never_matter() {
+    assert!(suggests("wislocki", artist(WISLOCKI)), "ł → l");
+    assert!(suggests("wisłocki", artist(WISLOCKI)));
+    assert!(suggests("FRÉDÉRIC", artist(CHOPIN)));
+}
+
+#[test]
+fn alias_german_and_english_work_names_words_in_any_order() {
+    assert!(suggests("klavierkonzert e-moll", work(CHOPIN_PC1)));
+    assert!(suggests("piano concerto e minor", work(CHOPIN_PC1)));
+    assert!(!suggests("piano concerto e minor", work(RACH_PC3)));
+}
+
+#[test]
+fn alias_punctuation_only_suggests_nothing() {
+    assert!(engine().suggest(&query(&[], &[]), " - ").unwrap().is_empty());
 }

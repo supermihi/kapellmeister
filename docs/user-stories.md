@@ -151,16 +151,20 @@ through release `e50d234a-3737-4f57-a363-0ce3b083d80f`.
 
 ### ALIAS: Support different spellings of a name
 
-I want search to work in both English and German (e.g. _Klavierkonzert_ or _piano concerto_), and no matter which spelling / transliteration I use for e.g. Russian names (_Tschaikowski_ vs _Tchaikovsky_ vs _Чайковский_).
+I want search to work in both English and German (e.g. _Klavierkonzert_ or _piano concerto_), and no matter which spelling / transliteration I use for e.g. Russian names (_Tschaikowski_ vs _Tchaikovsky_ vs _Чайковский_). I also don't want to type diacritics: _dvorak_ finds _Dvořák_, _wislocki_ finds _Wisłocki_.
 
 **Related data**:
 - MB artist `9ddd7abc-9e1b-471d-8031-583bc6bc8be9`, Tchaikovsky
+- MB artist `661f4239-b745-4240-921b-10597af60519`, Stanisław Wisłocki (`ł` has no Unicode decomposition)
+- MB work `5f7ded0a-9869-38e5-a9fd-8612919f1a94`, Chopin Piano Concerto No. 1, Op. 11 (English name, German aliases)
 
 **Note**:
 
-Musicbrainz supports aliases. We could allow users to configure a list of languages for which aliases are fetched and supported in search. And/or use fuzzy search to support typos in general.
+MusicBrainz supports aliases; users configure a list of languages whose aliases are supported in search (decisions D8, D9). Diacritics are ignored (D17).
 
-**Timeline**: Defer.
+Out of this story: tolerance for typos, and spelling conventions that are not MB aliases (_oe_ for _ö_). Both would need fuzzy matching; wait for a real case.
+
+**Timeline**: MVP.
 
 ### ROLE: Restrict search to a specific role
 
