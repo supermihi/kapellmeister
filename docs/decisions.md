@@ -43,3 +43,35 @@ Crates: `kapellmeister` (lib + `km` binary), `harness` (instance tooling + tests
 ### D9 — Searchable names
 MB name + aliases whose locale is in the configured languages + credited-as names (relationship credits, artist-credit names), the latter collected into the entity's global name set. Excluded: locale-less aliases, sort names.
 **Why:** credited-as names are what is printed on the owned product; locale-less aliases are mostly noise. Credited-as is effectively a context-local alias.
+
+### D10 — Album = release group; product = owned release
+An album is the MB release group of an owned release; the owned release is its product. Two owned editions of one album give one album row; "owned on N albums" counts release groups. Album rows show the release group's name, artist credit and first release year. Expanding an album with several owned products shows the tracklist of the earliest one (revisit when it matters). Albums inside box sets (owned-via) are deferred to BOX-ALBUM; until then a box is just its own compilation album.
+**Why:** cheap, given by MB, matches "each once" and the archived design; the projection can be revised without migration.
+
+### D11 — Work closure and root work
+`work_closure` is the reflexive-transitive closure over all snapshot `parts` links. A recording's *root work* climbs `parts` links except `part of collection` (so a movement's root is the concerto; a single Op. 23 prélude's root is "10 Preludes, Op. 23", whose `parts` links carry no attribute in MB).
+**Why:** relies on MB data being complete (mvp.md principles); collection membership must not turn a song into a performance of the whole collection.
+
+### D12 — Performance detection (MVP heuristic)
+Walk each owned release in (disc, position) order. A track continues the current run iff its recording has exactly one root work, the same as the previous track's, the same *key performers* (conductor + ensemble, or the individual performers if there are none), and none of its works occurred earlier in the run — except on the immediately preceding track (one movement split over tracks). Runs sharing a recording are merged (union-find), so the same performance on several releases is one performance. Identity: FNV-1a hash of the sorted recording MBIDs. Year = earliest year on the recordings' performance/performer relationships; length = sum of recording lengths.
+**Why:** simplest rule that gets the instance right (Argerich on 2 albums = 1 performance; Humoreske/Bilder with split movements stay whole; Rubinstein's interleaved Op. 10/Op. 25 études stay separate excerpts).
+
+### D13 — One credit table, closed roles
+`credit(subject_kind ∈ {work, performance, album}, subject, artist, role, instrument?)`; roles: `composer` (MB composer, writer; inherited down `parts`), `lyricist` (lyricist, librettist), `conductor`, `ensemble` (performing orchestra; instrument/vocal/performer on a group, orchestra or choir), `soloist` (instrument/vocal/performer on a person, if the performance has a conductor or ensemble), `performer` (otherwise), `credited` (artist credits; Various Artists and [unknown] excluded). Producer, engineer etc. are dropped.
+**Why:** one uniform join path; the enum is enforced in Rust and by a CHECK.
+
+### D14 — Every recording belongs to exactly one performance
+Including pop songs and recordings without a work: those become a synthetic, work-less single-recording performance (also when a recording links works with several roots, e.g. a medley). It can match artist pills, never a work pill; work-less recordings are never grouped. When works are added in MB, re-projection merges them into real performances.
+**Why:** uniform result types (needed for POP-SNG); scales because grouping only happens where work data exists.
+
+### D15 — "Entirely about": credit derivation and the `about` bridge
+`about(result_kind, result, pill_kind, pill)` materializes search-model rule 2:
+- performance: its credits = union of its recordings' credits (D13) ∪ composer/lyricist of its works; about every ancestor-or-self of its root work.
+- album: about its release-group artist credit ∪ the artists credited on *every* performance on it (strict intersection, no tolerance yet); about the works that are ancestor-or-self of every performance's root (none if any performance is work-less). The MB credit counts: the Philips Rach 3 / Tchaikovsky 1 CD is about Kondrashin and Tchaikovsky too.
+- work (roots of owned performances): about its composers/lyricists and its ancestors-or-self.
+Results = rows with an `about` entry for every pill; suggestions = pill entities co-occurring in `about` with a matching result, filtered by name — so rule 6 holds by construction (a movement is never suggested under *performance*). No downward inheritance (album → performance) yet.
+**Why:** one table answers results and suggestions consistently; heuristics stay in projection.
+
+### D16 — Performance row performers (provisional)
+Soloists, conductor, ensemble (in that order, display names); if none, the performers; if none, the credited artists; at most 4.
+**Why:** answers the WP-ALL open question well enough; not the focus of this phase.

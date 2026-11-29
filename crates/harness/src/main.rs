@@ -53,10 +53,12 @@ fn main() -> Result<()> {
             let db = db.unwrap_or_else(|| instance.default_db());
             let s = instance.rebuild(&db)?;
             eprintln!(
-                "rebuilt {} from {} owned releases / {} snapshot entities",
+                "rebuilt {} from {} owned releases / {} snapshot entities: {} albums, {} performances",
                 db.display(),
                 s.owned_releases,
-                s.snapshot_entities
+                s.snapshot_entities,
+                s.albums,
+                s.performances
             );
         }
         Command::Km { args } => {

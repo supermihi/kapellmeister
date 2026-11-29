@@ -2,6 +2,7 @@
 
 pub mod cli;
 pub mod fetch;
+pub mod mb;
 pub mod project;
 pub mod query;
 pub mod snapshot;

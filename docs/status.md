@@ -2,28 +2,34 @@
 
 Rewritten at the end of every iteration. A fresh session starts here (after AGENTS.md).
 
-## Current state: iteration 0 done (2026-11-29)
+## Current state: iteration 1 done (2026-11-29)
 
 **Works**
-- Test instance `mvp` (`testdata/mvp/instance.yaml`): 11 owned releases (356 tracks in the snapshot; Russian Legends trimmed to one disc, see D4) — see each entry's `why`.
-- `cargo harness fetch` writes the snapshot (11 releases, 353 recordings, 363 works, 226 artists, ~4.6 MB); output is byte-identical across runs. Snapshot is committed.
-- `cargo harness rebuild` creates `target/instances/mvp/km.sqlite` (stub: only a `meta` table).
-- `km` CLI (`suggest`, `results`, `expand`; `--type`, `--pill artist:<mbid>|work:<mbid>`, `--term`, `--json`) over a stub query engine (`crates/kapellmeister/src/query.rs`) that returns empty results.
-- `cargo test -p harness`: 7 walkthrough tests, **all failing by design** (stubs).
+- Data model D10–D16 implemented as a projection (`crates/kapellmeister/src/project.rs`, schema in `schema.sql`, typed snapshot view in `mb.rs`). Layers: source (artist, work, album = release group, release, track, recording), derived (work closure, performance, credit), query bridge (`about`).
+- `cargo harness rebuild` on `mvp`: 11 albums, 165 performances (≈ 120 single-recording, incl. 29 work-less).
+- Query engine (`query.rs`): `suggest`, `results`, `expand` for performance / album / work rows over `about`; free-text `--term` is a naive substring filter on the row text.
+- `cargo test -p harness`: all 7 WP-ALL and POP-ALB walkthrough tests pass.
 
-**MB data audit** of the instance: the walkthrough data is complete (Rach 3: recording→movement→Op. 30 `parts` links, soloist/conductor/orchestra rels with dates; Beatles: works and performers). Only gaps are in noise: Klavier Kaiser commentary tracks without works, some pop tracks without work/performer rels. No MB edits needed.
+**Try it**
+- `cargo harness km -- suggest --type performance rachma`
+- `cargo harness km -- results --type performance --pill artist:44b16e44-da77-4580-b851-0d765904573e --pill work:21b5596b-5b70-320c-bf3f-c7285f770783`
+- `cargo harness km -- expand <performance id from the row>`
+- `cargo harness km -- results --type album --pill artist:b10bbbfc-cf9e-42e0-be17-e2c3e1d2600d`
 
 ## Next increment
+For the user to name. Candidates: write the remaining walkthroughs (WP-ONE, WP-ARTIST, WORKS-COMPOSER, BOX-ALBUM, POP-SNG are TODO in mvp.md), the REPL, or the HTTP adapter.
 
-1. **Propose a working-draft data model** (entities, relationships, credit roles) to the user — *before* writing projection code. Must support at least: performance rows (work, key performers, year, length, owned-on albums), album rows, suggestions consistent with pills, row expansion.
-2. After approval: projection + query logic for **WP-ALL**, then POP-ALB, until the walkthrough tests pass.
-
-## Open questions for the user
-- Which performers a performance row shows when roles differ (concerto vs. solo vs. opera) — from mvp.md WP-ALL.
-- What an "album" is in the model (release group? per box-set disc?) — the Klavier Kaiser discs also exist as standalone releases in the box's release group; Russian Legends contains nested sub-boxes. Not needed for WP-ALL / POP-ALB beyond "owned on N albums".
+## Known limitations / observations
+- Excerpts are performances of the root work: a single Chopin étude row is titled "Études, Op. 10". Coverage / excerpt display is not modelled yet.
+- Work display names follow D8, so with `de, en` the Rach 3 row reads "Konzert für Klavier und Orchester Nr. 3 D-Moll, Op. 30".
+- Name matching is lowercase substring only; no diacritic folding ("dvorak" will not find "Dvořák").
+- Album expansion shows the earliest owned product only (D10).
+- Pre-existing: 3 clippy `collapsible_if` warnings in `fetch.rs`; the repo is not `cargo fmt`-clean (no rustfmt.toml), so nothing has been reformatted.
 
 ## Known facts worth remembering
 - Argerich Rach 3 recordings: `c2f6529a…`, `dfefbce4…`, `3389fda9…` (on Philips CD `a0bd7f76…` and Klavier Kaiser disc 5); marked `live` on the work link; recording credit says "RSO Berlin".
 - Gilels Rach 3: Russian Legends disc 20; artists have Cyrillic MB names, `en` aliases only (no `de`).
-- Prokofiev PC3 mvt II has nested variation sub-parts (multi-level `parts`).
+- Prokofiev PC3 mvt II has nested variation sub-parts (multi-level `parts`); detection yields one 3-movement performance.
+- MB often splits one movement over several tracks linked to the same work (Klavier Kaiser: Schumann Humoreske, Mussorgsky Bilder) — D12 handles it.
+- Pop band members are individual `instrument`/`vocal` relationships; the band itself appears only in artist credits.
 - Key MBIDs are constants at the top of `crates/harness/tests/walkthroughs.rs`.

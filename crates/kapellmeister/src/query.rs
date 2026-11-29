@@ -2,14 +2,16 @@
 //! search model in docs/mvp.md). The CLI, tests and a later HTTP API are thin
 //! adapters over this module.
 //!
-//! Iteration 0: stub. All requests return empty results.
+//! Results and suggestions run on the `about` bridge table: a result matches
+//! a pill iff it is entirely about it (rule 2), and suggestions are pill
+//! entities that co-occur with a matching result (rule 6, by construction).
 
 use std::fmt;
 use std::path::Path;
 use std::str::FromStr;
 
 use anyhow::{Context, Result, bail};
-use rusqlite::{Connection, OpenFlags};
+use rusqlite::{Connection, OpenFlags, OptionalExtension, params_from_iter};
 use serde::Serialize;
 
 #[derive(Debug, Clone, Copy, PartialEq, Eq, Serialize, clap::ValueEnum)]
@@ -118,9 +120,30 @@ pub struct ExpandedTrack {
 }
 
 pub struct Engine {
-    #[allow(dead_code)]
     conn: Connection,
 }
+
+impl ResultType {
+    fn as_str(self) -> &'static str {
+        match self {
+            ResultType::Performance => "performance",
+            ResultType::Album => "album",
+            ResultType::Work => "work",
+        }
+    }
+}
+
+impl Pill {
+    fn parts(&self) -> (&'static str, &str) {
+        match self {
+            Pill::Artist(id) => ("artist", id),
+            Pill::Work(id) => ("work", id),
+        }
+    }
+}
+
+/// How many performers a performance row shows (D16).
+const MAX_PERFORMERS: usize = 4;
 
 impl Engine {
     pub fn open(db_path: &Path) -> Result<Self> {
@@ -129,18 +152,213 @@ impl Engine {
         Ok(Self { conn })
     }
 
+    /// SQL selecting `(kind, id)` of all results matching the query's result
+    /// types and pills, with its parameters.
+    fn matching(query: &Query) -> (String, Vec<String>) {
+        let types: Vec<ResultType> = if query.result_types.is_empty() {
+            vec![ResultType::Performance, ResultType::Album, ResultType::Work]
+        } else {
+            query.result_types.clone()
+        };
+        let types: Vec<String> = types.iter().map(|t| format!("'{}'", t.as_str())).collect();
+        let mut sql = format!("SELECT r.kind, r.id FROM result r WHERE r.kind IN ({})", types.join(", "));
+        let mut params = vec![];
+        for pill in &query.pills {
+            let (kind, id) = pill.parts();
+            sql.push_str(
+                " AND EXISTS (SELECT 1 FROM about a WHERE a.result_kind = r.kind AND a.result_id = r.id
+                  AND a.pill_kind = ? AND a.pill_id = ?)",
+            );
+            params.push(kind.to_string());
+            params.push(id.to_string());
+        }
+        (sql, params)
+    }
+
     /// Suggestion list for `text`, consistent with the query's pills.
-    pub fn suggest(&self, _query: &Query, _text: &str) -> Result<Vec<Suggestion>> {
-        Ok(vec![])
+    pub fn suggest(&self, query: &Query, text: &str) -> Result<Vec<Suggestion>> {
+        let (matching, mut params) = Self::matching(query);
+        let sql = format!(
+            "WITH m(kind, id) AS ({matching})
+             SELECT a.pill_kind, a.pill_id, count(*) AS n,
+                    coalesce((SELECT display_name FROM artist WHERE id = a.pill_id AND a.pill_kind = 'artist'),
+                             (SELECT display_name FROM work WHERE id = a.pill_id AND a.pill_kind = 'work')) AS name
+               FROM m JOIN about a ON a.result_kind = m.kind AND a.result_id = m.id
+              WHERE EXISTS (SELECT 1 FROM name WHERE entity_kind = a.pill_kind AND entity_id = a.pill_id
+                              AND instr(norm, ?) > 0)
+              GROUP BY a.pill_kind, a.pill_id
+              ORDER BY n DESC, name"
+        );
+        params.push(crate::project::normalize(text.trim()));
+        let mut stmt = self.conn.prepare(&sql)?;
+        let rows = stmt.query_map(params_from_iter(&params), |r| {
+            Ok((r.get::<_, String>(0)?, r.get::<_, String>(1)?, r.get::<_, String>(3)?))
+        })?;
+        let mut out = vec![];
+        for row in rows {
+            let (kind, id, name) = row?;
+            let pill = if kind == "artist" { Pill::Artist(id) } else { Pill::Work(id) };
+            if !query.pills.contains(&pill) {
+                out.push(Suggestion { pill, name });
+            }
+        }
+        Ok(out)
     }
 
     /// Result list for the query.
-    pub fn results(&self, _query: &Query) -> Result<Vec<Row>> {
-        Ok(vec![])
+    pub fn results(&self, query: &Query) -> Result<Vec<Row>> {
+        let (matching, params) = Self::matching(query);
+        let mut stmt = self.conn.prepare(&matching)?;
+        let ids: Vec<(String, String)> = stmt
+            .query_map(params_from_iter(&params), |r| Ok((r.get(0)?, r.get(1)?)))?
+            .collect::<rusqlite::Result<_>>()?;
+        let mut perfs = vec![];
+        let mut albums = vec![];
+        let mut works = vec![];
+        for (kind, id) in ids {
+            match kind.as_str() {
+                "performance" => perfs.push(self.performance_row(&id)?),
+                "album" => albums.push(self.album_row(&id)?),
+                _ => works.push(self.work_row(&id)?),
+            }
+        }
+        perfs.sort_by(|a, b| (&a.work, a.year, &a.performers).cmp(&(&b.work, b.year, &b.performers)));
+        albums.sort_by(|a, b| (&a.artist, a.year, &a.title).cmp(&(&b.artist, b.year, &b.title)));
+        works.sort_by(|a, b| (&a.composer, &a.title).cmp(&(&b.composer, &b.title)));
+        let mut rows: Vec<Row> = perfs
+            .into_iter()
+            .map(Row::Performance)
+            .chain(albums.into_iter().map(Row::Album))
+            .chain(works.into_iter().map(Row::Work))
+            .collect();
+        if let Some(term) = query.text.as_deref().map(crate::project::normalize) {
+            rows.retain(|r| crate::project::normalize(&row_text(r)).contains(&term));
+        }
+        Ok(rows)
+    }
+
+    fn performance_row(&self, id: &str) -> Result<PerformanceRow> {
+        let (work, year, length_ms): (Option<String>, Option<i32>, Option<i64>) = self.conn.query_row(
+            "SELECT coalesce(w.display_name,
+                             (SELECT rec.name FROM performance_recording pr JOIN recording rec ON rec.id = pr.recording
+                               WHERE pr.performance = p.id ORDER BY pr.ord LIMIT 1)),
+                    p.year, p.length_ms
+               FROM performance p LEFT JOIN work w ON w.id = p.work WHERE p.id = ?1",
+            [id],
+            |r| Ok((r.get(0)?, r.get(1)?, r.get(2)?)),
+        )?;
+        let mut stmt = self.conn.prepare(
+            "SELECT c.role, a.display_name FROM credit c JOIN artist a ON a.id = c.artist
+              WHERE c.subject_kind = 'performance' AND c.subject_id = ?1 ORDER BY c.rowid",
+        )?;
+        let credits: Vec<(String, String)> =
+            stmt.query_map([id], |r| Ok((r.get(0)?, r.get(1)?)))?.collect::<rusqlite::Result<_>>()?;
+        let names = |roles: &[&str]| -> Vec<String> {
+            let mut out: Vec<String> = vec![];
+            for role in roles {
+                for (r, n) in &credits {
+                    if r == role && !out.contains(n) {
+                        out.push(n.clone());
+                    }
+                }
+            }
+            out
+        };
+        // Key performers (D16): soloist, conductor, ensemble; else whoever
+        // performs; else the artist credit.
+        let mut performers = names(&["soloist", "conductor", "ensemble"]);
+        if performers.is_empty() {
+            performers = names(&["performer"]);
+        }
+        if performers.is_empty() {
+            performers = names(&["credited"]);
+        }
+        performers.truncate(MAX_PERFORMERS);
+        let mut stmt = self.conn.prepare(
+            "SELECT DISTINCT al.title FROM performance_recording pr
+               JOIN track t ON t.recording = pr.recording
+               JOIN release rl ON rl.id = t.release
+               JOIN album al ON al.id = rl.album
+              WHERE pr.performance = ?1 ORDER BY al.title",
+        )?;
+        let owned_on = stmt.query_map([id], |r| r.get(0))?.collect::<rusqlite::Result<_>>()?;
+        Ok(PerformanceRow {
+            id: id.to_string(),
+            work: work.unwrap_or_default(),
+            performers,
+            year,
+            length_ms,
+            owned_on,
+        })
+    }
+
+    fn album_row(&self, id: &str) -> Result<AlbumRow> {
+        Ok(self.conn.query_row("SELECT title, artist_credit, year FROM album WHERE id = ?1", [id], |r| {
+            Ok(AlbumRow { id: id.to_string(), title: r.get(0)?, artist: r.get(1)?, year: r.get(2)?, owned_via: None })
+        })?)
+    }
+
+    fn work_row(&self, id: &str) -> Result<WorkRow> {
+        let title: String = self.conn.query_row("SELECT display_name FROM work WHERE id = ?1", [id], |r| r.get(0))?;
+        let mut stmt = self.conn.prepare(
+            "SELECT DISTINCT a.display_name FROM credit c JOIN artist a ON a.id = c.artist
+              WHERE c.subject_kind = 'work' AND c.subject_id = ?1 AND c.role = 'composer' ORDER BY c.rowid",
+        )?;
+        let composers: Vec<String> = stmt.query_map([id], |r| r.get(0))?.collect::<rusqlite::Result<_>>()?;
+        Ok(WorkRow { id: id.to_string(), title, composer: composers.join(", ") })
     }
 
     /// Row expander: the tracks behind a result row (`Row` id).
     pub fn expand(&self, row_id: &str) -> Result<Expansion> {
-        bail!("no such row: {row_id}")
+        let is = |table: &str| -> Result<bool> {
+            Ok(self
+                .conn
+                .query_row(&format!("SELECT 1 FROM {table} WHERE id = ?1"), [row_id], |_| Ok(()))
+                .optional()?
+                .is_some())
+        };
+        let sql = if is("performance")? {
+            // Every owned copy of the performance's recordings.
+            "SELECT t.title, al.title, t.disc, t.position, t.length_ms
+               FROM performance_recording pr
+               JOIN track t ON t.recording = pr.recording
+               JOIN release rl ON rl.id = t.release
+               JOIN album al ON al.id = rl.album
+              WHERE pr.performance = ?1
+              ORDER BY al.title, rl.id, t.disc, t.position"
+        } else if is("album")? {
+            // The tracklist of one owned product: the earliest (D10).
+            "SELECT t.title, al.title, t.disc, t.position, t.length_ms
+               FROM track t
+               JOIN release rl ON rl.id = t.release
+               JOIN album al ON al.id = rl.album
+              WHERE rl.id = (SELECT id FROM release WHERE album = ?1 ORDER BY date IS NULL, date, id LIMIT 1)
+              ORDER BY t.disc, t.position"
+        } else {
+            bail!("no such row: {row_id}")
+        };
+        let mut stmt = self.conn.prepare(sql)?;
+        let tracks = stmt
+            .query_map([row_id], |r| {
+                Ok(ExpandedTrack {
+                    title: r.get(0)?,
+                    album: r.get(1)?,
+                    disc: r.get(2)?,
+                    position: r.get(3)?,
+                    length_ms: r.get(4)?,
+                })
+            })?
+            .collect::<rusqlite::Result<_>>()?;
+        Ok(Expansion { tracks })
     }
 }
+
+/// The text a free-text term is matched against.
+fn row_text(r: &Row) -> String {
+    match r {
+        Row::Performance(p) => format!("{} {} {}", p.work, p.performers.join(" "), p.owned_on.join(" ")),
+        Row::Album(a) => format!("{} {}", a.title, a.artist),
+        Row::Work(w) => format!("{} {}", w.title, w.composer),
+    }
+}
+
