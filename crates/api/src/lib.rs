@@ -103,12 +103,6 @@ pub struct SuggestRequest {
 }
 
 #[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize)]
-pub struct ExpandRequest {
-    /// A `Row`'s id.
-    pub row_id: String,
-}
-
-#[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize)]
 pub struct ErrorBody {
     pub error: String,
 }
@@ -119,6 +113,7 @@ pub struct Suggestion {
     pub name: String,
 }
 
+/// Summary of one result, tagged with its entity kind (`"type"`).
 #[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize)]
 #[serde(tag = "type", rename_all = "lowercase")]
 pub enum Row {
@@ -166,24 +161,36 @@ pub struct WorkRow {
     pub composer: String,
 }
 
-/// What the row expander shows.
+/// A performance: its summary, its recordings (once each, however many
+/// copies are owned) and the albums it is owned on.
 #[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize)]
-pub struct Expansion {
-    /// The row's children: a performance's recordings (once each, however
-    /// many copies are owned), or an album's tracklist.
-    pub items: Vec<ExpandedItem>,
-    /// Performances only: the albums they are owned on, with track positions.
+pub struct PerformanceDetail {
+    pub summary: PerformanceRow,
+    pub recordings: Vec<PerformanceRecording>,
     pub owned_on: Vec<OwnedCopy>,
 }
 
 #[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize)]
-pub struct ExpandedItem {
-    /// For a recording: its work's name without the performance's work
-    /// name ("I. Allegro ma non tanto"); for a track: as printed on the album.
+pub struct PerformanceRecording {
+    /// Its work's name relative to the performance's work ("I. Allegro ma
+    /// non tanto", D21); the recording name if it has no work.
     pub title: String,
     pub length_ms: Option<i64>,
-    /// Album tracks only.
-    pub position: Option<TrackPosition>,
+}
+
+/// An album: its summary and the tracklist of its earliest owned product (D10).
+#[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize)]
+pub struct AlbumDetail {
+    pub summary: AlbumRow,
+    pub tracks: Vec<Track>,
+}
+
+#[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize)]
+pub struct Track {
+    pub position: TrackPosition,
+    /// As printed on the album.
+    pub title: String,
+    pub length_ms: Option<i64>,
 }
 
 #[derive(Debug, Clone, Copy, PartialEq, Eq, Serialize, Deserialize)]

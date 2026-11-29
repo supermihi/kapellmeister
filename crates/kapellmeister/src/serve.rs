@@ -10,12 +10,12 @@ use std::sync::Arc;
 
 use anyhow::{Context, Result};
 use axum::extract::rejection::JsonRejection;
-use axum::extract::{Json, State};
+use axum::extract::{Json, Path as UrlPath, State};
 use axum::http::StatusCode;
 use axum::response::{IntoResponse, Response};
-use axum::routing::post;
+use axum::routing::{get, post};
 use axum::Router;
-use kapellmeister_api::{ErrorBody, ExpandRequest, Expansion, Query, Row, SuggestRequest, Suggestion};
+use kapellmeister_api::{AlbumDetail, ErrorBody, PerformanceDetail, Query, Row, SuggestRequest, Suggestion};
 use tokio::net::TcpListener;
 
 use crate::query::Engine;
@@ -70,23 +70,27 @@ async fn results(
     Ok(Json(with_engine(db, move |e| e.results(&query)).await?))
 }
 
-async fn expand(
-    State(db): State<Arc<PathBuf>>,
-    body: std::result::Result<Json<ExpandRequest>, JsonRejection>,
-) -> ApiResult<Expansion> {
-    let Json(req) = body?;
-    let id = req.row_id.clone();
-    match with_engine(db, move |e| e.expand(&req.row_id)).await? {
-        Some(x) => Ok(Json(x)),
-        None => Err(ApiError(StatusCode::NOT_FOUND, format!("no expandable row with id {id}"))),
-    }
+/// 404 for an entity that does not exist.
+fn found<T>(kind: &str, id: &str, entity: Option<T>) -> ApiResult<T> {
+    entity.map(Json).ok_or_else(|| ApiError(StatusCode::NOT_FOUND, format!("no {kind} with id {id}")))
+}
+
+async fn performance(State(db): State<Arc<PathBuf>>, UrlPath(id): UrlPath<String>) -> ApiResult<PerformanceDetail> {
+    let key = id.clone();
+    found("performance", &id, with_engine(db, move |e| e.performance(&key)).await?)
+}
+
+async fn album(State(db): State<Arc<PathBuf>>, UrlPath(id): UrlPath<String>) -> ApiResult<AlbumDetail> {
+    let key = id.clone();
+    found("album", &id, with_engine(db, move |e| e.album(&key)).await?)
 }
 
 pub fn router(db: &Path) -> Router {
     Router::new()
         .route("/api/suggest", post(suggest))
         .route("/api/results", post(results))
-        .route("/api/expand", post(expand))
+        .route("/api/performances/{id}", get(performance))
+        .route("/api/albums/{id}", get(album))
         .with_state(Arc::new(db.to_path_buf()))
 }
 

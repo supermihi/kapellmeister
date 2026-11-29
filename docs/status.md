@@ -7,16 +7,16 @@ Rewritten at the end of every iteration. A fresh session starts here (after AGEN
 **Works**
 - Data model D10–D16 implemented as a projection (`crates/kapellmeister/src/project.rs`, schema in `schema.sql`, typed snapshot view in `mb.rs`). Layers: source (artist, work, album = release group, release, track, recording), derived (work closure, performance, credit), query bridge (`about`).
 - `cargo harness rebuild` on `mvp`: 11 albums, 165 performances (≈ 120 single-recording, incl. 29 work-less).
-- Query engine (`query.rs`): `suggest`, `results`, `expand` for performance / album / work rows over `about`; free-text `--term` is a naive substring filter on the row text.
+- Query engine (`query.rs`): `suggest` and `results` for performance / album / work rows over `about`, `performance(id)` / `album(id)` for an entity's contents (the row expander); free-text `--term` is a naive substring filter on the row text.
 - Name search: FTS5 index, word prefixes, case/diacritic-insensitive (D17).
-- HTTP API (D23): `km serve` (`crates/kapellmeister/src/serve.rs`), `POST /api/{suggest,results,expand}` with JSON bodies carrying the full query. Wire types + blocking client in the new crate `crates/api` (`kapellmeister-api`), re-exported by `query.rs`.
-- `cargo test -p harness`: 11 walkthrough tests (WP-ALL, POP-ALB, ALIAS) in `tests/walkthroughs.rs`, 4 API tests in `tests/api.rs`.
+- HTTP API (D23): `km serve` (`crates/kapellmeister/src/serve.rs`), `POST /api/{suggest,results}` with JSON bodies carrying the full query, `GET /api/performances/{id}` and `/api/albums/{id}`. Wire types + blocking client in the new crate `crates/api` (`kapellmeister-api`), re-exported by `query.rs`.
+- `cargo test -p harness`: 11 walkthrough tests (WP-ALL, POP-ALB, ALIAS) in `tests/walkthroughs.rs`, 5 API tests in `tests/api.rs`.
 
 **Try it**
 - `cargo harness km -- repl` — interactive session (D19): type `rachma`, `1`, `concerto`, `1`, `e 2`; `help` lists commands; a bare number acts on the last list (pick a suggestion / expand a row, D22)
 - `cargo harness km -- suggest --type performance rachma`
 - `cargo harness km -- results --type performance --pill artist:44b16e44-da77-4580-b851-0d765904573e --pill work:21b5596b-5b70-320c-bf3f-c7285f770783`
-- `cargo harness km -- expand <performance id from the row>`
+- `cargo harness km -- performance <id from the row>`, `cargo harness km -- album <id>`
 - `cargo harness km -- results --type album --pill artist:b10bbbfc-cf9e-42e0-be17-e2c3e1d2600d`
 - `cargo harness km -- serve`, then e.g. `curl -s localhost:7878/api/suggest -H 'content-type: application/json' -d '{"query":{"result_types":["performance"]},"text":"rachma"}' | jq`
 
@@ -28,9 +28,9 @@ Planned (D24): the TUI, `km tui` — ratatui, keyboard-driven, talking to the AP
 - Work display names follow D8, so with `de, en` the Rach 3 row reads "Konzert für Klavier und Orchester Nr. 3 D-Moll, Op. 30".
 - Name matching (D17) is word-prefix and diacritic-insensitive, but not typo-tolerant; `oe` for `ö` only works where MB has such an alias.
 - Album expansion shows the earliest owned product only (D10).
-- Work rows cannot be expanded yet (`e <n>` on one errors); what a work expander shows is undefined in mvp.md.
+- Work rows cannot be expanded yet (`e <n>` on one errors, no `/api/works/{id}`); what a work expander shows is undefined in mvp.md.
 - After schema changes, `cargo harness rebuild` is needed: a stale `km.sqlite` fails with SQL errors such as `no such column`.
-- The API has no endpoint for a pill's display name (`Engine::pill_name`); clients get names from the suggestions they picked. Needed if a client restores pills from ids (e.g. a URL).
+- The API has no endpoint for a pill's display name (`Engine::pill_name`), i.e. no `GET /api/artists/{id}` / `/api/works/{id}`; clients get names from the suggestions they picked. Needed if a client restores pills from ids (e.g. a URL).
 - The server has no CORS headers and serves no static files yet; the web frontend will need one of the two.
 - Pre-existing: 3 clippy `collapsible_if` warnings in `fetch.rs`; the repo is not `cargo fmt`-clean (no rustfmt.toml), so nothing has been reformatted.
 

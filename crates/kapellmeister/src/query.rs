@@ -13,8 +13,8 @@ use anyhow::{Context, Result};
 use rusqlite::{Connection, OpenFlags, OptionalExtension, params_from_iter};
 
 pub use kapellmeister_api::{
-    AlbumRow, ExpandedItem, Expansion, OwnedCopy, PerformanceRow, Pill, Query, ResultType, Row, Suggestion,
-    TrackPosition, WorkRow,
+    AlbumDetail, AlbumRow, OwnedCopy, PerformanceDetail, PerformanceRecording, PerformanceRow, Pill, Query,
+    ResultType, Row, Suggestion, Track, TrackPosition, WorkRow,
 };
 
 pub struct Engine {
@@ -197,45 +197,39 @@ impl Engine {
         Ok(WorkRow { id: id.to_string(), title, composer: composers.join(", ") })
     }
 
-    /// Row expander: the children behind a result row (`Row` id); `None` if
-    /// there is no such expandable row.
-    pub fn expand(&self, row_id: &str) -> Result<Option<Expansion>> {
-        let work: Option<Option<String>> = self
-            .conn
-            .query_row("SELECT work FROM performance WHERE id = ?1", [row_id], |r| r.get(0))
-            .optional()?;
-        if let Some(work) = work {
-            return self.expand_performance(row_id, work.as_deref()).map(Some);
-        }
-        let is_album = self
-            .conn
-            .query_row("SELECT 1 FROM album WHERE id = ?1", [row_id], |_| Ok(()))
-            .optional()?
-            .is_some();
-        if !is_album {
+    /// The album with id `id`, if any: summary and the tracklist of its
+    /// earliest owned product (D10).
+    pub fn album(&self, id: &str) -> Result<Option<AlbumDetail>> {
+        let exists = self.conn.query_row("SELECT 1 FROM album WHERE id = ?1", [id], |_| Ok(())).optional()?;
+        if exists.is_none() {
             return Ok(None);
         }
-        // The tracklist of one owned product: the earliest (D10).
         let mut stmt = self.conn.prepare(
             "SELECT t.title, t.length_ms, t.disc, t.position FROM track t
               WHERE t.release = (SELECT id FROM release WHERE album = ?1 ORDER BY date IS NULL, date, id LIMIT 1)
               ORDER BY t.disc, t.position",
         )?;
-        let items = stmt
-            .query_map([row_id], |r| {
-                Ok(ExpandedItem {
+        let tracks = stmt
+            .query_map([id], |r| {
+                Ok(Track {
                     title: r.get(0)?,
                     length_ms: r.get(1)?,
-                    position: Some(TrackPosition { disc: r.get(2)?, position: r.get(3)? }),
+                    position: TrackPosition { disc: r.get(2)?, position: r.get(3)? },
                 })
             })?
             .collect::<rusqlite::Result<_>>()?;
-        Ok(Some(Expansion { items, owned_on: vec![] }))
+        Ok(Some(AlbumDetail { summary: self.album_row(id)?, tracks }))
     }
 
-    /// A performance's recordings once each, titled by their works as seen
-    /// from the performance's work (D21), plus where they are owned.
-    fn expand_performance(&self, id: &str, work: Option<&str>) -> Result<Expansion> {
+    /// The performance with id `id`, if any: summary, its recordings once
+    /// each, titled by their works as seen from the performance's work (D21),
+    /// and where they are owned.
+    pub fn performance(&self, id: &str) -> Result<Option<PerformanceDetail>> {
+        let work: Option<Option<String>> = self
+            .conn
+            .query_row("SELECT work FROM performance WHERE id = ?1", [id], |r| r.get(0))
+            .optional()?;
+        let Some(work) = work else { return Ok(None) };
         let mut recs = self.conn.prepare(
             "SELECT rec.id, rec.name, rec.length_ms FROM performance_recording pr
                JOIN recording rec ON rec.id = pr.recording
@@ -250,12 +244,12 @@ impl Engine {
                LEFT JOIN work_closure c ON c.ancestor = ?2 AND c.descendant = rw.work
               WHERE rw.recording = ?1 ORDER BY title",
         )?;
-        let mut items = vec![];
+        let mut recordings = vec![];
         for (rec, name, length_ms) in recs {
             let titles: Vec<String> =
-                works.query_map((&rec, work), |r| r.get(0))?.collect::<rusqlite::Result<_>>()?;
+                works.query_map((&rec, &work), |r| r.get(0))?.collect::<rusqlite::Result<_>>()?;
             let title = if titles.is_empty() { name } else { titles.join(" / ") };
-            items.push(ExpandedItem { title, length_ms, position: None });
+            recordings.push(PerformanceRecording { title, length_ms });
         }
 
         let mut stmt = self.conn.prepare(
@@ -275,7 +269,7 @@ impl Engine {
                 _ => owned_on.push(OwnedCopy { album, tracks: vec![pos] }),
             }
         }
-        Ok(Expansion { items, owned_on })
+        Ok(Some(PerformanceDetail { summary: self.performance_row(id)?, recordings, owned_on }))
     }
 }
 

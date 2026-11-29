@@ -5,7 +5,7 @@ use std::fmt;
 use serde::Serialize;
 use serde::de::DeserializeOwned;
 
-use crate::{ErrorBody, ExpandRequest, Expansion, Query, Row, SuggestRequest, Suggestion};
+use crate::{AlbumDetail, ErrorBody, PerformanceDetail, Query, Row, SuggestRequest, Suggestion};
 
 #[derive(Debug)]
 pub enum Error {
@@ -54,18 +54,33 @@ impl Client {
         self.post("results", query)
     }
 
-    pub fn expand(&self, row_id: &str) -> Result<Expansion> {
-        self.post("expand", &ExpandRequest { row_id: row_id.to_string() })
+    pub fn performance(&self, id: &str) -> Result<PerformanceDetail> {
+        self.get(&format!("performances/{id}"))
     }
 
-    fn post<B: Serialize, T: DeserializeOwned>(&self, endpoint: &str, body: &B) -> Result<T> {
-        let mut resp = self.agent.post(format!("{}/api/{endpoint}", self.base_url)).send_json(body)?;
-        let status = resp.status().as_u16();
-        if status >= 400 {
-            let text = resp.body_mut().read_to_string().unwrap_or_default();
-            let message = serde_json::from_str::<ErrorBody>(&text).map_or(text, |e| e.error);
-            return Err(Error::Api { status, message });
-        }
-        Ok(resp.body_mut().read_json()?)
+    pub fn album(&self, id: &str) -> Result<AlbumDetail> {
+        self.get(&format!("albums/{id}"))
     }
+
+    fn post<B: Serialize, T: DeserializeOwned>(&self, path: &str, body: &B) -> Result<T> {
+        read(self.agent.post(self.url(path)).send_json(body)?)
+    }
+
+    fn get<T: DeserializeOwned>(&self, path: &str) -> Result<T> {
+        read(self.agent.get(self.url(path)).call()?)
+    }
+
+    fn url(&self, path: &str) -> String {
+        format!("{}/api/{path}", self.base_url)
+    }
+}
+
+fn read<T: DeserializeOwned>(mut resp: ureq::http::Response<ureq::Body>) -> Result<T> {
+    let status = resp.status().as_u16();
+    if status >= 400 {
+        let text = resp.body_mut().read_to_string().unwrap_or_default();
+        let message = serde_json::from_str::<ErrorBody>(&text).map_or(text, |e| e.error);
+        return Err(Error::Api { status, message });
+    }
+    Ok(resp.body_mut().read_json()?)
 }

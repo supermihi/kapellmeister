@@ -39,15 +39,17 @@ enum Command {
         #[command(flatten)]
         query: QueryArgs,
     },
-    /// Expand a result row (by row id) into its tracks.
-    Expand { row_id: String },
+    /// A performance by id: its recordings and the albums it is owned on.
+    Performance { id: String },
+    /// An album by id: its tracklist.
+    Album { id: String },
     /// Interactive session: pick suggestions and expand rows by number.
     Repl {
         /// Initial selection state.
         #[command(flatten)]
         query: QueryArgs,
     },
-    /// Serve the HTTP API (POST /api/suggest, /api/results, /api/expand).
+    /// Serve the HTTP API (see the kapellmeister-api crate).
     Serve {
         /// Address to listen on.
         #[arg(long, default_value = "127.0.0.1:7878")]
@@ -96,15 +98,18 @@ pub fn run(args: impl IntoIterator<Item = impl Into<OsString> + Clone>) -> Resul
                 rows.iter().enumerate().map(|(i, r)| format!("{:>3}. {}", i + 1, row_line(r))).collect()
             })
         }
-        Command::Expand { row_id } => {
-            let e = open()?.expand(&row_id)?.ok_or_else(|| anyhow::anyhow!("no such row: {row_id}"))?;
-            emit(cli.json, &e, |e| {
-                let items = e.items.iter().map(|t| match t.position {
-                    Some(p) => format!("  {}-{} {}", p.disc, p.position, t.title),
-                    None => format!("  {}", t.title),
-                });
-                let owned = e.owned_on.iter().map(|c| format!("  owned on: {} ({})", c.album, c.track_ranges()));
-                items.chain(owned).collect()
+        Command::Performance { id } => {
+            let p = open()?.performance(&id)?.ok_or_else(|| anyhow::anyhow!("no performance with id {id}"))?;
+            emit(cli.json, &p, |p| {
+                let recs = p.recordings.iter().map(|r| format!("  {}", r.title));
+                let owned = p.owned_on.iter().map(|c| format!("  owned on: {} ({})", c.album, c.track_ranges()));
+                recs.chain(owned).collect()
+            })
+        }
+        Command::Album { id } => {
+            let a = open()?.album(&id)?.ok_or_else(|| anyhow::anyhow!("no album with id {id}"))?;
+            emit(cli.json, &a, |a| {
+                a.tracks.iter().map(|t| format!("  {}-{} {}", t.position.disc, t.position.position, t.title)).collect()
             })
         }
         Command::Repl { query } => crate::repl::run(open()?, query.into()),

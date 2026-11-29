@@ -9,7 +9,7 @@ use anyhow::Result;
 use rustyline::DefaultEditor;
 use rustyline::error::ReadlineError;
 
-use crate::query::{Engine, Expansion, Pill, Query, ResultType, Row, Suggestion};
+use crate::query::{Engine, Pill, Query, ResultType, Row, Suggestion};
 
 /// Result rows listed by default.
 const MAX_ROWS: usize = 20;
@@ -260,22 +260,27 @@ impl Session {
 
     fn expand(&self, n: usize) -> Result<()> {
         let row = self.row(n)?;
-        let id = match row {
-            Row::Performance(p) => &p.id,
-            Row::Album(a) => &a.id,
+        let dur = |ms: Option<i64>| ms.map_or(String::new(), duration);
+        match row {
+            Row::Performance(p) => {
+                let Some(p) = self.engine.performance(&p.id)? else { anyhow::bail!("no performance with id {}", p.id) };
+                println!("{}", self.c.bold(&row_title(row)));
+                for r in &p.recordings {
+                    println!("    {}  {}", r.title, self.c.dim(&dur(r.length_ms)));
+                }
+                for c in &p.owned_on {
+                    println!("  {} {} {}", self.c.dim("on"), self.c.green(&c.album), self.c.dim(&format!("({})", c.track_ranges())));
+                }
+            }
+            Row::Album(a) => {
+                let Some(a) = self.engine.album(&a.id)? else { anyhow::bail!("no album with id {}", a.id) };
+                println!("{}", self.c.bold(&row_title(row)));
+                for t in &a.tracks {
+                    let pos = format!("{}-{:<2} ", t.position.disc, t.position.position);
+                    println!("    {}{}  {}", self.c.dim(&pos), t.title, self.c.dim(&dur(t.length_ms)));
+                }
+            }
             Row::Work(_) => anyhow::bail!("expanding a work row is not implemented yet"),
-        };
-        let Some(Expansion { items, owned_on }) = self.engine.expand(id)? else {
-            anyhow::bail!("no such row: {id}");
-        };
-        println!("{}", self.c.bold(&row_title(row)));
-        for t in &items {
-            let pos = t.position.map_or(String::new(), |p| format!("{}-{:<2} ", p.disc, p.position));
-            let len = t.length_ms.map_or(String::new(), duration);
-            println!("    {}{}  {}", self.c.dim(&pos), t.title, self.c.dim(&len));
-        }
-        for c in &owned_on {
-            println!("  {} {} {}", self.c.dim("on"), self.c.green(&c.album), self.c.dim(&format!("({})", c.track_ranges())));
         }
         Ok(())
     }

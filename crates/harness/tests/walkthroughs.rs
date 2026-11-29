@@ -111,13 +111,13 @@ fn wp_all_expanding_argerich_shows_three_movements_on_two_albums() {
         .iter()
         .find(|r| r.performers.iter().any(|p| p.contains("Argerich")))
         .expect("Argerich row");
-    let x = e.expand(&argerich.id).unwrap().unwrap();
-    assert_eq!(x.items.len(), 3, "each movement recording once, however many copies: {x:#?}");
+    let x = e.performance(&argerich.id).unwrap().unwrap();
+    assert_eq!(x.recordings.len(), 3, "each movement recording once, however many copies: {x:#?}");
     assert_eq!(x.owned_on.len(), 2, "the two albums: {x:#?}");
     for c in &x.owned_on {
         assert_eq!(c.tracks.len(), 3, "track positions on {}: {x:#?}", c.album);
     }
-    for t in &x.items {
+    for t in &x.recordings {
         assert!(
             !t.title.to_lowercase().contains("op. 30"),
             "movement titles do not repeat the concerto's name: {x:#?}"
@@ -165,8 +165,8 @@ fn pop_alb_expanding_abbey_road_shows_its_tracks() {
             _ => None,
         })
         .expect("Abbey Road row");
-    let x = e.expand(&abbey.id).unwrap().unwrap();
-    assert_eq!(x.items.len(), 17, "{x:#?}");
+    let x = e.album(&abbey.id).unwrap().unwrap();
+    assert_eq!(x.tracks.len(), 17, "{x:#?}");
 }
 
 // --- ALIAS ------------------------------------------------------------------

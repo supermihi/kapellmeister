@@ -33,14 +33,14 @@ fn engine() -> Engine {
     Engine::open(&setup().0).unwrap()
 }
 
-fn performances(types: &[ResultType], pills: Vec<Pill>) -> Query {
+fn query(types: &[ResultType], pills: Vec<Pill>) -> Query {
     Query { result_types: types.to_vec(), pills, text: None }
 }
 
 #[test]
 fn wp_all_over_http() {
     let c = client();
-    let mut q = performances(&[ResultType::Performance], vec![]);
+    let mut q = query(&[ResultType::Performance], vec![]);
 
     let s = c.suggest(&q, "rachma").unwrap();
     let rach = s.iter().find(|s| s.pill == Pill::Artist(RACHMANINOV.into())).expect("Rachmaninov suggested");
@@ -59,8 +59,9 @@ fn wp_all_over_http() {
             _ => None,
         })
         .expect("Argerich row");
-    let x = c.expand(&argerich.id).unwrap();
-    assert_eq!(x.items.len(), 3, "{x:#?}");
+    let x = c.performance(&argerich.id).unwrap();
+    assert_eq!(&x.summary, argerich);
+    assert_eq!(x.recordings.len(), 3, "{x:#?}");
     assert_eq!(x.owned_on.len(), 2, "{x:#?}");
 }
 
@@ -69,8 +70,8 @@ fn http_answers_exactly_what_the_engine_answers() {
     let (c, e) = (client(), engine());
     let queries = [
         Query::default(),
-        performances(&[ResultType::Performance], vec![Pill::Artist(RACHMANINOV.into())]),
-        performances(&[ResultType::Album], vec![Pill::Artist(BEATLES.into())]),
+        query(&[ResultType::Performance], vec![Pill::Artist(RACHMANINOV.into())]),
+        query(&[ResultType::Album], vec![Pill::Artist(BEATLES.into())]),
         Query { text: Some("abbey".into()), ..Query::default() },
     ];
     for q in &queries {
@@ -79,15 +80,39 @@ fn http_answers_exactly_what_the_engine_answers() {
             assert_eq!(c.suggest(q, text).unwrap(), e.suggest(q, text).unwrap(), "suggest {text} for {q:?}");
         }
     }
-    let row = e.results(&Query::default()).unwrap().into_iter().find(|r| !matches!(r, Row::Work(_))).unwrap();
-    assert_eq!(c.expand(row.id()).unwrap(), e.expand(row.id()).unwrap().unwrap());
+    for row in e.results(&Query::default()).unwrap() {
+        match row {
+            Row::Performance(p) => assert_eq!(c.performance(&p.id).unwrap(), e.performance(&p.id).unwrap().unwrap()),
+            Row::Album(a) => assert_eq!(c.album(&a.id).unwrap(), e.album(&a.id).unwrap().unwrap()),
+            Row::Work(_) => {}
+        }
+    }
 }
 
 #[test]
-fn unknown_row_is_404() {
-    match client().expand("no-such-row") {
-        Err(Error::Api { status: 404, message }) => assert!(message.contains("no-such-row"), "{message}"),
-        other => panic!("expected 404, got {other:?}"),
+fn entity_summary_equals_its_result_row() {
+    let (c, e) = (client(), engine());
+    for row in e.results(&Query::default()).unwrap() {
+        match &row {
+            Row::Performance(p) => assert_eq!(&c.performance(&p.id).unwrap().summary, p),
+            Row::Album(a) => assert_eq!(&c.album(&a.id).unwrap().summary, a),
+            Row::Work(_) => {}
+        }
+    }
+}
+
+#[test]
+fn unknown_entity_is_404_and_kinds_do_not_mix() {
+    let c = client();
+    let album_id = match c.results(&query(&[ResultType::Album], vec![])).unwrap().into_iter().next() {
+        Some(Row::Album(a)) => a.id,
+        other => panic!("expected an album row, got {other:?}"),
+    };
+    for result in [c.performance("no-such-id").map(|_| ()), c.performance(&album_id).map(|_| ())] {
+        match result {
+            Err(Error::Api { status: 404, message }) => assert!(message.contains("performance"), "{message}"),
+            other => panic!("expected 404, got {other:?}"),
+        }
     }
 }
 
