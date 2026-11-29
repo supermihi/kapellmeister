@@ -23,7 +23,7 @@ pub struct Settings {
 
 #[derive(Debug)]
 pub struct Stats {
-    pub owned_tracks: usize,
+    pub owned_releases: usize,
     pub snapshot_entities: usize,
 }
 
@@ -49,5 +49,5 @@ pub fn project(snapshot: &Snapshot, settings: &Settings, db_path: &Path) -> Resu
     put.execute(("settings", serde_json::to_string(settings)?))?;
     put.execute(("snapshot_manifest", serde_json::to_string(&manifest)?))?;
 
-    Ok(Stats { owned_tracks: manifest.owned_tracks.len(), snapshot_entities })
+    Ok(Stats { owned_releases: manifest.owned_releases.len(), snapshot_entities })
 }

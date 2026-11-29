@@ -1,11 +1,10 @@
-//! Ingestion stage 1: walk the MusicBrainz graph from a set of owned tracks
+//! Ingestion stage 1: walk the MusicBrainz graph from a set of owned releases
 //! and write the reachable subgraph as a [`Snapshot`].
 //!
 //! Scope of the walk (deliberately broad and raw; filtering is the
 //! projection's job):
-//! - releases containing an owned track, restricted to the media that hold
-//!   owned tracks
-//! - recordings of owned tracks
+//! - the owned releases, optionally trimmed to some media (test data only)
+//! - recordings of their tracks
 //! - works linked to those recordings, plus all their `parts` ancestors
 //! - every artist referenced from any of the above (credits and
 //!   relationships), with all aliases
@@ -25,28 +24,45 @@ pub fn connect(url: &str) -> Result<Client> {
     Client::connect(url, postgres::NoTls).context("connecting to the MusicBrainz database")
 }
 
-pub fn fetch(client: &mut Client, owned_tracks: &[String], snapshot: &Snapshot) -> Result<Manifest> {
-    let owned: Vec<String> = owned_tracks.iter().cloned().collect::<BTreeSet<_>>().into_iter().collect();
+/// An owned release to fetch.
+#[derive(Debug, Clone)]
+pub struct OwnedRelease {
+    pub mbid: String,
+    /// Test-data trim: write only these media (by position) into the
+    /// snapshot. The release is still owned as a whole; the other media are
+    /// simply absent from the snapshot.
+    pub media: Option<Vec<i32>>,
+}
 
-    // Track → release / recording.
-    let rows = client.query(
-        "SELECT t.gid::text, r.gid::text, rec.gid::text
-           FROM musicbrainz.track t
-           JOIN musicbrainz.medium m ON m.id = t.medium
-           JOIN musicbrainz.release r ON r.id = m.release
-           JOIN musicbrainz.recording rec ON rec.id = t.recording
-          WHERE t.gid = ANY($1::text[]::uuid[])",
-        &[&owned],
-    )?;
-    if rows.len() != owned.len() {
-        let found: BTreeSet<String> = rows.iter().map(|r| r.get(0)).collect();
-        let missing: Vec<_> = owned.iter().filter(|t| !found.contains(*t)).collect();
-        bail!("{} owned track(s) not found in MusicBrainz: {missing:?}", missing.len());
+pub fn fetch(client: &mut Client, owned: &[OwnedRelease], snapshot: &Snapshot) -> Result<Manifest> {
+    let mut releases: BTreeMap<String, Value> = BTreeMap::new();
+    let sql = release_sql();
+    for entry in owned {
+        let fetched = query_entities(client, &sql, &[&entry.mbid, &entry.media])?;
+        let Some(release) = fetched.get(&entry.mbid) else {
+            bail!("owned release {} not found in MusicBrainz", entry.mbid);
+        };
+        let media = release["media"].as_array().map_or(0, Vec::len);
+        if media == 0 {
+            bail!("owned release {} has no media (left) after trimming to {:?}", entry.mbid, entry.media);
+        }
+        if let Some(wanted) = &entry.media {
+            if media != wanted.len() {
+                bail!("owned release {}: some of media {wanted:?} do not exist", entry.mbid);
+            }
+        }
+        releases.extend(fetched);
     }
-    let release_ids: Vec<String> = rows.iter().map(|r| r.get::<_, String>(1)).collect::<BTreeSet<_>>().into_iter().collect();
-    let recording_ids: Vec<String> = rows.iter().map(|r| r.get::<_, String>(2)).collect::<BTreeSet<_>>().into_iter().collect();
+    let owned_releases: Vec<String> = releases.keys().cloned().collect();
 
-    let releases = query_entities(client, &release_sql(), &[&release_ids, &owned])?;
+    let recording_ids: Vec<String> = releases
+        .values()
+        .flat_map(|r| r["media"].as_array().into_iter().flatten())
+        .flat_map(|m| m["tracks"].as_array().into_iter().flatten())
+        .filter_map(|t| t["recording"].as_str().map(str::to_string))
+        .collect::<BTreeSet<_>>()
+        .into_iter()
+        .collect();
     let recordings = query_entities(client, &recording_sql(), &[&recording_ids])?;
 
     // Works: linked from recordings, then the `parts` ancestors to a fixpoint.
@@ -87,7 +103,7 @@ pub fn fetch(client: &mut Client, owned_tracks: &[String], snapshot: &Snapshot) 
         }
         counts.insert(kind.to_string(), entities.len());
     }
-    let manifest = Manifest { owned_tracks: owned, mb_replication_sequence: seq, counts };
+    let manifest = Manifest { owned_releases, mb_replication_sequence: seq, counts };
     snapshot.write_manifest(&manifest)?;
     Ok(manifest)
 }
@@ -286,14 +302,13 @@ fn release_sql() -> String {
                         FROM musicbrainz.medium m
                         LEFT JOIN musicbrainz.medium_format mf ON mf.id = m.format
                        WHERE m.release = r.id
-                         AND EXISTS (SELECT 1 FROM musicbrainz.track ot
-                                      WHERE ot.medium = m.id AND ot.gid = ANY($2::text[]::uuid[])))))
+                         AND ($2::int[] IS NULL OR m.position = ANY($2)))))
            FROM musicbrainz.release r
            JOIN musicbrainz.release_group rg ON rg.id = r.release_group
            LEFT JOIN musicbrainz.release_group_meta rgm ON rgm.id = rg.id
            LEFT JOIN musicbrainz.release_group_primary_type rgpt ON rgpt.id = rg.type
            LEFT JOIN musicbrainz.release_status rs ON rs.id = r.status
-          WHERE r.gid = ANY($1::text[]::uuid[])",
+          WHERE r.gid = $1::text::uuid",
         ac = artist_credit("r.artist_credit"),
         rg_ac = artist_credit("rg.artist_credit"),
         t_ac = artist_credit("t.artist_credit"),

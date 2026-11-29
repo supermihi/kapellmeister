@@ -42,8 +42,8 @@ fn main() -> Result<()> {
         Command::Fetch { database_url } => {
             let m = instance.fetch(&database_url)?;
             eprintln!(
-                "fetched {} owned tracks into {} ({:?}, MB replication sequence {:?})",
-                m.owned_tracks.len(),
+                "fetched {} owned releases into {} ({:?}, MB replication sequence {:?})",
+                m.owned_releases.len(),
                 instance.snapshot().dir().display(),
                 m.counts,
                 m.mb_replication_sequence
@@ -53,9 +53,9 @@ fn main() -> Result<()> {
             let db = db.unwrap_or_else(|| instance.default_db());
             let s = instance.rebuild(&db)?;
             eprintln!(
-                "rebuilt {} from {} owned tracks / {} snapshot entities",
+                "rebuilt {} from {} owned releases / {} snapshot entities",
                 db.display(),
-                s.owned_tracks,
+                s.owned_releases,
                 s.snapshot_entities
             );
         }

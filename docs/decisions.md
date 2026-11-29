@@ -17,12 +17,12 @@ Build iteratively against the walkthroughs in [mvp.md](./mvp.md) (WP-ALL, POP-AL
 - **project:** snapshot + settings → SQLite, rebuilt from scratch every time. All data-model / ingestion logic lives here.
 **Why:** the MB mirror replicates and the user edits MB, so the same release list is not reproducible over time; also makes rebuilds fast and offline.
 
-### D4 — User truth is owned track MBIDs; `media:` is a test-data shortcut only
-The product's collection is a list of owned MB track IDs (stored in the snapshot manifest). The instance file's release entries expand to all their tracks; `media: [n…]` restricts to some discs, and the other discs are treated as nonexistent. Partially owned albums are still not a product feature.
-**Why:** keeps the instance small (the Russian Legends box has 964 tracks; we need one disc).
+### D4 — User truth is owned release MBIDs; `media:` is a test-data trim only
+The collection is a list of owned MB release MBIDs (stored in the snapshot manifest). Ownership is always the whole release; search and derivation never look below it. Partial ownership in real collections (missing downloads, lost discs) can later be expressed as per-track *playability* metadata, which affects only playback and display, never search results or credits. The instance file's `media: [n…]` only trims what fetch writes into the snapshot; projection treats every snapshot release as wholly owned.
+**Why:** the truth format should not be able to represent states the product rules out (partially owned albums are not a feature); releases are what users actually own, and release MBIDs are at least as stable as track MBIDs. The trim keeps the instance small (the Russian Legends box has 964 tracks; we need one disc).
 
 ### D5 — What fetch includes
-Releases (owned media only), recordings of owned tracks, linked works and their ancestors via `parts` only (not medley, arrangement, quotation…), all referenced artists with all aliases. Other relationships are kept as references without fetching the target.
+Owned releases (after the `media:` trim), recordings of their tracks, linked works and their ancestors via `parts` only (not medley, arrangement, quotation…), all referenced artists with all aliases. Other relationships are kept as references without fetching the target.
 **Why:** raw and broad, so projection can evolve without re-fetching; `parts` is the only work-work link that defines structure.
 
 ### D6 — Acceptance tests assert only stable properties
@@ -40,6 +40,6 @@ Crates: `kapellmeister` (lib + `km` binary), `harness` (instance tooling + tests
 - A historically correct / as-credited name is a possible later, **display-only** refinement.
 **Why:** time-dependent matching would be confusing ("I neither know nor care when that orchestra was renamed").
 
-### D9 — Searchable names (proposed, not yet confirmed)
+### D9 — Searchable names
 MB name + aliases whose locale is in the configured languages + credited-as names (relationship credits, artist-credit names), the latter collected into the entity's global name set. Excluded: locale-less aliases, sort names.
 **Why:** credited-as names are what is printed on the owned product; locale-less aliases are mostly noise. Credited-as is effectively a context-local alias.

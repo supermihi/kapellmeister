@@ -5,7 +5,7 @@ Rewritten at the end of every iteration. A fresh session starts here (after AGEN
 ## Current state: iteration 0 done (2026-11-29)
 
 **Works**
-- Test instance `mvp` (`testdata/mvp/instance.yaml`): 11 releases, 356 owned tracks — see each entry's `why`.
+- Test instance `mvp` (`testdata/mvp/instance.yaml`): 11 owned releases (356 tracks in the snapshot; Russian Legends trimmed to one disc, see D4) — see each entry's `why`.
 - `cargo harness fetch` writes the snapshot (11 releases, 353 recordings, 363 works, 226 artists, ~4.6 MB); output is byte-identical across runs. Snapshot is committed.
 - `cargo harness rebuild` creates `target/instances/mvp/km.sqlite` (stub: only a `meta` table).
 - `km` CLI (`suggest`, `results`, `expand`; `--type`, `--pill artist:<mbid>|work:<mbid>`, `--term`, `--json`) over a stub query engine (`crates/kapellmeister/src/query.rs`) that returns empty results.
@@ -19,7 +19,6 @@ Rewritten at the end of every iteration. A fresh session starts here (after AGEN
 2. After approval: projection + query logic for **WP-ALL**, then POP-ALB, until the walkthrough tests pass.
 
 ## Open questions for the user
-- D9 (searchable names) proposed, not confirmed — see [decisions.md](./decisions.md).
 - Which performers a performance row shows when roles differ (concerto vs. solo vs. opera) — from mvp.md WP-ALL.
 - What an "album" is in the model (release group? per box-set disc?) — the Klavier Kaiser discs also exist as standalone releases in the box's release group; Russian Legends contains nested sub-boxes. Not needed for WP-ALL / POP-ALB beyond "owned on N albums".
 

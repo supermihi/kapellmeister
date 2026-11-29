@@ -6,7 +6,7 @@
 //! Layout (one pretty-printed JSON file per entity, so diffs stay readable):
 //!
 //! ```text
-//! <dir>/manifest.json            owned tracks + mirror state
+//! <dir>/manifest.json            owned releases + mirror state
 //! <dir>/release/<mbid>.json
 //! <dir>/recording/<mbid>.json
 //! <dir>/work/<mbid>.json
@@ -25,9 +25,9 @@ pub const KINDS: [&str; 4] = ["release", "recording", "work", "artist"];
 
 #[derive(Debug, Clone, Serialize, Deserialize)]
 pub struct Manifest {
-    /// MB track MBIDs that are owned: the collection, in Kapellmeister's own
-    /// user-truth format.
-    pub owned_tracks: Vec<String>,
+    /// MB release MBIDs that are owned (always as a whole): the collection,
+    /// in Kapellmeister's own user-truth format.
+    pub owned_releases: Vec<String>,
     /// `replication_control.current_replication_sequence` of the mirror the
     /// snapshot was taken from.
     pub mb_replication_sequence: Option<i32>,

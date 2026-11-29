@@ -1,8 +1,8 @@
 # Test instance "mvp": the user truth that powers the MVP walkthroughs
 # (WP-ALL, POP-ALB in docs/mvp.md) plus targeted noise.
 #
-# Each entry is one owned product (MB release). Semantics: all tracks of the
-# release are owned, unless `media` restricts ownership to some discs.
+# Each entry is one owned product (MB release), always owned as a whole.
+# `media` trims the snapshot to some discs (test data only, decisions D4).
 # `title` is informational only (a human-readable check that the MBID is the
 # intended one); `why` documents what the entry is there to exercise.
 
@@ -25,7 +25,7 @@ releases:
     title: "Russian Legends: Legendary Russian Soloists of the 20th Century (100-CD box)"
     media: [20]   # "Emil Gilels Edition CD09 (Rachmaninoff / Tchaikovsky)"
     why: >
-      Gilels/Kondrashin/USSR State SO 1949 Rach 3. Restricted to one disc to keep
+      Gilels/Kondrashin/USSR State SO 1949 Rach 3. Trimmed to one disc to keep
       the instance small (the full box is 964 tracks).
 
   # --- WP-ALL noise ---------------------------------------------------------
