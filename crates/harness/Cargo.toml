@@ -12,3 +12,8 @@ kapellmeister = { path = "../kapellmeister" }
 postgres.workspace = true
 serde.workspace = true
 serde_yaml.workspace = true
+
+[dev-dependencies]
+kapellmeister-api = { path = "../api", features = ["client"] }
+serde_json.workspace = true
+ureq.workspace = true

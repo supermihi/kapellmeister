@@ -15,7 +15,7 @@ HTTP API exposing the query engine, stateless (no "session" concept or similar).
 
 ### Clients
 
-REPL only:
+Developer clients:
 - a CLI
 - plain HTTP requests for one-shot tests;
 - a lightweight client library for acceptance tests
@@ -23,6 +23,8 @@ REPL only:
 Clients keep session state to allow multi-step stories. The CLI needs to support all (sub)requests in batch mode: all context / "session state" (e.g. resolved artist pills) can be supplied as options to make the CLI call stateless and self-contained.
 
 On top, an interactive model with some color theming allows developers to walk through use cases in a flow that closely resembles the later UI. Implemented as `km repl` ([D19](./decisions.md)).
+
+UI clients over the HTTP API: a keyboard-driven TUI first, then a web frontend project ([D24](./decisions.md)). The HTTP API is `km serve` ([D23](./decisions.md)).
 
 ### Devices
 
@@ -33,7 +35,7 @@ Developer desktop only.
 **TODO** — which parts of onboarding are MVP (matching files to MB tracks; manual resolution of ambiguous matches?).
 
 ### Explicitly out
-- Graphical UI
+- Graphical UI beyond the TUI and web clients of [D24](./decisions.md)
 - Discogs and AcoustID as sources
 - all stories with timelines != `MVP`
 - performance and security considerations

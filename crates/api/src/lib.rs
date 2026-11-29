@@ -1,0 +1,217 @@
+//! The Kapellmeister HTTP API (decisions D23): the request and response
+//! types, shared by the server (`km serve`), its clients and tests.
+//!
+//! The API is stateless (docs/mvp.md §1): every request carries the whole
+//! selection state and gets complete results. Endpoints, all `POST` with a
+//! JSON body:
+//!
+//! | path           | body              | response          |
+//! |----------------|-------------------|-------------------|
+//! | `/api/suggest` | [`SuggestRequest`] | `[Suggestion]`   |
+//! | `/api/results` | [`Query`]          | `[Row]`          |
+//! | `/api/expand`  | [`ExpandRequest`]  | [`Expansion`]    |
+//!
+//! Errors carry an [`ErrorBody`]: 404 for an unknown row, 4xx for malformed
+//! requests, 500 otherwise.
+
+use std::fmt;
+use std::str::FromStr;
+
+use serde::{Deserialize, Serialize};
+
+#[cfg(feature = "client")]
+pub mod client;
+
+#[derive(Debug, Clone, Copy, PartialEq, Eq, Serialize, Deserialize)]
+#[cfg_attr(feature = "clap", derive(clap::ValueEnum))]
+#[serde(rename_all = "lowercase")]
+pub enum ResultType {
+    Performance,
+    Album,
+    Work,
+}
+
+impl ResultType {
+    pub const ALL: [ResultType; 3] = [ResultType::Performance, ResultType::Album, ResultType::Work];
+
+    pub fn as_str(self) -> &'static str {
+        match self {
+            ResultType::Performance => "performance",
+            ResultType::Album => "album",
+            ResultType::Work => "work",
+        }
+    }
+}
+
+/// A constraint in the selection state, identified by MBID.
+/// JSON: `{"kind": "artist", "id": "<mbid>"}`.
+#[derive(Debug, Clone, PartialEq, Eq, Hash, Serialize, Deserialize)]
+#[serde(tag = "kind", content = "id", rename_all = "lowercase")]
+pub enum Pill {
+    Artist(String),
+    Work(String),
+}
+
+impl Pill {
+    /// `("artist" | "work", mbid)`.
+    pub fn parts(&self) -> (&'static str, &str) {
+        match self {
+            Pill::Artist(id) => ("artist", id),
+            Pill::Work(id) => ("work", id),
+        }
+    }
+}
+
+impl FromStr for Pill {
+    type Err = String;
+
+    /// `artist:<mbid>` or `work:<mbid>`.
+    fn from_str(s: &str) -> Result<Self, String> {
+        match s.split_once(':') {
+            Some(("artist", id)) => Ok(Pill::Artist(id.to_string())),
+            Some(("work", id)) => Ok(Pill::Work(id.to_string())),
+            _ => Err(format!("pill must be `artist:<mbid>` or `work:<mbid>`, got `{s}`")),
+        }
+    }
+}
+
+impl fmt::Display for Pill {
+    fn fmt(&self, f: &mut fmt::Formatter<'_>) -> fmt::Result {
+        let (kind, id) = self.parts();
+        write!(f, "{kind}:{id}")
+    }
+}
+
+/// The selection state: everything a request needs. All fields are optional
+/// in JSON, so `{}` is the empty query.
+#[derive(Debug, Clone, Default, PartialEq, Eq, Serialize, Deserialize)]
+#[serde(default)]
+pub struct Query {
+    /// Empty means all result types.
+    pub result_types: Vec<ResultType>,
+    pub pills: Vec<Pill>,
+    /// Free-text term (text not turned into a pill).
+    pub text: Option<String>,
+}
+
+#[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize)]
+pub struct SuggestRequest {
+    #[serde(default)]
+    pub query: Query,
+    /// The typed text.
+    pub text: String,
+}
+
+#[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize)]
+pub struct ExpandRequest {
+    /// A `Row`'s id.
+    pub row_id: String,
+}
+
+#[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize)]
+pub struct ErrorBody {
+    pub error: String,
+}
+
+#[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize)]
+pub struct Suggestion {
+    pub pill: Pill,
+    pub name: String,
+}
+
+#[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize)]
+#[serde(tag = "type", rename_all = "lowercase")]
+pub enum Row {
+    Performance(PerformanceRow),
+    Album(AlbumRow),
+    Work(WorkRow),
+}
+
+impl Row {
+    pub fn id(&self) -> &str {
+        match self {
+            Row::Performance(p) => &p.id,
+            Row::Album(a) => &a.id,
+            Row::Work(w) => &w.id,
+        }
+    }
+}
+
+#[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize)]
+pub struct PerformanceRow {
+    pub id: String,
+    pub work: String,
+    /// Key performers (soloist / conductor / ensemble), display names.
+    pub performers: Vec<String>,
+    pub year: Option<i32>,
+    pub length_ms: Option<i64>,
+    /// Titles of the albums the performance is owned on.
+    pub owned_on: Vec<String>,
+}
+
+#[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize)]
+pub struct AlbumRow {
+    pub id: String,
+    pub title: String,
+    pub artist: String,
+    pub year: Option<i32>,
+    /// Set when the album is owned only as part of a box set.
+    pub owned_via: Option<String>,
+}
+
+#[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize)]
+pub struct WorkRow {
+    pub id: String,
+    pub title: String,
+    pub composer: String,
+}
+
+/// What the row expander shows.
+#[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize)]
+pub struct Expansion {
+    /// The row's children: a performance's recordings (once each, however
+    /// many copies are owned), or an album's tracklist.
+    pub items: Vec<ExpandedItem>,
+    /// Performances only: the albums they are owned on, with track positions.
+    pub owned_on: Vec<OwnedCopy>,
+}
+
+#[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize)]
+pub struct ExpandedItem {
+    /// For a recording: its work's name without the performance's work
+    /// name ("I. Allegro ma non tanto"); for a track: as printed on the album.
+    pub title: String,
+    pub length_ms: Option<i64>,
+    /// Album tracks only.
+    pub position: Option<TrackPosition>,
+}
+
+#[derive(Debug, Clone, Copy, PartialEq, Eq, Serialize, Deserialize)]
+pub struct TrackPosition {
+    pub disc: i32,
+    pub position: i32,
+}
+
+#[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize)]
+pub struct OwnedCopy {
+    pub album: String,
+    pub tracks: Vec<TrackPosition>,
+}
+
+impl OwnedCopy {
+    /// Track positions as consecutive ranges per disc: "5-2–4, 6-1".
+    pub fn track_ranges(&self) -> String {
+        let mut ranges: Vec<(i32, i32, i32)> = vec![];
+        for t in &self.tracks {
+            match ranges.last_mut() {
+                Some((disc, _, end)) if *disc == t.disc && *end + 1 == t.position => *end = t.position,
+                _ => ranges.push((t.disc, t.position, t.position)),
+            }
+        }
+        ranges
+            .iter()
+            .map(|(d, a, b)| if a == b { format!("{d}-{a}") } else { format!("{d}-{a}–{b}") })
+            .collect::<Vec<_>>()
+            .join(", ")
+    }
+}

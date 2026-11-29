@@ -1,181 +1,24 @@
 //! The query engine: stateless requests in, complete results out (see the
-//! search model in docs/mvp.md). The CLI, tests and a later HTTP API are thin
-//! adapters over this module.
+//! search model in docs/mvp.md). The CLI, the REPL, the HTTP API (`serve`)
+//! and tests are thin adapters over this module; the request/response types
+//! live in the `kapellmeister-api` crate.
 //!
 //! Results and suggestions run on the `about` bridge table: a result matches
 //! a pill iff it is entirely about it (rule 2), and suggestions are pill
 //! entities that co-occur with a matching result (rule 6, by construction).
 
-use std::fmt;
 use std::path::Path;
-use std::str::FromStr;
 
-use anyhow::{Context, Result, bail};
+use anyhow::{Context, Result};
 use rusqlite::{Connection, OpenFlags, OptionalExtension, params_from_iter};
-use serde::Serialize;
 
-#[derive(Debug, Clone, Copy, PartialEq, Eq, Serialize, clap::ValueEnum)]
-#[serde(rename_all = "lowercase")]
-pub enum ResultType {
-    Performance,
-    Album,
-    Work,
-}
-
-/// A constraint in the selection state. Identified by MBID.
-#[derive(Debug, Clone, PartialEq, Eq, Serialize)]
-#[serde(tag = "kind", content = "id", rename_all = "lowercase")]
-pub enum Pill {
-    Artist(String),
-    Work(String),
-}
-
-impl FromStr for Pill {
-    type Err = anyhow::Error;
-
-    /// `artist:<mbid>` or `work:<mbid>`.
-    fn from_str(s: &str) -> Result<Self> {
-        match s.split_once(':') {
-            Some(("artist", id)) => Ok(Pill::Artist(id.to_string())),
-            Some(("work", id)) => Ok(Pill::Work(id.to_string())),
-            _ => bail!("pill must be `artist:<mbid>` or `work:<mbid>`, got `{s}`"),
-        }
-    }
-}
-
-impl fmt::Display for Pill {
-    fn fmt(&self, f: &mut fmt::Formatter<'_>) -> fmt::Result {
-        match self {
-            Pill::Artist(id) => write!(f, "artist:{id}"),
-            Pill::Work(id) => write!(f, "work:{id}"),
-        }
-    }
-}
-
-/// The selection state: everything a request needs.
-#[derive(Debug, Clone, Default)]
-pub struct Query {
-    /// Empty means all result types.
-    pub result_types: Vec<ResultType>,
-    pub pills: Vec<Pill>,
-    /// Free-text term (text not turned into a pill).
-    pub text: Option<String>,
-}
-
-#[derive(Debug, Clone, Serialize)]
-pub struct Suggestion {
-    pub pill: Pill,
-    pub name: String,
-}
-
-#[derive(Debug, Clone, Serialize)]
-#[serde(tag = "type", rename_all = "lowercase")]
-pub enum Row {
-    Performance(PerformanceRow),
-    Album(AlbumRow),
-    Work(WorkRow),
-}
-
-#[derive(Debug, Clone, Serialize)]
-pub struct PerformanceRow {
-    pub id: String,
-    pub work: String,
-    /// Key performers (soloist / conductor / ensemble), display names.
-    pub performers: Vec<String>,
-    pub year: Option<i32>,
-    pub length_ms: Option<i64>,
-    /// Titles of the albums the performance is owned on.
-    pub owned_on: Vec<String>,
-}
-
-#[derive(Debug, Clone, Serialize)]
-pub struct AlbumRow {
-    pub id: String,
-    pub title: String,
-    pub artist: String,
-    pub year: Option<i32>,
-    /// Set when the album is owned only as part of a box set.
-    pub owned_via: Option<String>,
-}
-
-#[derive(Debug, Clone, Serialize)]
-pub struct WorkRow {
-    pub id: String,
-    pub title: String,
-    pub composer: String,
-}
-
-/// What the row expander shows.
-#[derive(Debug, Clone, Serialize)]
-pub struct Expansion {
-    /// The row's children: a performance's recordings (once each, however
-    /// many copies are owned), or an album's tracklist.
-    pub items: Vec<ExpandedItem>,
-    /// Performances only: the albums they are owned on, with track positions.
-    pub owned_on: Vec<OwnedCopy>,
-}
-
-#[derive(Debug, Clone, Serialize)]
-pub struct ExpandedItem {
-    /// For a recording: its work's name without the performance's work
-    /// name ("I. Allegro ma non tanto"); for a track: as printed on the album.
-    pub title: String,
-    pub length_ms: Option<i64>,
-    /// Album tracks only.
-    pub position: Option<TrackPosition>,
-}
-
-#[derive(Debug, Clone, Copy, PartialEq, Eq, Serialize)]
-pub struct TrackPosition {
-    pub disc: i32,
-    pub position: i32,
-}
-
-#[derive(Debug, Clone, Serialize)]
-pub struct OwnedCopy {
-    pub album: String,
-    pub tracks: Vec<TrackPosition>,
-}
-
-impl OwnedCopy {
-    /// Track positions as consecutive ranges per disc: "5-2–4, 6-1".
-    pub fn track_ranges(&self) -> String {
-        let mut ranges: Vec<(i32, i32, i32)> = vec![];
-        for t in &self.tracks {
-            match ranges.last_mut() {
-                Some((disc, _, end)) if *disc == t.disc && *end + 1 == t.position => *end = t.position,
-                _ => ranges.push((t.disc, t.position, t.position)),
-            }
-        }
-        ranges
-            .iter()
-            .map(|(d, a, b)| if a == b { format!("{d}-{a}") } else { format!("{d}-{a}–{b}") })
-            .collect::<Vec<_>>()
-            .join(", ")
-    }
-}
+pub use kapellmeister_api::{
+    AlbumRow, ExpandedItem, Expansion, OwnedCopy, PerformanceRow, Pill, Query, ResultType, Row, Suggestion,
+    TrackPosition, WorkRow,
+};
 
 pub struct Engine {
     conn: Connection,
-}
-
-impl ResultType {
-    fn as_str(self) -> &'static str {
-        match self {
-            ResultType::Performance => "performance",
-            ResultType::Album => "album",
-            ResultType::Work => "work",
-        }
-    }
-}
-
-impl Pill {
-    fn parts(&self) -> (&'static str, &str) {
-        match self {
-            Pill::Artist(id) => ("artist", id),
-            Pill::Work(id) => ("work", id),
-        }
-    }
 }
 
 /// How many performers a performance row shows (D16).
@@ -192,7 +35,7 @@ impl Engine {
     /// types and pills, with its parameters.
     fn matching(query: &Query) -> (String, Vec<String>) {
         let types: Vec<ResultType> = if query.result_types.is_empty() {
-            vec![ResultType::Performance, ResultType::Album, ResultType::Work]
+            ResultType::ALL.to_vec()
         } else {
             query.result_types.clone()
         };
@@ -354,14 +197,15 @@ impl Engine {
         Ok(WorkRow { id: id.to_string(), title, composer: composers.join(", ") })
     }
 
-    /// Row expander: the children behind a result row (`Row` id).
-    pub fn expand(&self, row_id: &str) -> Result<Expansion> {
+    /// Row expander: the children behind a result row (`Row` id); `None` if
+    /// there is no such expandable row.
+    pub fn expand(&self, row_id: &str) -> Result<Option<Expansion>> {
         let work: Option<Option<String>> = self
             .conn
             .query_row("SELECT work FROM performance WHERE id = ?1", [row_id], |r| r.get(0))
             .optional()?;
         if let Some(work) = work {
-            return self.expand_performance(row_id, work.as_deref());
+            return self.expand_performance(row_id, work.as_deref()).map(Some);
         }
         let is_album = self
             .conn
@@ -369,7 +213,7 @@ impl Engine {
             .optional()?
             .is_some();
         if !is_album {
-            bail!("no such row: {row_id}");
+            return Ok(None);
         }
         // The tracklist of one owned product: the earliest (D10).
         let mut stmt = self.conn.prepare(
@@ -386,7 +230,7 @@ impl Engine {
                 })
             })?
             .collect::<rusqlite::Result<_>>()?;
-        Ok(Expansion { items, owned_on: vec![] })
+        Ok(Some(Expansion { items, owned_on: vec![] }))
     }
 
     /// A performance's recordings once each, titled by their works as seen

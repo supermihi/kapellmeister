@@ -2,14 +2,15 @@
 
 Rewritten at the end of every iteration. A fresh session starts here (after AGENTS.md).
 
-## Current state: iteration 1 done (2026-11-29)
+## Current state: HTTP API done (2026-11-29)
 
 **Works**
 - Data model D10–D16 implemented as a projection (`crates/kapellmeister/src/project.rs`, schema in `schema.sql`, typed snapshot view in `mb.rs`). Layers: source (artist, work, album = release group, release, track, recording), derived (work closure, performance, credit), query bridge (`about`).
 - `cargo harness rebuild` on `mvp`: 11 albums, 165 performances (≈ 120 single-recording, incl. 29 work-less).
 - Query engine (`query.rs`): `suggest`, `results`, `expand` for performance / album / work rows over `about`; free-text `--term` is a naive substring filter on the row text.
 - Name search: FTS5 index, word prefixes, case/diacritic-insensitive (D17).
-- `cargo test -p harness`: all WP-ALL, POP-ALB and ALIAS walkthrough tests pass (11), plus 4 ALIAS walkthrough tests.
+- HTTP API (D23): `km serve` (`crates/kapellmeister/src/serve.rs`), `POST /api/{suggest,results,expand}` with JSON bodies carrying the full query. Wire types + blocking client in the new crate `crates/api` (`kapellmeister-api`), re-exported by `query.rs`.
+- `cargo test -p harness`: 11 walkthrough tests (WP-ALL, POP-ALB, ALIAS) in `tests/walkthroughs.rs`, 4 API tests in `tests/api.rs`.
 
 **Try it**
 - `cargo harness km -- repl` — interactive session (D19): type `rachma`, `1`, `concerto`, `1`, `e 2`; `help` lists commands; a bare number acts on the last list (pick a suggestion / expand a row, D22)
@@ -17,9 +18,10 @@ Rewritten at the end of every iteration. A fresh session starts here (after AGEN
 - `cargo harness km -- results --type performance --pill artist:44b16e44-da77-4580-b851-0d765904573e --pill work:21b5596b-5b70-320c-bf3f-c7285f770783`
 - `cargo harness km -- expand <performance id from the row>`
 - `cargo harness km -- results --type album --pill artist:b10bbbfc-cf9e-42e0-be17-e2c3e1d2600d`
+- `cargo harness km -- serve`, then e.g. `curl -s localhost:7878/api/suggest -H 'content-type: application/json' -d '{"query":{"result_types":["performance"]},"text":"rachma"}' | jq`
 
 ## Next increment
-For the user to name. Candidates: write the remaining walkthroughs (WP-ONE, WP-ARTIST, WORKS-COMPOSER, BOX-ALBUM, POP-SNG are TODO in mvp.md), or the HTTP adapter.
+Planned (D24): the TUI, `km tui` — ratatui, keyboard-driven, talking to the API through `kapellmeister_api::client::Client`; `--server <url>` or an in-process server via `serve::spawn` on port 0. Confirm the keyboard model in D24 and the crate placement (own crate vs. module in `kapellmeister`) with the user first. After that: the web frontend project (framework choice open). Other candidates: the remaining walkthroughs (WP-ONE, WP-ARTIST, WORKS-COMPOSER, BOX-ALBUM, POP-SNG are TODO in mvp.md).
 
 ## Known limitations / observations
 - Excerpts are performances of the root work: a single Chopin étude row is titled "Études, Op. 10". Coverage / excerpt display is not modelled yet.
@@ -28,6 +30,8 @@ For the user to name. Candidates: write the remaining walkthroughs (WP-ONE, WP-A
 - Album expansion shows the earliest owned product only (D10).
 - Work rows cannot be expanded yet (`e <n>` on one errors); what a work expander shows is undefined in mvp.md.
 - After schema changes, `cargo harness rebuild` is needed: a stale `km.sqlite` fails with SQL errors such as `no such column`.
+- The API has no endpoint for a pill's display name (`Engine::pill_name`); clients get names from the suggestions they picked. Needed if a client restores pills from ids (e.g. a URL).
+- The server has no CORS headers and serves no static files yet; the web frontend will need one of the two.
 - Pre-existing: 3 clippy `collapsible_if` warnings in `fetch.rs`; the repo is not `cargo fmt`-clean (no rustfmt.toml), so nothing has been reformatted.
 
 ## Known facts worth remembering

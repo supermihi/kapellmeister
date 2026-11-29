@@ -11,9 +11,12 @@ path = "src/bin/km.rs"
 
 [dependencies]
 anyhow.workspace = true
+axum.workspace = true
 clap.workspace = true
+kapellmeister-api = { path = "../api", features = ["clap"] }
 postgres.workspace = true
 rusqlite.workspace = true
 rustyline.workspace = true
 serde.workspace = true
 serde_json.workspace = true
+tokio.workspace = true

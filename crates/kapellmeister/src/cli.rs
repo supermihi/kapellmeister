@@ -47,6 +47,12 @@ enum Command {
         #[command(flatten)]
         query: QueryArgs,
     },
+    /// Serve the HTTP API (POST /api/suggest, /api/results, /api/expand).
+    Serve {
+        /// Address to listen on.
+        #[arg(long, default_value = "127.0.0.1:7878")]
+        addr: std::net::SocketAddr,
+    },
 }
 
 #[derive(Args)]
@@ -91,7 +97,7 @@ pub fn run(args: impl IntoIterator<Item = impl Into<OsString> + Clone>) -> Resul
             })
         }
         Command::Expand { row_id } => {
-            let e = open()?.expand(&row_id)?;
+            let e = open()?.expand(&row_id)?.ok_or_else(|| anyhow::anyhow!("no such row: {row_id}"))?;
             emit(cli.json, &e, |e| {
                 let items = e.items.iter().map(|t| match t.position {
                     Some(p) => format!("  {}-{} {}", p.disc, p.position, t.title),
@@ -102,6 +108,10 @@ pub fn run(args: impl IntoIterator<Item = impl Into<OsString> + Clone>) -> Resul
             })
         }
         Command::Repl { query } => crate::repl::run(open()?, query.into()),
+        Command::Serve { addr } => {
+            let db = cli.db.clone().ok_or_else(|| anyhow::anyhow!("no database: pass --db or set KM_DB"))?;
+            crate::serve::serve(&db, addr)
+        }
     }
 }
 

@@ -6,4 +6,5 @@ pub mod mb;
 pub mod project;
 pub mod query;
 pub mod repl;
+pub mod serve;
 pub mod snapshot;

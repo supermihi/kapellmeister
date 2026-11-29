@@ -25,5 +25,5 @@ A test instance is `testdata/<name>/instance.yaml` (owned releases + settings) p
 
 - `cargo harness fetch` — re-fetch the snapshot from the MB mirror (only on purpose; diff the result)
 - `cargo harness rebuild` — rebuild `target/instances/<name>/km.sqlite` from the snapshot, from scratch
-- `cargo harness km -- <km args>` — run the CLI against that database, e.g. `cargo harness km -- suggest --type performance rachma`
+- `cargo harness km -- <km args>` — run the CLI against that database, e.g. `cargo harness km -- suggest --type performance rachma`; `cargo harness km -- serve` serves the HTTP API on it
 - `cargo test -p harness` — the walkthroughs from docs/mvp.md as acceptance tests (assert only stable properties)

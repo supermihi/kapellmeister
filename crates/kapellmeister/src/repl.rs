@@ -265,7 +265,9 @@ impl Session {
             Row::Album(a) => &a.id,
             Row::Work(_) => anyhow::bail!("expanding a work row is not implemented yet"),
         };
-        let Expansion { items, owned_on } = self.engine.expand(id)?;
+        let Some(Expansion { items, owned_on }) = self.engine.expand(id)? else {
+            anyhow::bail!("no such row: {id}");
+        };
         println!("{}", self.c.bold(&row_title(row)));
         for t in &items {
             let pos = t.position.map_or(String::new(), |p| format!("{}-{:<2} ", p.disc, p.position));

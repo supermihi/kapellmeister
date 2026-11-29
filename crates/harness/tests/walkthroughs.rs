@@ -111,7 +111,7 @@ fn wp_all_expanding_argerich_shows_three_movements_on_two_albums() {
         .iter()
         .find(|r| r.performers.iter().any(|p| p.contains("Argerich")))
         .expect("Argerich row");
-    let x = e.expand(&argerich.id).unwrap();
+    let x = e.expand(&argerich.id).unwrap().unwrap();
     assert_eq!(x.items.len(), 3, "each movement recording once, however many copies: {x:#?}");
     assert_eq!(x.owned_on.len(), 2, "the two albums: {x:#?}");
     for c in &x.owned_on {
@@ -165,7 +165,7 @@ fn pop_alb_expanding_abbey_road_shows_its_tracks() {
             _ => None,
         })
         .expect("Abbey Road row");
-    let x = e.expand(&abbey.id).unwrap();
+    let x = e.expand(&abbey.id).unwrap().unwrap();
     assert_eq!(x.items.len(), 17, "{x:#?}");
 }
 
