@@ -97,6 +97,6 @@ The row expander of a performance lists each of its recordings once, however man
 **Why:** what a movement is called within its work is a property of the work hierarchy, not of a client; one derivation for REPL, tests and the later HTTP API. Note: the snapshot holds only linked works and their ancestors (D5), so the mvp instance has no nesting below movements to show it.
 
 ### D22 — `km repl`: a bare number refers to the list printed last
-Amends D19. A bare `<n>` picks suggestion n if a suggestion list was printed last, otherwise expands result row n. Listing results discards pending suggestions, so a stale suggestion list can no longer be picked from. Expanding a work row errors ("not implemented yet"): mvp.md does not define a work-row expander.
+Amends D19. A bare `<n>` picks suggestion n if a suggestion list was printed last, otherwise expands result row n. Listing results discards pending suggestions, so a stale suggestion list can no longer be picked from. Expanding a work row errors ("not implemented yet"): mvp.md does not define a work-row expander. To search for a number (an opus number), quote it: `"30"` is text (the FTS query ignores the quotes); help and the out-of-range errors say so.
 **Why:** after `term 30` the user typed `3` against the result list and got "no suggestion 3"; numbers should mean what is on screen.
 
