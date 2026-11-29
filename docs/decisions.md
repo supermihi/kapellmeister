@@ -2,6 +2,8 @@
 
 Key technical decisions: what was decided, why, and which alternatives were rejected. Newest last. A decision that replaces an earlier one is folded into it (or the earlier one is deleted) and keeps the rejected alternative as a note; IDs are never reused, so gaps are deleted entries. Details of individual clients and the API live in the code (module docs).
 
+Key design decisions only; no details, no spec, no walkthroughs.
+
 ## 2026-11-29
 
 ### D1 — Shortest path to working code, driven by walkthroughs
@@ -105,12 +107,12 @@ All clients (`km`, `km repl`, `km-tui`, the web frontend) and the walkthrough te
 utoipa 6 + utoipa-axum: `ToSchema` on the wire types (feature `openapi` of `kapellmeister-api`, so the TUI does not build it), `#[utoipa::path]` on the handlers; router and spec come from the same `routes!` list, so they cannot diverge. Doc comments are the schema descriptions; the API-wide description is the spec's `info`. `Option` fields of response types are marked required (and nullable), since the server always sends them; request fields stay optional (`{}` is the empty query). The spec is committed as `crates/api/openapi.json` (OpenAPI 3.1, pretty JSON), written by `km openapi`, checked by a staleness test, and served at `GET /api/openapi.json`. It is the only API reference: docs and module docs point to it instead of listing endpoints or formats. The web frontend's TypeScript types will come from it (e.g. openapi-typescript).
 **Rejected:** aide (only 0.16 alpha releases); a hand-written spec (drifts); YAML (one more dependency, JSON suits jq); an endpoint table in the api crate's module doc (the previous reference, redundant with the spec).
 
-### D29 — Free-text words are pills for any matching entity; completion on trailing words
-Search model rule 8 (mvp.md), driven by WP-ONE and WP-ALL-FREE (promoted to MVP: it needs nothing beyond WP-ONE). The typed text is split into words; each unresolved word constrains the result like a pill that accepts *any* entity with a name matching it (word prefix, D17), through the same `about` bridge (D15), or the result's own name. Words of digits only match whole words (`3` ≠ "Op. 30"). Parts' names and owned-on album titles do not count. The suggestion list completes the last word or last few words (longer matches first), consistent with pills and the other free words; a pick replaces exactly the words it matched. Clients open it after a ~250 ms typing pause. With several result types, rows are ordered works, performances, albums.
-**Rejected:** matching the displayed row text (iteration 1: one substring, display names only, so `concerto` missed the German-named Rach 3, and owned-on album titles let it match Richter's Preludes); completing the last word only (breaks multi-word names, ALIAS step 3); whole text as one name (empty dropdown for `rach 3 arge`); digit words as prefixes (`3` matched op. 32, op. 39).
-**Why:** one constraint model for resolved and unresolved words; "entirely about" applies to free text the same way as to pills.
+### D29 — Free-text words are pills for any matching entity
+Each unresolved word constrains results like a pill accepting any entity whose name matches it, through `about` (D15), or the result's own name (search model rule 8). Suggestions complete the trailing word(s).
+**Rejected:** matching the displayed row text (one language only, and owned-on album titles matched); completing only the last word (breaks multi-word names).
+**Why:** one constraint model for pills and free text; "entirely about" applies to both.
 
 ### D30 — Rows carry structured credits; clients choose whom to show
-Artists in rows and suggestions are `ArtistRef {id, name}`. A performance row carries all its credits as `{artist, role}` (roles of D13, composers included, each pair once); a work row and a work suggestion carry their composers. The server makes no display selection: which roles to show, how many names fit and leaving out artists that are pills (they are in the search field already) are client concerns. Shared client helpers live in the api crate (`PerformanceRow::performers()`: soloists, conductors, ensembles, performers, then the artist credit minus composers and lyricists; `title(pills)`: "Composer: work"; `without_pills`). D18 (key performers, at most 4, on the server) is withdrawn.
-**Rejected:** a server-side `performers` selection (D18): the number of names depends on screen and configuration, and dropping minor performers (Eleanor Rigby's string players) is a matter of relationship filtering in projection, not of row display; a suggestion `detail {text, type}`: preformatted text cannot leave out a composer that is a pill; a server-supplied rank among credits (kept out for now).
-**Why:** a row's contents must not depend on the query (D23), but what is worth showing does: only the client knows the pills and the space.
+Rows and suggestions carry artists with ids and roles; the server makes no display selection. Which artists to show, how many, and omitting those that are pills is up to the client.
+**Rejected:** server-picked key performers (former D18): space depends on the client, and dropping minor performers belongs to relationship filtering in projection; preformatted suggestion detail text (cannot omit a pill composer).
+**Why:** a row must not depend on the query (D23), but what is worth showing does.
