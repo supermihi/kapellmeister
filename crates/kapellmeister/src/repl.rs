@@ -15,7 +15,7 @@ use crate::query::{Engine, Expansion, Pill, Query, ResultType, Row, Suggestion};
 const MAX_ROWS: usize = 20;
 
 const HELP: [(&str, &str); 11] = [
-    ("<text>", "suggestions for the typed text (quote a number: `\"30\"`)"),
+    ("[s | suggest] <text>", "suggestions for the text (the default command; `s 30` or `\"30\"` for a number)"),
     ("<n>", "act on item n of the last list: pick a suggestion / expand a row"),
     ("pick <n>", "turn suggestion n into a pill (shows results)"),
     ("x [<n>]", "remove pill n (default: the last one)"),
@@ -111,6 +111,7 @@ impl Session {
                 let n = cmd.parse()?;
                 if self.suggestions.is_empty() { self.expand(n)? } else { self.pick(n)? }
             }
+            ("suggest" | "s", _) if !rest.is_empty() => self.suggest(rest)?,
             ("pick" | "p", Some(n)) => self.pick(n)?,
             ("expand" | "e", Some(n)) => self.expand(n)?,
             ("play", Some(n)) => {
@@ -173,7 +174,7 @@ impl Session {
         let s = self
             .suggestions
             .get(n.wrapping_sub(1))
-            .ok_or_else(|| anyhow::anyhow!("no suggestion {n} (quote numbers to search them: `\"{n}\"`)"))?
+            .ok_or_else(|| anyhow::anyhow!("no suggestion {n} (search a number with `s {n}`)"))?
             .clone();
         self.pills.push((s.pill, s.name));
         self.suggestions.clear();
@@ -243,7 +244,7 @@ impl Session {
     }
 
     fn row(&self, n: usize) -> Result<&Row> {
-        self.rows.get(n.wrapping_sub(1)).ok_or_else(|| anyhow::anyhow!("no result row {n} (quote numbers to search them: `\"{n}\"`)"))
+        self.rows.get(n.wrapping_sub(1)).ok_or_else(|| anyhow::anyhow!("no result row {n} (search a number with `s {n}`)"))
     }
 
     fn expand(&self, n: usize) -> Result<()> {
