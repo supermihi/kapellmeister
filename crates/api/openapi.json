@@ -336,7 +336,9 @@
         "required": [
           "id",
           "title",
-          "artist"
+          "artist",
+          "year",
+          "owned_via"
         ],
         "properties": {
           "artist": {
@@ -438,7 +440,8 @@
       "PerformanceRecording": {
         "type": "object",
         "required": [
-          "title"
+          "title",
+          "length_ms"
         ],
         "properties": {
           "length_ms": {
@@ -460,6 +463,8 @@
           "id",
           "work",
           "performers",
+          "year",
+          "length_ms",
           "owned_on"
         ],
         "properties": {
@@ -679,7 +684,8 @@
         "type": "object",
         "required": [
           "position",
-          "title"
+          "title",
+          "length_ms"
         ],
         "properties": {
           "length_ms": {

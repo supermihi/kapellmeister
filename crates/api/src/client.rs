@@ -5,7 +5,7 @@ use std::fmt;
 use serde::Serialize;
 use serde::de::DeserializeOwned;
 
-use crate::{AlbumDetail, ArtistDetail, ErrorBody, PerformanceDetail, WorkDetail, Query, Row, SuggestRequest, Suggestion};
+use crate::{AlbumDetail, ArtistDetail, ErrorBody, PerformanceDetail, Pill, WorkDetail, Query, Row, SuggestRequest, Suggestion};
 
 #[derive(Debug)]
 pub enum Error {
@@ -68,6 +68,19 @@ impl Client {
 
     pub fn work(&self, id: &str) -> Result<WorkDetail> {
         self.get(&format!("works/{id}"))
+    }
+
+    /// Display name of a pill's entity; `None` if there is no such entity.
+    pub fn pill_name(&self, pill: &Pill) -> Result<Option<String>> {
+        let name = match pill {
+            Pill::Artist(id) => self.artist(id).map(|a| a.name),
+            Pill::Work(id) => self.work(id).map(|w| w.name),
+        };
+        match name {
+            Ok(name) => Ok(Some(name)),
+            Err(Error::Api { status: 404, .. }) => Ok(None),
+            Err(e) => Err(e),
+        }
     }
 
     fn post<B: Serialize, T: DeserializeOwned>(&self, path: &str, body: &B) -> Result<T> {

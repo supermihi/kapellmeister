@@ -15,10 +15,13 @@ const RACHMANINOV: &str = "44b16e44-da77-4580-b851-0d765904573e";
 const RACH_PC3: &str = "21b5596b-5b70-320c-bf3f-c7285f770783";
 const BEATLES: &str = "b10bbbfc-cf9e-42e0-be17-e2c3e1d2600d";
 
-fn app() -> App {
+fn client() -> Client {
     static URL: OnceLock<String> = OnceLock::new();
-    let url = URL.get_or_init(|| harness::serve_mvp("mvp-tui-test").1);
-    App::new(Client::new(url))
+    Client::new(URL.get_or_init(|| harness::serve_mvp("mvp-tui-test").1))
+}
+
+fn app() -> App {
+    App::new(client())
 }
 
 fn key(app: &mut App, code: KeyCode) {
@@ -146,4 +149,22 @@ fn text_left_in_the_field_becomes_the_term_when_leaving_it() {
     ctrl(&mut app, 'u');
     assert_eq!(app.term, None);
     assert_eq!(app.rows.len(), all);
+}
+
+#[test]
+fn initial_pills_are_named_and_applied() {
+    let rach = Pill::Artist(RACHMANINOV.into());
+    let unknown = Pill::Work("no-such-work".into());
+    let mut app = App::with_initial_pills(client(), std::slice::from_ref(&rach)).unwrap();
+    assert_eq!(app.pills.len(), 1);
+    assert!(app.pills[0].1.contains("Rachmanin"), "{:?}", app.pills);
+    assert!(screen(&app).contains(&app.pills[0].1), "{}", screen(&app));
+    let with_pill = app.rows.len();
+    assert!(with_pill > 0 && with_pill < self::app().rows.len());
+    key(&mut app, KeyCode::Backspace);
+    assert!(app.pills.is_empty(), "an initial pill drops like a picked one");
+
+    let app = App::with_initial_pills(client(), &[rach, unknown.clone()]).unwrap();
+    assert_eq!(app.pills[1].1, unknown.to_string());
+    assert!(app.rows.is_empty(), "an unknown pill matches nothing");
 }

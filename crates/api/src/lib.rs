@@ -110,6 +110,9 @@ pub struct Suggestion {
     pub name: String,
 }
 
+// Response fields that are `Option`s are always sent (`null` if absent), so
+// the spec marks them required (and nullable); request fields stay optional.
+
 /// Summary of one result, tagged with its entity kind (`"type"`).
 #[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize)]
 #[cfg_attr(feature = "openapi", derive(utoipa::ToSchema))]
@@ -137,7 +140,9 @@ pub struct PerformanceRow {
     pub work: String,
     /// Key performers (soloist / conductor / ensemble), display names.
     pub performers: Vec<String>,
+    #[cfg_attr(feature = "openapi", schema(required = true))]
     pub year: Option<i32>,
+    #[cfg_attr(feature = "openapi", schema(required = true))]
     pub length_ms: Option<i64>,
     /// Titles of the albums the performance is owned on.
     pub owned_on: Vec<String>,
@@ -149,8 +154,10 @@ pub struct AlbumRow {
     pub id: String,
     pub title: String,
     pub artist: String,
+    #[cfg_attr(feature = "openapi", schema(required = true))]
     pub year: Option<i32>,
     /// Set when the album is owned only as part of a box set.
+    #[cfg_attr(feature = "openapi", schema(required = true))]
     pub owned_via: Option<String>,
 }
 
@@ -196,6 +203,7 @@ pub struct PerformanceRecording {
     /// Its work's name relative to the performance's work ("I. Allegro ma
     /// non tanto", D21); the recording name if it has no work.
     pub title: String,
+    #[cfg_attr(feature = "openapi", schema(required = true))]
     pub length_ms: Option<i64>,
 }
 
@@ -213,6 +221,7 @@ pub struct Track {
     pub position: TrackPosition,
     /// As printed on the album.
     pub title: String,
+    #[cfg_attr(feature = "openapi", schema(required = true))]
     pub length_ms: Option<i64>,
 }
 

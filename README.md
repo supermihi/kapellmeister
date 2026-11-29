@@ -43,6 +43,7 @@ The cargo aliases `cargo km` and `cargo tui` build and run the binaries from sou
 ```sh
 cargo tui                                  # in-process server on the database
 cargo tui --server http://127.0.0.1:7878   # or against a running `km serve`
+cargo tui --pill artist:44b16e44-da77-4580-b851-0d765904573e   # start with pills (repeatable)
 ```
 
 Type to get suggestions. ↑/↓ moves through them and Enter turns one into a pill. Tab moves into the results, →/← expands and collapses a row, and Esc goes back to the search field. Ctrl-T switches the result type and Ctrl-Q quits. For example: Ctrl-T to `performance`, type `rachma`, Enter, `concerto`, ↓ to No. 3, Enter.

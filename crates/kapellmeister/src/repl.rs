@@ -9,7 +9,7 @@ use anyhow::Result;
 use rustyline::DefaultEditor;
 use rustyline::error::ReadlineError;
 
-use kapellmeister_api::client::{Client, Error};
+use kapellmeister_api::client::Client;
 use kapellmeister_api::{Pill, Query, ResultType, Row, Suggestion};
 
 /// Result rows listed by default.
@@ -75,15 +75,7 @@ impl Session {
     fn new(client: Client, q: Query) -> Result<Self> {
         let mut pills = vec![];
         for p in q.pills {
-            let name = match &p {
-                Pill::Artist(id) => client.artist(id).map(|a| a.name),
-                Pill::Work(id) => client.work(id).map(|w| w.name),
-            };
-            let name = match name {
-                Ok(name) => name,
-                Err(Error::Api { status: 404, .. }) => p.to_string(),
-                Err(e) => return Err(e.into()),
-            };
+            let name = client.pill_name(&p)?.unwrap_or_else(|| p.to_string());
             pills.push((p, name));
         }
         Ok(Self {

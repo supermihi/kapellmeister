@@ -46,7 +46,8 @@ pub struct App {
     pub focus: Focus,
     /// Index into [`TYPE_CYCLE`].
     pub type_index: usize,
-    /// Pills with the display names of the suggestions they were picked from.
+    /// Pills with their display names (of the suggestion they were picked
+    /// from, or fetched for initial pills).
     pub pills: Vec<(Pill, String)>,
     /// The search field's text.
     pub text: String,
@@ -79,11 +80,25 @@ pub fn row_key(row: &Row) -> String {
 impl App {
     /// Starts with no pills, all result types and no term.
     pub fn new(client: Client) -> Self {
+        Self::with_pills(client, vec![])
+    }
+
+    /// Starts with `pills`, named via the API; one whose entity does not
+    /// exist shows its `kind:id` (and matches nothing).
+    pub fn with_initial_pills(client: Client, pills: &[Pill]) -> kapellmeister_api::client::Result<Self> {
+        let mut named = vec![];
+        for p in pills {
+            named.push((p.clone(), client.pill_name(p)?.unwrap_or_else(|| p.to_string())));
+        }
+        Ok(Self::with_pills(client, named))
+    }
+
+    fn with_pills(client: Client, pills: Vec<(Pill, String)>) -> Self {
         let mut app = Self {
             client,
             focus: Focus::Search,
             type_index: 0,
-            pills: vec![],
+            pills,
             text: String::new(),
             term: None,
             suggestions: vec![],

@@ -11,6 +11,7 @@ use std::path::PathBuf;
 
 use anyhow::Result;
 use clap::Parser;
+use kapellmeister_api::Pill;
 use ratatui::crossterm::event::{self, Event};
 
 pub use app::App;
@@ -26,6 +27,9 @@ struct Cli {
     /// Database to serve in-process when no --server is given.
     #[arg(long, env = "KM_DB")]
     db: Option<PathBuf>,
+    /// Initial pill as `artist:<mbid>` or `work:<mbid>`; repeatable.
+    #[arg(long = "pill")]
+    pills: Vec<Pill>,
 }
 
 /// Parse the command line, connect, run the UI until the user quits.
@@ -34,7 +38,7 @@ pub fn run(args: impl IntoIterator<Item = impl Into<OsString> + Clone>) -> Resul
     let client = kapellmeister::serve::connect(cli.server, cli.db.as_deref())?;
     // Fail before taking over the terminal if the server is unreachable.
     client.results(&kapellmeister_api::Query::default())?;
-    let mut app = App::new(client);
+    let mut app = App::with_initial_pills(client, &cli.pills)?;
     ratatui::run(|terminal| -> Result<()> {
         while !app.quit {
             terminal.draw(|f| ui::draw(&app, f))?;
