@@ -14,7 +14,7 @@
 use std::collections::{HashMap, HashSet};
 
 use kapellmeister_api::client::Client;
-use kapellmeister_api::{AlbumDetail, PerformanceDetail, Pill, Query, ResultType, Row, Suggestion};
+use kapellmeister_api::{AlbumDetail, PerformanceDetail, Pill, Query, ResultType, Row, Suggestion, names};
 use ratatui::crossterm::event::{KeyCode, KeyEvent, KeyEventKind, KeyModifiers};
 
 #[derive(Debug, Clone, Copy, PartialEq, Eq)]
@@ -65,6 +65,13 @@ pub struct App {
     pub details: HashMap<String, Expansion>,
     pub message: Option<Message>,
     pub quit: bool,
+}
+
+impl App {
+    /// The pills without their names.
+    pub fn pill_list(&self) -> Vec<Pill> {
+        self.pills.iter().map(|(p, _)| p.clone()).collect()
+    }
 }
 
 /// Identifies a row's entity: kind and id.
@@ -302,9 +309,9 @@ impl App {
 
 pub fn row_title(r: &Row) -> String {
     match r {
-        Row::Performance(p) if p.performers.is_empty() => p.work.clone(),
-        Row::Performance(p) => format!("{} — {}", p.work, p.performers.join(" / ")),
+        Row::Performance(p) if p.performers().is_empty() => p.title(&[]),
+        Row::Performance(p) => format!("{} — {}", p.title(&[]), names(&p.performers(), " / ")),
         Row::Album(a) => format!("{} — {}", a.title, a.artist),
-        Row::Work(w) => format!("{} — {}", w.title, w.composer),
+        Row::Work(w) => format!("{} — {}", w.title, names(&w.composers.iter().collect::<Vec<_>>(), ", ")),
     }
 }

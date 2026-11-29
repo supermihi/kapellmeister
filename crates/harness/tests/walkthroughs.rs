@@ -72,6 +72,16 @@ fn wp_all_concerto_after_rachmaninov_pill_suggests_only_his_concertos() {
 }
 
 #[test]
+fn wp_all_work_suggestions_name_their_composer() {
+    let e = client();
+    let s = e.suggest(&query(&[ResultType::Performance], &[]), "concerto").unwrap();
+    let pc3 = s.iter().find(|s| s.pill == work(RACH_PC3)).expect("Rach 3 suggested");
+    assert!(pc3.composers.iter().any(|a| a.id == RACHMANINOV), "{pc3:?}");
+    let rach = e.suggest(&query(&[], &[]), "rachma").unwrap();
+    assert!(rach.iter().filter(|s| matches!(s.pill, Pill::Artist(_))).all(|s| s.composers.is_empty()), "{rach:?}");
+}
+
+#[test]
 fn wp_all_rach3_has_the_two_owned_performances() {
     let e = client();
     let rows = performances(
@@ -82,18 +92,20 @@ fn wp_all_rach3_has_the_two_owned_performances() {
 
     let find = |name: &str| {
         rows.iter()
-            .find(|r| r.performers.iter().any(|p| p.contains(name)))
+            .find(|r| r.performers().iter().any(|p| p.name.contains(name)))
             .unwrap_or_else(|| panic!("no performance with {name}: {rows:#?}"))
     };
     let argerich = find("Argerich");
     assert_eq!(argerich.year, Some(1982));
     assert_eq!(argerich.owned_on.len(), 2, "owned on the Philips CD and the Klavier Kaiser box");
-    assert!(argerich.performers.iter().any(|p| p.contains("Chailly")));
+    assert!(argerich.performers().iter().any(|p| p.name.contains("Chailly")));
+    assert!(argerich.composers().iter().any(|a| a.id == RACHMANINOV), "the row credits the composer: {argerich:#?}");
+    assert!(argerich.performers().iter().all(|a| a.id != RACHMANINOV), "the composer does not perform: {argerich:#?}");
 
     let gilels = find("Gilels");
     assert_eq!(gilels.year, Some(1949));
     assert_eq!(gilels.owned_on.len(), 1);
-    assert!(gilels.performers.iter().any(|p| p.contains("Kondrashin")));
+    assert!(gilels.performers().iter().any(|p| p.name.contains("Kondrashin")));
 }
 
 #[test]
@@ -105,7 +117,7 @@ fn wp_all_expanding_argerich_shows_three_movements_on_two_albums() {
     );
     let argerich = rows
         .iter()
-        .find(|r| r.performers.iter().any(|p| p.contains("Argerich")))
+        .find(|r| r.performers().iter().any(|p| p.name.contains("Argerich")))
         .expect("Argerich row");
     let x = e.performance(&argerich.id).unwrap();
     assert_eq!(x.recordings.len(), 3, "each movement recording once, however many copies: {x:#?}");
@@ -118,6 +130,24 @@ fn wp_all_expanding_argerich_shows_three_movements_on_two_albums() {
             !t.title.to_lowercase().contains("op. 30"),
             "movement titles do not repeat the concerto's name: {x:#?}"
         );
+    }
+}
+
+// --- Result list (mvp.md glossary) ----------------------------------------
+
+#[test]
+fn result_list_orders_works_then_performances_then_albums() {
+    let e = client();
+    let rows = e.results(&query(&[], &[artist(RACHMANINOV)])).unwrap();
+    let rank = |r: &Row| match r {
+        Row::Work(_) => 0,
+        Row::Performance(_) => 1,
+        Row::Album(_) => 2,
+    };
+    let ranks: Vec<i32> = rows.iter().map(rank).collect();
+    assert!(ranks.is_sorted(), "{ranks:?}");
+    for kind in 0..3 {
+        assert!(ranks.contains(&kind), "a Rachmaninov pill has rows of every type: {ranks:?}");
     }
 }
 

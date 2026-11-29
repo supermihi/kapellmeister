@@ -10,7 +10,7 @@ use rustyline::DefaultEditor;
 use rustyline::error::ReadlineError;
 
 use kapellmeister_api::client::Client;
-use kapellmeister_api::{Pill, Query, ResultType, Row, Suggestion};
+use kapellmeister_api::{Pill, Query, ResultType, Row, Suggestion, names, without_pills};
 
 /// Result rows listed by default.
 const MAX_ROWS: usize = 20;
@@ -166,7 +166,9 @@ impl Session {
         for (i, s) in self.suggestions.iter().enumerate() {
             let k = kind(&s.pill);
             let k = if k == "artist" { self.c.cyan(k) } else { self.c.yellow(k) };
-            println!("{} {}  {}", self.c.dim(&format!("{:>3}.", i + 1)), s.name, k);
+            let by = names(&without_pills(&s.composers, &self.query().pills), ", ");
+            let by = if by.is_empty() { by } else { self.c.dim(&format!(" ({by})")) };
+            println!("{} {}{by}  {}", self.c.dim(&format!("{:>3}.", i + 1)), s.name, k);
         }
         if !self.suggestions.is_empty() {
             let n = self.suggestions.len();
@@ -208,6 +210,7 @@ impl Session {
         self.suggestions.clear();
         self.rows = self.client.results(&self.query())?;
         let c = &self.c;
+        let pills = self.query().pills;
         if self.rows.is_empty() {
             println!("{}", c.dim("  (no results)"));
         }
@@ -215,9 +218,10 @@ impl Session {
             let n = c.dim(&format!("{:>3}.", i + 1));
             let line = match r {
                 Row::Performance(p) => {
-                    let mut parts = vec![c.bold(&p.work)];
-                    if !p.performers.is_empty() {
-                        parts.push(p.performers.join(" / "));
+                    let mut parts = vec![c.bold(&p.title(&pills))];
+                    let performers = without_pills(p.performers(), &pills);
+                    if !performers.is_empty() {
+                        parts.push(names(&performers, " / "));
                     }
                     parts.push(c.dim(&p.year.map_or("?".into(), |y| y.to_string())));
                     if let Some(l) = p.length_ms {
@@ -239,7 +243,14 @@ impl Session {
                     }
                     s
                 }
-                Row::Work(w) => format!("{} — {}", c.bold(&w.title), w.composer),
+                Row::Work(w) => {
+                    let composers = without_pills(&w.composers, &pills);
+                    if composers.is_empty() {
+                        c.bold(&w.title)
+                    } else {
+                        format!("{} — {}", c.bold(&w.title), names(&composers, ", "))
+                    }
+                }
             };
             println!("{n} {} {line}", c.magenta(row_kind(r)));
         }
@@ -334,9 +345,9 @@ fn row_kind(r: &Row) -> &'static str {
 
 fn row_title(r: &Row) -> String {
     match r {
-        Row::Performance(p) => format!("{} — {}", p.work, p.performers.join(" / ")),
+        Row::Performance(p) => format!("{} — {}", p.title(&[]), names(&p.performers(), " / ")),
         Row::Album(a) => format!("{} — {}", a.title, a.artist),
-        Row::Work(w) => format!("{} — {}", w.title, w.composer),
+        Row::Work(w) => format!("{} — {}", w.title, names(&w.composers.iter().collect::<Vec<_>>(), ", ")),
     }
 }
 

@@ -33,31 +33,7 @@ pub struct Stats {
     pub albums: usize,
 }
 
-/// Kapellmeister's closed set of credit roles (D13).
-#[derive(Debug, Clone, Copy, PartialEq, Eq, PartialOrd, Ord, Hash)]
-pub enum Role {
-    Composer,
-    Lyricist,
-    Conductor,
-    Ensemble,
-    Soloist,
-    Performer,
-    Credited,
-}
-
-impl Role {
-    pub fn as_str(self) -> &'static str {
-        match self {
-            Role::Composer => "composer",
-            Role::Lyricist => "lyricist",
-            Role::Conductor => "conductor",
-            Role::Ensemble => "ensemble",
-            Role::Soloist => "soloist",
-            Role::Performer => "performer",
-            Role::Credited => "credited",
-        }
-    }
-}
+pub use kapellmeister_api::Role;
 
 /// Lowercases and folds the letters that FTS5's `remove_diacritics` cannot
 /// (they have no Unicode decomposition). Applied identically to indexed names

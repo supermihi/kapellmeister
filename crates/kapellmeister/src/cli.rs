@@ -15,7 +15,7 @@ use clap::{Args, Parser, Subcommand};
 use serde::Serialize;
 
 use kapellmeister_api::client::Client;
-use kapellmeister_api::{Pill, Query, ResultType, Row};
+use kapellmeister_api::{Pill, Query, ResultType, Row, names};
 
 #[derive(Parser)]
 #[command(name = "km", about = "Kapellmeister query CLI")]
@@ -102,7 +102,11 @@ pub fn run(args: impl IntoIterator<Item = impl Into<OsString> + Clone>) -> Resul
             emit(cli.json, &s, |s| {
                 s.iter()
                     .enumerate()
-                    .map(|(i, s)| format!("{:>3}. {} — {}", i + 1, s.name, s.pill.parts().0))
+                    .map(|(i, s)| {
+                        let by = names(&s.composers.iter().collect::<Vec<_>>(), ", ");
+                        let by = if by.is_empty() { by } else { format!(" ({by})") };
+                        format!("{:>3}. {}{by} — {}", i + 1, s.name, s.pill.parts().0)
+                    })
                     .collect()
             })
         }
@@ -157,8 +161,8 @@ fn row_line(r: &Row) -> String {
     match r {
         Row::Performance(p) => format!(
             "{} — {} — {} — owned on {} album(s)  [{}]",
-            p.work,
-            p.performers.join(" / "),
+            p.title(&[]),
+            names(&p.performers(), " / "),
             year(p.year),
             p.owned_on.len(),
             p.id
@@ -171,6 +175,6 @@ fn row_line(r: &Row) -> String {
             a.owned_via.as_ref().map_or(String::new(), |v| format!(" — via {v}")),
             a.id
         ),
-        Row::Work(w) => format!("{} — {}  [{}]", w.title, w.composer, w.id),
+        Row::Work(w) => format!("{} — {}  [{}]", w.title, names(&w.composers.iter().collect::<Vec<_>>(), ", "), w.id),
     }
 }

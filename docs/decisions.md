@@ -75,10 +75,6 @@ Searchable names are indexed in FTS5 (`unicode61 remove_diacritics 2`). Each typ
 **Rejected:** lowercase substring match (iteration 1): no diacritic folding, and mid-word fragments (`maninov`) matched.
 **Why:** SQLite's own machinery; word-prefix is how a search field is typed.
 
-### D18 — Performance row performers (provisional)
-Soloists, conductor, ensemble (display names); if none, the credited artists; if none, the performers; at most 4.
-**Rejected:** performers before the artist credit: pop rows listed band members and Eleanor Rigby its string players.
-
 ### D19 — `km repl`: line-based in-process developer tool
 A session-stateful REPL (rustyline) over the HTTP API client like the batch CLI (D27), scriptable via stdin. A bare number acts on the list printed last (pick a suggestion, else expand a row). Commands: `help`.
 **Rejected:** a full-screen TUI at that stage (now D24, which keeps the REPL as a developer tool); a bare number always meaning a suggestion (after `term 30`, `3` against the result list gave "no suggestion 3").
@@ -113,3 +109,8 @@ utoipa 6 + utoipa-axum: `ToSchema` on the wire types (feature `openapi` of `kape
 Search model rule 8 (mvp.md), driven by WP-ONE and WP-ALL-FREE (promoted to MVP: it needs nothing beyond WP-ONE). The typed text is split into words; each unresolved word constrains the result like a pill that accepts *any* entity with a name matching it (word prefix, D17), through the same `about` bridge (D15), or the result's own name. Words of digits only match whole words (`3` ≠ "Op. 30"). Parts' names and owned-on album titles do not count. The suggestion list completes the last word or last few words (longer matches first), consistent with pills and the other free words; a pick replaces exactly the words it matched. Clients open it after a ~250 ms typing pause. With several result types, rows are ordered works, performances, albums.
 **Rejected:** matching the displayed row text (iteration 1: one substring, display names only, so `concerto` missed the German-named Rach 3, and owned-on album titles let it match Richter's Preludes); completing the last word only (breaks multi-word names, ALIAS step 3); whole text as one name (empty dropdown for `rach 3 arge`); digit words as prefixes (`3` matched op. 32, op. 39).
 **Why:** one constraint model for resolved and unresolved words; "entirely about" applies to free text the same way as to pills.
+
+### D30 — Rows carry structured credits; clients choose whom to show
+Artists in rows and suggestions are `ArtistRef {id, name}`. A performance row carries all its credits as `{artist, role}` (roles of D13, composers included, each pair once); a work row and a work suggestion carry their composers. The server makes no display selection: which roles to show, how many names fit and leaving out artists that are pills (they are in the search field already) are client concerns. Shared client helpers live in the api crate (`PerformanceRow::performers()`: soloists, conductors, ensembles, performers, then the artist credit minus composers and lyricists; `title(pills)`: "Composer: work"; `without_pills`). D18 (key performers, at most 4, on the server) is withdrawn.
+**Rejected:** a server-side `performers` selection (D18): the number of names depends on screen and configuration, and dropping minor performers (Eleanor Rigby's string players) is a matter of relationship filtering in projection, not of row display; a suggestion `detail {text, type}`: preformatted text cannot leave out a composer that is a pill; a server-supplied rank among credits (kept out for now).
+**Why:** a row's contents must not depend on the query (D23), but what is worth showing does: only the client knows the pills and the space.

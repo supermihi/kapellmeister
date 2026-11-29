@@ -108,6 +108,65 @@ pub struct ErrorBody {
 pub struct Suggestion {
     pub pill: Pill,
     pub name: String,
+    /// The work's composers, for telling works apart; empty for artists.
+    pub composers: Vec<ArtistRef>,
+}
+
+/// An artist by id, with its display name (D8).
+#[derive(Debug, Clone, PartialEq, Eq, Hash, Serialize, Deserialize)]
+#[cfg_attr(feature = "openapi", derive(utoipa::ToSchema))]
+pub struct ArtistRef {
+    pub id: String,
+    pub name: String,
+}
+
+/// Kapellmeister's closed set of credit roles (D13).
+#[derive(Debug, Clone, Copy, PartialEq, Eq, PartialOrd, Ord, Hash, Serialize, Deserialize)]
+#[cfg_attr(feature = "openapi", derive(utoipa::ToSchema))]
+#[serde(rename_all = "lowercase")]
+pub enum Role {
+    Composer,
+    Lyricist,
+    Conductor,
+    Ensemble,
+    Soloist,
+    Performer,
+    /// Named in the artist credit of a recording or album.
+    Credited,
+}
+
+impl Role {
+    pub const ALL: [Role; 7] =
+        [Role::Composer, Role::Lyricist, Role::Conductor, Role::Ensemble, Role::Soloist, Role::Performer, Role::Credited];
+
+    pub fn as_str(self) -> &'static str {
+        match self {
+            Role::Composer => "composer",
+            Role::Lyricist => "lyricist",
+            Role::Conductor => "conductor",
+            Role::Ensemble => "ensemble",
+            Role::Soloist => "soloist",
+            Role::Performer => "performer",
+            Role::Credited => "credited",
+        }
+    }
+}
+
+impl FromStr for Role {
+    type Err = String;
+
+    fn from_str(s: &str) -> Result<Self, String> {
+        Role::ALL.into_iter().find(|r| r.as_str() == s).ok_or_else(|| format!("unknown role `{s}`"))
+    }
+}
+
+/// An artist credited in a role. An artist with several roles has one
+/// credit per role.
+#[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize)]
+#[cfg_attr(feature = "openapi", derive(utoipa::ToSchema))]
+pub struct Credit {
+    pub artist: ArtistRef,
+    pub role: Role,
 }
 
 // Response fields that are `Option`s are always sent (`null` if absent), so
@@ -137,9 +196,11 @@ impl Row {
 #[cfg_attr(feature = "openapi", derive(utoipa::ToSchema))]
 pub struct PerformanceRow {
     pub id: String,
+    /// The work's display name; the first recording's name if it has no work.
     pub work: String,
-    /// Key performers (soloist / conductor / ensemble), display names.
-    pub performers: Vec<String>,
+    /// Everyone the performance credits (D13, D15), composers included; the
+    /// client chooses whom to show.
+    pub credits: Vec<Credit>,
     #[cfg_attr(feature = "openapi", schema(required = true))]
     pub year: Option<i32>,
     #[cfg_attr(feature = "openapi", schema(required = true))]
@@ -166,7 +227,7 @@ pub struct AlbumRow {
 pub struct WorkRow {
     pub id: String,
     pub title: String,
-    pub composer: String,
+    pub composers: Vec<ArtistRef>,
 }
 
 /// An artist: its display name (D8).
@@ -237,6 +298,57 @@ pub struct TrackPosition {
 pub struct OwnedCopy {
     pub album: String,
     pub tracks: Vec<TrackPosition>,
+}
+
+/// Display helpers for clients: which credits to show is a client concern.
+impl PerformanceRow {
+    /// Artists credited in any of `roles`, ordered by `roles` first, each once.
+    pub fn artists(&self, roles: &[Role]) -> Vec<&ArtistRef> {
+        let mut out: Vec<&ArtistRef> = vec![];
+        for role in roles {
+            for c in self.credits.iter().filter(|c| c.role == *role) {
+                if !out.iter().any(|a| a.id == c.artist.id) {
+                    out.push(&c.artist);
+                }
+            }
+        }
+        out
+    }
+
+    pub fn composers(&self) -> Vec<&ArtistRef> {
+        self.artists(&[Role::Composer])
+    }
+
+    /// "Composer: work", leaving out composers that are `pills`.
+    pub fn title(&self, pills: &[Pill]) -> String {
+        let composers = without_pills(self.composers(), pills);
+        if composers.is_empty() { self.work.clone() } else { format!("{}: {}", names(&composers, ", "), self.work) }
+    }
+
+    /// The performing artists: soloists, conductors, ensembles, other
+    /// performers, then the artist credit minus composers and lyricists
+    /// (classical artist credits often name the composer).
+    pub fn performers(&self) -> Vec<&ArtistRef> {
+        let mut out = self.artists(&[Role::Soloist, Role::Conductor, Role::Ensemble, Role::Performer]);
+        let writers = self.artists(&[Role::Composer, Role::Lyricist]);
+        for a in self.artists(&[Role::Credited]) {
+            if !out.iter().any(|o| o.id == a.id) && !writers.iter().any(|w| w.id == a.id) {
+                out.push(a);
+            }
+        }
+        out
+    }
+}
+
+/// `artists` minus those that are pills of the query, for clients that do not
+/// repeat what the search field already shows.
+pub fn without_pills<'a>(artists: impl IntoIterator<Item = &'a ArtistRef>, pills: &[Pill]) -> Vec<&'a ArtistRef> {
+    artists.into_iter().filter(|a| !pills.iter().any(|p| matches!(p, Pill::Artist(id) if *id == a.id))).collect()
+}
+
+/// Names joined with `sep`.
+pub fn names(artists: &[&ArtistRef], sep: &str) -> String {
+    artists.iter().map(|a| a.name.as_str()).collect::<Vec<_>>().join(sep)
 }
 
 impl OwnedCopy {

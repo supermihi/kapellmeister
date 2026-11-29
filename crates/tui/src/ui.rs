@@ -2,7 +2,7 @@
 //! result list with expanded rows in place, footer with hints or a message;
 //! the suggestion list pops up below the search field.
 
-use kapellmeister_api::{ResultType, Row};
+use kapellmeister_api::{Pill, ResultType, Row, names, without_pills};
 use ratatui::Frame;
 use ratatui::layout::{Constraint, Layout, Position, Rect};
 use ratatui::style::{Color, Modifier, Style};
@@ -81,14 +81,21 @@ fn draw_switch(app: &App, frame: &mut Frame, area: Rect) {
 
 fn draw_suggestions(app: &App, frame: &mut Frame, search: Rect) {
     let n = (app.suggestions.len() as u16).min(MAX_SUGGESTIONS);
-    let width = search.width.saturating_sub(2).min(80);
+    let width = search.width.saturating_sub(2).min(100);
+    let pills = app.pill_list();
     let area = Rect::new(search.x + 1, search.bottom().saturating_sub(1), width, n + 2).intersection(frame.area());
     let items: Vec<ListItem> = app
         .suggestions
         .iter()
         .map(|s| {
             let k = pill_kind(&s.pill);
-            ListItem::new(Line::from(vec![Span::raw(s.name.as_str()), Span::raw("  "), Span::styled(k, kind_style(k))]))
+            let mut spans = vec![Span::raw(s.name.as_str())];
+            let composers = without_pills(&s.composers, &pills);
+            if !composers.is_empty() {
+                spans.push(dim(format!(" ({})", names(&composers, ", "))));
+            }
+            spans.extend([Span::raw("  "), Span::styled(k, kind_style(k))]);
+            ListItem::new(Line::from(spans))
         })
         .collect();
     let title = format!(" {} suggestion{} — Enter picks ", app.suggestions.len(), plural(app.suggestions.len()));
@@ -109,6 +116,7 @@ fn draw_results(app: &App, frame: &mut Frame, area: Rect) {
         title.push_str(&format!("· text “{t}” "));
     }
     let block = Block::bordered().title(title).border_style(focused_border(focused));
+    let pills = app.pill_list();
     if app.rows.is_empty() {
         let hint = if app.pills.is_empty() && app.term.is_none() { "nothing owned?" } else { "no results" };
         frame.render_widget(Paragraph::new(Span::styled(hint, Style::new().dark_gray())).block(block), area);
@@ -121,7 +129,7 @@ fn draw_results(app: &App, frame: &mut Frame, area: Rect) {
         .map(|(i, row)| {
             let key = row_key(row);
             let expansion = app.expanded.contains(&key).then(|| app.details.get(&key)).flatten();
-            let mut head = row_line(row, expansion.is_some());
+            let mut head = row_line(row, expansion.is_some(), &pills);
             if focused && i == app.row_index {
                 head = head.patch_style(Style::new().add_modifier(Modifier::REVERSED));
             }
@@ -145,7 +153,9 @@ fn sep() -> Span<'static> {
     dim(" — ")
 }
 
-fn row_line(row: &Row, expanded: bool) -> Line<'static> {
+/// One result row. Artists that are pills are left out: the search field
+/// already shows them.
+fn row_line(row: &Row, expanded: bool, pills: &[Pill]) -> Line<'static> {
     let marker = match row {
         Row::Work(_) => "  ",
         _ if expanded => "▾ ",
@@ -153,9 +163,15 @@ fn row_line(row: &Row, expanded: bool) -> Line<'static> {
     };
     let (kind, rest): (&str, Vec<Span<'static>>) = match row {
         Row::Performance(p) => {
-            let mut s = vec![Span::styled(p.work.clone(), Style::new().bold())];
-            if !p.performers.is_empty() {
-                s.extend([sep(), Span::raw(p.performers.join(" / "))]);
+            let mut s = vec![];
+            let composers = without_pills(p.composers(), pills);
+            if !composers.is_empty() {
+                s.push(Span::raw(format!("{}: ", names(&composers, ", "))));
+            }
+            s.push(Span::styled(p.work.clone(), Style::new().bold()));
+            let performers = without_pills(p.performers(), pills);
+            if !performers.is_empty() {
+                s.extend([sep(), Span::raw(names(&performers, " / "))]);
             }
             s.extend([sep(), dim(year(p.year))]);
             if let Some(l) = p.length_ms {
@@ -174,7 +190,12 @@ fn row_line(row: &Row, expanded: bool) -> Line<'static> {
             ("album", s)
         }
         Row::Work(w) => {
-            ("work ", vec![Span::styled(w.title.clone(), Style::new().bold()), sep(), Span::raw(w.composer.clone())])
+            let mut s = vec![Span::styled(w.title.clone(), Style::new().bold())];
+            let composers = without_pills(&w.composers, pills);
+            if !composers.is_empty() {
+                s.extend([sep(), Span::raw(names(&composers, ", "))]);
+            }
+            ("work ", s)
         }
     };
     let mut spans = vec![Span::raw(marker), Span::styled(kind, Style::new().magenta()), Span::raw(" ")];

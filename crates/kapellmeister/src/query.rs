@@ -13,16 +13,13 @@ use anyhow::{Context, Result};
 use rusqlite::{Connection, OpenFlags, OptionalExtension, params_from_iter};
 
 pub use kapellmeister_api::{
-    AlbumDetail, AlbumRow, ArtistDetail, OwnedCopy, PerformanceDetail, PerformanceRecording, PerformanceRow, Pill, Query,
+    AlbumDetail, AlbumRow, ArtistDetail, ArtistRef, Credit, Role, OwnedCopy, PerformanceDetail, PerformanceRecording, PerformanceRow, Pill, Query,
     ResultType, Row, Suggestion, Track, TrackPosition, WorkDetail, WorkRow,
 };
 
 pub struct Engine {
     conn: Connection,
 }
-
-/// How many performers a performance row shows (D18).
-const MAX_PERFORMERS: usize = 4;
 
 impl Engine {
     pub fn open(db_path: &Path) -> Result<Self> {
@@ -96,9 +93,14 @@ impl Engine {
         let mut out = vec![];
         for row in rows {
             let (kind, id, name) = row?;
-            let pill = if kind == "artist" { Pill::Artist(id) } else { Pill::Work(id) };
+            let (pill, composers) = if kind == "artist" {
+                (Pill::Artist(id), vec![])
+            } else {
+                let composers = self.work_composers(&id)?;
+                (Pill::Work(id), composers)
+            };
             if !query.pills.contains(&pill) {
-                out.push(Suggestion { pill, name });
+                out.push(Suggestion { pill, name, composers });
             }
         }
         Ok(out)
@@ -121,14 +123,16 @@ impl Engine {
                 _ => works.push(self.work_row(&id)?),
             }
         }
-        perfs.sort_by(|a, b| (&a.work, a.year, &a.performers).cmp(&(&b.work, b.year, &b.performers)));
+        let composers = |c: &[&ArtistRef]| c.iter().map(|a| a.name.clone()).collect::<Vec<_>>();
+        perfs.sort_by_cached_key(|p| (composers(&p.composers()), p.work.clone(), p.year, p.id.clone()));
         albums.sort_by(|a, b| (&a.artist, a.year, &a.title).cmp(&(&b.artist, b.year, &b.title)));
-        works.sort_by(|a, b| (&a.composer, &a.title).cmp(&(&b.composer, &b.title)));
-        let mut rows: Vec<Row> = perfs
+        works.sort_by_cached_key(|w| (composers(&w.composers.iter().collect::<Vec<_>>()), w.title.clone()));
+        // Ordered by type: works, performances, albums (mvp.md, *Result list*).
+        let mut rows: Vec<Row> = works
             .into_iter()
-            .map(Row::Performance)
+            .map(Row::Work)
+            .chain(perfs.into_iter().map(Row::Performance))
             .chain(albums.into_iter().map(Row::Album))
-            .chain(works.into_iter().map(Row::Work))
             .collect();
         if let Some(term) = query.text.as_deref().map(crate::project::fold) {
             rows.retain(|r| crate::project::fold(&row_text(r)).contains(&term));
@@ -147,32 +151,18 @@ impl Engine {
             |r| Ok((r.get(0)?, r.get(1)?, r.get(2)?)),
         )?;
         let mut stmt = self.conn.prepare(
-            "SELECT c.role, a.display_name FROM credit c JOIN artist a ON a.id = c.artist
+            "SELECT c.role, a.id, a.display_name FROM credit c JOIN artist a ON a.id = c.artist
               WHERE c.subject_kind = 'performance' AND c.subject_id = ?1 ORDER BY c.rowid",
         )?;
-        let credits: Vec<(String, String)> =
-            stmt.query_map([id], |r| Ok((r.get(0)?, r.get(1)?)))?.collect::<rusqlite::Result<_>>()?;
-        let names = |roles: &[&str]| -> Vec<String> {
-            let mut out: Vec<String> = vec![];
-            for role in roles {
-                for (r, n) in &credits {
-                    if r == role && !out.contains(n) {
-                        out.push(n.clone());
-                    }
-                }
+        let mut credits: Vec<Credit> = vec![];
+        for row in stmt.query_map([id], |r| Ok((r.get::<_, String>(0)?, r.get(1)?, r.get(2)?)))? {
+            let (role, id, name) = row?;
+            let role: Role = role.parse().map_err(anyhow::Error::msg)?;
+            let artist = ArtistRef { id, name };
+            if !credits.iter().any(|c| c.role == role && c.artist == artist) {
+                credits.push(Credit { artist, role });
             }
-            out
-        };
-        // Key performers (D18): soloist, conductor, ensemble; else the
-        // artist credit; else whoever performs.
-        let mut performers = names(&["soloist", "conductor", "ensemble"]);
-        if performers.is_empty() {
-            performers = names(&["credited"]);
         }
-        if performers.is_empty() {
-            performers = names(&["performer"]);
-        }
-        performers.truncate(MAX_PERFORMERS);
         let mut stmt = self.conn.prepare(
             "SELECT DISTINCT al.title FROM performance_recording pr
                JOIN track t ON t.recording = pr.recording
@@ -184,7 +174,7 @@ impl Engine {
         Ok(PerformanceRow {
             id: id.to_string(),
             work: work.unwrap_or_default(),
-            performers,
+            credits,
             year,
             length_ms,
             owned_on,
@@ -199,12 +189,17 @@ impl Engine {
 
     fn work_row(&self, id: &str) -> Result<WorkRow> {
         let title: String = self.conn.query_row("SELECT display_name FROM work WHERE id = ?1", [id], |r| r.get(0))?;
-        let mut stmt = self.conn.prepare(
-            "SELECT DISTINCT a.display_name FROM credit c JOIN artist a ON a.id = c.artist
-              WHERE c.subject_kind = 'work' AND c.subject_id = ?1 AND c.role = 'composer' ORDER BY c.rowid",
+        Ok(WorkRow { id: id.to_string(), title, composers: self.work_composers(id)? })
+    }
+
+    fn work_composers(&self, id: &str) -> Result<Vec<ArtistRef>> {
+        let mut stmt = self.conn.prepare_cached(
+            "SELECT a.id, a.display_name FROM credit c JOIN artist a ON a.id = c.artist
+              WHERE c.subject_kind = 'work' AND c.subject_id = ?1 AND c.role = 'composer'
+              GROUP BY a.id ORDER BY min(c.rowid)",
         )?;
-        let composers: Vec<String> = stmt.query_map([id], |r| r.get(0))?.collect::<rusqlite::Result<_>>()?;
-        Ok(WorkRow { id: id.to_string(), title, composer: composers.join(", ") })
+        let composers = stmt.query_map([id], |r| Ok(ArtistRef { id: r.get(0)?, name: r.get(1)? }))?;
+        Ok(composers.collect::<rusqlite::Result<_>>()?)
     }
 
     /// The album with id `id`, if any: summary and the tracklist of its
@@ -286,9 +281,15 @@ impl Engine {
 /// The text a free-text term is matched against.
 fn row_text(r: &Row) -> String {
     match r {
-        Row::Performance(p) => format!("{} {} {}", p.work, p.performers.join(" "), p.owned_on.join(" ")),
+        Row::Performance(p) => {
+            let artists: Vec<&str> = p.credits.iter().map(|c| c.artist.name.as_str()).collect();
+            format!("{} {} {}", p.work, artists.join(" "), p.owned_on.join(" "))
+        }
         Row::Album(a) => format!("{} {}", a.title, a.artist),
-        Row::Work(w) => format!("{} {}", w.title, w.composer),
+        Row::Work(w) => {
+            let composers: Vec<&str> = w.composers.iter().map(|a| a.name.as_str()).collect();
+            format!("{} {}", w.title, composers.join(" "))
+        }
     }
 }
 

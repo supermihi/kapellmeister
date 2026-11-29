@@ -93,7 +93,7 @@ fn wp_all_by_keyboard() {
     // Into the result list, expand the Argerich row in place.
     key(&mut app, KeyCode::Tab);
     assert_eq!(app.focus, Focus::Results);
-    select_row(&mut app, |r| matches!(r, Row::Performance(p) if p.performers.iter().any(|n| n.contains("Argerich"))));
+    select_row(&mut app, |r| matches!(r, Row::Performance(p) if p.performers().iter().any(|n| n.name.contains("Argerich"))));
     key(&mut app, KeyCode::Right);
     let k = row_key(&app.rows[app.row_index]);
     assert!(app.expanded.contains(&k));
@@ -114,6 +114,19 @@ fn wp_all_by_keyboard() {
     key(&mut app, KeyCode::Backspace);
     assert_eq!(app.pills.len(), 1);
     assert_eq!(app.rows.len(), all_rach);
+}
+
+#[test]
+fn rows_show_composers_but_not_the_pill_artist() {
+    let mut app = app();
+    set_type(&mut app, ResultType::Performance);
+    type_text(&mut app, "argerich");
+    let argerich = app.suggestions.first().expect("Argerich suggested").pill.clone();
+    pick(&mut app, argerich);
+    let s = screen(&app);
+    let results = &s[s.find("Results").unwrap()..];
+    assert!(results.contains("Sergei Rachmaninow: ") && results.contains("Maurice Ravel: "), "{s}");
+    assert!(!results.contains("Argerich"), "the pill is not repeated in the rows:\n{s}");
 }
 
 #[test]

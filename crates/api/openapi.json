@@ -382,6 +382,38 @@
           }
         }
       },
+      "ArtistRef": {
+        "type": "object",
+        "description": "An artist by id, with its display name (D8).",
+        "required": [
+          "id",
+          "name"
+        ],
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "name": {
+            "type": "string"
+          }
+        }
+      },
+      "Credit": {
+        "type": "object",
+        "description": "An artist credited in a role. An artist with several roles has one\ncredit per role.",
+        "required": [
+          "artist",
+          "role"
+        ],
+        "properties": {
+          "artist": {
+            "$ref": "#/components/schemas/ArtistRef"
+          },
+          "role": {
+            "$ref": "#/components/schemas/Role"
+          }
+        }
+      },
       "ErrorBody": {
         "type": "object",
         "required": [
@@ -462,12 +494,19 @@
         "required": [
           "id",
           "work",
-          "performers",
+          "credits",
           "year",
           "length_ms",
           "owned_on"
         ],
         "properties": {
+          "credits": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/Credit"
+            },
+            "description": "Everyone the performance credits (D13, D15), composers included; the\nclient chooses whom to show."
+          },
           "id": {
             "type": "string"
           },
@@ -485,15 +524,9 @@
             },
             "description": "Titles of the albums the performance is owned on."
           },
-          "performers": {
-            "type": "array",
-            "items": {
-              "type": "string"
-            },
-            "description": "Key performers (soloist / conductor / ensemble), display names."
-          },
           "work": {
-            "type": "string"
+            "type": "string",
+            "description": "The work's display name; the first recording's name if it has no work."
           },
           "year": {
             "type": [
@@ -580,6 +613,19 @@
           "performance",
           "album",
           "work"
+        ]
+      },
+      "Role": {
+        "type": "string",
+        "description": "Kapellmeister's closed set of credit roles (D13).",
+        "enum": [
+          "composer",
+          "lyricist",
+          "conductor",
+          "ensemble",
+          "soloist",
+          "performer",
+          "credited"
         ]
       },
       "Row": {
@@ -669,9 +715,17 @@
         "type": "object",
         "required": [
           "pill",
-          "name"
+          "name",
+          "composers"
         ],
         "properties": {
+          "composers": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/ArtistRef"
+            },
+            "description": "The work's composers, for telling works apart; empty for artists."
+          },
           "name": {
             "type": "string"
           },
@@ -742,11 +796,14 @@
         "required": [
           "id",
           "title",
-          "composer"
+          "composers"
         ],
         "properties": {
-          "composer": {
-            "type": "string"
+          "composers": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/ArtistRef"
+            }
           },
           "id": {
             "type": "string"
