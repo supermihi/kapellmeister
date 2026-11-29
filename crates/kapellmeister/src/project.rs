@@ -56,15 +56,36 @@ pub fn fold(s: &str) -> String {
     out
 }
 
-/// FTS5 query for typed text: every word must be the prefix of a word of
-/// the name. `None` if the text has no words.
-pub fn fts_query(text: &str) -> Option<String> {
-    let words: Vec<String> = fold(text)
-        .split(|c: char| !c.is_alphanumeric())
-        .filter(|w| !w.is_empty())
-        .map(|w| format!("\"{w}\"*"))
-        .collect();
-    (!words.is_empty()).then(|| words.join(" "))
+/// The words of typed text (search model rule 8): maximal runs of
+/// alphanumeric characters, as `(byte offset in text, folded word)`.
+pub fn words(text: &str) -> Vec<(usize, String)> {
+    let mut out = vec![];
+    let mut start = None;
+    for (i, c) in text.char_indices().chain([(text.len(), ' ')]) {
+        match (c.is_alphanumeric(), start) {
+            (true, None) => start = Some(i),
+            (false, Some(s)) => {
+                out.push((s, fold(&text[s..i])));
+                start = None;
+            }
+            _ => {}
+        }
+    }
+    out
+}
+
+/// FTS5 query matching names in which every one of `words` (folded, see
+/// [`words`]) starts a word, in any order. A word of digits only must be a
+/// whole word (`3` matches "No. 3", not "Op. 30").
+pub fn fts_query<S: AsRef<str>>(words: &[S]) -> String {
+    words
+        .iter()
+        .map(|w| {
+            let w = w.as_ref();
+            if w.chars().all(|c| c.is_ascii_digit()) { format!("\"{w}\"") } else { format!("\"{w}\"*") }
+        })
+        .collect::<Vec<_>>()
+        .join(" ")
 }
 
 pub fn project(snapshot: &Snapshot, settings: &Settings, db_path: &Path) -> Result<Stats> {
@@ -494,6 +515,10 @@ impl<'a> Projection<'a> {
                 ins_a.execute((&rg.mbid, &rg.name, year, mb::credit_string(&rg.artist_credit)))?;
                 let date = rel.events.iter().filter_map(|e| e.date.clone()).min();
                 ins_r.execute((&rel.mbid, &rg.mbid, &rel.name, date))?;
+                // An album's own names (search model rule 8): its title and
+                // its owned products' titles.
+                names.insert(("album", rg.mbid.clone(), rg.name.clone()));
+                names.insert(("album", rg.mbid.clone(), rel.name.clone()));
                 album_releases.entry(rg.mbid.as_str()).or_default().push(rel);
                 for m in &rel.media {
                     for t in &m.tracks {
@@ -539,6 +564,13 @@ impl<'a> Projection<'a> {
                     perf_of_rec.insert(r, pid);
                 }
                 perf_root.insert(pid, root);
+                // A work-less performance's own name is its recording's
+                // (rule 8); others are named only by the works they are about.
+                if root.is_none() {
+                    for r in recs {
+                        names.insert(("performance", pid.to_string(), src.recordings[r].name.clone()));
+                    }
+                }
 
                 let has_ensemble = recs.iter().any(|r| {
                     self.recs[r].performers.iter().any(|(_, k, _)| *k != PerformerKind::Individual)
@@ -629,7 +661,7 @@ impl<'a> Projection<'a> {
             }
         }
 
-        // --- searchable names (D9), for entities we have
+        // --- searchable names (D9), for entities we have, and results' own names
         {
             let mut ins = tx.prepare("INSERT INTO name (entity_kind, entity_id, name) VALUES (?1, ?2, ?3)")?;
             let mut ins_fts =
@@ -637,7 +669,8 @@ impl<'a> Projection<'a> {
             for (kind, id, name) in &names {
                 let known = match *kind {
                     "artist" => known_artist(id),
-                    _ => src.works.contains_key(id),
+                    "work" => src.works.contains_key(id),
+                    _ => true,
                 };
                 if known {
                     ins.execute((kind, id, name))?;

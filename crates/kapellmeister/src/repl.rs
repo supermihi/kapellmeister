@@ -1,7 +1,13 @@
 //! `km repl`: an interactive session over the HTTP API (D27). The session holds
-//! the selection state (result types, pills, free-text term) and the last
-//! suggestion and result lists, so walkthroughs need no copy-pasted MBIDs:
-//! `rachma` → `1` (pick) → `concerto` → `1` → `expand 2`.
+//! the selection state (result types, pills, the search field's text) and
+//! the last suggestion and result lists, so walkthroughs need no copy-pasted
+//! MBIDs: `rachma` → `1` (pick) → `concerto` → `1` → `expand 2`.
+//!
+//! A typed line is the search field's whole text: its words are free-text
+//! words (search model rule 8), so it prints the result count and the
+//! suggestions completing its trailing words. Picking one replaces the words
+//! it matched; the other words stay free text (`rach 3 arge` → pick Argerich
+//! → text `rach 3`).
 
 use std::io::IsTerminal;
 
@@ -16,13 +22,13 @@ use kapellmeister_api::{Pill, Query, ResultType, Row, Suggestion, names, without
 const MAX_ROWS: usize = 20;
 
 const HELP: [(&str, &str); 11] = [
-    ("[s | suggest] <text>", "suggestions for the text (the default command; `s 30` or `\"30\"` for a number)"),
+    ("[s | suggest] <text>", "set the free text, show suggestions (the default command; `s 30` for a number)"),
     ("<n>", "act on item n of the last list: pick a suggestion / expand a row"),
     ("pick <n>", "turn suggestion n into a pill (shows results)"),
     ("x [<n>]", "remove pill n (default: the last one)"),
-    ("clear", "remove all pills and the free-text term"),
+    ("clear", "remove all pills and the free text"),
     ("type <t>…", "result types: perf, album, work, all (prefixes are fine)"),
-    ("term [<text>]", "set / clear the free-text term"),
+    ("text [<text>]", "set / clear the free text, show results"),
     ("r | <enter>", "show results (`r all`: without the 20-row cap)"),
     ("e <n> | expand <n>", "expand result row n"),
     ("play <n>", "play result row n (stub)"),
@@ -65,7 +71,8 @@ struct Session {
     client: Client,
     types: Vec<ResultType>,
     pills: Vec<(Pill, String)>,
-    term: Option<String>,
+    /// The search field's text.
+    text: Option<String>,
     suggestions: Vec<Suggestion>,
     rows: Vec<Row>,
     c: Colors,
@@ -82,7 +89,7 @@ impl Session {
             client,
             types: q.result_types,
             pills,
-            term: q.text,
+            text: q.text,
             suggestions: vec![],
             rows: vec![],
             c: Colors::detect(),
@@ -93,7 +100,7 @@ impl Session {
         Query {
             result_types: self.types.clone(),
             pills: self.pills.iter().map(|(p, _)| p.clone()).collect(),
-            text: self.term.clone(),
+            text: self.text.clone(),
         }
     }
 
@@ -123,15 +130,15 @@ impl Session {
             ("drop" | "x", None) if rest.is_empty() => self.drop_pill(None)?,
             ("clear", None) if rest.is_empty() => {
                 self.pills.clear();
-                self.term = None;
+                self.text = None;
                 self.show_results()?;
             }
             ("type" | "t", None) if !rest.is_empty() => {
                 self.types = parse_types(rest)?;
                 self.show_results()?;
             }
-            ("term", _) => {
-                self.term = (!rest.is_empty()).then(|| rest.to_string());
+            ("text" | "term", _) => {
+                self.text = (!rest.is_empty()).then(|| rest.to_string());
                 self.show_results()?;
             }
             _ => self.suggest(line)?,
@@ -152,23 +159,34 @@ impl Session {
                 line.push_str(&format!(" {}", self.c.pill(&format!("{} {} ×{}", kind(p), name, i + 1))));
             }
         }
-        if let Some(t) = &self.term {
-            line.push_str(&format!("  {} {}", self.c.dim("term:"), self.c.bold(&format!("\"{t}\""))));
+        if let Some(t) = &self.text {
+            line.push_str(&format!("  {} {}", self.c.dim("text:"), self.c.bold(&format!("\"{t}\""))));
         }
         println!("{line}");
     }
 
+    /// Sets the text; prints the state, the result count and the suggestions.
     fn suggest(&mut self, text: &str) -> Result<()> {
-        self.suggestions = self.client.suggest(&self.query(), text)?;
+        self.text = Some(text.to_string());
+        self.status();
+        self.rows = self.client.results(&self.query())?;
+        let n = self.rows.len();
+        println!("{}", self.c.dim(&format!("  {n} result{} (enter lists them)", if n == 1 { "" } else { "s" })));
+        self.suggestions = self.client.suggest(&self.query())?;
         if self.suggestions.is_empty() {
-            println!("{}", self.c.dim("  (no suggestions; `term <text>` filters results by free text)"));
+            println!("{}", self.c.dim("  (no suggestions)"));
         }
         for (i, s) in self.suggestions.iter().enumerate() {
             let k = kind(&s.pill);
             let k = if k == "artist" { self.c.cyan(k) } else { self.c.yellow(k) };
             let by = names(&without_pills(&s.composers, &self.query().pills), ", ");
             let by = if by.is_empty() { by } else { self.c.dim(&format!(" ({by})")) };
-            println!("{} {}{by}  {}", self.c.dim(&format!("{:>3}.", i + 1)), s.name, k);
+            let rest = if s.remaining_text.is_empty() {
+                String::new()
+            } else {
+                self.c.dim(&format!("  + \"{}\"", s.remaining_text))
+            };
+            println!("{} {}{by}  {k}{rest}", self.c.dim(&format!("{:>3}.", i + 1)), s.name);
         }
         if !self.suggestions.is_empty() {
             let n = self.suggestions.len();
@@ -185,6 +203,7 @@ impl Session {
             .ok_or_else(|| anyhow::anyhow!("no suggestion {n} (search a number with `s {n}`)"))?
             .clone();
         self.pills.push((s.pill, s.name));
+        self.text = Some(s.remaining_text).filter(|t| !t.is_empty());
         self.suggestions.clear();
         self.show_results()
     }

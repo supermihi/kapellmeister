@@ -20,7 +20,7 @@ use axum::routing::get;
 use axum::Router;
 use kapellmeister_api::client::Client;
 use kapellmeister_api::{
-    AlbumDetail, ArtistDetail, ErrorBody, PerformanceDetail, Query, Row, SuggestRequest, Suggestion, WorkDetail,
+    AlbumDetail, ArtistDetail, ErrorBody, PerformanceDetail, Query, Row, Suggestion, WorkDetail,
 };
 use tokio::net::TcpListener;
 use utoipa::OpenApi;
@@ -68,7 +68,7 @@ async fn with_engine<T: Send + 'static>(
     title = "Kapellmeister API",
     description = "The query API of Kapellmeister, the music organizer for classical nerds.
 
-Stateless: every request carries the whole selection state (result types, pills, free-text term) \
+Stateless: every request carries the whole selection state (result types, pills, free text) \
 and gets complete results; there are no sessions and no pagination. Queries are `POST`ed with a \
 JSON body because pills nest; entities are `GET` by kind and MBID-derived id, and their contents \
 do not depend on the query. Search semantics: docs/mvp.md §3.
@@ -77,35 +77,36 @@ Errors carry an `ErrorBody`. This document is served at `GET /api/openapi.json`.
 ))]
 struct ApiDoc;
 
-/// Suggestions for typed text.
+/// Suggestions completing the trailing words of the query's text.
 ///
-/// The pill entities whose names match the text (every word a prefix of a
-/// word of one name, case- and diacritic-insensitive) and that co-occur with
-/// a result of the query (search-model rule 6). Pills already in the query
-/// are not suggested.
+/// The pill entities with a name matching the last word, or the last few
+/// words together (every word starts a word of one name, case- and
+/// diacritic-insensitive), that co-occur with a result of the query with
+/// those words removed (search-model rule 6): picking one never empties the
+/// result list. Pills already in the query are not suggested.
 #[utoipa::path(
     post,
     path = "/api/suggest",
-    request_body = SuggestRequest,
+    request_body = Query,
     responses(
-        (status = 200, description = "Suggestions, most frequent first", body = Vec<Suggestion>),
+        (status = 200, description = "Suggestions: those matching more words first, then the most frequent", body = Vec<Suggestion>),
         (status = "4XX", description = "Malformed request", body = ErrorBody),
         (status = 500, description = "Internal error", body = ErrorBody),
     )
 )]
 async fn suggest(
     State(db): State<Arc<PathBuf>>,
-    body: std::result::Result<Json<SuggestRequest>, JsonRejection>,
+    body: std::result::Result<Json<Query>, JsonRejection>,
 ) -> ApiResult<Vec<Suggestion>> {
-    let Json(req) = body?;
-    Ok(Json(with_engine(db, move |e| e.suggest(&req.query, &req.text)).await?))
+    let Json(query) = body?;
+    Ok(Json(with_engine(db, move |e| e.suggest(&query)).await?))
 }
 
 /// The result rows of a query.
 ///
 /// The performances, albums and works entirely about every pill
-/// (search-model rule 2), of the query's result types, filtered by its
-/// free-text term.
+/// (search-model rule 2) and matching every word of its text (rule 8), of
+/// the query's result types.
 #[utoipa::path(
     post,
     path = "/api/results",

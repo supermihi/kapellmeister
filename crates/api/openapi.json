@@ -2,7 +2,7 @@
   "openapi": "3.1.0",
   "info": {
     "title": "Kapellmeister API",
-    "description": "The query API of Kapellmeister, the music organizer for classical nerds.\n\nStateless: every request carries the whole selection state (result types, pills, free-text term) and gets complete results; there are no sessions and no pagination. Queries are `POST`ed with a JSON body because pills nest; entities are `GET` by kind and MBID-derived id, and their contents do not depend on the query. Search semantics: docs/mvp.md §3.\n\nErrors carry an `ErrorBody`. This document is served at `GET /api/openapi.json`.",
+    "description": "The query API of Kapellmeister, the music organizer for classical nerds.\n\nStateless: every request carries the whole selection state (result types, pills, free text) and gets complete results; there are no sessions and no pagination. Queries are `POST`ed with a JSON body because pills nest; entities are `GET` by kind and MBID-derived id, and their contents do not depend on the query. Search semantics: docs/mvp.md §3.\n\nErrors carry an `ErrorBody`. This document is served at `GET /api/openapi.json`.",
     "license": {
       "name": ""
     },
@@ -159,7 +159,7 @@
     "/api/results": {
       "post": {
         "summary": "The result rows of a query.",
-        "description": "The performances, albums and works entirely about every pill\n(search-model rule 2), of the query's result types, filtered by its\nfree-text term.",
+        "description": "The performances, albums and works entirely about every pill\n(search-model rule 2) and matching every word of its text (rule 8), of\nthe query's result types.",
         "operationId": "results",
         "requestBody": {
           "content": {
@@ -210,14 +210,14 @@
     },
     "/api/suggest": {
       "post": {
-        "summary": "Suggestions for typed text.",
-        "description": "The pill entities whose names match the text (every word a prefix of a\nword of one name, case- and diacritic-insensitive) and that co-occur with\na result of the query (search-model rule 6). Pills already in the query\nare not suggested.",
+        "summary": "Suggestions completing the trailing words of the query's text.",
+        "description": "The pill entities with a name matching the last word, or the last few\nwords together (every word starts a word of one name, case- and\ndiacritic-insensitive), that co-occur with a result of the query with\nthose words removed (search-model rule 6): picking one never empties the\nresult list. Pills already in the query are not suggested.",
         "operationId": "suggest",
         "requestBody": {
           "content": {
             "application/json": {
               "schema": {
-                "$ref": "#/components/schemas/SuggestRequest"
+                "$ref": "#/components/schemas/Query"
               }
             }
           },
@@ -225,7 +225,7 @@
         },
         "responses": {
           "200": {
-            "description": "Suggestions, most frequent first",
+            "description": "Suggestions: those matching more words first, then the most frequent",
             "content": {
               "application/json": {
                 "schema": {
@@ -602,7 +602,7 @@
               "string",
               "null"
             ],
-            "description": "Free-text term (text not turned into a pill).",
+            "description": "The search field's text: words not turned into pills. Every word\n(run of letters and digits) acts as a pill for any entity with a name\ncontaining a word that starts with it, or matches the result's own\nname (search model rule 8, D29). A word of digits only must match a\nwhole word. Suggestions complete its trailing words.",
             "default": null
           }
         }
@@ -696,27 +696,13 @@
         ],
         "description": "Summary of one result, tagged with its entity kind (`\"type\"`)."
       },
-      "SuggestRequest": {
-        "type": "object",
-        "required": [
-          "text"
-        ],
-        "properties": {
-          "query": {
-            "$ref": "#/components/schemas/Query"
-          },
-          "text": {
-            "type": "string",
-            "description": "The typed text."
-          }
-        }
-      },
       "Suggestion": {
         "type": "object",
         "required": [
           "pill",
           "name",
-          "composers"
+          "composers",
+          "remaining_text"
         ],
         "properties": {
           "composers": {
@@ -731,6 +717,10 @@
           },
           "pill": {
             "$ref": "#/components/schemas/Pill"
+          },
+          "remaining_text": {
+            "type": "string",
+            "description": "The query text once the pill is picked: the text without the trailing\nwords this suggestion matched (and separators before them). The other\nwords stay free text."
           }
         }
       },

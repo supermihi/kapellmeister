@@ -8,6 +8,7 @@ pub mod ui;
 
 use std::ffi::OsString;
 use std::path::PathBuf;
+use std::time::{Duration, Instant};
 
 use anyhow::Result;
 use clap::Parser;
@@ -42,9 +43,14 @@ pub fn run(args: impl IntoIterator<Item = impl Into<OsString> + Clone>) -> Resul
     ratatui::run(|terminal| -> Result<()> {
         while !app.quit {
             terminal.draw(|f| ui::draw(&app, f))?;
-            if let Event::Key(key) = event::read()? {
+            // Wait for a key, or until the suggestion list is due.
+            let timeout = app.suggest_at.map_or(Duration::from_secs(60), |t| t.saturating_duration_since(Instant::now()));
+            if event::poll(timeout)?
+                && let Event::Key(key) = event::read()?
+            {
                 app.handle_key(key);
             }
+            app.tick(Instant::now());
         }
         Ok(())
     })

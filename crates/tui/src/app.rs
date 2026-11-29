@@ -1,17 +1,20 @@
 //! TUI state and the keyboard model (decision D24). Talks to the server only
 //! through [`Client`]; drawing lives in `ui.rs`.
 //!
-//! The search field has focus at start. Typing refreshes suggestions only;
-//! the text becomes the free-text term when committed (Enter without a
-//! suggestion list, or leaving the field), so a half-typed `rachma` does not
-//! empty the results on the way to the pill. Picking a suggestion clears text
-//! and term; Backspace in an empty field drops the last pill. Ctrl-T cycles
-//! the result type (all → performance → album → work) in either focus.
-//! Tab/↓ moves into the results, →/Enter expands a row (GET its entity, cached
-//! per kind + id), ← collapses, `p` plays (stub), Esc/Tab returns; printable
-//! keys there go to the search field. Requests are synchronous (local server).
+//! The search field has focus at start. Its words are free-text words
+//! (search model rule 8): the result list follows every keystroke, and the
+//! suggestion list opens after a typing pause of [`SUGGEST_DELAY`] (the event
+//! loop calls [`App::tick`]). Enter picks the selected suggestion, replacing
+//! the words it matched (the others stay); Esc closes the list; Backspace in
+//! an empty field drops the last pill. Ctrl-T cycles the result type (all →
+//! performance → album → work) in either focus. Tab/↓ (or Enter without a
+//! suggestion list) moves into the results, →/Enter expands a row (GET its
+//! entity, cached per kind + id), ← collapses, `p` plays (stub), Esc/Tab
+//! returns; printable keys there go to the search field. Requests are
+//! synchronous (local server).
 
 use std::collections::{HashMap, HashSet};
+use std::time::{Duration, Instant};
 
 use kapellmeister_api::client::Client;
 use kapellmeister_api::{AlbumDetail, PerformanceDetail, Pill, Query, ResultType, Row, Suggestion, names};
@@ -37,6 +40,10 @@ pub enum Message {
     Error(String),
 }
 
+/// The typing pause after which the suggestion list opens (mvp.md,
+/// *Suggestion list*).
+pub const SUGGEST_DELAY: Duration = Duration::from_millis(250);
+
 /// The result-type switch cycles through these; `None` is all types.
 pub const TYPE_CYCLE: [Option<ResultType>; 4] =
     [None, Some(ResultType::Performance), Some(ResultType::Album), Some(ResultType::Work)];
@@ -49,13 +56,13 @@ pub struct App {
     /// Pills with their display names (of the suggestion they were picked
     /// from, or fetched for initial pills).
     pub pills: Vec<(Pill, String)>,
-    /// The search field's text.
+    /// The search field's text: free-text words, applied to the results as
+    /// typed.
     pub text: String,
-    /// The free-text term applied to the results: the search field's text as
-    /// of the last time it was committed (focus left the field, or Enter
-    /// without a suggestion list).
-    pub term: Option<String>,
     pub suggestions: Vec<Suggestion>,
+    /// When the suggestion list for the current text is due (a typing pause
+    /// after the last edit).
+    pub suggest_at: Option<Instant>,
     pub suggestion_index: usize,
     pub rows: Vec<Row>,
     pub row_index: usize,
@@ -107,8 +114,8 @@ impl App {
             type_index: 0,
             pills,
             text: String::new(),
-            term: None,
             suggestions: vec![],
+            suggest_at: None,
             suggestion_index: 0,
             rows: vec![],
             row_index: 0,
@@ -129,7 +136,15 @@ impl App {
         Query {
             result_types: self.result_type().into_iter().collect(),
             pills: self.pills.iter().map(|(p, _)| p.clone()).collect(),
-            text: self.term.clone(),
+            text: Some(self.text.trim().to_string()).filter(|t| !t.is_empty()),
+        }
+    }
+
+    /// Opens the suggestion list if its typing pause is over at `now`.
+    pub fn tick(&mut self, now: Instant) {
+        if self.suggest_at.is_some_and(|t| t <= now) {
+            self.suggest_at = None;
+            self.refresh_suggestions();
         }
     }
 
@@ -172,12 +187,11 @@ impl App {
                 self.suggestion_index = (self.suggestion_index + 1).min(self.suggestions.len() - 1)
             }
             KeyCode::Enter if !self.suggestions.is_empty() => self.pick(),
-            KeyCode::Enter => self.commit_term(),
-            KeyCode::Down | KeyCode::Tab => {
-                self.commit_term();
+            KeyCode::Down | KeyCode::Tab | KeyCode::Enter => {
+                self.close_suggestions();
                 self.focus = Focus::Results;
             }
-            KeyCode::Esc => self.suggestions.clear(),
+            KeyCode::Esc => self.close_suggestions(),
             _ => {}
         }
     }
@@ -208,32 +222,32 @@ impl App {
         }
     }
 
-    /// New search field text: live suggestions; an emptied field also drops
-    /// the term.
+    /// New search field text: results now, suggestions after a pause.
     fn set_text(&mut self, text: String) {
+        let changed = self.query().text != Some(text.trim().to_string()).filter(|t| !t.is_empty());
         self.text = text;
-        self.refresh_suggestions();
-        if self.text.trim().is_empty() && self.term.is_some() {
-            self.term = None;
-            self.refresh_results();
-        }
-    }
-
-    fn commit_term(&mut self) {
-        let term = Some(self.text.trim().to_string()).filter(|t| !t.is_empty());
         self.suggestions.clear();
-        if term != self.term {
-            self.term = term;
+        self.suggest_at = Some(Instant::now() + SUGGEST_DELAY);
+        if changed {
             self.refresh_results();
         }
     }
 
+    fn close_suggestions(&mut self) {
+        self.suggestions.clear();
+        self.suggest_at = None;
+    }
+
+    /// Turns the selected suggestion into a pill; the words it did not
+    /// match stay in the field.
     fn pick(&mut self) {
         let Some(s) = self.suggestions.get(self.suggestion_index).cloned() else { return };
         self.pills.push((s.pill, s.name));
-        self.text.clear();
-        self.term = None;
-        self.suggestions.clear();
+        self.text = s.remaining_text;
+        if !self.text.is_empty() {
+            self.text.push(' ');
+        }
+        self.close_suggestions();
         self.refresh_results();
     }
 
@@ -241,7 +255,9 @@ impl App {
         self.type_index = (self.type_index + 1) % TYPE_CYCLE.len();
         self.refresh_results();
         // Suggestions depend on the result type too (D15).
-        self.refresh_suggestions();
+        if !self.suggestions.is_empty() {
+            self.refresh_suggestions();
+        }
     }
 
     fn refresh_suggestions(&mut self) {
@@ -250,10 +266,7 @@ impl App {
             self.suggestions.clear();
             return;
         }
-        // The committed term does not constrain suggestions: it is the text
-        // being edited.
-        let query = Query { text: None, ..self.query() };
-        match self.client.suggest(&query, &self.text) {
+        match self.client.suggest(&self.query()) {
             Ok(s) => self.suggestions = s,
             Err(e) => {
                 self.suggestions.clear();

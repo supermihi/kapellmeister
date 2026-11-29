@@ -111,14 +111,11 @@ fn draw_suggestions(app: &App, frame: &mut Frame, search: Rect) {
 fn draw_results(app: &App, frame: &mut Frame, area: Rect) {
     let focused = app.focus == Focus::Results;
     let n = app.rows.len();
-    let mut title = format!(" Results: {n} ");
-    if let Some(t) = &app.term {
-        title.push_str(&format!("· text “{t}” "));
-    }
+    let title = format!(" Results: {n} ");
     let block = Block::bordered().title(title).border_style(focused_border(focused));
     let pills = app.pill_list();
     if app.rows.is_empty() {
-        let hint = if app.pills.is_empty() && app.term.is_none() { "nothing owned?" } else { "no results" };
+        let hint = if app.pills.is_empty() && app.text.trim().is_empty() { "nothing owned?" } else { "no results" };
         frame.render_widget(Paragraph::new(Span::styled(hint, Style::new().dark_gray())).block(block), area);
         return;
     }
@@ -242,7 +239,7 @@ fn draw_footer(app: &App, frame: &mut Frame, area: Rect) {
         None => {
             let keys: &[(&str, &str)] = match app.focus {
                 Focus::Search if !app.suggestions.is_empty() => &[("↑↓", "choose"), ("Enter", "pick"), ("Esc", "close"), ("Tab", "results")],
-                Focus::Search => &[("Enter", "apply text"), ("⌫", "drop pill"), ("Tab/↓", "results"), ("^T", "result type"), ("^C", "quit")],
+                Focus::Search => &[("⌫", "drop pill"), ("Tab/↓/Enter", "results"), ("^T", "result type"), ("^C", "quit")],
                 Focus::Results => &[("↑↓", "move"), ("→/Enter", "expand"), ("←", "collapse"), ("p", "play"), ("Esc", "search"), ("^T", "result type"), ("^C", "quit")],
             };
             let mut spans = vec![];

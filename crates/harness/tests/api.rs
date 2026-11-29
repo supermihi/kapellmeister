@@ -45,8 +45,9 @@ fn http_answers_exactly_what_the_engine_answers() {
     ];
     for q in &queries {
         assert_eq!(c.results(q).unwrap(), e.results(q).unwrap(), "results for {q:?}");
-        for text in ["con", "чайковский"] {
-            assert_eq!(c.suggest(q, text).unwrap(), e.suggest(q, text).unwrap(), "suggest {text} for {q:?}");
+        for text in ["con", "чайковский", "rach 3 arge"] {
+            let q = &Query { text: Some(text.into()), ..q.clone() };
+            assert_eq!(c.suggest(q).unwrap(), e.suggest(q).unwrap(), "suggest {text} for {q:?}");
         }
     }
     for row in e.results(&Query::default()).unwrap() {
@@ -93,7 +94,7 @@ fn unknown_entity_is_404_and_kinds_do_not_mix() {
 
 #[test]
 fn malformed_request_is_a_client_error_with_a_message() {
-    let resp = ureq_post("/api/suggest", r#"{"query": {}, "txet": "x"}"#);
+    let resp = ureq_post("/api/suggest", r#"{"pills": "x"}"#);
     assert!((400..500).contains(&resp.0), "status {}", resp.0);
     let body: serde_json::Value = serde_json::from_str(&resp.1).expect("JSON error body");
     assert!(body["error"].as_str().is_some_and(|m| !m.is_empty()), "{body}");

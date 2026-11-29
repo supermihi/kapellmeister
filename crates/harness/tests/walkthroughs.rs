@@ -9,7 +9,7 @@
 use std::sync::OnceLock;
 
 use kapellmeister_api::client::Client;
-use kapellmeister_api::{PerformanceRow, Pill, Query, ResultType, Row};
+use kapellmeister_api::{PerformanceRow, Pill, Query, ResultType, Row, Suggestion};
 
 const RACHMANINOV: &str = "44b16e44-da77-4580-b851-0d765904573e";
 const RACH_PC3: &str = "21b5596b-5b70-320c-bf3f-c7285f770783";
@@ -20,6 +20,11 @@ const TCHAIKOVSKY: &str = "9ddd7abc-9e1b-471d-8031-583bc6bc8be9";
 const WISLOCKI: &str = "661f4239-b745-4240-921b-10597af60519";
 const CHOPIN: &str = "09ff1fe8-d61c-4b98-bb82-18487c74d7b7";
 const CHOPIN_PC1: &str = "5f7ded0a-9869-38e5-a9fd-8612919f1a94";
+const ARGERICH: &str = "3bb8b89e-5700-4d7a-aa0b-d48f8706831d";
+const RACH_PRELUDES_OP23: &str = "820e42e0-a3ea-4d23-981b-16e20ccd87e9";
+const RACH_PRELUDES_OP32: &str = "b1fc68bd-e444-40d7-b019-5623cce498dd";
+/// Release group "Rachmaninoff 3 / Tchaikovsky 1" (Argerich, Philips).
+const PHILIPS_ALBUM: &str = "a298c867-56c2-30d3-a7d8-3957db844a38";
 
 /// Build the database from the committed snapshot and serve it, once per
 /// test run.
@@ -40,8 +45,27 @@ fn work(id: &str) -> Pill {
     Pill::Work(id.into())
 }
 
+/// `q` with the search field's text set to `text`.
+fn typed(q: &Query, text: &str) -> Query {
+    Query { text: Some(text.into()), ..q.clone() }
+}
+
+fn suggestions(e: &Client, q: &Query, text: &str) -> Vec<Suggestion> {
+    e.suggest(&typed(q, text)).unwrap()
+}
+
 fn suggested(e: &Client, q: &Query, text: &str) -> Vec<Pill> {
-    e.suggest(q, text).unwrap().into_iter().map(|s| s.pill).collect()
+    suggestions(e, q, text).into_iter().map(|s| s.pill).collect()
+}
+
+/// The ids of the result rows, in order.
+fn ids(rows: &[Row]) -> Vec<String> {
+    rows.iter().map(|r| r.id().to_string()).collect()
+}
+
+fn sorted(mut v: Vec<String>) -> Vec<String> {
+    v.sort();
+    v
 }
 
 fn performances(rows: Vec<Row>) -> Vec<PerformanceRow> {
@@ -74,10 +98,10 @@ fn wp_all_concerto_after_rachmaninov_pill_suggests_only_his_concertos() {
 #[test]
 fn wp_all_work_suggestions_name_their_composer() {
     let e = client();
-    let s = e.suggest(&query(&[ResultType::Performance], &[]), "concerto").unwrap();
+    let s = suggestions(&e, &query(&[ResultType::Performance], &[]), "concerto");
     let pc3 = s.iter().find(|s| s.pill == work(RACH_PC3)).expect("Rach 3 suggested");
     assert!(pc3.composers.iter().any(|a| a.id == RACHMANINOV), "{pc3:?}");
-    let rach = e.suggest(&query(&[], &[]), "rachma").unwrap();
+    let rach = suggestions(&e, &query(&[], &[]), "rachma");
     assert!(rach.iter().filter(|s| matches!(s.pill, Pill::Artist(_))).all(|s| s.composers.is_empty()), "{rach:?}");
 }
 
@@ -131,6 +155,91 @@ fn wp_all_expanding_argerich_shows_three_movements_on_two_albums() {
             "movement titles do not repeat the concerto's name: {x:#?}"
         );
     }
+}
+
+// --- WP-ALL-FREE ------------------------------------------------------------
+
+fn rach_performances(text: Option<&str>, pills: &[Pill]) -> Vec<String> {
+    let mut all = vec![artist(RACHMANINOV)];
+    all.extend_from_slice(pills);
+    let q = Query { text: text.map(String::from), ..query(&[ResultType::Performance], &all) };
+    sorted(ids(&client().results(&q).unwrap()))
+}
+
+#[test]
+fn wp_all_free_concerto_finds_his_concertos_not_by_album_title() {
+    let concerto = rach_performances(Some("concerto"), &[]);
+    let pc2_pc3 = sorted([rach_performances(None, &[work(RACH_PC2)]), rach_performances(None, &[work(RACH_PC3)])].concat());
+    assert!(!pc2_pc3.is_empty());
+    assert_eq!(concerto, pc2_pc3, "the PC2 and PC3 performances, nothing else");
+    for preludes in [RACH_PRELUDES_OP23, RACH_PRELUDES_OP32] {
+        let preludes = rach_performances(None, &[work(preludes)]);
+        assert!(!preludes.is_empty(), "the Richter preludes are owned");
+        assert!(
+            preludes.iter().all(|p| !concerto.contains(p)),
+            "album titles do not count for performances (\"Piano Concerto no. 2 / 6 Préludes\")"
+        );
+    }
+}
+
+#[test]
+fn wp_all_free_concerto_3_is_the_two_rach3_performances() {
+    let free = rach_performances(Some("concerto 3"), &[]);
+    assert_eq!(free.len(), 2);
+    assert_eq!(free, rach_performances(None, &[work(RACH_PC3)]), "the rows of WP-ALL step 7");
+}
+
+#[test]
+fn wp_all_free_digit_words_match_whole_words_only() {
+    // "3" is not in "Op. 30", nor in PC2's "op. 18"; "30" is.
+    assert_eq!(rach_performances(Some("3"), &[]), rach_performances(None, &[work(RACH_PC3)]));
+    assert_eq!(rach_performances(Some("30"), &[]), rach_performances(None, &[work(RACH_PC3)]));
+    assert!(rach_performances(Some("0"), &[]).is_empty());
+}
+
+#[test]
+fn wp_all_free_concerto_3_suggests_pc3_for_both_words() {
+    let s = suggestions(&client(), &query(&[ResultType::Performance], &[artist(RACHMANINOV)]), "concerto 3");
+    let pc3 = s.iter().find(|s| s.pill == work(RACH_PC3)).expect("PC3 suggested");
+    assert_eq!(pc3.remaining_text, "", "PC3 matches both words: {s:?}");
+    assert!(s.iter().all(|x| x.pill != work(RACH_PC2)), "PC2 is not consistent with `3`: {s:?}");
+}
+
+#[test]
+fn wp_all_free_names_of_parts_do_not_match() {
+    assert!(rach_performances(Some("concerto finale"), &[]).is_empty(), "movement III is titled \"Finale\"");
+}
+
+// --- WP-ONE -------------------------------------------------------------------
+
+/// The Argerich Rach 3 performance (WP-ALL step 7).
+fn argerich_rach3() -> String {
+    let rows = performances(client().results(&query(&[], &[artist(ARGERICH), work(RACH_PC3)])).unwrap());
+    assert_eq!(rows.len(), 1, "{rows:#?}");
+    rows[0].id.clone()
+}
+
+#[test]
+fn wp_one_each_word_matches_a_different_entity() {
+    let rows = client().results(&typed(&Query::default(), "rach 3 arge")).unwrap();
+    let perfs: Vec<&str> = rows.iter().filter(|r| matches!(r, Row::Performance(_))).map(Row::id).collect();
+    assert_eq!(perfs, [argerich_rach3()], "only Argerich's Rach 3, not Gilels's, not her Prokofiev or Tchaikovsky: {rows:#?}");
+    assert!(
+        rows.iter().any(|r| matches!(r, Row::Album(a) if a.id == PHILIPS_ALBUM)),
+        "the album about Rachmaninov and Argerich with a \"3\" in its title: {rows:#?}"
+    );
+    assert!(!rows.iter().any(|r| matches!(r, Row::Work(_))), "a work is not about its performers: {rows:#?}");
+}
+
+#[test]
+fn wp_one_picking_argerich_keeps_the_other_words() {
+    let e = client();
+    let s = suggestions(&e, &Query::default(), "rach 3 arge");
+    let argerich = s.iter().find(|s| s.pill == artist(ARGERICH)).expect("Argerich suggested");
+    assert_eq!(argerich.remaining_text, "rach 3");
+    let free = e.results(&typed(&Query::default(), "rach 3 arge")).unwrap();
+    let picked = e.results(&typed(&query(&[], &[artist(ARGERICH)]), &argerich.remaining_text)).unwrap();
+    assert_eq!(ids(&picked), ids(&free), "the same result list");
 }
 
 // --- Result list (mvp.md glossary) ----------------------------------------
@@ -219,10 +328,14 @@ fn alias_case_and_diacritics_never_matter() {
 fn alias_german_and_english_work_names_words_in_any_order() {
     assert!(suggests("klavierkonzert e-moll", work(CHOPIN_PC1)));
     assert!(suggests("piano concerto e minor", work(CHOPIN_PC1)));
-    assert!(!suggests("piano concerto e minor", work(RACH_PC3)));
+    // All typed words match the name together: listed first, replacing all
+    // of them. The Rach 3 (D minor) may follow, matching only `minor`.
+    let s = suggestions(&client(), &query(&[], &[]), "piano concerto e minor");
+    assert_eq!((&s[0].pill, s[0].remaining_text.as_str()), (&work(CHOPIN_PC1), ""), "{s:?}");
+    assert!(s.iter().filter(|x| x.pill == work(RACH_PC3)).all(|x| x.remaining_text == "piano concerto e"), "{s:?}");
 }
 
 #[test]
 fn alias_punctuation_only_suggests_nothing() {
-    assert!(client().suggest(&query(&[], &[]), " - ").unwrap().is_empty());
+    assert!(suggestions(&client(), &query(&[], &[]), " - ").is_empty());
 }

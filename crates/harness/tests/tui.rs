@@ -3,10 +3,11 @@
 //! keyboard model and what is on screen, not layout details.
 
 use std::sync::OnceLock;
+use std::time::Instant;
 
 use kapellmeister_api::client::Client;
 use kapellmeister_api::{Pill, ResultType, Row};
-use kapellmeister_tui::app::{App, Focus, Message, row_key};
+use kapellmeister_tui::app::{App, Focus, Message, SUGGEST_DELAY, row_key};
 use ratatui::Terminal;
 use ratatui::backend::TestBackend;
 use ratatui::crossterm::event::{KeyCode, KeyEvent, KeyModifiers};
@@ -14,6 +15,7 @@ use ratatui::crossterm::event::{KeyCode, KeyEvent, KeyModifiers};
 const RACHMANINOV: &str = "44b16e44-da77-4580-b851-0d765904573e";
 const RACH_PC3: &str = "21b5596b-5b70-320c-bf3f-c7285f770783";
 const BEATLES: &str = "b10bbbfc-cf9e-42e0-be17-e2c3e1d2600d";
+const ARGERICH: &str = "3bb8b89e-5700-4d7a-aa0b-d48f8706831d";
 
 fn client() -> Client {
     static URL: OnceLock<String> = OnceLock::new();
@@ -42,8 +44,14 @@ fn set_type(app: &mut App, t: ResultType) {
     }
 }
 
-/// Move the suggestion cursor to `pill` and pick it with Enter.
+/// A typing pause: the suggestion list opens.
+fn pause(app: &mut App) {
+    app.tick(Instant::now() + SUGGEST_DELAY);
+}
+
+/// Pause, move the suggestion cursor to `pill` and pick it with Enter.
 fn pick(app: &mut App, pill: Pill) {
+    pause(app);
     let i = app.suggestions.iter().position(|s| s.pill == pill).unwrap_or_else(|| panic!("{pill} not suggested: {:?}", app.suggestions));
     for _ in 0..i {
         key(app, KeyCode::Down);
@@ -77,6 +85,8 @@ fn wp_all_by_keyboard() {
     set_type(&mut app, ResultType::Performance);
 
     type_text(&mut app, "rachma");
+    assert!(app.suggestions.is_empty(), "no suggestion list before a typing pause");
+    pause(&mut app);
     assert!(screen(&app).contains("Sergei Rachmaninow"), "suggestion popup:\n{}", screen(&app));
     pick(&mut app, Pill::Artist(RACHMANINOV.into()));
     assert_eq!(app.text, "", "picking clears the text");
@@ -121,6 +131,7 @@ fn rows_show_composers_but_not_the_pill_artist() {
     let mut app = app();
     set_type(&mut app, ResultType::Performance);
     type_text(&mut app, "argerich");
+    pause(&mut app);
     let argerich = app.suggestions.first().expect("Argerich suggested").pill.clone();
     pick(&mut app, argerich);
     let s = screen(&app);
@@ -144,24 +155,31 @@ fn pop_alb_by_keyboard() {
 }
 
 #[test]
-fn text_left_in_the_field_becomes_the_term_when_leaving_it() {
+fn free_text_filters_the_results_as_typed() {
     let mut app = app();
     set_type(&mut app, ResultType::Album);
     type_text(&mut app, "beat");
     pick(&mut app, Pill::Artist(BEATLES.into()));
     let all = app.rows.len();
     type_text(&mut app, "abbey");
-    assert_eq!(app.rows.len(), all, "typing alone does not filter");
-    key(&mut app, KeyCode::Tab);
-    assert_eq!(app.term.as_deref(), Some("abbey"));
-    assert!(!app.rows.is_empty() && app.rows.len() < all);
+    assert!(!app.rows.is_empty() && app.rows.len() < all, "typing filters without a pause");
     assert!(app.rows.iter().all(|r| matches!(r, Row::Album(a) if a.title.to_lowercase().contains("abbey"))));
 
-    // Clearing the field drops the term.
-    key(&mut app, KeyCode::Esc);
+    // Clearing the field drops the free text.
     ctrl(&mut app, 'u');
-    assert_eq!(app.term, None);
     assert_eq!(app.rows.len(), all);
+}
+
+#[test]
+fn wp_one_by_keyboard() {
+    let mut app = app();
+    type_text(&mut app, "rach 3 arge");
+    let perfs = app.rows.iter().filter(|r| matches!(r, Row::Performance(_))).count();
+    assert_eq!(perfs, 1, "{:#?}", app.rows);
+    let rows: Vec<String> = app.rows.iter().map(row_key).collect();
+    pick(&mut app, Pill::Artist(ARGERICH.into()));
+    assert_eq!(app.text, "rach 3 ", "the other words stay, ready for the next one");
+    assert_eq!(app.rows.iter().map(row_key).collect::<Vec<_>>(), rows, "the same result list");
 }
 
 #[test]

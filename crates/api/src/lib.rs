@@ -84,17 +84,12 @@ pub struct Query {
     /// Empty means all result types.
     pub result_types: Vec<ResultType>,
     pub pills: Vec<Pill>,
-    /// Free-text term (text not turned into a pill).
+    /// The search field's text: words not turned into pills. Every word
+    /// (run of letters and digits) acts as a pill for any entity with a name
+    /// containing a word that starts with it, or matches the result's own
+    /// name (search model rule 8, D29). A word of digits only must match a
+    /// whole word. Suggestions complete its trailing words.
     pub text: Option<String>,
-}
-
-#[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize)]
-#[cfg_attr(feature = "openapi", derive(utoipa::ToSchema))]
-pub struct SuggestRequest {
-    #[serde(default)]
-    pub query: Query,
-    /// The typed text.
-    pub text: String,
 }
 
 #[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize)]
@@ -110,6 +105,10 @@ pub struct Suggestion {
     pub name: String,
     /// The work's composers, for telling works apart; empty for artists.
     pub composers: Vec<ArtistRef>,
+    /// The query text once the pill is picked: the text without the trailing
+    /// words this suggestion matched (and separators before them). The other
+    /// words stay free text.
+    pub remaining_text: String,
 }
 
 /// An artist by id, with its display name (D8).

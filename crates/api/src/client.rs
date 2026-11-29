@@ -5,7 +5,7 @@ use std::fmt;
 use serde::Serialize;
 use serde::de::DeserializeOwned;
 
-use crate::{AlbumDetail, ArtistDetail, ErrorBody, PerformanceDetail, Pill, WorkDetail, Query, Row, SuggestRequest, Suggestion};
+use crate::{AlbumDetail, ArtistDetail, ErrorBody, PerformanceDetail, Pill, WorkDetail, Query, Row, Suggestion};
 
 #[derive(Debug)]
 pub enum Error {
@@ -46,8 +46,9 @@ impl Client {
         Self { base_url: base_url.into().trim_end_matches('/').to_string(), agent }
     }
 
-    pub fn suggest(&self, query: &Query, text: &str) -> Result<Vec<Suggestion>> {
-        self.post("suggest", &SuggestRequest { query: query.clone(), text: text.to_string() })
+    /// Suggestions completing the trailing words of `query.text`.
+    pub fn suggest(&self, query: &Query) -> Result<Vec<Suggestion>> {
+        self.post("suggest", query)
     }
 
     pub fn results(&self, query: &Query) -> Result<Vec<Row>> {

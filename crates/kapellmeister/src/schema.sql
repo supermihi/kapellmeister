@@ -16,9 +16,11 @@ CREATE TABLE work (
     display_name TEXT NOT NULL
 );
 
--- Every searchable name of an artist or work (D9).
+-- Every searchable name of an artist or work (D9), and the own names of
+-- results that are not pill entities (search model rule 8): album and
+-- owned release titles, recording names of work-less performances.
 CREATE TABLE name (
-    entity_kind TEXT NOT NULL CHECK (entity_kind IN ('artist', 'work')),
+    entity_kind TEXT NOT NULL CHECK (entity_kind IN ('artist', 'work', 'album', 'performance')),
     entity_id   TEXT NOT NULL,
     name        TEXT NOT NULL,
     PRIMARY KEY (entity_kind, entity_id, name)
