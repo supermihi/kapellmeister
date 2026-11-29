@@ -1,6 +1,7 @@
 //! `km`: stateless batch CLI over the query engine. Every call carries the
-//! full selection state (`--type`, `--pill`, `--text`), so multi-step
-//! walkthroughs are a sequence of self-contained calls.
+//! full selection state (`--type`, `--pill`, `--term`), so multi-step
+//! walkthroughs are a sequence of self-contained calls. `km repl` is the
+//! session-stateful alternative for walking through by hand.
 
 use std::ffi::OsString;
 use std::path::PathBuf;
@@ -40,8 +41,12 @@ enum Command {
     },
     /// Expand a result row (by row id) into its tracks.
     Expand { row_id: String },
-    /// Interactive mode (not implemented yet).
-    Repl,
+    /// Interactive session: pick suggestions and expand rows by number.
+    Repl {
+        /// Initial selection state.
+        #[command(flatten)]
+        query: QueryArgs,
+    },
 }
 
 #[derive(Args)]
@@ -94,7 +99,7 @@ pub fn run(args: impl IntoIterator<Item = impl Into<OsString> + Clone>) -> Resul
                     .collect()
             })
         }
-        Command::Repl => anyhow::bail!("repl: not implemented yet"),
+        Command::Repl { query } => crate::repl::run(open()?, query.into()),
     }
 }
 

@@ -1,0 +1,357 @@
+//! `km repl`: an interactive session over the query engine. The session holds
+//! the selection state (result types, pills, free-text term) and the last
+//! suggestion and result lists, so walkthroughs need no copy-pasted MBIDs:
+//! `rachma` → `1` (pick) → `concerto` → `1` → `expand 2`.
+
+use std::io::IsTerminal;
+
+use anyhow::Result;
+use rustyline::DefaultEditor;
+use rustyline::error::ReadlineError;
+
+use crate::query::{Engine, Expansion, Pill, Query, ResultType, Row, Suggestion};
+
+/// Result rows listed by default.
+const MAX_ROWS: usize = 20;
+
+const HELP: &str = "\
+  <text>            suggestions for the typed text
+  <n> | pick <n>    turn suggestion n into a pill (shows results)
+  x [<n>]           remove pill n (default: the last one); `clear` removes all
+  type <t>…         result types: perf, album, work, all (prefixes are fine)
+  term [<text>]     set / clear the free-text term
+  r | <enter>       show results (`r all`: without the 20-row cap)
+  expand <n> | e <n>  expand result row n
+  play <n>          play result row n (stub)
+  help | ?          this help;  quit | q | Ctrl-D  leave";
+
+pub fn run(engine: Engine, initial: Query) -> Result<()> {
+    let mut s = Session::new(engine, initial)?;
+    let mut editor = DefaultEditor::new()?;
+    println!("{}", s.c.dim("Kapellmeister session. `help` lists commands."));
+    s.status();
+    loop {
+        let line = match editor.readline("km› ") {
+            Ok(line) => line,
+            Err(ReadlineError::Interrupted | ReadlineError::Eof) => break,
+            Err(e) => return Err(e.into()),
+        };
+        let line = line.trim();
+        if !line.is_empty() {
+            let _ = editor.add_history_entry(line);
+        }
+        match s.handle(line) {
+            Ok(true) => {}
+            Ok(false) => break,
+            Err(e) => println!("{}", s.c.red(&format!("error: {e:#}"))),
+        }
+    }
+    Ok(())
+}
+
+struct Session {
+    engine: Engine,
+    types: Vec<ResultType>,
+    pills: Vec<(Pill, String)>,
+    term: Option<String>,
+    suggestions: Vec<Suggestion>,
+    rows: Vec<Row>,
+    c: Colors,
+}
+
+impl Session {
+    fn new(engine: Engine, q: Query) -> Result<Self> {
+        let mut pills = vec![];
+        for p in q.pills {
+            let name = engine.pill_name(&p)?.unwrap_or_else(|| p.to_string());
+            pills.push((p, name));
+        }
+        Ok(Self {
+            engine,
+            types: q.result_types,
+            pills,
+            term: q.text,
+            suggestions: vec![],
+            rows: vec![],
+            c: Colors::detect(),
+        })
+    }
+
+    fn query(&self) -> Query {
+        Query {
+            result_types: self.types.clone(),
+            pills: self.pills.iter().map(|(p, _)| p.clone()).collect(),
+            text: self.term.clone(),
+        }
+    }
+
+    /// Handle one input line; `false` ends the session.
+    fn handle(&mut self, line: &str) -> Result<bool> {
+        let (cmd, rest) = line.split_once(char::is_whitespace).unwrap_or((line, ""));
+        let rest = rest.trim();
+        let num = rest.parse::<usize>().ok();
+        match (cmd, num) {
+            ("quit" | "q" | "exit", _) if rest.is_empty() => return Ok(false),
+            ("help" | "?", _) if rest.is_empty() => println!("{HELP}"),
+            ("" | "r" | "results", _) if rest.is_empty() => self.show_results()?,
+            ("r" | "results", _) if rest == "all" => self.list_results(usize::MAX)?,
+            (_, _) if rest.is_empty() && cmd.parse::<usize>().is_ok() => self.pick(cmd.parse()?)?,
+            ("pick" | "p", Some(n)) => self.pick(n)?,
+            ("expand" | "e", Some(n)) => self.expand(n)?,
+            ("play", Some(n)) => {
+                let row = self.row(n)?;
+                println!("{} {}", self.c.green("▶ playing (stub):"), row_title(row));
+            }
+            ("drop" | "x", Some(n)) => self.drop_pill(Some(n))?,
+            ("drop" | "x", None) if rest.is_empty() => self.drop_pill(None)?,
+            ("clear", None) if rest.is_empty() => {
+                self.pills.clear();
+                self.term = None;
+                self.status();
+                self.show_results()?;
+            }
+            ("type" | "t", None) if !rest.is_empty() => {
+                self.types = parse_types(rest)?;
+                self.status();
+                self.show_results()?;
+            }
+            ("term", _) => {
+                self.term = (!rest.is_empty()).then(|| rest.to_string());
+                self.status();
+                self.show_results()?;
+            }
+            _ => self.suggest(line)?,
+        }
+        Ok(true)
+    }
+
+    fn status(&self) {
+        let types = if self.types.is_empty() {
+            "all".to_string()
+        } else {
+            self.types.iter().map(|t| type_name(*t)).collect::<Vec<_>>().join(", ")
+        };
+        let mut line = format!("{} {}", self.c.dim("type:"), self.c.bold(&types));
+        if !self.pills.is_empty() {
+            line.push_str(&format!("  {}", self.c.dim("pills:")));
+            for (i, (p, name)) in self.pills.iter().enumerate() {
+                line.push_str(&format!(" {}", self.c.pill(&format!("{} {} ×{}", kind(p), name, i + 1))));
+            }
+        }
+        if let Some(t) = &self.term {
+            line.push_str(&format!("  {} {}", self.c.dim("term:"), self.c.bold(&format!("\"{t}\""))));
+        }
+        println!("{line}");
+    }
+
+    fn suggest(&mut self, text: &str) -> Result<()> {
+        self.suggestions = self.engine.suggest(&self.query(), text)?;
+        if self.suggestions.is_empty() {
+            println!("{}", self.c.dim("  (no suggestions; `term <text>` filters results by free text)"));
+        }
+        for (i, s) in self.suggestions.iter().enumerate() {
+            let k = kind(&s.pill);
+            let k = if k == "artist" { self.c.cyan(k) } else { self.c.yellow(k) };
+            println!("{} {}  {}", self.c.dim(&format!("{:>3}.", i + 1)), s.name, k);
+        }
+        Ok(())
+    }
+
+    fn pick(&mut self, n: usize) -> Result<()> {
+        let s = self
+            .suggestions
+            .get(n.wrapping_sub(1))
+            .ok_or_else(|| anyhow::anyhow!("no suggestion {n}; type some text first"))?
+            .clone();
+        self.pills.push((s.pill, s.name));
+        self.suggestions.clear();
+        self.status();
+        self.show_results()
+    }
+
+    fn drop_pill(&mut self, n: Option<usize>) -> Result<()> {
+        let i = match n {
+            Some(n) if (1..=self.pills.len()).contains(&n) => n - 1,
+            None if !self.pills.is_empty() => self.pills.len() - 1,
+            _ => anyhow::bail!("no such pill"),
+        };
+        self.pills.remove(i);
+        self.status();
+        self.show_results()
+    }
+
+    fn show_results(&mut self) -> Result<()> {
+        self.list_results(MAX_ROWS)
+    }
+
+    fn list_results(&mut self, max: usize) -> Result<()> {
+        self.rows = self.engine.results(&self.query())?;
+        let c = &self.c;
+        if self.rows.is_empty() {
+            println!("{}", c.dim("  (no results)"));
+        }
+        for (i, r) in self.rows.iter().enumerate().take(max) {
+            let n = c.dim(&format!("{:>3}.", i + 1));
+            let line = match r {
+                Row::Performance(p) => {
+                    let mut parts = vec![c.bold(&p.work)];
+                    if !p.performers.is_empty() {
+                        parts.push(p.performers.join(" / "));
+                    }
+                    parts.push(c.dim(&p.year.map_or("?".into(), |y| y.to_string())));
+                    if let Some(l) = p.length_ms {
+                        parts.push(c.dim(&duration(l)));
+                    }
+                    let albums = if p.owned_on.len() == 1 { "album" } else { "albums" };
+                    parts.push(c.green(&format!("on {} {albums}", p.owned_on.len())));
+                    parts.join(" — ")
+                }
+                Row::Album(a) => {
+                    let mut s = format!(
+                        "{} — {} — {}",
+                        c.bold(&a.title),
+                        a.artist,
+                        c.dim(&a.year.map_or("?".into(), |y| y.to_string()))
+                    );
+                    if let Some(v) = &a.owned_via {
+                        s.push_str(&format!(" — {}", c.green(&format!("via {v}"))));
+                    }
+                    s
+                }
+                Row::Work(w) => format!("{} — {}", c.bold(&w.title), w.composer),
+            };
+            println!("{n} {} {line}", c.magenta(row_kind(r)));
+        }
+        if self.rows.len() > max {
+            println!("{}", c.dim(&format!("  … {} more (`r all` lists all)", self.rows.len() - max)));
+        }
+        Ok(())
+    }
+
+    fn row(&self, n: usize) -> Result<&Row> {
+        self.rows.get(n.wrapping_sub(1)).ok_or_else(|| anyhow::anyhow!("no result row {n}"))
+    }
+
+    fn expand(&self, n: usize) -> Result<()> {
+        let row = self.row(n)?;
+        let id = match row {
+            Row::Performance(p) => &p.id,
+            Row::Album(a) => &a.id,
+            Row::Work(w) => &w.id,
+        };
+        let Expansion { tracks } = self.engine.expand(id)?;
+        println!("{}", self.c.bold(&row_title(row)));
+        let mut album = None;
+        for t in &tracks {
+            if album != Some(&t.album) {
+                println!("  {}", self.c.green(&t.album));
+                album = Some(&t.album);
+            }
+            let len = t.length_ms.map_or(String::new(), duration);
+            println!(
+                "    {} {}  {}",
+                self.c.dim(&format!("{}-{:<2}", t.disc, t.position)),
+                t.title,
+                self.c.dim(&len)
+            );
+        }
+        Ok(())
+    }
+}
+
+fn parse_types(s: &str) -> Result<Vec<ResultType>> {
+    let mut out = vec![];
+    for w in s.split([' ', ',']).filter(|w| !w.is_empty()) {
+        let t = match w {
+            _ if "all".starts_with(w) => return Ok(vec![]),
+            _ if "performance".starts_with(w) => ResultType::Performance,
+            _ if "album".starts_with(w) && w.len() >= 2 => ResultType::Album,
+            _ if "work".starts_with(w) => ResultType::Work,
+            _ => anyhow::bail!("unknown result type `{w}` (perf, album, work, all)"),
+        };
+        if !out.contains(&t) {
+            out.push(t);
+        }
+    }
+    Ok(out)
+}
+
+fn type_name(t: ResultType) -> &'static str {
+    match t {
+        ResultType::Performance => "performance",
+        ResultType::Album => "album",
+        ResultType::Work => "work",
+    }
+}
+
+fn kind(p: &Pill) -> &'static str {
+    match p {
+        Pill::Artist(_) => "artist",
+        Pill::Work(_) => "work",
+    }
+}
+
+fn row_kind(r: &Row) -> &'static str {
+    match r {
+        Row::Performance(_) => "perf ",
+        Row::Album(_) => "album",
+        Row::Work(_) => "work ",
+    }
+}
+
+fn row_title(r: &Row) -> String {
+    match r {
+        Row::Performance(p) => format!("{} — {}", p.work, p.performers.join(" / ")),
+        Row::Album(a) => format!("{} — {}", a.title, a.artist),
+        Row::Work(w) => format!("{} — {}", w.title, w.composer),
+    }
+}
+
+fn duration(ms: i64) -> String {
+    let s = ms / 1000;
+    if s >= 3600 {
+        format!("{}:{:02}:{:02}", s / 3600, s / 60 % 60, s % 60)
+    } else {
+        format!("{}:{:02}", s / 60, s % 60)
+    }
+}
+
+/// ANSI styling, off when stdout is not a terminal or `NO_COLOR` is set.
+struct Colors {
+    on: bool,
+}
+
+impl Colors {
+    fn detect() -> Self {
+        Self { on: std::io::stdout().is_terminal() && std::env::var_os("NO_COLOR").is_none() }
+    }
+
+    fn paint(&self, code: &str, s: &str) -> String {
+        if self.on { format!("\x1b[{code}m{s}\x1b[0m") } else { s.to_string() }
+    }
+
+    fn bold(&self, s: &str) -> String {
+        self.paint("1", s)
+    }
+    fn dim(&self, s: &str) -> String {
+        self.paint("2", s)
+    }
+    fn red(&self, s: &str) -> String {
+        self.paint("31", s)
+    }
+    fn green(&self, s: &str) -> String {
+        self.paint("32", s)
+    }
+    fn yellow(&self, s: &str) -> String {
+        self.paint("33", s)
+    }
+    fn magenta(&self, s: &str) -> String {
+        self.paint("35", s)
+    }
+    fn cyan(&self, s: &str) -> String {
+        self.paint("36", s)
+    }
+    fn pill(&self, s: &str) -> String {
+        if self.on { format!("\x1b[7m {s} \x1b[0m") } else { format!("[{s}]") }
+    }
+}

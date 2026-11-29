@@ -79,3 +79,11 @@ Soloists, conductor, ensemble (in that order, display names); if none, the perfo
 ### D17 — Name matching: FTS5 word prefixes, diacritic-insensitive
 Searchable names (D9) are indexed in an FTS5 table (`unicode61 remove_diacritics 2`). Typed text is split into words; each must be a prefix of some word of the same name, in any order (`rachm serg` → Sergei Rachmaninow). Case and diacritics are ignored (`dvorak` → Dvořák); letters without a Unicode decomposition (`ł ß ø æ œ đ ð þ ı`) are folded in Rust, identically for names and typed text. Replaces the lowercase substring match of iteration 1, so mid-word fragments (`maninov`) no longer match. Not covered: typo tolerance, and transliteration conventions (`oe` for `ö`) beyond what MB aliases provide.
 **Why:** fixes diacritics with SQLite's own machinery; word-prefix is how a search field is typed.
+
+### D18 — Performance row performers: artist credit before performers (supersedes D16's fallback order)
+Soloists, conductor, ensemble; if none, the credited artists; if none, the performers; at most 4.
+**Why:** with performers first, pop rows listed band members ("Ringo Starr / George Harrison / …") and Eleanor Rigby its string players; the artist credit ("The Beatles", "Arthur Rubinstein") is what one expects to read.
+
+### D19 — `km repl`: line-based interactive session
+A session-stateful REPL (rustyline for editing/history, ANSI colors unless `NO_COLOR` or not a TTY) instead of a full-screen TUI. Typed text shows numbered suggestions; a bare number picks one into a pill and lists results; `e <n>` expands, `x <n>` drops a pill, `t <types>` switches result type, `term` sets free text. Results are capped at 20 rows (`r all`). Initial state can be given with the batch flags (`--type`, `--pill`, `--term`). Interacts through the same `Engine` API as tests and batch CLI.
+**Why:** the mvp.md REPL flow, no copy-pasted MBIDs, scriptable via stdin; a TUI would cost far more for no gain at this stage. rustyline is pinned to 17 (19 needs a newer rustc than 1.93).

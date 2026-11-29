@@ -5,4 +5,5 @@ pub mod fetch;
 pub mod mb;
 pub mod project;
 pub mod query;
+pub mod repl;
 pub mod snapshot;

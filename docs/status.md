@@ -12,13 +12,14 @@ Rewritten at the end of every iteration. A fresh session starts here (after AGEN
 - `cargo test -p harness`: all WP-ALL, POP-ALB and ALIAS walkthrough tests pass (11), plus 4 ALIAS walkthrough tests.
 
 **Try it**
+- `cargo harness km -- repl` — interactive session (D19): type `rachma`, `1`, `concerto`, `1`, `e 2`; `help` lists commands
 - `cargo harness km -- suggest --type performance rachma`
 - `cargo harness km -- results --type performance --pill artist:44b16e44-da77-4580-b851-0d765904573e --pill work:21b5596b-5b70-320c-bf3f-c7285f770783`
 - `cargo harness km -- expand <performance id from the row>`
 - `cargo harness km -- results --type album --pill artist:b10bbbfc-cf9e-42e0-be17-e2c3e1d2600d`
 
 ## Next increment
-For the user to name. Candidates: write the remaining walkthroughs (WP-ONE, WP-ARTIST, WORKS-COMPOSER, BOX-ALBUM, POP-SNG are TODO in mvp.md), the REPL, or the HTTP adapter.
+For the user to name. Candidates: write the remaining walkthroughs (WP-ONE, WP-ARTIST, WORKS-COMPOSER, BOX-ALBUM, POP-SNG are TODO in mvp.md), or the HTTP adapter.
 
 ## Known limitations / observations
 - Excerpts are performances of the root work: a single Chopin étude row is titled "Études, Op. 10". Coverage / excerpt display is not modelled yet.

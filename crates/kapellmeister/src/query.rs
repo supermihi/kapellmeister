@@ -175,6 +175,15 @@ impl Engine {
         (sql, params)
     }
 
+    /// Display name of a pill's entity, if it exists.
+    pub fn pill_name(&self, pill: &Pill) -> Result<Option<String>> {
+        let (kind, id) = pill.parts();
+        Ok(self
+            .conn
+            .query_row(&format!("SELECT display_name FROM {kind} WHERE id = ?1"), [id], |r| r.get(0))
+            .optional()?)
+    }
+
     /// Suggestion list for `text`, consistent with the query's pills.
     pub fn suggest(&self, query: &Query, text: &str) -> Result<Vec<Suggestion>> {
         let Some(fts) = crate::project::fts_query(text) else { return Ok(vec![]) };
@@ -265,14 +274,14 @@ impl Engine {
             }
             out
         };
-        // Key performers (D16): soloist, conductor, ensemble; else whoever
-        // performs; else the artist credit.
+        // Key performers (D16): soloist, conductor, ensemble; else the
+        // artist credit; else whoever performs.
         let mut performers = names(&["soloist", "conductor", "ensemble"]);
         if performers.is_empty() {
-            performers = names(&["performer"]);
+            performers = names(&["credited"]);
         }
         if performers.is_empty() {
-            performers = names(&["credited"]);
+            performers = names(&["performer"]);
         }
         performers.truncate(MAX_PERFORMERS);
         let mut stmt = self.conn.prepare(

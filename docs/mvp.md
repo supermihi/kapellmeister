@@ -22,7 +22,7 @@ REPL only:
 
 Clients keep session state to allow multi-step stories. The CLI needs to support all (sub)requests in batch mode: all context / "session state" (e.g. resolved artist pills) can be supplied as options to make the CLI call stateless and self-contained.
 
-On top, an interactive model with some color theming allows developers to walk through use cases in a flow that closely resembles the later UI.
+On top, an interactive model with some color theming allows developers to walk through use cases in a flow that closely resembles the later UI. Implemented as `km repl` ([D19](./decisions.md)).
 
 ### Devices
 
