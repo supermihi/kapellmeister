@@ -2,7 +2,7 @@
 
 Investigated on 2026-11-08 against the local MB mirror and the Discogs API, using _An Easy Introduction to Jazz:
 Top 18 Albums_ (MB release `8ca730e0-d658-461a-9557-938a8d0b6e6c`, Discogs release `10788158`): 18 albums on
-10 CDs. This case motivated the [album containment](./archive/data-model.md#album-containment) design.
+10 CDs. This case motivated the [album containment](decisions/D36-box-set-containment.md) design.
 
 ## Requirement
 
@@ -66,6 +66,6 @@ alphanumerics only). Each resolved to exactly one release group:
 - MB → Discogs (URL) → headings → catalog number → MB release group resolves containment from public data, with
   exact lookups only.
 - Free-text parsing will fail for less carefully edited boxes, which leaves room for a small set of explicit
-  [auxiliary records](./archive/data-model.md#auxiliary-data).
+  [auxiliary records](decisions/D36-box-set-containment.md).
 - AcoustID fingerprints of the owned files are the most promising way to unify the stub recordings with the
   originals (not yet tested).

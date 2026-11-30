@@ -17,3 +17,7 @@ When searching for _Miles Davis_, result type _album_, I expect both to show up 
 - MB release `607f2c9a-3ece-3a44-bbcf-030e3f62f936`, one "compatible" release of Kind of Blue
 
 **Notes**: see the [box set case study](../case-study-box-sets.md)
+
+**UI**: an *owned-via badge* on the album row names the box set; shown only when the album is owned just as part of a box set. The row field `owned_via` exists and is always null.
+
+**Open**: [D36](../decisions/D36-box-set-containment.md). Until then a box set is an album of its own.

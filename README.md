@@ -6,9 +6,10 @@ It is in an early implementation phase: a query engine, an HTTP API, a CLI and a
 
 **Read [docs/index.md](docs/index.md)** for what the project is about. Developer docs:
 
-- [docs/status.md](docs/status.md): current state and next steps
-- [docs/mvp.md](docs/mvp.md): MVP scope, search model, walkthroughs
-- [docs/decisions.md](docs/decisions.md): decision log
+- [docs/stories/](docs/stories/): user stories and their status
+- [docs/reference/](docs/reference/): how it works (search, data model, architecture)
+- [docs/decisions/](docs/decisions/): why it works that way, and open questions
+- [AGENTS.md](AGENTS.md): how we work, and what is documented where
 
 ## Running the CLI and TUI
 
@@ -74,9 +75,9 @@ To get plain `km` / `km-tui` commands, install them with `cargo install --path c
 ## Development
 
 ```sh
-cargo test -p harness       # walkthroughs from docs/mvp.md as acceptance tests (over HTTP)
+cargo test -p harness       # the stories as acceptance tests (over HTTP)
 cargo km openapi > crates/api/openapi.json   # after API changes (a test checks it)
-cargo harness fetch         # re-fetch the snapshot from a local MusicBrainz mirror
+cargo harness fetch         # re-fetch the snapshot from a local MusicBrainz mirror; diff the result
                             # (needs MUSICBRAINZ_DATABASE_URL; only on purpose)
 ```
 

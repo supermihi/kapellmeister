@@ -1,5 +1,5 @@
 //! The query engine: stateless requests in, complete results out (see the
-//! search model in docs/mvp.md). Only the HTTP API (`serve`) calls it: every
+//! search model in docs/reference/search.md). Only the HTTP API (`serve`) calls it: every
 //! client goes through the API (D27). The request/response types live in the
 //! `kapellmeister-api` crate.
 //!
@@ -173,7 +173,7 @@ impl Engine {
         perfs.sort_by_cached_key(|p| (composers(&p.composers()), p.work.clone(), p.year, p.id.clone()));
         albums.sort_by(|a, b| (&a.artist, a.year, &a.title).cmp(&(&b.artist, b.year, &b.title)));
         works.sort_by_cached_key(|w| (composers(&w.composers.iter().collect::<Vec<_>>()), w.title.clone()));
-        // Ordered by type: works, performances, albums (mvp.md, *Result list*).
+        // Ordered by type: works, performances, albums (docs/reference/ui.md, *Result list*).
         Ok(works
             .into_iter()
             .map(Row::Work)

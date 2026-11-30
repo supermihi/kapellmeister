@@ -5,5 +5,8 @@ status: accepted
 summary: Tests assert stable properties, no golden files.
 ---
 
-Walkthrough tests check e.g. "Rachmaninov is among the suggestions", never exact lists or formatting. No golden files; no shell scripts unless trivial.
-**Why:** data, noise and heuristics change rapidly in early iterations.
+**Context:** Data, noise and heuristics change rapidly.
+
+**Choice:** Acceptance tests check e.g. "Rachmaninov is among the suggestions", never exact lists or formatting. No golden files; no shell scripts unless trivial.
+
+**Why:** Tests should fail when a story breaks, not when data changes.

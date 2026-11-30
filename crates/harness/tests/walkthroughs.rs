@@ -1,8 +1,8 @@
-//! The MVP walkthroughs (docs/mvp.md §5) as acceptance tests against the
+//! The stories (docs/stories/) as acceptance tests against the
 //! `mvp` test instance, through the HTTP API: every use case must be
 //! fulfilled by the API (D27).
 //!
-//! Assert only what the walkthrough guarantees and what should survive
+//! Assert only what the story guarantees and what should survive
 //! changes to the data and noise ("Rachmaninov is among the suggestions"),
 //! never exact lists or formatting.
 
@@ -217,7 +217,7 @@ fn wp_all_free_names_of_parts_do_not_match() {
 
 // --- WP-ONE -------------------------------------------------------------------
 
-/// The Argerich Rach 3 performance (WP-ALL step 7).
+/// The Argerich Rach 3 performance (WP-ALL).
 fn argerich_rach3() -> String {
     let rows = performances(client().results(&query(&[], &[artist(ARGERICH), work(RACH_PC3)])).unwrap());
     assert_eq!(rows.len(), 1, "{rows:#?}");
@@ -247,7 +247,7 @@ fn wp_one_picking_argerich_keeps_the_other_words() {
     assert_eq!(ids(&picked), ids(&free), "the same result list");
 }
 
-// --- Result list (mvp.md glossary) ----------------------------------------
+// --- Result list (docs/reference/ui.md) ----------------------------------------
 
 #[test]
 fn result_list_orders_works_then_performances_then_albums() {

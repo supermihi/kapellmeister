@@ -87,7 +87,7 @@ pub struct Query {
     /// The search field's text: words not turned into pills. Every word
     /// (run of letters and digits) acts as a pill for any entity with a name
     /// containing a word that starts with it, or matches the result's own
-    /// name (search model rule 8, D29). A word of digits only must match a
+    /// name. A word of digits only must match a
     /// whole word. Suggestions complete its trailing words.
     pub text: Option<String>,
 }
@@ -111,7 +111,7 @@ pub struct Suggestion {
     pub remaining_text: String,
 }
 
-/// An artist by id, with its display name (D8).
+/// An artist by id, with its display name.
 #[derive(Debug, Clone, PartialEq, Eq, Hash, Serialize, Deserialize)]
 #[cfg_attr(feature = "openapi", derive(utoipa::ToSchema))]
 pub struct ArtistRef {
@@ -119,7 +119,7 @@ pub struct ArtistRef {
     pub name: String,
 }
 
-/// Kapellmeister's closed set of credit roles (D13).
+/// Kapellmeister's closed set of credit roles.
 #[derive(Debug, Clone, Copy, PartialEq, Eq, PartialOrd, Ord, Hash, Serialize, Deserialize)]
 #[cfg_attr(feature = "openapi", derive(utoipa::ToSchema))]
 #[serde(rename_all = "lowercase")]
@@ -131,7 +131,7 @@ pub enum Role {
     Soloist,
     Performer,
     /// A performer of a recording who is neither in its artist credit nor a
-    /// member of a group in it (a guest, session player or sideman, D32).
+    /// member of a group in it (a guest, session player or sideman).
     Side,
     /// Named in the artist credit of a recording or album.
     Credited,
@@ -209,8 +209,8 @@ pub struct PerformanceRow {
     pub id: String,
     /// The work's display name; the first recording's name if it has no work.
     pub work: String,
-    /// Everyone the performance credits (D13, D15), composers included, in
-    /// display order (D32): main performers in artist-credit order, then side
+    /// Everyone the performance credits, composers included, in
+    /// display order: main performers in artist-credit order, then side
     /// performers, then composers and lyricists. The client chooses whom to
     /// show.
     pub credits: Vec<Credit>,
@@ -243,7 +243,7 @@ pub struct WorkRow {
     pub composers: Vec<ArtistRef>,
 }
 
-/// An artist: its display name (D8).
+/// An artist: its display name.
 #[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize)]
 #[cfg_attr(feature = "openapi", derive(utoipa::ToSchema))]
 pub struct ArtistDetail {
@@ -251,7 +251,7 @@ pub struct ArtistDetail {
     pub name: String,
 }
 
-/// A work: its display name (D8). Any work in the collection's data, not
+/// A work: its display name. Any work in the collection's data, not
 /// only those that are result rows; the contents of a work (its expander)
 /// are not defined yet.
 #[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize)]
@@ -275,13 +275,13 @@ pub struct PerformanceDetail {
 #[cfg_attr(feature = "openapi", derive(utoipa::ToSchema))]
 pub struct PerformanceRecording {
     /// Its work's name relative to the performance's work ("I. Allegro ma
-    /// non tanto", D21); the recording name if it has no work.
+    /// non tanto"); the recording name if it has no work.
     pub title: String,
     #[cfg_attr(feature = "openapi", schema(required = true))]
     pub length_ms: Option<i64>,
 }
 
-/// An album: its summary and the tracklist of its earliest owned product (D10).
+/// An album: its summary and the tracklist of its earliest owned product.
 #[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize)]
 #[cfg_attr(feature = "openapi", derive(utoipa::ToSchema))]
 pub struct AlbumDetail {

@@ -18,11 +18,8 @@ MusicBrainz supports aliases; users configure a list of languages whose aliases 
 
 Out of this story: tolerance for typos, and spelling conventions that are not MB aliases (_oe_ for _ö_). Both would need fuzzy matching; wait for a real case.
 
-## Walkthrough
+## Acceptance criteria
 
-1. User types `tschaikowski`, `tchaikovsky` or `чайковский` into the *search field*. Each time the *suggestion list* shows *Pjotr Iljitsch Tschaikowski — artist* (the display name for `de, en`).
-2. User types `wislocki`. *Suggestion list* shows *Stanisław Wisłocki — artist*. Case and diacritics never matter, in either direction (`wisłocki`, `FRÉDÉRIC`).
-3. User types `klavierkonzert e-moll` or `piano concerto e minor`. Both show Chopin's *Klavierkonzert Nr. 1 e-Moll, op. 11 — work*. Every typed word must start a word of the same name, in any order (here all typed words together match the name; see *Suggestion list*).
-
-Decisions surfaced:
-- Mid-word fragments (`maninov`) do not match; typos are not tolerated (out of MVP).
+- `tschaikowski`, `tchaikovsky` and `чайковский` all suggest *Pjotr Iljitsch Tschaikowski* (display name for `de, en`).
+- `wislocki` suggests *Stanisław Wisłocki*. Case and diacritics never matter, in either direction (`wisłocki`, `FRÉDÉRIC`).
+- `klavierkonzert e-moll` and `piano concerto e minor` both suggest Chopin's PC1: every typed word starts a word of the same name, in any order.

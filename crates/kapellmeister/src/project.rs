@@ -1,7 +1,7 @@
 //! Ingestion stage 2: project a [`Snapshot`] into Kapellmeister's own model,
 //! stored in SQLite. Deterministic: same snapshot + settings ⇒ same database.
 //!
-//! Layers (see `schema.sql`, decisions D10–D15):
+//! Layers (see `schema.sql` and docs/reference/data-model.md):
 //! - source: artists, works, albums/releases/tracks, recordings, close to MB
 //! - derived: work closure, performances, credits
 //! - query bridge: `about`, which result is entirely about which pill entity

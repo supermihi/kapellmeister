@@ -5,5 +5,10 @@ status: accepted
 summary: "Root work climbs `parts`, except collection membership."
 ---
 
-`work_closure` is the reflexive-transitive closure over all snapshot `parts` links. A recording's *root work* climbs `parts` except `part of collection` (a movement's root is the concerto; an Op. 23 prélude's root is "10 Preludes, Op. 23").
-**Why:** relies on MB data being complete; collection membership must not turn a song into a performance of the whole collection.
+**Context:** Which work is a recording a performance of?
+
+**Choice:** The root reached by climbing `parts`, except collection membership.
+
+**Rejected:** climbing all `parts` links (a song would become a performance of its whole collection).
+
+**Why:** Relies on MB data being complete.

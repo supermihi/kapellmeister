@@ -13,7 +13,8 @@
 //! than the result list, ↑/↓ and PgUp/PgDn scroll before they move on to the
 //! neighbouring row. `p` plays (stub), Esc/Tab
 //! returns; printable keys there go to the search field. Requests are
-//! synchronous (local server).
+//! synchronous (local server). Long search lines (many pills) are not
+//! scrolled, and there is no mouse support.
 
 use std::cell::Cell;
 use std::collections::{HashMap, HashSet};
@@ -43,7 +44,7 @@ pub enum Message {
     Error(String),
 }
 
-/// The typing pause after which the suggestion list opens (mvp.md,
+/// The typing pause after which the suggestion list opens (docs/reference/ui.md,
 /// *Suggestion list*).
 pub const SUGGEST_DELAY: Duration = Duration::from_millis(250);
 

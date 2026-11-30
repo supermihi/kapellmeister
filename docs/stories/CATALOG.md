@@ -12,3 +12,5 @@ When searching for a catalog number, such as `Op. 30`, the auto-complete should 
 **Related data**:
 - MB series `d977f7fd-96c9-4e3e-83b5-eb484a9e6582`: the BWV (Bach-Werke-Verzeichnis)
 - see other stories for example works, recordings, and releases by Bach
+
+**Note**: see [SERIES](SERIES.md) for how MB models catalogues.

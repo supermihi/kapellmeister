@@ -1,5 +1,5 @@
-# Test instance "mvp": the user truth that powers the MVP walkthroughs
-# (WP-ALL, WP-ALL-FREE, WP-ONE, POP-ALB, ALIAS in docs/mvp.md) plus targeted noise.
+# Test instance "mvp": the user truth that powers the stories
+# (WP-ALL, WP-ALL-FREE, WP-ONE, POP-ALB, ALIAS in docs/stories/) plus targeted noise.
 #
 # Each entry is one owned product (MB release), always owned as a whole.
 # `media` trims the snapshot to some discs (test data only, decisions D4).

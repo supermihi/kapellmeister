@@ -11,3 +11,5 @@ I want to list all performances of Beethoven's Symphonies, by searching for _Bee
 - MB work `a9bd7b66-2742-4714-8a99-a9e72563b46e`, Symphony 5 transcribed for piano.
 - MB artist `2cd475bb-1abd-40c4-9904-6d4b691c752c`, Franz Liszt
 - MB artist `1f9df192-a621-4f54-8850-2c5373b7eac9`, Beethoven
+
+**Note**: needs MB's `arrangement` work-work relationship, and probably a role `arranger`; neither is in the model.

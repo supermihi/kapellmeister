@@ -21,26 +21,18 @@ I expect to express this intent by typing into a free-form auto-completed search
 - MB recording `c2f6529a-bb42-41e6-b98a-a0431c19f24a`, 1st movement of the Argerich recording. Provided as entry point, because "the performance" does not have a corresponding MB entity.
 - MB releases `abff3193-46a4-422c-a0c7-2ebd214f1953` 
 and `b3203db0-659b-47ca-a463-d4101029f1eb`, two albums I own that contains the same Argerich recording; the second is a compilation box set
+- MB recordings `dfefbce4…` and `3389fda9…`, its other two movements; all are marked `live` on the work link
 - MB recording `18671197-f63e-48a4-8788-499142e98c24`, 1st movement of the Gilels recording. See above.
+
+## Acceptance criteria
+
+- After the pill "Sergei Rachmaninow", `concerto` suggests only his concertos, not the Préludes; work suggestions name their composer unless it is a pill.
+- The Rach 3 pill yields exactly the two owned performances. Rows show the global display name of an orchestra, not the historical one ("RSO Berlin").
+- The Argerich row names both albums it is owned on; expanding it shows three movement recordings and both albums with track positions.
 
 ## Walkthrough
 
-1. User select *performance* as *result type* through the *result-type switch*.
-2. User types `rachma` into the *search field*
-3. *Suggestion list* shows *Sergei Rachmaninow — artist* (display name for user languages `de, en`; see *Names* below). (Possibly further entries, depending on the collection.)
-4. User picks it. A *pill* "Sergei Rachmaninow" appears; the text is cleared.
-   - The *result list* now shows all performances credited to Rachmaninov.
-5. User types `concerto`. *Suggestion list* shows only works consistent with the pill, e.g. *Piano Concerto No. 3 in D minor, Op. 30 — work*, *Piano Concerto No. 2 …*.
-6. User picks No. 3. A second *pill* appears.
-7. *Result list* shows performances (result type *performance*), one *performance row* each:
-   - Argerich / Chailly / Deutsches Symphonie-Orchester Berlin — 1982 — 40:38 — *owned-on badge*: 2 albums
-   - Gilels / Kondrashin / State Academic Symphony Orchestra of Russia … — 1949 — … — *owned-on badge*: 1 album
-   - (Orchestra names are the artist's global display name, not the historical name at recording time; see *Names*.)
-8. User clicks the *row expander* on the Argerich row: the three movement recordings appear, plus the two albums with track positions.
-9. User triggers the *play action* (stub) on the row.
-
-Decisions surfaced:
-- Which performers a performance row shows when roles differ (concerto vs. solo piano vs. opera).
-- Which album is played from when the performance is owned on several.
-
-REPL equivalent: `rachma` → numbered candidates → `pick 1` → `concerto` → `pick 1` → result list reprinted → `expand 1` → `play 1`.
+1. Select *performance* as *result type*, type `rachma` into the *search field*.
+2. Pick *Sergei Rachmaninow — artist* from the *suggestion list*. A *pill* appears, the text is cleared, the *result list* shows all his performances.
+3. Type `concerto` and pick No. 3. The list shows one *performance row* each for Argerich and Gilels.
+4. Open the *row expander* on the Argerich row, trigger the *play action*.

@@ -71,7 +71,7 @@ async fn with_engine<T: Send + 'static>(
 Stateless: every request carries the whole selection state (result types, pills, free text) \
 and gets complete results; there are no sessions and no pagination. Queries are `POST`ed with a \
 JSON body because pills nest; entities are `GET` by kind and MBID-derived id, and their contents \
-do not depend on the query. Search semantics: docs/mvp.md §3.
+do not depend on the query.
 
 Errors carry an `ErrorBody`. This document is served at `GET /api/openapi.json`."
 ))]

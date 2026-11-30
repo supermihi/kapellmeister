@@ -13,3 +13,5 @@ I want to explore which performances of choral preludes from Bach's _Leipziger C
 **Related data**:
 - MB series `ba537f4e-47c7-456f-9b82-415a37b6f376`, the _Leipzig-Choräle_
 - MB artist `24f1766e-9635-4d58-a4d4-9413f9f98a4c`, the composer J. S. Bach
+
+**Note**: series are not in the model. The catalogue or ordering number sits on MB's work–series relationship.

@@ -19,7 +19,7 @@ Artists are connected to these by a small set of *roles*:
 
 and works are connected among themselves: a work is *a part of* another work (e.g., a movement of a symphony).
 
-Kapellmeister uses MusicBrainz as its primary data source, planned to be later complemented by Discogs and AcoustID where MusicBrainz falls short. You do not manually edit metadata ("tags"). MusicBrainz is the source, not the schema: Kapellmeister's own, stricter model is a deterministic projection of these sources, induced by the tracks in your collection and a set of inclusion rules. See [data model](./archive/data-model.md).
+Kapellmeister uses MusicBrainz as its primary data source, planned to be later complemented by Discogs and AcoustID where MusicBrainz falls short. You do not manually edit metadata ("tags"). MusicBrainz is the source, not the schema: Kapellmeister's own, stricter model is a deterministic projection of these sources, induced by the tracks in your collection and a set of inclusion rules. See [data model](./reference/data-model.md).
 
 With powerful yet intuitive UIs, Kapellmeister enables you to search, navigate, and explore that network. You can easily answer questions such as:
 - list all my recordings of Beethoven's 9th Symphony

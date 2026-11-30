@@ -1,5 +1,5 @@
 -- Kapellmeister database, rebuilt from scratch by every projection
--- (decisions D3). Data model: decisions D10–D15.
+-- (D3). Data model: docs/reference/data-model.md.
 
 CREATE TABLE meta (key TEXT PRIMARY KEY, value TEXT NOT NULL);
 
@@ -116,7 +116,8 @@ CREATE TABLE performance_recording (
 -- One credit table for all grains (D13); roles are a closed set. A
 -- performance's credits are inserted in display order (D32): main performers
 -- in artist-credit order, then side performers, then composers/lyricists;
--- readers order by rowid.
+-- readers order by rowid. UNIQUE does not deduplicate rows with a NULL
+-- instrument (NULLs are distinct), so readers deduplicate.
 CREATE TABLE credit (
     subject_kind TEXT NOT NULL CHECK (subject_kind IN ('work', 'performance', 'album')),
     subject_id   TEXT NOT NULL,
