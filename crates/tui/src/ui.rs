@@ -6,10 +6,10 @@ use kapellmeister_api::{Pill, ResultType, Row, names, without_pills};
 use ratatui::Frame;
 use ratatui::layout::{Constraint, Layout, Position, Rect};
 use ratatui::style::{Color, Modifier, Style};
-use ratatui::text::{Line, Span, Text};
+use ratatui::text::{Line, Span};
 use ratatui::widgets::{Block, Clear, List, ListItem, ListState, Paragraph};
 
-use crate::app::{App, Expansion, Focus, Message, TYPE_CYCLE, row_key};
+use crate::app::{App, Expansion, Focus, Message, ResultView, TYPE_CYCLE, row_key};
 
 /// Suggestions shown at most (the popup scrolls).
 const MAX_SUGGESTIONS: u16 = 10;
@@ -119,27 +119,36 @@ fn draw_results(app: &App, frame: &mut Frame, area: Rect) {
         frame.render_widget(Paragraph::new(Span::styled(hint, Style::new().dark_gray())).block(block), area);
         return;
     }
-    let items: Vec<ListItem> = app
-        .rows
-        .iter()
-        .enumerate()
-        .map(|(i, row)| {
-            let key = row_key(row);
-            let expansion = app.expanded.contains(&key).then(|| app.details.get(&key)).flatten();
-            let mut head = row_line(row, expansion.is_some(), &pills);
-            if focused && i == app.row_index {
-                head = head.patch_style(Style::new().add_modifier(Modifier::REVERSED));
-            }
-            let mut text = Text::from(head);
-            if let Some(e) = expansion {
-                text.extend(expansion_lines(e));
-            }
-            ListItem::new(text)
-        })
-        .collect();
-    let list = List::new(items).block(block);
-    let mut state = ListState::default().with_selected(Some(app.row_index));
-    frame.render_stateful_widget(list, area, &mut state);
+    // Drawn line by line: a `List` shows only whole items, so a row taller
+    // than the area (an expanded box set) would leave it empty.
+    let mut lines: Vec<Line> = vec![];
+    let (mut top, mut end) = (0, 0);
+    for (i, row) in app.rows.iter().enumerate() {
+        let key = row_key(row);
+        let expansion = app.expanded.contains(&key).then(|| app.details.get(&key)).flatten();
+        let mut head = row_line(row, expansion.is_some(), &pills);
+        if focused && i == app.row_index {
+            head = head.patch_style(Style::new().add_modifier(Modifier::REVERSED));
+        }
+        let start = lines.len();
+        lines.push(head);
+        lines.extend(expansion.map(expansion_lines).unwrap_or_default());
+        if i == app.row_index {
+            (top, end) = (start, lines.len());
+        }
+    }
+    let height = block.inner(area).height as usize;
+    let scroll = scroll_to_row(app.view.get().scroll, height, top, end).min(lines.len().saturating_sub(height));
+    app.view.set(ResultView { scroll, height, row: app.row_index, top, end });
+    let visible: Vec<Line> = lines.into_iter().skip(scroll).take(height).collect();
+    frame.render_widget(Paragraph::new(visible).block(block), area);
+}
+
+/// The scroll position closest to `scroll` at which the row (lines
+/// `top..end`) is entirely visible or, if it is taller than the area, fills it.
+fn scroll_to_row(scroll: usize, height: usize, top: usize, end: usize) -> usize {
+    let bottom = end.saturating_sub(height);
+    scroll.clamp(top.min(bottom), top.max(bottom))
 }
 
 fn dim(s: impl Into<String>) -> Span<'static> {

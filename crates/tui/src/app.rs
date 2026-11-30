@@ -9,10 +9,13 @@
 //! an empty field drops the last pill. Ctrl-T cycles the result type (all →
 //! performance → album → work) in either focus. Tab/↓ (or Enter without a
 //! suggestion list) moves into the results, →/Enter expands a row (GET its
-//! entity, cached per kind + id), ← collapses, `p` plays (stub), Esc/Tab
+//! entity, cached per kind + id), ← collapses. Within an expanded row taller
+//! than the result list, ↑/↓ and PgUp/PgDn scroll before they move on to the
+//! neighbouring row. `p` plays (stub), Esc/Tab
 //! returns; printable keys there go to the search field. Requests are
 //! synchronous (local server).
 
+use std::cell::Cell;
 use std::collections::{HashMap, HashSet};
 use std::time::{Duration, Instant};
 
@@ -48,6 +51,20 @@ pub const SUGGEST_DELAY: Duration = Duration::from_millis(250);
 pub const TYPE_CYCLE: [Option<ResultType>; 4] =
     [None, Some(ResultType::Performance), Some(ResultType::Album), Some(ResultType::Work)];
 
+/// Where the result list was last drawn: scroll position and extent of the
+/// selected row, in lines. Written by drawing, which alone knows the height.
+#[derive(Debug, Clone, Copy, Default)]
+pub struct ResultView {
+    /// First visible line.
+    pub scroll: usize,
+    /// Visible lines.
+    pub height: usize,
+    /// The row that was selected, its first line and the line after its last.
+    pub row: usize,
+    pub top: usize,
+    pub end: usize,
+}
+
 pub struct App {
     client: Client,
     pub focus: Focus,
@@ -66,6 +83,7 @@ pub struct App {
     pub suggestion_index: usize,
     pub rows: Vec<Row>,
     pub row_index: usize,
+    pub view: Cell<ResultView>,
     /// Expanded rows, by [`row_key`]; kept across result refreshes.
     pub expanded: HashSet<String>,
     /// Fetched entities, by [`row_key`].
@@ -119,6 +137,7 @@ impl App {
             suggestion_index: 0,
             rows: vec![],
             row_index: 0,
+            view: Cell::default(),
             expanded: HashSet::new(),
             details: HashMap::new(),
             message: None,
@@ -199,12 +218,22 @@ impl App {
     fn results_key(&mut self, key: KeyEvent, ctrl: bool) {
         let last = self.rows.len().saturating_sub(1);
         match key.code {
+            KeyCode::Up if self.scroll_up(1) => {}
+            KeyCode::Down if self.scroll_down(1) => {}
+            KeyCode::PageUp if self.scroll_up(self.view.get().height) => {}
+            KeyCode::PageDown if self.scroll_down(self.view.get().height) => {}
             KeyCode::Up => self.row_index = self.row_index.saturating_sub(1),
             KeyCode::Down => self.row_index = (self.row_index + 1).min(last),
             KeyCode::PageUp => self.row_index = self.row_index.saturating_sub(10),
             KeyCode::PageDown => self.row_index = (self.row_index + 10).min(last),
-            KeyCode::Home => self.row_index = 0,
-            KeyCode::End => self.row_index = last,
+            KeyCode::Home => {
+                self.row_index = 0;
+                self.set_scroll(0);
+            }
+            KeyCode::End => {
+                self.row_index = last;
+                self.set_scroll(usize::MAX); // drawing clamps it
+            }
             KeyCode::Right | KeyCode::Enter => self.expand(),
             KeyCode::Left => {
                 if let Some(row) = self.rows.get(self.row_index) {
@@ -220,6 +249,31 @@ impl App {
             }
             _ => {}
         }
+    }
+
+    fn set_scroll(&self, scroll: usize) {
+        self.view.set(ResultView { scroll, ..self.view.get() });
+    }
+
+    /// Scrolls up within the selected row; false if its start is visible.
+    fn scroll_up(&self, n: usize) -> bool {
+        let v = self.view.get();
+        let can = v.row == self.row_index && v.scroll > v.top;
+        if can {
+            self.set_scroll(v.scroll.saturating_sub(n).max(v.top));
+        }
+        can
+    }
+
+    /// Scrolls down within the selected row; false if its end is visible.
+    fn scroll_down(&self, n: usize) -> bool {
+        let v = self.view.get();
+        let max = v.end.saturating_sub(v.height);
+        let can = v.row == self.row_index && v.scroll < max;
+        if can {
+            self.set_scroll((v.scroll + n).min(max));
+        }
+        can
     }
 
     /// New search field text: results now, suggestions after a pause.

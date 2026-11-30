@@ -199,3 +199,46 @@ fn initial_pills_are_named_and_applied() {
     assert_eq!(app.pills[1].1, unknown.to_string());
     assert!(app.rows.is_empty(), "an unknown pill matches nothing");
 }
+
+/// The Klavier Kaiser box is much taller than the screen when expanded.
+#[test]
+fn an_expanded_row_taller_than_the_screen_scrolls() {
+    let mut app = app();
+    set_type(&mut app, ResultType::Album);
+    key(&mut app, KeyCode::Tab);
+    select_row(&mut app, |r| matches!(r, Row::Album(a) if a.title.contains("Klavier Kaiser")));
+    let row = app.row_index;
+    key(&mut app, KeyCode::Enter);
+    let s = screen(&app);
+    assert!(s.contains("Klavier Kaiser") && s.contains(" 1-1 "), "the row and its first tracks:\n{s}");
+
+    // Down reaches the last track before the next row is selected.
+    for _ in 0..1000 {
+        if screen(&app).contains(" 20-9 ") {
+            break;
+        }
+        key(&mut app, KeyCode::Down);
+        assert_eq!(app.row_index, row, "still within the box");
+    }
+    assert!(screen(&app).contains(" 20-9 "), "{}", screen(&app));
+
+    // Page up leads back to its first line, without leaving the row.
+    for _ in 0..100 {
+        if screen(&app).contains("▾") {
+            break;
+        }
+        key(&mut app, KeyCode::PageUp);
+        assert_eq!(app.row_index, row);
+    }
+    assert!(screen(&app).contains(" 1-1 "), "{}", screen(&app));
+
+    // Page down pages through it too, and then moves on.
+    key(&mut app, KeyCode::PageDown);
+    assert_eq!(app.row_index, row);
+    assert!(!screen(&app).contains(" 1-1 "));
+
+    // Collapsing from the middle shows the row again.
+    key(&mut app, KeyCode::Left);
+    let s = screen(&app);
+    assert!(s.contains("▸") && s.contains("Klavier Kaiser"), "{s}");
+}

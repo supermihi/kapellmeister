@@ -2,21 +2,23 @@
 
 Rewritten at the end of every iteration. A fresh session starts here (after AGENTS.md).
 
-## Current state: main and side performers — D32 (2026-11-29)
+## Current state: TUI review after D32 (2026-11-30)
 
 **Works**
 - Data model D10–D15 implemented as a projection (`crates/kapellmeister/src/project.rs`, schema in `schema.sql`, typed snapshot view in `mb.rs`). Layers: source (artist, work, album = release group, release, track, recording), derived (work closure, performance, credit), query bridge (`about`).
 - Snapshot: artists now carry their `member of band` relationships (as members, references only; `fetch.rs` filters relationship sides by link type). Refetched; only artist files changed.
 - `cargo harness rebuild` on `mvp`: 11 albums, 165 performances (≈ 120 single-recording, incl. 29 work-less).
-- New this iteration (D32): a recording's performers are *main* (in its artist credit), *folded* (member of a credited group: no credit) or *side* (anyone else; new role `side`); if the credit names none of them, all are main (`project::standings`). Performance credits are stored in display order: main performers in credit order, then side, then composers/lyricists. Side credits stay in `about`. In the instance, side credits occur only on Abbey Road, Revolver and Kind of Blue (60 credits); no recording needs the fallback.
+- D32: a recording's performers are *main* (in its artist credit), *folded* (member of a credited group: no credit) or *side* (anyone else; new role `side`); if the credit names none of them, all are main (`project::standings`). Performance credits are stored in display order: main performers in credit order, then side, then composers/lyricists. Side credits stay in `about`. In the instance, side credits occur only on Abbey Road, Revolver and Kind of Blue (60 credits); no recording needs the fallback.
 - Query engine (`query.rs`): suggestions, results for performance / album / work rows over `about`, entity contents. Free-text words as pills (D29, D31). Suggestions rank side-only artist matches below main ones (then by count, name). Name search: FTS5, word prefixes, case/diacritic-insensitive (D17).
-- HTTP API (D23) `km serve` (`serve.rs`): the only caller of `Engine` (API first, D27). Reference: the generated OpenAPI spec `crates/api/openapi.json` (D28). Changed this iteration: `Role::Side`; `PerformanceRow.credits` documented as ordered.
+- HTTP API (D23) `km serve` (`serve.rs`): the only caller of `Engine` (API first, D27). Reference: the generated OpenAPI spec `crates/api/openapi.json` (D28).
 - Rows carry structured credits (`ArtistRef` + role) and work rows / work suggestions carry `composers` (D30). Client helpers: `PerformanceRow::performers()` = main performers in server order (writers that are only credited left out), `side_performers()`. Result order: works, performances, albums.
 - Clients, all over the API with an in-process server by default and `--server <url>` for a running one: `km` batch CLI, `km repl`, `km-tui`. Rows show main performers plus a dim "+N" for side performers; performance expanders (TUI, REPL, `km performance`) list them in a "with" line.
+- New this iteration: the TUI result list is drawn and scrolled by line (`ui.rs`). Ratatui's `List` draws whole items only, so expanding a row taller than the screen (Klavier Kaiser, 259 tracks) left it empty. ↑/↓ and PgUp/PgDn scroll within such a row before moving on.
 - Running (D26): `cargo km` / `cargo tui` from source, database from `--db` / `KM_DB` (`.envrc`).
-- Tests: `cargo test -p harness` — 25 walkthrough tests over HTTP in `tests/walkthroughs.rs` (new: band members folded, session players and jazz sidemen side, classical credit order, side-only suggestions ranked lower), 6 API tests, 6 TUI tests; unit tests for `standings` in `project.rs`.
+- Tests: `cargo test -p harness` — 25 walkthrough tests over HTTP in `tests/walkthroughs.rs` (D32: band members folded, session players and jazz sidemen side, classical credit order, side-only suggestions ranked lower), 6 API tests, 7 TUI tests; unit tests for `standings` in `project.rs`.
 
 **Try it** (after `cargo harness rebuild`, with direnv loaded or `KM_DB` set)
+- `cargo tui`, result type *album*, expand *Klavier Kaiser* and scroll through it
 - `cargo tui`, type `beatles`: rows read "… — The Beatles +8"; expand *Eleanor Rigby* for the string players
 - `cargo km suggest jo`: Lennon (composer) above Coltrane (side only)
 - `cargo km results --text "so what"`, then `cargo km performance <id>`
