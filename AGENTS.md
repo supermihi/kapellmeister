@@ -6,7 +6,7 @@ Start every session by skimming the headers, not the files:
 
 ```sh
 head -qn 6 docs/stories/*.md      # what it should do, and whether it does
-head -qn 6 docs/decisions/*.md    # why it is as it is; `status: open` = undecided
+head -qn 6 docs/decisions/*.md    # why it is as it is, and what is undecided
 ```
 
 Then read what the increment concerns: its stories, the decisions in its area, and the page of `docs/reference/`:
@@ -46,17 +46,7 @@ Every fact has exactly one home. Link to it instead of repeating it.
 - Nothing that the code or the spec already says better.
 - Edit the affected passage in place, never append a change note.
 
-**Stories** are one file each, named by ID. Header: exactly `title`, `status`, `summary` (one line), `missing`, so that `head -n 6` shows it; `missing` is empty unless `partial`.
-- `complete`: works through the API and has acceptance tests (named after the story)
-- `partial`: usable, but `missing` says what lacks
-- `planned`: not usable; the data model should support it, no further design
-- `idea`: not usable; must not constrain the design
-
-Body: the story from the user's perspective, *related data* (MBIDs) as needed, *acceptance criteria* for behaviour the story does not already imply, and optionally a walkthrough in terms of `ui.md`, only if the interaction is not obvious. New stories come from actual use, not theory. Search and auto-complete details in a story are exemplary, they depend on the collection.
-
-**Decisions** are one file each, `D<n>-<slug>.md`. Header: exactly `title`, `area` (search, model, ingestion, api, clients, architecture, process), `status` (`open`, `accepted`), `summary` (one line: the decision, or the question).
-- Body: context, choice, rejected alternatives, why; for open ones the options or questions. Key decisions only, about 10 lines. How it works in detail goes to the reference.
-- A changed decision is rewritten, keeping the old choice under *rejected*. A replaced one is folded into its successor and deleted. IDs are never reused, so gaps are deleted entries.
+Before writing a story or a decision, read the `index.md` of its directory: [stories](docs/stories/index.md), [decisions](docs/decisions/index.md).
 
 ## MusicBrainz
 
