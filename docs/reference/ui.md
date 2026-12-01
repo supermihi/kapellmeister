@@ -8,7 +8,7 @@ Each term is a control or display element, not a data-model entity.
 
 **Pill** — A constraint in the selection state, shown inside the search field. Created by picking a suggestion; removable.
 
-**Result list** — The flat list of results for the current pills and free-text words. Updates live as they change. Direct results come before indirect ones; within each, performances before albums.
+**Result list** — The flat list of results for the current pills and free-text words. Updates live as they change. Order and subsumption: [search model](search.md).
 
 **Result row** — One entry in the result list. Its layout depends on the kind of result:
 - *performance row*: composer and work title, main performers in artist-credit order, side performers at most as a count "+N" (D32), year, total length, owned-on badge.

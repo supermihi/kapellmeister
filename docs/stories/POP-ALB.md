@@ -2,7 +2,7 @@
 title: A plain pop album
 status: partial
 summary: Albums of a pop artist, each once, as in any other music player.
-missing: the compilation with one Beatles track does not appear (D41); songs are listed next to the albums (subsumption, D41)
+missing: grouping by album in the clients, where the compilation with one Beatles track appears as indirect (the API has it)
 ---
 
 I want to list all my Beatles albums. I want each to appear exactly once; for non-classical music, the distinction between a "performance" and an "owned product" should not be visible in the UI. This baseline case should work very similar to any other music player app.
@@ -15,6 +15,6 @@ I want to list all my Beatles albums. I want each to appear exactly once; for no
 ## Acceptance criteria
 
 - `beat` suggests *The Beatles — artist*.
-- With that pill, each owned Beatles album appears once. There are no rows for songs, and no visible distinction between album and product.
+- With that pill, each owned Beatles album appears once. There are no rows for songs on them, and no visible distinction between album and product.
 - A various-artists compilation with one Beatles track appears but ranked lower and/or visually separated.
 - Expanding *Abbey Road* shows its track list.

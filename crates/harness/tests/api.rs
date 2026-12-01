@@ -42,6 +42,7 @@ fn http_answers_exactly_what_the_engine_answers() {
         query(vec![Pill::Artist(RACHMANINOV.into())]),
         query(vec![Pill::Artist(BEATLES.into())]),
         Query { text: Some("abbey".into()), ..Query::default() },
+        Query { grouping: vec![GroupKey::Composer, GroupKey::Album], ..Query::default() },
     ];
     for q in &queries {
         assert_eq!(c.results(q).unwrap(), e.results(q).unwrap(), "results for {q:?}");
@@ -98,8 +99,8 @@ fn malformed_request_is_a_client_error_with_a_message() {
 }
 
 #[test]
-fn unsupported_grouping_is_rejected_not_ignored() {
-    let q = Query { grouping: vec![GroupKey::Album], ..Query::default() };
+fn repeated_group_key_is_rejected() {
+    let q = Query { grouping: vec![GroupKey::Album, GroupKey::Work, GroupKey::Album], ..Query::default() };
     assert!(matches!(client().results(&q), Err(Error::Api { status: 400, .. })));
 }
 

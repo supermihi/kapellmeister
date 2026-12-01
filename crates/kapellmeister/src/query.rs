@@ -13,12 +13,13 @@ use std::collections::HashMap;
 use std::path::Path;
 
 use anyhow::{Context, Result};
+use crate::grouping::{self, Matches};
 use crate::project;
 use rusqlite::{Connection, OpenFlags, OptionalExtension, params_from_iter};
 
 pub use kapellmeister_api::{
-    AlbumDetail, AlbumRef, AlbumRow, ArtistDetail, ArtistRef, Credit, Entity, Node, OwnedCopy, PerformanceDetail, PerformanceRecording,
-    PerformanceRow, Pill, Query, ResultNode, Results, Role, Row, Suggestion, Track, TrackPosition, WorkDetail, WorkRow,
+    AlbumDetail, AlbumRef, AlbumRow, ArtistDetail, ArtistRef, Credit, Entity, OwnedCopy, PerformanceDetail, PerformanceRecording,
+    PerformanceRow, Pill, Query, Results, Role, Suggestion, Track, TrackPosition, WorkDetail, WorkRow,
 };
 
 pub struct Engine {
@@ -148,7 +149,7 @@ impl Engine {
         Ok(out)
     }
 
-    /// The results of the query, direct ones first. Ungrouped.
+    /// The results of the query.
     pub fn results(&self, query: &Query) -> Result<Results> {
         let words: Vec<String> =
             project::words(query.text.as_deref().unwrap_or("")).into_iter().map(|(_, w)| w).collect();
@@ -158,29 +159,73 @@ impl Engine {
             .query_map(params_from_iter(&params), |r| Ok((r.get(0)?, r.get(1)?)))?
             .collect::<rusqlite::Result<_>>()?;
         let mut via = self.borrowed_via(&query.pills, &words)?;
-        let mut hidden = 0;
-        let mut perfs = vec![];
-        let mut albums = vec![];
+        let mut m = Matches { performances: vec![], albums: vec![], album_rows: HashMap::new() };
         for (kind, id) in ids {
             if kind == "album" {
-                albums.push(self.album_row(&id)?);
-            } else if query.hide_indirect && via.contains_key(&id) {
-                hidden += 1;
+                m.album_rows.insert(id.clone(), self.album_row(&id)?);
+                m.albums.push(self.album_match(id)?);
             } else {
-                perfs.push(self.performance_row(&id)?);
+                let p = self.performance_match(&id, via.remove(&id).unwrap_or_default())?;
+                for a in &p.albums {
+                    if !m.album_rows.contains_key(a) {
+                        m.album_rows.insert(a.clone(), self.album_row(a)?);
+                    }
+                }
+                m.performances.push(p);
             }
         }
-        let composers = |c: &[&ArtistRef]| c.iter().map(|a| a.name.clone()).collect::<Vec<_>>();
-        perfs.sort_by_cached_key(|p| (composers(&p.composers()), p.work.clone(), p.year, p.id.clone()));
-        albums.sort_by(|a, b| (&a.artist, a.year, &a.title).cmp(&(&b.artist, b.year, &b.title)));
-        let rows = perfs.into_iter().map(Row::Performance).chain(albums.into_iter().map(Row::Album));
-        let (direct, indirect): (Vec<ResultNode>, Vec<ResultNode>) = rows
-            .map(|row| {
-                let via = if matches!(row, Row::Performance(_)) { via.remove(row.id()) } else { None };
-                ResultNode { row, via: via.unwrap_or_default() }
-            })
-            .partition(|r| r.via.is_empty());
-        Ok(Results { nodes: direct.into_iter().chain(indirect).map(Node::Result).collect(), hidden })
+        Ok(grouping::build(&m, query))
+    }
+
+    fn performance_match(&self, id: &str, via: Vec<AlbumRef>) -> Result<grouping::Performance> {
+        let (work, recordings): (Option<String>, u32) = self.conn.query_row(
+            "SELECT work, (SELECT count(*) FROM performance_recording WHERE performance = p.id) FROM performance p WHERE id = ?1",
+            [id],
+            |r| Ok((r.get(0)?, r.get(1)?)),
+        )?;
+        let work = work.map(|w| self.work_row(&w)).transpose()?;
+        let mut stmt = self.conn.prepare_cached(
+            "SELECT term_id FROM path WHERE result_kind = 'performance' AND result_id = ?1 AND term_kind = 'album'",
+        )?;
+        let albums = stmt.query_map([id], |r| r.get(0))?.collect::<rusqlite::Result<_>>()?;
+        Ok(grouping::Performance { row: self.performance_row(id)?, work, albums, recordings, via })
+    }
+
+    /// The artists an album is grouped under: like its credits (D15), those
+    /// of the MB credit who perform on it and those all its performances are
+    /// grouped under. The MB credit does not tell who is a composer.
+    fn album_match(&self, id: String) -> Result<grouping::Album> {
+        let mut stmt = self.conn.prepare_cached(
+            "SELECT result_id FROM path WHERE term_kind = 'album' AND term_id = ?1 AND result_kind = 'performance'",
+        )?;
+        let performances: Vec<PerformanceRow> = stmt
+            .query_map([&id], |r| r.get::<_, String>(0))?
+            .map(|p| self.performance_row(&p?))
+            .collect::<Result<_>>()?;
+        let mut stmt = self.conn.prepare_cached(
+            "SELECT a.id, a.display_name FROM credit c JOIN artist a ON a.id = c.artist
+              WHERE c.subject_kind = 'album' AND c.subject_id = ?1 ORDER BY c.rowid",
+        )?;
+        let credited: Vec<ArtistRef> = stmt
+            .query_map([&id], |r| Ok(ArtistRef { id: r.get(0)?, name: r.get(1)? }))?
+            .collect::<rusqlite::Result<_>>()?;
+        let composers =
+            shared(performances.iter().map(|p| p.composers().into_iter().cloned().collect()).collect());
+        let per_performance: Vec<Vec<ArtistRef>> = performances.iter().map(grouping::performers).collect();
+        let writers: Vec<&ArtistRef> =
+            performances.iter().flat_map(|p| p.artists(&[Role::Composer, Role::Lyricist])).collect();
+        let performs = |a: &ArtistRef| per_performance.iter().flatten().any(|p| p == a);
+        let mut performers: Vec<ArtistRef> =
+            credited.iter().filter(|a| performs(a) || !writers.contains(a)).cloned().collect();
+        if performers.is_empty() {
+            performers = credited;
+        }
+        for a in shared(per_performance) {
+            if !performers.contains(&a) {
+                performers.push(a);
+            }
+        }
+        Ok(grouping::Album { id, composers, performers })
     }
 
     /// The matching performances that borrow (D41): for some word, all
@@ -275,6 +320,11 @@ impl Engine {
         )?)
     }
 
+    fn work_row(&self, id: &str) -> Result<WorkRow> {
+        let title = self.display_name("work", id)?.with_context(|| format!("no work {id}"))?;
+        Ok(WorkRow { id: id.to_string(), title, composers: self.work_composers(id)? })
+    }
+
     fn work_composers(&self, id: &str) -> Result<Vec<ArtistRef>> {
         let mut stmt = self.conn.prepare_cached(
             "SELECT a.id, a.display_name FROM credit c JOIN artist a ON a.id = c.artist
@@ -359,4 +409,11 @@ impl Engine {
         }
         Ok(Some(PerformanceDetail { summary: self.performance_row(id)?, recordings, owned_on }))
     }
+}
+
+/// The artists common to all `lists`; none if there are no lists.
+fn shared(mut lists: Vec<Vec<ArtistRef>>) -> Vec<ArtistRef> {
+    let Some(mut first) = lists.pop() else { return vec![] };
+    first.retain(|a| lists.iter().all(|l| l.contains(a)));
+    first
 }

@@ -113,10 +113,15 @@ async fn suggest(
 /// - by an album: the album, and the performances it contains;
 /// - by a performance (words only): the performance.
 ///
-/// Direct results come before indirect ones.
+/// They are grouped by the keys of `grouping`; a repeated key is an error. A
+/// performance's performers are the main ones, without pills. Direct results
+/// come before indirect ones, and results without a key at the end of their
+/// level. Grouped by album with an album pill, only that album is a group.
 ///
-/// A non-empty `grouping` is not supported by this version and answered with
-/// status 400.
+/// Ungrouped, a matching album stands for a performance on it, which is not
+/// listed, if the performance matches some word only by an album's title, if
+/// the album is a pill, or if it is a single recording and everything on the
+/// album matches.
 #[utoipa::path(
     post,
     path = "/api/results",
@@ -132,8 +137,8 @@ async fn results(
     body: std::result::Result<Json<Query>, JsonRejection>,
 ) -> ApiResult<Results> {
     let Json(query) = body?;
-    if !query.grouping.is_empty() {
-        return Err(ApiError(StatusCode::BAD_REQUEST, "grouping is not supported yet".into()));
+    if (1..query.grouping.len()).any(|i| query.grouping[..i].contains(&query.grouping[i])) {
+        return Err(ApiError(StatusCode::BAD_REQUEST, "a key is repeated in `grouping`".into()));
     }
     Ok(Json(with_engine(db, move |e| e.results(&query)).await?))
 }

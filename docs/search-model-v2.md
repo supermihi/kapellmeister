@@ -1,6 +1,6 @@
 # Search model v2: specification
 
-API shape: D42, with `grouping` still answered with status 400.
+API shape: D42.
 
 Temporary handover for the implementation of D15, D29 and D41 (why, and what was rejected: there). Implementing it moves each part to its home (*Moving out* below) and deletes this file. Until then `docs/reference/` describes the model without it.
 
@@ -14,22 +14,9 @@ My feeling of the root cause of this is that the collection really *is* a graph,
 
 Implemented: [search model](reference/search.md).
 
-## Grouping
+## Grouping and presentation
 
-The result-type switch is replaced by a *grouping*: a list of keys (album, work, composer, performer, …), empty for none. A key is a path read backwards.
-
-- Groups may overlap. A result appears in every group it belongs to, and once within the same parent (the results pane being the root).
-- Grouped by album, the groups are the matching albums (*direct*) and the albums that contain matching performances (*indirect*, "contains 1 of 12"). With an album pill, only that album and those inside it are groups.
-- *Performer* takes an optional role. Without one, a performance is listed under its main conductors, ensembles, soloists and performers, and under credited artists who did not merely write the work; if that leaves nobody, under all credited artists. Pilled artists are no keys. Only the plain key is needed for now. ("Soloist" implies an ensemble or conductor: solo pianists are `performer`; `side` hides the actual role.)
-- Results without a key go flat to the end of the level, at each level (candidate), e.g. the album for the pills Rachmaninov and Tchaikovsky, grouped by composer.
-
-## Presentation
-
-Does not affect what matches. To be tuned on a larger collection.
-
-- A performance *borrows* if for some free-text word all qualifying paths come from an album (its title). An album pill does not make it borrow.
-- Direct results rank above indirect ones (borrowing performances; albums that only contain matches). Groups rank by their best member. Indirect results say why they are listed ("via album …") and can be hidden by one toggle (default: shown).
-- *Subsumption*, ungrouped only: a matching album stands for a performance on it if (a) the performance borrows, or matches only thanks to a pill of that album, or (b) all the album's performances match and it is a single recording. Adding a word may therefore unfold a row out of a shown album, e.g. `beatles` → `beatles octopus`; the set of results still only shrinks.
+Implemented in the API: [search model](reference/search.md). Missing: the clients' grouping switch and tree, the reason of indirect results ("via album …") and the toggle hiding them.
 
 ## Examples (instance `mvp`)
 
@@ -54,6 +41,6 @@ Does not affect what matches. To be tuned on a larger collection.
 
 ## Moving out
 
-- `reference/search.md`: *Grouping*. `reference/ui.md`: grouping, presentation.
+- `reference/ui.md`: grouping switch, tree, indirect results.
 - Stories: result type → grouping throughout. POP-ALB: the compilation is indirect. ALB-ARTIST: group by album. ARTIST-COMPOSER: group by composer. WORKS-COMPOSER: group by work, counts are group sizes. WP-ALL-FREE, WP-ONE: "only" and "nothing else" refer to direct results; WP-ONE's album row stays, work rows no longer exist. BOX-RESTRICT: box pill. CATALOG: unowned entries cannot be results, needs an entrypoint of its own. BOX-ALBUM: *Kind of Blue* is direct, the box is at most indirect (D36).
 - Tests of the changed criteria, and the code comments citing search model rules.

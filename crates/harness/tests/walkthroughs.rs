@@ -9,7 +9,7 @@
 use std::sync::OnceLock;
 
 use kapellmeister_api::client::Client;
-use kapellmeister_api::{Entity, Node, PerformanceRow, Pill, Query, Role, Row, Suggestion};
+use kapellmeister_api::{Entity, Group, GroupKey, Node, PerformanceRow, Pill, Query, Role, Row, Suggestion};
 
 const RACHMANINOV: &str = "44b16e44-da77-4580-b851-0d765904573e";
 const RACH_PC3: &str = "21b5596b-5b70-320c-bf3f-c7285f770783";
@@ -264,7 +264,7 @@ fn wp_one_picking_argerich_keeps_the_other_words() {
 
 #[test]
 fn direct_results_come_first_and_indirect_ones_can_be_hidden() {
-    let q = typed(&query(&[artist(RACHMANINOV)]), "concerto");
+    let q = typed(&Query::default(), "concerto 3 kondrashin");
     let all = results(&q);
     let direct: Vec<(Row, bool)> = all.iter().filter(|(_, d)| *d).cloned().collect();
     assert!(all.starts_with(&direct) && direct.len() < all.len(), "{all:#?}");
@@ -273,17 +273,115 @@ fn direct_results_come_first_and_indirect_ones_can_be_hidden() {
     assert_eq!(client().results(&hidden).unwrap().hidden as usize, all.len() - direct.len());
 }
 
+/// The groups of `q`, grouped by `keys`.
+fn grouped(q: &Query, keys: &[GroupKey]) -> Vec<Group> {
+    let nodes = client().results(&Query { grouping: keys.to_vec(), ..q.clone() }).unwrap().nodes;
+    nodes.into_iter().filter_map(|n| if let Node::Group(g) = n { Some(g) } else { None }).collect()
+}
+
+/// The results directly in a group.
+fn leaves(g: &Group) -> Vec<kapellmeister_api::ResultNode> {
+    g.nodes.iter().filter_map(|n| if let Node::Result(r) = n { Some(r.clone()) } else { None }).collect()
+}
+
+fn group<'a>(groups: &'a [Group], name: &str) -> &'a Group {
+    groups.iter().find(|g| g.key.name().contains(name)).unwrap_or_else(|| panic!("no group {name}: {groups:#?}"))
+}
+
+// --- Subsumption (D41) -----------------------------------------------------------
+
+#[test]
+fn an_album_stands_for_its_songs_unless_a_word_singles_one_out() {
+    let q = typed(&Query::default(), "beatles");
+    assert!(albums(&q).contains(&"Abbey Road".to_string()));
+    let songs: Vec<String> = performances(&q, true).into_iter().map(|p| p.work).collect();
+    assert_eq!(songs, ["Across the Universe"], "only the song not on a matching album");
+    let octopus = typed(&Query::default(), "beatles octopus");
+    assert!(performances(&octopus, true).iter().any(|p| p.work.contains("Octopus")));
+}
+
+#[test]
+fn concertos_are_listed_next_to_their_album() {
+    let q = query(&[artist(ARGERICH)]);
+    assert!(ids(&q).iter().any(|id| id == PHILIPS_ALBUM) && ids(&q).contains(&argerich_rach3()));
+}
+
+// --- ALB-ARTIST --------------------------------------------------------------------
+
+#[test]
+fn alb_artist_grouped_by_album_direct_ones_first() {
+    let groups = grouped(&query(&[artist(ARGERICH)]), &[GroupKey::Album]);
+    let philips = group(&groups, "Rachmaninoff 3");
+    assert!(!philips.indirect && philips.matches == 2, "{philips:#?}");
+    assert!(leaves(philips).iter().all(|r| r.row.id() != PHILIPS_ALBUM), "an album does not contain itself");
+    let kaiser = group(&groups, "Klavier Kaiser");
+    let Entity::Album(row) = &kaiser.key else { panic!("{kaiser:#?}") };
+    assert!(kaiser.indirect && kaiser.matches < row.performances, "{kaiser:#?}");
+    assert!(groups.iter().map(|g| g.indirect).is_sorted(), "{groups:#?}");
+}
+
+#[test]
+fn hiding_an_indirect_album_keeps_its_direct_performances() {
+    let q = query(&[artist(ARGERICH)]);
+    let scherzo = |q: &Query| client().results(q).unwrap().rows().iter().any(|r| matches!(r, Row::Performance(p) if p.work.contains("Scherzo")));
+    let hidden = Query { hide_indirect: true, grouping: vec![GroupKey::Album], ..q.clone() };
+    assert!(grouped(&hidden, &[GroupKey::Album]).iter().all(|g| !g.indirect));
+    assert!(scherzo(&hidden), "owned only on the box");
+    assert_eq!(client().results(&hidden).unwrap().hidden, 1);
+}
+
+#[test]
+fn an_album_may_match_without_any_of_its_performances() {
+    let groups = grouped(&query(&[artist(RACHMANINOV), artist(TCHAIKOVSKY)]), &[GroupKey::Album]);
+    let philips = group(&groups, "Rachmaninoff 3");
+    assert!(!philips.indirect && philips.matches == 0 && philips.nodes.is_empty(), "{philips:#?}");
+}
+
+// --- ARTIST-COMPOSER -----------------------------------------------------------------
+
+#[test]
+fn artist_composer_grouped_by_composer() {
+    let groups = grouped(&query(&[artist(ARGERICH)]), &[GroupKey::Composer]);
+    for id in [RACHMANINOV, TCHAIKOVSKY, CHOPIN] {
+        assert!(groups.iter().any(|g| g.key.pill() == artist(id)), "{id}: {groups:#?}");
+    }
+}
+
+#[test]
+fn nested_groups_judge_albums_by_the_query() {
+    let groups = grouped(&query(&[artist(ARGERICH)]), &[GroupKey::Composer, GroupKey::Album]);
+    let rach = groups.iter().find(|g| g.key.pill() == artist(RACHMANINOV)).expect("Rachmaninov");
+    let inner: Vec<&Group> = rach.nodes.iter().filter_map(|n| if let Node::Group(g) = n { Some(g) } else { None }).collect();
+    let philips = inner.iter().find(|g| g.key.pill() == Pill::Album(PHILIPS_ALBUM.into())).expect("the album");
+    assert!(!philips.indirect && philips.matches == 1, "{philips:#?}");
+}
+
+#[test]
+fn performers_do_not_include_pills_or_mere_composers() {
+    let groups = grouped(&query(&[artist(ARGERICH), work(RACH_PC3)]), &[GroupKey::Performer]);
+    assert!(groups.iter().any(|g| g.key.name().contains("Chailly")), "{groups:#?}");
+    assert!(groups.iter().all(|g| ![artist(ARGERICH), artist(RACHMANINOV)].contains(&g.key.pill())), "{groups:#?}");
+}
+
+// --- WORKS-COMPOSER --------------------------------------------------------------------
+
+#[test]
+fn works_composer_grouped_by_work_with_counts() {
+    let groups = grouped(&query(&[artist(RACHMANINOV)]), &[GroupKey::Work]);
+    let pc3 = groups.iter().find(|g| g.key.pill() == work(RACH_PC3)).expect("PC3");
+    assert_eq!((pc3.matches, leaves(pc3).len()), (2, 2), "{pc3:#?}");
+}
+
 // --- Matching (D15) -------------------------------------------------------------
 
 /// The Préludes borrow the "Piano Concerto" of their album's title.
 #[test]
 fn borrowing_results_name_the_album() {
     let q = typed(&query(&[artist(RACHMANINOV)]), "concerto");
-    for n in client().results(&q).unwrap().nodes {
-        if let Node::Result(r) = n {
-            assert!(r.via.iter().all(|a| a.title.contains("Concerto")), "{r:#?}");
-        }
-    }
+    let groups = grouped(&q, &[GroupKey::Album]);
+    let borrowing: Vec<_> = groups.iter().flat_map(leaves).filter(|r| !r.via.is_empty()).collect();
+    assert!(!borrowing.is_empty(), "{groups:#?}");
+    assert!(borrowing.iter().all(|r| r.via.iter().all(|a| a.title.contains("Concerto"))), "{borrowing:#?}");
 }
 
 #[test]
@@ -311,10 +409,11 @@ fn box_restrict_album_is_suggested_and_restricts() {
     let Entity::Album(row) = &kaiser.entity else { unreachable!() };
     let pill = kaiser.entity.pill();
     assert_eq!(albums(&query(std::slice::from_ref(&pill))), [row.title.clone()]);
-    let inside = performances(&query(std::slice::from_ref(&pill)), true);
-    assert_eq!(inside.len(), row.performances as usize);
+    assert!(performances(&query(std::slice::from_ref(&pill)), true).is_empty(), "the album stands for its contents");
+    let groups = grouped(&typed(&query(std::slice::from_ref(&pill)), "concerto"), &[GroupKey::Album]);
+    assert_eq!(groups.iter().map(|g| g.key.name()).collect::<Vec<_>>(), [row.title.as_str()], "no other album is a group");
     let concertos = performances(&typed(&query(std::slice::from_ref(&pill)), "concerto"), true);
-    assert!(!concertos.is_empty() && concertos.len() < inside.len());
+    assert!(!concertos.is_empty() && concertos.len() < row.performances as usize);
     assert!(concertos.iter().all(|p| p.owned_on.contains(&row.title)), "{concertos:#?}");
 }
 

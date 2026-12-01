@@ -21,7 +21,25 @@ A performance or album *matches* a term if a *qualifying path* leads to it from 
 - Each term is tested independently of other terms and results, so adding one never adds a result.
 - Suggestions offer an entity iff picking it leaves a result.
 
-A performance *borrows* if for some word all qualifying paths come from an album (its title). An album pill does not make it borrow. Borrowing performances are *indirect* results: they are listed last and can be hidden (D41).
+A performance *borrows* if for some word all qualifying paths come from an album (its title). An album pill does not make it borrow. Borrowing performances are *indirect* results: see *Grouping*.
+
+## Grouping
+
+Results are grouped by a list of keys, empty for none (D41). Groups may overlap: a result appears in every group it belongs to, and once within the same parent.
+
+| Key | of a performance | of an album |
+|---|---|---|
+| album | the albums containing it; with an album pill, only that album | itself |
+| work | its root work | – |
+| composer | its composers | the composers of all its performances |
+| performer | main conductors, ensembles, soloists and performers, and credited artists who did not merely write the work; if that leaves nobody, all credited artists. Pills are no keys. | the same of its MB credit, and the performers common to all its performances |
+
+- Grouped by album, the groups are the matching albums (*direct*) and the albums that only contain matching performances (*indirect*). The header is the album result: it is not listed inside itself. Whether it is direct depends on the query only, not on enclosing groups (D42).
+- Results without a key go flat to the end of the level, except albums that are a header on that level or below.
+- Direct results rank above indirect ones; a group ranks by its best member, an indirect album below direct results.
+- Hidden indirect albums are no keys, so hiding never loses a direct performance.
+
+**Subsumption**, ungrouped only: a matching album stands for a performance on it if (a) the performance borrows, or the album is a pill, or (b) all the album's performances match and it is a single recording. Adding a word may therefore unfold a row out of a shown album, e.g. `beatles` → `beatles octopus`; the set of results still only shrinks.
 
 ## Names
 
