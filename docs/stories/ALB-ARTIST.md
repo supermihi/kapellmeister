@@ -11,4 +11,4 @@ This is similar to [WP-ARTIST](WP-ARTIST.md), but the result type is now album, 
 
 With the sample data from that WP-ARTIST, I expect those three albums to show up.
 
-**Note**: search model rule 2 excludes such albums. Candidate: a *post-pivot* that turns a result set (the artist's performances) into the albums containing it.
+**Note**: group by album, see [D41](../decisions/D41-grouping-and-ranking.md).
