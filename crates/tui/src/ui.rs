@@ -1,25 +1,23 @@
-//! Drawing: search field with pills, result-type switch,
-//! result list with expanded rows in place, footer with hints or a message;
+//! Drawing: search field with pills, result list with expanded rows in place, footer with hints or a message;
 //! the suggestion list pops up below the search field.
 
-use kapellmeister_api::{Pill, ResultType, Row, names, without_pills};
+use kapellmeister_api::{Pill, Row, names, without_pills};
 use ratatui::Frame;
 use ratatui::layout::{Constraint, Layout, Position, Rect};
 use ratatui::style::{Color, Modifier, Style};
 use ratatui::text::{Line, Span};
 use ratatui::widgets::{Block, Clear, List, ListItem, ListState, Paragraph};
 
-use crate::app::{App, Expansion, Focus, Message, ResultView, TYPE_CYCLE, row_key};
+use crate::app::{App, Expansion, Focus, Message, ResultView, row_key};
 
 /// Suggestions shown at most (the popup scrolls).
 const MAX_SUGGESTIONS: u16 = 10;
 
 pub fn draw(app: &App, frame: &mut Frame) {
-    let [search, switch, results, footer] =
-        Layout::vertical([Constraint::Length(3), Constraint::Length(1), Constraint::Min(3), Constraint::Length(1)])
+    let [search, results, footer] =
+        Layout::vertical([Constraint::Length(3), Constraint::Min(3), Constraint::Length(1)])
             .areas(frame.area());
     draw_search(app, frame, search);
-    draw_switch(app, frame, switch);
     draw_results(app, frame, results);
     draw_footer(app, frame, footer);
     if app.focus == Focus::Search && !app.suggestions.is_empty() {
@@ -53,7 +51,7 @@ fn draw_search(app: &App, frame: &mut Frame, area: Rect) {
     }
     let prefix: usize = spans.iter().map(|s| s.width()).sum();
     if app.text.is_empty() && app.pills.is_empty() {
-        spans.push(Span::styled("type to search: artists, works", Style::new().dark_gray()));
+        spans.push(Span::styled("type to search: artists, works, albums", Style::new().dark_gray()));
     } else {
         spans.push(Span::raw(app.text.as_str()));
     }
@@ -67,18 +65,6 @@ fn draw_search(app: &App, frame: &mut Frame, area: Rect) {
     }
 }
 
-fn draw_switch(app: &App, frame: &mut Frame, area: Rect) {
-    let mut spans = vec![Span::styled(" Result type ", Style::new().dark_gray())];
-    for (i, t) in TYPE_CYCLE.iter().enumerate() {
-        let label = t.map_or("all", ResultType::as_str);
-        let style = if i == app.type_index { Style::new().reversed().bold() } else { Style::new().dark_gray() };
-        spans.push(Span::styled(format!(" {label} "), style));
-        spans.push(Span::raw(" "));
-    }
-    spans.push(Span::styled("(^T)", Style::new().dark_gray()));
-    frame.render_widget(Paragraph::new(Line::from(spans)), area);
-}
-
 fn draw_suggestions(app: &App, frame: &mut Frame, search: Rect) {
     let n = (app.suggestions.len() as u16).min(MAX_SUGGESTIONS);
     let width = search.width.saturating_sub(2).min(100);
@@ -88,11 +74,12 @@ fn draw_suggestions(app: &App, frame: &mut Frame, search: Rect) {
         .suggestions
         .iter()
         .map(|s| {
-            let k = pill_kind(&s.pill);
-            let mut spans = vec![Span::raw(s.name.as_str())];
-            let composers = without_pills(&s.composers, &pills);
-            if !composers.is_empty() {
-                spans.push(dim(format!(" ({})", names(&composers, ", "))));
+            let pill = s.entity.pill();
+            let k = pill_kind(&pill);
+            let mut spans = vec![Span::raw(s.entity.name())];
+            let by = s.entity.by(&pills);
+            if !by.is_empty() {
+                spans.push(dim(format!(" ({by})")));
             }
             spans.extend([Span::raw("  "), Span::styled(k, kind_style(k))]);
             ListItem::new(Line::from(spans))
@@ -162,11 +149,7 @@ fn sep() -> Span<'static> {
 /// One result row. Artists that are pills are left out: the search field
 /// already shows them.
 fn row_line(row: &Row, expanded: bool, pills: &[Pill]) -> Line<'static> {
-    let marker = match row {
-        Row::Work(_) => "  ",
-        _ if expanded => "▾ ",
-        _ => "▸ ",
-    };
+    let marker = if expanded { "▾ " } else { "▸ " };
     let (kind, rest): (&str, Vec<Span<'static>>) = match row {
         Row::Performance(p) => {
             let mut s = vec![];
@@ -198,14 +181,6 @@ fn row_line(row: &Row, expanded: bool, pills: &[Pill]) -> Line<'static> {
                 s.extend([sep(), Span::styled(format!("via {v}"), Style::new().green())]);
             }
             ("album", s)
-        }
-        Row::Work(w) => {
-            let mut s = vec![Span::styled(w.title.clone(), Style::new().bold())];
-            let composers = without_pills(&w.composers, pills);
-            if !composers.is_empty() {
-                s.extend([sep(), Span::raw(names(&composers, ", "))]);
-            }
-            ("work ", s)
         }
     };
     let mut spans = vec![Span::raw(marker), Span::styled(kind, Style::new().magenta()), Span::raw(" ")];
@@ -256,8 +231,8 @@ fn draw_footer(app: &App, frame: &mut Frame, area: Rect) {
         None => {
             let keys: &[(&str, &str)] = match app.focus {
                 Focus::Search if !app.suggestions.is_empty() => &[("↑↓", "choose"), ("Enter", "pick"), ("Esc", "close"), ("Tab", "results")],
-                Focus::Search => &[("⌫", "drop pill"), ("Tab/↓/Enter", "results"), ("^T", "result type"), ("^C", "quit")],
-                Focus::Results => &[("↑↓", "move"), ("→/Enter", "expand"), ("←", "collapse"), ("p", "play"), ("Esc", "search"), ("^T", "result type"), ("^C", "quit")],
+                Focus::Search => &[("⌫", "drop pill"), ("Tab/↓/Enter", "results"), ("^C", "quit")],
+                Focus::Results => &[("↑↓", "move"), ("→/Enter", "expand"), ("←", "collapse"), ("p", "play"), ("Esc", "search"), ("^C", "quit")],
             };
             let mut spans = vec![];
             for (k, what) in keys {

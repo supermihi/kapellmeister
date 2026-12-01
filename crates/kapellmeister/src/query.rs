@@ -3,12 +3,13 @@
 //! client goes through the API (D27). The request/response types live in the
 //! `kapellmeister-api` crate.
 //!
-//! Results and suggestions run on the `about` bridge table: a result matches
-//! a pill iff it is entirely about it (rule 2), a free-text word iff it is
-//! about an entity with a matching name or its own name matches (rule 8,
-//! D29), and suggestions are pill entities that co-occur with a matching
-//! result (rule 6, by construction).
+//! Results and suggestions run on the `path` bridge table (D15): a result
+//! matches a pill iff a qualifying path leads to it from the pill's entity, a
+//! free-text word iff one does from an entity with a matching name (D29), and
+//! suggestions are the entities with a path to a matching result, so picking
+//! one always leaves a result.
 
+use std::collections::HashMap;
 use std::path::Path;
 
 use anyhow::{Context, Result};
@@ -16,8 +17,8 @@ use crate::project;
 use rusqlite::{Connection, OpenFlags, OptionalExtension, params_from_iter};
 
 pub use kapellmeister_api::{
-    AlbumDetail, AlbumRow, ArtistDetail, ArtistRef, Credit, Role, OwnedCopy, PerformanceDetail, PerformanceRecording, PerformanceRow, Pill, Query,
-    ResultType, Row, Suggestion, Track, TrackPosition, WorkDetail, WorkRow,
+    AlbumDetail, AlbumRef, AlbumRow, ArtistDetail, ArtistRef, Credit, Entity, Node, OwnedCopy, PerformanceDetail, PerformanceRecording,
+    PerformanceRow, Pill, Query, ResultNode, Results, Role, Row, Suggestion, Track, TrackPosition, WorkDetail, WorkRow,
 };
 
 pub struct Engine {
@@ -31,64 +32,54 @@ impl Engine {
         Ok(Self { conn })
     }
 
-    /// SQL common table expressions ending in `m(kind, id)`, the results
-    /// matching the query's result types and pills and the free `words`
-    /// (folded, see [`project::words`]), with their parameters. Callers
-    /// write `WITH {ctes} SELECT … FROM m`.
-    fn matching<S: AsRef<str>>(query: &Query, words: &[S]) -> (String, Vec<String>) {
-        let types: Vec<ResultType> = if query.result_types.is_empty() {
-            ResultType::ALL.to_vec()
-        } else {
-            query.result_types.clone()
-        };
-        let types: Vec<String> = types.iter().map(|t| format!("'{}'", t.as_str())).collect();
+    /// SQL common table expressions with their parameters: `w0`, `w1`, …
+    /// `(kind, id)`, the entities with a name matching each of the free
+    /// `words` (folded, see [`project::words`]), and `m(kind, id)`, the results
+    /// matching the pills and all words. Callers write
+    /// `WITH {ctes} SELECT … FROM m`.
+    fn matching<S: AsRef<str>>(pills: &[Pill], words: &[S]) -> (String, Vec<String>) {
         let mut ctes = String::new();
         let mut params = vec![];
-        // A word's hits: the entities and results with a matching name.
         for (i, w) in words.iter().enumerate() {
             ctes.push_str(&format!(
                 "w{i}(kind, id) AS (SELECT DISTINCT entity_kind, entity_id FROM name_fts WHERE name_fts MATCH ?), "
             ));
             params.push(project::fts_query(&[w]));
         }
-        let mut sql = format!("SELECT r.kind, r.id FROM result r WHERE r.kind IN ({})", types.join(", "));
-        for pill in &query.pills {
+        let mut sql = String::from("SELECT r.kind, r.id FROM result r WHERE true");
+        for pill in pills {
             let (kind, id) = pill.parts();
             sql.push_str(
-                " AND EXISTS (SELECT 1 FROM about a WHERE a.result_kind = r.kind AND a.result_id = r.id
-                  AND a.pill_kind = ? AND a.pill_id = ?)",
+                " AND EXISTS (SELECT 1 FROM path a WHERE a.result_kind = r.kind AND a.result_id = r.id
+                  AND a.term_kind = ? AND a.term_id = ?)",
             );
             params.push(kind.to_string());
             params.push(id.to_string());
         }
-        // A free word is a pill for any entity it hits, or hits the result's
-        // own name (rule 8).
         for i in 0..words.len() {
             sql.push_str(&format!(
-                " AND (EXISTS (SELECT 1 FROM about a JOIN w{i} h ON h.kind = a.pill_kind AND h.id = a.pill_id
-                                WHERE a.result_kind = r.kind AND a.result_id = r.id)
-                       OR EXISTS (SELECT 1 FROM w{i} h WHERE h.kind = r.kind AND h.id = r.id))"
+                " AND EXISTS (SELECT 1 FROM path a JOIN w{i} h ON h.kind = a.term_kind AND h.id = a.term_id
+                               WHERE a.result_kind = r.kind AND a.result_id = r.id)"
             ));
         }
         (format!("{ctes}m(kind, id) AS ({sql})"), params)
     }
 
-    /// Display name of a pill's entity, if it exists.
-    fn pill_name(&self, pill: &Pill) -> Result<Option<String>> {
-        let (kind, id) = pill.parts();
+    /// Display name of an entity of the table `artist` or `work`, if it exists.
+    fn display_name(&self, table: &str, id: &str) -> Result<Option<String>> {
         Ok(self
             .conn
-            .query_row(&format!("SELECT display_name FROM {kind} WHERE id = ?1"), [id], |r| r.get(0))
+            .query_row(&format!("SELECT display_name FROM {table} WHERE id = ?1"), [id], |r| r.get(0))
             .optional()?)
     }
 
     pub fn artist(&self, id: &str) -> Result<Option<ArtistDetail>> {
-        let name = self.pill_name(&Pill::Artist(id.to_string()))?;
+        let name = self.display_name("artist", id)?;
         Ok(name.map(|name| ArtistDetail { id: id.to_string(), name }))
     }
 
     pub fn work(&self, id: &str) -> Result<Option<WorkDetail>> {
-        let name = self.pill_name(&Pill::Work(id.to_string()))?;
+        let name = self.display_name("work", id)?;
         Ok(name.map(|name| WorkDetail { id: id.to_string(), name }))
     }
 
@@ -103,29 +94,31 @@ impl Engine {
         let mut out: Vec<Suggestion> = vec![];
         for k in (1..=words.len()).rev() {
             let split = words.len() - k;
-            let (ctes, mut params) = Self::matching(query, &folded[..split]);
+            let (ctes, mut params) = Self::matching(&query.pills, &folded[..split]);
             let sql = format!(
                 "WITH {ctes},
                       hit(kind, id) AS (SELECT DISTINCT entity_kind, entity_id FROM name_fts WHERE name_fts MATCH ?)
-                 SELECT a.pill_kind, a.pill_id, count(*) AS n,
-                        coalesce((SELECT display_name FROM artist WHERE id = a.pill_id AND a.pill_kind = 'artist'),
-                                 (SELECT display_name FROM work WHERE id = a.pill_id AND a.pill_kind = 'work')) AS name,
+                 SELECT a.term_kind, a.term_id, count(*) AS n,
+                        coalesce((SELECT display_name FROM artist WHERE id = a.term_id AND a.term_kind = 'artist'),
+                                 (SELECT display_name FROM work WHERE id = a.term_id AND a.term_kind = 'work'),
+                                 (SELECT title FROM album WHERE id = a.term_id AND a.term_kind = 'album')) AS name,
                         -- Side-only matches rank below main credits (D32): an
                         -- artist matches as main if it has a non-side credit on
                         -- the result, or on a performance of the album.
-                        max(a.pill_kind <> 'artist' OR m.kind = 'work'
+                        max(a.term_kind <> 'artist'
                             OR EXISTS (SELECT 1 FROM credit c
                                         WHERE c.subject_kind = m.kind AND c.subject_id = m.id
-                                          AND c.artist = a.pill_id AND c.role <> 'side')
+                                          AND c.artist = a.term_id AND c.role <> 'side')
                             OR (m.kind = 'album' AND EXISTS (
                                   SELECT 1 FROM release rl
                                     JOIN track t ON t.release = rl.id
                                     JOIN performance_recording pr ON pr.recording = t.recording
                                     JOIN credit c ON c.subject_kind = 'performance' AND c.subject_id = pr.performance
-                                   WHERE rl.album = m.id AND c.artist = a.pill_id AND c.role <> 'side'))) AS main
-                   FROM m JOIN about a ON a.result_kind = m.kind AND a.result_id = m.id
-                   JOIN hit h ON h.kind = a.pill_kind AND h.id = a.pill_id
-                  GROUP BY a.pill_kind, a.pill_id
+                                   WHERE rl.album = m.id AND c.artist = a.term_id AND c.role <> 'side'))) AS main
+                   FROM m JOIN path a ON a.result_kind = m.kind AND a.result_id = m.id
+                   JOIN hit h ON h.kind = a.term_kind AND h.id = a.term_id
+                  WHERE a.term_kind <> 'performance'
+                  GROUP BY a.term_kind, a.term_id
                   ORDER BY main DESC, n DESC, name"
             );
             params.push(project::fts_query(&folded[split..]));
@@ -136,50 +129,90 @@ impl Engine {
             })?;
             for row in rows {
                 let (kind, id, name) = row?;
-                let pill = if kind == "artist" { Pill::Artist(id) } else { Pill::Work(id) };
-                if query.pills.contains(&pill) || out.iter().any(|s| s.pill == pill) {
+                let pill = match kind.as_str() {
+                    "artist" => Pill::Artist(id.clone()),
+                    "work" => Pill::Work(id.clone()),
+                    _ => Pill::Album(id.clone()),
+                };
+                if query.pills.contains(&pill) || out.iter().any(|s| s.entity.pill() == pill) {
                     continue;
                 }
-                let composers = match &pill {
-                    Pill::Work(id) => self.work_composers(id)?,
-                    Pill::Artist(_) => vec![],
+                let entity = match pill {
+                    Pill::Artist(_) => Entity::Artist(ArtistRef { id, name }),
+                    Pill::Work(_) => Entity::Work(WorkRow { composers: self.work_composers(&id)?, id, title: name }),
+                    Pill::Album(_) => Entity::Album(self.album_row(&id)?),
                 };
-                out.push(Suggestion { pill, name, composers, remaining_text: remaining_text.clone() });
+                out.push(Suggestion { entity, remaining_text: remaining_text.clone() });
             }
         }
         Ok(out)
     }
 
-    /// Result list for the query.
-    pub fn results(&self, query: &Query) -> Result<Vec<Row>> {
+    /// The results of the query, direct ones first. Ungrouped.
+    pub fn results(&self, query: &Query) -> Result<Results> {
         let words: Vec<String> =
             project::words(query.text.as_deref().unwrap_or("")).into_iter().map(|(_, w)| w).collect();
-        let (ctes, params) = Self::matching(query, &words);
+        let (ctes, params) = Self::matching(&query.pills, &words);
         let mut stmt = self.conn.prepare(&format!("WITH {ctes} SELECT kind, id FROM m"))?;
         let ids: Vec<(String, String)> = stmt
             .query_map(params_from_iter(&params), |r| Ok((r.get(0)?, r.get(1)?)))?
             .collect::<rusqlite::Result<_>>()?;
+        let mut via = self.borrowed_via(&query.pills, &words)?;
+        let mut hidden = 0;
         let mut perfs = vec![];
         let mut albums = vec![];
-        let mut works = vec![];
         for (kind, id) in ids {
-            match kind.as_str() {
-                "performance" => perfs.push(self.performance_row(&id)?),
-                "album" => albums.push(self.album_row(&id)?),
-                _ => works.push(self.work_row(&id)?),
+            if kind == "album" {
+                albums.push(self.album_row(&id)?);
+            } else if query.hide_indirect && via.contains_key(&id) {
+                hidden += 1;
+            } else {
+                perfs.push(self.performance_row(&id)?);
             }
         }
         let composers = |c: &[&ArtistRef]| c.iter().map(|a| a.name.clone()).collect::<Vec<_>>();
         perfs.sort_by_cached_key(|p| (composers(&p.composers()), p.work.clone(), p.year, p.id.clone()));
         albums.sort_by(|a, b| (&a.artist, a.year, &a.title).cmp(&(&b.artist, b.year, &b.title)));
-        works.sort_by_cached_key(|w| (composers(&w.composers.iter().collect::<Vec<_>>()), w.title.clone()));
-        // Ordered by type: works, performances, albums (docs/reference/ui.md, *Result list*).
-        Ok(works
-            .into_iter()
-            .map(Row::Work)
-            .chain(perfs.into_iter().map(Row::Performance))
-            .chain(albums.into_iter().map(Row::Album))
-            .collect())
+        let rows = perfs.into_iter().map(Row::Performance).chain(albums.into_iter().map(Row::Album));
+        let (direct, indirect): (Vec<ResultNode>, Vec<ResultNode>) = rows
+            .map(|row| {
+                let via = if matches!(row, Row::Performance(_)) { via.remove(row.id()) } else { None };
+                ResultNode { row, via: via.unwrap_or_default() }
+            })
+            .partition(|r| r.via.is_empty());
+        Ok(Results { nodes: direct.into_iter().chain(indirect).map(Node::Result).collect(), hidden })
+    }
+
+    /// The matching performances that borrow (D41): for some word, all
+    /// qualifying paths come from albums. With these albums.
+    fn borrowed_via<S: AsRef<str>>(&self, pills: &[Pill], words: &[S]) -> Result<HashMap<String, Vec<AlbumRef>>> {
+        let mut out: HashMap<String, Vec<AlbumRef>> = HashMap::new();
+        if words.is_empty() {
+            return Ok(out);
+        }
+        let (ctes, params) = Self::matching(pills, words);
+        let borrowed: Vec<String> = (0..words.len())
+            .map(|i| {
+                format!(
+                    "SELECT m.id, al.id, al.title
+                       FROM m JOIN path a ON a.result_kind = m.kind AND a.result_id = m.id AND a.term_kind = 'album'
+                       JOIN w{i} h ON h.kind = 'album' AND h.id = a.term_id
+                       JOIN album al ON al.id = a.term_id
+                      WHERE m.kind = 'performance'
+                        AND NOT EXISTS (SELECT 1 FROM path b JOIN w{i} g ON g.kind = b.term_kind AND g.id = b.term_id
+                                         WHERE b.result_kind = m.kind AND b.result_id = m.id AND b.term_kind <> 'album')"
+                )
+            })
+            .collect();
+        let sql = format!("WITH {ctes} {} ORDER BY 3, 2", borrowed.join(" UNION "));
+        let mut stmt = self.conn.prepare(&sql)?;
+        for row in stmt.query_map(params_from_iter(&params), |r| {
+            Ok((r.get::<_, String>(0)?, AlbumRef { id: r.get(1)?, title: r.get(2)? }))
+        })? {
+            let (performance, album) = row?;
+            out.entry(performance).or_default().push(album);
+        }
+        Ok(out)
     }
 
     fn performance_row(&self, id: &str) -> Result<PerformanceRow> {
@@ -224,14 +257,22 @@ impl Engine {
     }
 
     fn album_row(&self, id: &str) -> Result<AlbumRow> {
-        Ok(self.conn.query_row("SELECT title, artist_credit, year FROM album WHERE id = ?1", [id], |r| {
-            Ok(AlbumRow { id: id.to_string(), title: r.get(0)?, artist: r.get(1)?, year: r.get(2)?, owned_via: None })
-        })?)
-    }
-
-    fn work_row(&self, id: &str) -> Result<WorkRow> {
-        let title: String = self.conn.query_row("SELECT display_name FROM work WHERE id = ?1", [id], |r| r.get(0))?;
-        Ok(WorkRow { id: id.to_string(), title, composers: self.work_composers(id)? })
+        Ok(self.conn.query_row(
+            "SELECT title, artist_credit, year,
+                    (SELECT count(*) FROM path WHERE term_kind = 'album' AND term_id = ?1 AND result_kind = 'performance')
+               FROM album WHERE id = ?1",
+            [id],
+            |r| {
+                Ok(AlbumRow {
+                    id: id.to_string(),
+                    title: r.get(0)?,
+                    artist: r.get(1)?,
+                    year: r.get(2)?,
+                    performances: r.get(3)?,
+                    owned_via: None,
+                })
+            },
+        )?)
     }
 
     fn work_composers(&self, id: &str) -> Result<Vec<ArtistRef>> {

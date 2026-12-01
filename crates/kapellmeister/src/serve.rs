@@ -20,7 +20,7 @@ use axum::routing::get;
 use axum::Router;
 use kapellmeister_api::client::Client;
 use kapellmeister_api::{
-    AlbumDetail, ArtistDetail, ErrorBody, PerformanceDetail, Query, Row, Suggestion, WorkDetail,
+    AlbumDetail, ArtistDetail, ErrorBody, PerformanceDetail, Query, Results, Suggestion, WorkDetail,
 };
 use tokio::net::TcpListener;
 use utoipa::OpenApi;
@@ -68,7 +68,7 @@ async fn with_engine<T: Send + 'static>(
     title = "Kapellmeister API",
     description = "The query API of Kapellmeister, the music organizer for classical nerds.
 
-Stateless: every request carries the whole selection state (result types, pills, free text) \
+Stateless: every request carries the whole selection state (pills, free text, grouping) \
 and gets complete results; there are no sessions and no pagination. Queries are `POST`ed with a \
 JSON body because pills nest; entities are `GET` by kind and MBID-derived id, and their contents \
 do not depend on the query.
@@ -82,8 +82,8 @@ struct ApiDoc;
 /// The pill entities with a name matching the last word, or the last few
 /// words together (every word starts a word of one name, case- and
 /// diacritic-insensitive), that co-occur with a result of the query with
-/// those words removed (search-model rule 6): picking one never empties the
-/// result list. Pills already in the query are not suggested.
+/// those words removed: picking one never empties the
+/// result list. They are artists, works and albums. Pills already in the query are not suggested.
 #[utoipa::path(
     post,
     path = "/api/suggest",
@@ -102,17 +102,27 @@ async fn suggest(
     Ok(Json(with_engine(db, move |e| e.suggest(&query)).await?))
 }
 
-/// The result rows of a query.
+/// The results of a query.
 ///
-/// The performances, albums and works entirely about every pill
-/// (search-model rule 2) and matching every word of its text (rule 8), of
-/// the query's result types.
+/// The performances and albums that match every pill and every word of the
+/// text. A pill or word matches
+/// - by an artist: the performances and albums crediting them, including as
+///   composer or lyricist of what is performed (an album credits whom its own
+///   credit names and whoever is credited on all its performances);
+/// - by a work: the performances of it or of works that are part of it;
+/// - by an album: the album, and the performances it contains;
+/// - by a performance (words only): the performance.
+///
+/// Direct results come before indirect ones.
+///
+/// A non-empty `grouping` is not supported by this version and answered with
+/// status 400.
 #[utoipa::path(
     post,
     path = "/api/results",
     request_body = Query,
     responses(
-        (status = 200, description = "Result rows", body = Vec<Row>),
+        (status = 200, description = "Results", body = Results),
         (status = "4XX", description = "Malformed request", body = ErrorBody),
         (status = 500, description = "Internal error", body = ErrorBody),
     )
@@ -120,8 +130,11 @@ async fn suggest(
 async fn results(
     State(db): State<Arc<PathBuf>>,
     body: std::result::Result<Json<Query>, JsonRejection>,
-) -> ApiResult<Vec<Row>> {
+) -> ApiResult<Results> {
     let Json(query) = body?;
+    if !query.grouping.is_empty() {
+        return Err(ApiError(StatusCode::BAD_REQUEST, "grouping is not supported yet".into()));
+    }
     Ok(Json(with_engine(db, move |e| e.results(&query)).await?))
 }
 

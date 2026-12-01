@@ -4,7 +4,7 @@
 //! Layers (see `schema.sql` and docs/reference/data-model.md):
 //! - source: artists, works, albums/releases/tracks, recordings, close to MB
 //! - derived: work closure, performances, credits
-//! - query bridge: `about`, which result is entirely about which pill entity
+//! - query bridge: `path`, which term entities lead to which result
 
 use std::collections::{BTreeMap, BTreeSet, HashMap};
 use std::fs;
@@ -56,7 +56,7 @@ pub fn fold(s: &str) -> String {
     out
 }
 
-/// The words of typed text (search model rule 8): maximal runs of
+/// The words of typed text (D29): maximal runs of
 /// alphanumeric characters, as `(byte offset in text, folded word)`.
 pub fn words(text: &str) -> Vec<(usize, String)> {
     let mut out = vec![];
@@ -630,7 +630,7 @@ impl<'a> Projection<'a> {
                 ins_a.execute((&rg.mbid, &rg.name, year, mb::credit_string(&rg.artist_credit)))?;
                 let date = rel.events.iter().filter_map(|e| e.date.clone()).min();
                 ins_r.execute((&rel.mbid, &rg.mbid, &rel.name, date))?;
-                // An album's own names (search model rule 8): its title and
+                // An album's own names (D29): its title and
                 // its owned products' titles.
                 names.insert(("album", rg.mbid.clone(), rg.name.clone()));
                 names.insert(("album", rg.mbid.clone(), rel.name.clone()));
@@ -656,8 +656,8 @@ impl<'a> Projection<'a> {
             "INSERT OR IGNORE INTO credit (subject_kind, subject_id, artist, role, instrument)
              VALUES (?1, ?2, ?3, ?4, ?5)",
         )?;
-        let mut ins_about = tx.prepare(
-            "INSERT OR IGNORE INTO about (result_kind, result_id, pill_kind, pill_id) VALUES (?1, ?2, ?3, ?4)",
+        let mut ins_path = tx.prepare(
+            "INSERT OR IGNORE INTO path (result_kind, result_id, term_kind, term_id) VALUES (?1, ?2, ?3, ?4)",
         )?;
         let performances = self.detect_performances();
         let mut perf_of_rec: HashMap<&str, &str> = HashMap::new();
@@ -680,7 +680,8 @@ impl<'a> Projection<'a> {
                 }
                 perf_root.insert(pid, root);
                 // A work-less performance's own name is its recording's
-                // (rule 8); others are named only by the works they are about.
+                // (D29); others are named only by their works.
+                ins_path.execute(("performance", pid, "performance", pid))?;
                 if root.is_none() {
                     for r in recs {
                         names.insert(("performance", pid.to_string(), src.recordings[r].name.clone()));
@@ -691,12 +692,12 @@ impl<'a> Projection<'a> {
                 let artists = perf_artists.entry(pid).or_default();
                 for (a, role, instrument) in credits {
                     ins_credit.execute(("performance", pid, a, role.as_str(), instrument))?;
-                    ins_about.execute(("performance", pid, "artist", a))?;
+                    ins_path.execute(("performance", pid, "artist", a))?;
                     artists.insert(a);
                 }
                 if let Some(root) = root {
                     for anc in self.ancestors[root].keys() {
-                        ins_about.execute(("performance", pid, "work", anc))?;
+                        ins_path.execute(("performance", pid, "work", anc))?;
                     }
                 }
             }
@@ -720,31 +721,18 @@ impl<'a> Projection<'a> {
             let shared_artists = intersect(perfs.iter().map(|p| perf_artists[p].clone()));
             artists.extend(shared_artists);
             for a in artists {
-                ins_about.execute(("album", album, "artist", a))?;
+                ins_path.execute(("album", album, "artist", a))?;
             }
-            let roots: Option<Vec<&str>> = perfs.iter().map(|p| perf_root[p]).collect();
-            if let Some(roots) = roots {
-                let shared_works =
-                    intersect(roots.iter().map(|w| self.ancestors[*w].keys().map(String::as_str).collect()));
-                for w in shared_works {
-                    ins_about.execute(("album", album, "work", w))?;
-                }
+            ins_path.execute(("album", album, "album", album))?;
+            for p in perfs {
+                ins_path.execute(("performance", p, "album", album))?;
             }
         }
 
-        // --- works as results: the roots of owned performances
-        let roots: BTreeSet<&str> = perf_root.values().flatten().copied().collect();
+        // --- credits of works
         for (w, credits) in &self.work_credits {
             for (a, role) in credits {
                 ins_credit.execute(("work", w, a, role.as_str(), None::<&str>))?;
-                if roots.contains(w.as_str()) {
-                    ins_about.execute(("work", w, "artist", a))?;
-                }
-            }
-        }
-        for w in &roots {
-            for anc in self.ancestors[*w].keys() {
-                ins_about.execute(("work", w, "work", anc))?;
             }
         }
 

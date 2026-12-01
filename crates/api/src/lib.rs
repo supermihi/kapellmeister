@@ -14,43 +14,35 @@ use serde::{Deserialize, Serialize};
 #[cfg(feature = "client")]
 pub mod client;
 
+/// What results can be grouped by.
 #[derive(Debug, Clone, Copy, PartialEq, Eq, Serialize, Deserialize)]
 #[cfg_attr(feature = "openapi", derive(utoipa::ToSchema))]
 #[cfg_attr(feature = "clap", derive(clap::ValueEnum))]
 #[serde(rename_all = "lowercase")]
-pub enum ResultType {
-    Performance,
+pub enum GroupKey {
     Album,
     Work,
+    Composer,
+    Performer,
 }
 
-impl ResultType {
-    pub const ALL: [ResultType; 3] = [ResultType::Performance, ResultType::Album, ResultType::Work];
-
-    pub fn as_str(self) -> &'static str {
-        match self {
-            ResultType::Performance => "performance",
-            ResultType::Album => "album",
-            ResultType::Work => "work",
-        }
-    }
-}
-
-/// A constraint in the selection state: an artist or work, by MBID.
+/// A constraint in the selection state: an artist, work or album, by MBID.
 #[derive(Debug, Clone, PartialEq, Eq, Hash, Serialize, Deserialize)]
 #[cfg_attr(feature = "openapi", derive(utoipa::ToSchema))]
 #[serde(tag = "kind", content = "id", rename_all = "lowercase")]
 pub enum Pill {
     Artist(String),
     Work(String),
+    Album(String),
 }
 
 impl Pill {
-    /// `("artist" | "work", mbid)`.
+    /// `("artist" | "work" | "album", mbid)`.
     pub fn parts(&self) -> (&'static str, &str) {
         match self {
             Pill::Artist(id) => ("artist", id),
             Pill::Work(id) => ("work", id),
+            Pill::Album(id) => ("album", id),
         }
     }
 }
@@ -58,12 +50,13 @@ impl Pill {
 impl FromStr for Pill {
     type Err = String;
 
-    /// `artist:<mbid>` or `work:<mbid>`.
+    /// `artist:<mbid>`, `work:<mbid>` or `album:<mbid>`.
     fn from_str(s: &str) -> Result<Self, String> {
         match s.split_once(':') {
             Some(("artist", id)) => Ok(Pill::Artist(id.to_string())),
             Some(("work", id)) => Ok(Pill::Work(id.to_string())),
-            _ => Err(format!("pill must be `artist:<mbid>` or `work:<mbid>`, got `{s}`")),
+            Some(("album", id)) => Ok(Pill::Album(id.to_string())),
+            _ => Err(format!("pill must be `artist:<mbid>`, `work:<mbid>` or `album:<mbid>`, got `{s}`")),
         }
     }
 }
@@ -81,15 +74,20 @@ impl fmt::Display for Pill {
 #[cfg_attr(feature = "openapi", derive(utoipa::ToSchema))]
 #[serde(default)]
 pub struct Query {
-    /// Empty means all result types.
-    pub result_types: Vec<ResultType>,
     pub pills: Vec<Pill>,
     /// The search field's text: words not turned into pills. Every word
-    /// (run of letters and digits) acts as a pill for any entity with a name
-    /// containing a word that starts with it, or matches the result's own
-    /// name. A word of digits only must match a
-    /// whole word. Suggestions complete its trailing words.
+    /// (run of letters and digits) acts as a pill for any entity (artist,
+    /// work, album or performance) with a name containing a word that starts
+    /// with it. A word of digits only must match a whole word. Suggestions
+    /// complete its trailing words.
     pub text: Option<String>,
+    /// The keys to group results by, outermost first, each at most once;
+    /// empty for an ungrouped list. No effect on suggestions.
+    pub grouping: Vec<GroupKey>,
+    /// Leave out indirect results: performances that match a word only by the
+    /// title of an album, and albums that only contain matches. Never loses a
+    /// direct result. No effect on suggestions.
+    pub hide_indirect: bool,
 }
 
 #[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize)]
@@ -101,14 +99,52 @@ pub struct ErrorBody {
 #[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize)]
 #[cfg_attr(feature = "openapi", derive(utoipa::ToSchema))]
 pub struct Suggestion {
-    pub pill: Pill,
-    pub name: String,
-    /// The work's composers, for telling works apart; empty for artists.
-    pub composers: Vec<ArtistRef>,
+    /// The entity that picking the suggestion makes a pill.
+    pub entity: Entity,
     /// The query text once the pill is picked: the text without the trailing
     /// words this suggestion matched (and separators before them). The other
     /// words stay free text.
     pub remaining_text: String,
+}
+
+/// Summary of an entity that can be a pill or a group's key, tagged with its
+/// kind (`"type"`).
+#[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize)]
+#[cfg_attr(feature = "openapi", derive(utoipa::ToSchema))]
+#[serde(tag = "type", rename_all = "lowercase")]
+pub enum Entity {
+    Artist(ArtistRef),
+    Work(WorkRow),
+    Album(AlbumRow),
+}
+
+impl Entity {
+    pub fn pill(&self) -> Pill {
+        match self {
+            Entity::Artist(a) => Pill::Artist(a.id.clone()),
+            Entity::Work(w) => Pill::Work(w.id.clone()),
+            Entity::Album(a) => Pill::Album(a.id.clone()),
+        }
+    }
+
+    pub fn name(&self) -> &str {
+        match self {
+            Entity::Artist(a) => &a.name,
+            Entity::Work(w) => &w.title,
+            Entity::Album(a) => &a.title,
+        }
+    }
+
+    /// What tells the entity apart from others of the same name: a work's
+    /// composers (without those that are `pills`), an album's artist credit;
+    /// empty for artists.
+    pub fn by(&self, pills: &[Pill]) -> String {
+        match self {
+            Entity::Artist(_) => String::new(),
+            Entity::Work(w) => names(&without_pills(&w.composers, pills), ", "),
+            Entity::Album(a) => a.artist.clone(),
+        }
+    }
 }
 
 /// An artist by id, with its display name.
@@ -183,6 +219,80 @@ pub struct Credit {
 // Response fields that are `Option`s are always sent (`null` if absent), so
 // the spec marks them required (and nullable); request fields stay optional.
 
+/// The results of a query: a list of groups and results in display order.
+#[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize)]
+#[cfg_attr(feature = "openapi", derive(utoipa::ToSchema))]
+pub struct Results {
+    pub nodes: Vec<Node>,
+    /// How many distinct indirect performances and albums `hide_indirect`
+    /// left out.
+    pub hidden: u32,
+}
+
+impl Results {
+    /// The rows of all results in display order, regardless of grouping; a
+    /// result in several groups is repeated.
+    pub fn rows(&self) -> Vec<&Row> {
+        fn collect<'a>(nodes: &'a [Node], out: &mut Vec<&'a Row>) {
+            for n in nodes {
+                match n {
+                    Node::Group(g) => collect(&g.nodes, out),
+                    Node::Result(r) => out.push(&r.row),
+                }
+            }
+        }
+        let mut out = vec![];
+        collect(&self.nodes, &mut out);
+        out
+    }
+}
+
+/// A group or a result, tagged (`"type"`). Results without a key are at the
+/// end of their level.
+#[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize)]
+#[cfg_attr(feature = "openapi", derive(utoipa::ToSchema))]
+#[serde(tag = "type", rename_all = "lowercase")]
+pub enum Node {
+    Group(Group),
+    Result(ResultNode),
+}
+
+/// The results with a common key. Groups may overlap: a result is in every
+/// group it belongs to.
+#[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize)]
+#[cfg_attr(feature = "openapi", derive(utoipa::ToSchema))]
+pub struct Group {
+    /// An album that is a result itself is not repeated among the nodes.
+    pub key: Entity,
+    /// Whether the key is an album that is not a result itself and only
+    /// contains results. Does not depend on the enclosing groups.
+    pub indirect: bool,
+    /// The number of distinct matching performances in this group. For an
+    /// album, "contains `matches` of `performances`".
+    pub matches: u32,
+    /// Empty for an album that is a result although none of its performances
+    /// is.
+    #[cfg_attr(feature = "openapi", schema(no_recursion))]
+    pub nodes: Vec<Node>,
+}
+
+#[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize)]
+#[cfg_attr(feature = "openapi", derive(utoipa::ToSchema))]
+pub struct ResultNode {
+    pub row: Row,
+    /// The albums that a performance matches some word by only because of
+    /// their titles; empty for a direct result.
+    pub via: Vec<AlbumRef>,
+}
+
+/// An album by id, with its title.
+#[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize)]
+#[cfg_attr(feature = "openapi", derive(utoipa::ToSchema))]
+pub struct AlbumRef {
+    pub id: String,
+    pub title: String,
+}
+
 /// Summary of one result, tagged with its entity kind (`"type"`).
 #[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize)]
 #[cfg_attr(feature = "openapi", derive(utoipa::ToSchema))]
@@ -190,7 +300,6 @@ pub struct Credit {
 pub enum Row {
     Performance(PerformanceRow),
     Album(AlbumRow),
-    Work(WorkRow),
 }
 
 impl Row {
@@ -198,7 +307,6 @@ impl Row {
         match self {
             Row::Performance(p) => &p.id,
             Row::Album(a) => &a.id,
-            Row::Work(w) => &w.id,
         }
     }
 }
@@ -230,6 +338,8 @@ pub struct AlbumRow {
     pub artist: String,
     #[cfg_attr(feature = "openapi", schema(required = true))]
     pub year: Option<i32>,
+    /// How many performances the album contains.
+    pub performances: u32,
     /// Set when the album is owned only as part of a box set.
     #[cfg_attr(feature = "openapi", schema(required = true))]
     pub owned_via: Option<String>,
@@ -251,9 +361,7 @@ pub struct ArtistDetail {
     pub name: String,
 }
 
-/// A work: its display name. Any work in the collection's data, not
-/// only those that are result rows; the contents of a work (its expander)
-/// are not defined yet.
+/// A work: its display name. Any work in the collection's data.
 #[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize)]
 #[cfg_attr(feature = "openapi", derive(utoipa::ToSchema))]
 pub struct WorkDetail {

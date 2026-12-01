@@ -9,7 +9,7 @@ use std::sync::OnceLock;
 use harness::workspace_root;
 use kapellmeister::query::Engine;
 use kapellmeister_api::client::{Client, Error};
-use kapellmeister_api::{Pill, Query, ResultType, Row};
+use kapellmeister_api::{GroupKey, Pill, Query, Row};
 
 const RACHMANINOV: &str = "44b16e44-da77-4580-b851-0d765904573e";
 const RACH_PC3: &str = "21b5596b-5b70-320c-bf3f-c7285f770783";
@@ -30,8 +30,8 @@ fn engine() -> Engine {
     Engine::open(&setup().0).unwrap()
 }
 
-fn query(types: &[ResultType], pills: Vec<Pill>) -> Query {
-    Query { result_types: types.to_vec(), pills, text: None }
+fn query(pills: Vec<Pill>) -> Query {
+    Query { pills, ..Query::default() }
 }
 
 #[test]
@@ -39,8 +39,8 @@ fn http_answers_exactly_what_the_engine_answers() {
     let (c, e) = (client(), engine());
     let queries = [
         Query::default(),
-        query(&[ResultType::Performance], vec![Pill::Artist(RACHMANINOV.into())]),
-        query(&[ResultType::Album], vec![Pill::Artist(BEATLES.into())]),
+        query(vec![Pill::Artist(RACHMANINOV.into())]),
+        query(vec![Pill::Artist(BEATLES.into())]),
         Query { text: Some("abbey".into()), ..Query::default() },
     ];
     for q in &queries {
@@ -50,13 +50,13 @@ fn http_answers_exactly_what_the_engine_answers() {
             assert_eq!(c.suggest(q).unwrap(), e.suggest(q).unwrap(), "suggest {text} for {q:?}");
         }
     }
-    for row in e.results(&Query::default()).unwrap() {
+    for row in e.results(&Query::default()).unwrap().rows() {
         match row {
             Row::Performance(p) => assert_eq!(c.performance(&p.id).unwrap(), e.performance(&p.id).unwrap().unwrap()),
             Row::Album(a) => assert_eq!(c.album(&a.id).unwrap(), e.album(&a.id).unwrap().unwrap()),
-            Row::Work(w) => assert_eq!(c.work(&w.id).unwrap(), e.work(&w.id).unwrap().unwrap()),
         }
     }
+    assert_eq!(c.work(RACH_PC3).unwrap(), e.work(RACH_PC3).unwrap().unwrap());
     let a = c.artist(RACHMANINOV).unwrap();
     assert_eq!(a, e.artist(RACHMANINOV).unwrap().unwrap());
     assert!(a.name.contains("Rachmanin"), "{a:?}");
@@ -65,11 +65,10 @@ fn http_answers_exactly_what_the_engine_answers() {
 #[test]
 fn entity_summary_equals_its_result_row() {
     let (c, e) = (client(), engine());
-    for row in e.results(&Query::default()).unwrap() {
-        match &row {
+    for row in e.results(&Query::default()).unwrap().rows() {
+        match row {
             Row::Performance(p) => assert_eq!(&c.performance(&p.id).unwrap().summary, p),
             Row::Album(a) => assert_eq!(&c.album(&a.id).unwrap().summary, a),
-            Row::Work(_) => {}
         }
     }
 }
@@ -77,10 +76,8 @@ fn entity_summary_equals_its_result_row() {
 #[test]
 fn unknown_entity_is_404_and_kinds_do_not_mix() {
     let c = client();
-    let album_id = match c.results(&query(&[ResultType::Album], vec![])).unwrap().into_iter().next() {
-        Some(Row::Album(a)) => a.id,
-        other => panic!("expected an album row, got {other:?}"),
-    };
+    let results = c.results(&Query::default()).unwrap();
+    let album_id = results.rows().into_iter().find(|r| matches!(r, Row::Album(_))).expect("an album row").id().to_string();
     for result in [c.performance("no-such-id").map(|_| ()), c.performance(&album_id).map(|_| ())] {
         match result {
             Err(Error::Api { status: 404, message }) => assert!(message.contains("performance"), "{message}"),
@@ -98,6 +95,12 @@ fn malformed_request_is_a_client_error_with_a_message() {
     assert!((400..500).contains(&resp.0), "status {}", resp.0);
     let body: serde_json::Value = serde_json::from_str(&resp.1).expect("JSON error body");
     assert!(body["error"].as_str().is_some_and(|m| !m.is_empty()), "{body}");
+}
+
+#[test]
+fn unsupported_grouping_is_rejected_not_ignored() {
+    let q = Query { grouping: vec![GroupKey::Album], ..Query::default() };
+    assert!(matches!(client().results(&q), Err(Error::Api { status: 400, .. })));
 }
 
 #[test]

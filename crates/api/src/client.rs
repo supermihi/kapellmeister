@@ -5,7 +5,7 @@ use std::fmt;
 use serde::Serialize;
 use serde::de::DeserializeOwned;
 
-use crate::{AlbumDetail, ArtistDetail, ErrorBody, PerformanceDetail, Pill, WorkDetail, Query, Row, Suggestion};
+use crate::{AlbumDetail, ArtistDetail, ErrorBody, PerformanceDetail, Pill, WorkDetail, Query, Results, Suggestion};
 
 #[derive(Debug)]
 pub enum Error {
@@ -51,7 +51,7 @@ impl Client {
         self.post("suggest", query)
     }
 
-    pub fn results(&self, query: &Query) -> Result<Vec<Row>> {
+    pub fn results(&self, query: &Query) -> Result<Results> {
         self.post("results", query)
     }
 
@@ -76,6 +76,7 @@ impl Client {
         let name = match pill {
             Pill::Artist(id) => self.artist(id).map(|a| a.name),
             Pill::Work(id) => self.work(id).map(|w| w.name),
+            Pill::Album(id) => self.album(id).map(|a| a.summary.title),
         };
         match name {
             Ok(name) => Ok(Some(name)),

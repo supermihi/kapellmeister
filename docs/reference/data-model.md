@@ -58,12 +58,6 @@ A performance has the union of its recordings' credits, plus composers and lyric
 
 Clients decide whom to show (D30). An artist credited on a performance who only wrote the work, without a performing relationship, does not count as a performer.
 
-## The `about` bridge
+## The `path` bridge
 
-`about(result, pill)` materializes rule 2 of the [search model](search.md) (D15):
-
-- **performance:** every artist it credits, side performers included; every ancestor-or-self of its root work.
-- **album:** its artist credit, plus the artists credited on *every* performance on it; the works that are ancestor-or-self of every performance's root (none if one has no work).
-- **work** (roots of owned performances): its composers and lyricists; its ancestors-or-self.
-
-Albums do not pass credits down to their performances.
+`path(result, term)` materializes the qualifying paths of the [search model](search.md) (D15). Albums do not pass credits down to their performances. An album's derived credits (artists credited on *every* performance on it) exist only here, not in the credit table.

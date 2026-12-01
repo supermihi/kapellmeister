@@ -32,7 +32,7 @@ and `b3203db0-659b-47ca-a463-d4101029f1eb`, two albums I own that contains the s
 
 ## Walkthrough
 
-1. Select *performance* as *result type*, type `rachma` into the *search field*.
+1. Type `rachma` into the *search field*.
 2. Pick *Sergei Rachmaninow — artist* from the *suggestion list*. A *pill* appears, the text is cleared, the *result list* shows all his performances.
 3. Type `concerto` and pick No. 3. The list shows one *performance row* each for Argerich and Gilels.
 4. Open the *row expander* on the Argerich row, trigger the *play action*.

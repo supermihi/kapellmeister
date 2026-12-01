@@ -47,16 +47,16 @@ cargo tui --server http://127.0.0.1:7878   # or against a running `km serve`
 cargo tui --pill artist:44b16e44-da77-4580-b851-0d765904573e   # start with pills (repeatable)
 ```
 
-Type to get suggestions. ↑/↓ moves through them and Enter turns one into a pill. Tab moves into the results, →/← expands and collapses a row, and Esc goes back to the search field. Ctrl-T switches the result type and Ctrl-Q quits. For example: Ctrl-T to `performance`, type `rachma`, Enter, `concerto`, ↓ to No. 3, Enter.
+Type to get suggestions. ↑/↓ moves through them and Enter turns one into a pill. Tab moves into the results, →/← expands and collapses a row, and Esc goes back to the search field. Ctrl-Q quits. For example: type `rachma`, Enter, `concerto`, ↓ to No. 3, Enter.
 
 **CLI** (`km`):
 
 ```sh
 cargo km repl                                  # interactive: type `rachma`, `1`, `concerto`, `1`, `e 2`; `help`
-cargo km suggest --type performance rachma     # suggestions for typed text
-cargo km results --type album --pill artist:b10bbbfc-cf9e-42e0-be17-e2c3e1d2600d
+cargo km suggest rachma                        # suggestions for typed text
+cargo km results --pill artist:b10bbbfc-cf9e-42e0-be17-e2c3e1d2600d
 cargo km performance <id>                      # an entity's contents; also album, artist, work
-cargo km --json results --type work            # JSON output
+cargo km --json results --text concerto        # JSON output
 cargo km serve                                 # HTTP API on 127.0.0.1:7878
 cargo km openapi                               # its OpenAPI spec
 cargo km --help

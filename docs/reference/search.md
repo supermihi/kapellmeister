@@ -4,16 +4,24 @@ How search behaves, in terms a user would understand. Stories must be consistent
 
 ## Search model
 
-1. **Pills and free-text words combine with AND.** Every result must match all pills and all free-text words.
-2. **A result matches only if it is *entirely* about each pill.** An album appears for "The Beatles" because it is a Beatles album, not because it contains a Beatles track. A various-artists compilation with one Beatles track does not appear.
-3. **"Entirely about" is decided by Kapellmeister's own credits, which are broader than MusicBrainz's.** A Chopin recital credits Chopin, even if MusicBrainz's album credit does not. A performance credits everyone who takes part in it, e.g. the soprano in Beethoven's 9th, even though she sings only in the last movement. How credits are derived: [data model](data-model.md).
-4. **The result type decides which kind of entity is listed** (performance, album, …). The same matching rule applies to each.
-5. **Partial matches are not results.** An album that merely *contains* matching performances does not match; search performances instead, whose rows name the albums.
-6. **Suggestions never lead to an empty result.** The suggestion list offers only entities consistent with the current pills and free-text words.
-7. **Recordings and products are never pills.** Recordings are only results; a box set is selected as its compilation album.
-8. **A free-text word is a pill for *any* matching entity.** A result matches the word if it is entirely about (rule 2) some entity with a name containing a word that starts with it, or if the result's own name does. Names are all names of the entity (see *Names*), not just the displayed one. Names of an entity's parts do not count (a concerto performance does not match `finale`), nor do titles of the albums a performance is owned on. A word of digits only must match a whole word (`3` matches "No. 3", not "Op. 30").
+The collection is a graph of entities and relations. A *term* is a pill or a free-text word. A pill stands for one entity (an artist, work or album), a word for all entities with a matching name (see *Names*; D29), including performances, which are no pills (D42).
 
-Why: D15 (entirely about), D29 and D31 (free text).
+A performance or album *matches* a term if a *qualifying path* leads to it from (one of) the term's entities. It is a result if it matches every term (D15).
+
+| Term entity | to a performance | to an album |
+|---|---|---|
+| artist | credited on it; composer or lyricist of its work or of a work its recordings perform | credited on it, by MB's album credit or derived (credited on all its performances) |
+| work | is its root work or an ancestor of it | – |
+| album | contains it | is it |
+| performance | is it | – |
+
+- These are the only paths. In particular not *artist → album → performance* (an album credit holds for some performance on it, not for each), not *performance → album* (a compilation is not a result because of one track), and not *movement → performance* (`concerto finale` finds nothing).
+- The edges are the projected ones: band members folded, composers inherited down `parts` ([data model](data-model.md)).
+- Only performances and albums are results.
+- Each term is tested independently of other terms and results, so adding one never adds a result.
+- Suggestions offer an entity iff picking it leaves a result.
+
+A performance *borrows* if for some word all qualifying paths come from an album (its title). An album pill does not make it borrow. Borrowing performances are *indirect* results: they are listed last and can be hidden (D41).
 
 ## Names
 
@@ -21,7 +29,7 @@ An artist or work has one global *display name*: its primary alias for the first
 
 *Searchable names* are the MB name, the aliases in the configured languages and all credited-as names, from relationships and artist credits. Locale-less aliases and sort names are not included (D9). All of an entity's searchable names are equivalent.
 
-A result's *own names* (rule 8): an album's release-group title and the titles of its owned releases; the recording name of a performance without a work. A performance of a work is named only by what it is about.
+Albums are named by their release-group title and the titles of their owned releases, performances without a work by their recording. A performance of a work has no name of its own.
 
 ## Matching
 
@@ -32,6 +40,6 @@ A result's *own names* (rule 8): an album's release-group title and the titles o
 
 ## Suggestions
 
-Suggestions complete the *trailing* words of the text: for k from all words down to one, the entities with a name that matches the last k words together and that co-occur with a result of the query without those words. An entity is listed once, for its largest k. Words under a cursor elsewhere are not completed.
+Suggestions complete the *trailing* words of the text: for k from all words down to one, the artists, works and albums with a name that matches the last k words together and that co-occur with a result of the query without those words. An entity is listed once, for its largest k. Words under a cursor elsewhere are not completed.
 
 Within one k, artists that match only as side performers rank below the rest; then by number of results, then by name (D32).

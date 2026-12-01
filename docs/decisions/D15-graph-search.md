@@ -7,7 +7,7 @@ summary: A result has a qualifying path from every term; the paths are a fixed l
 
 **Context:** Artists, works, albums and performances are related in many ways. Which of these relations make something a result for a search term? Following none but direct ones finds too little, following all of them connects nearly everything.
 
-**Choice:** The collection is a graph. A performance or album is a result iff a qualifying path leads to it from every term. Paths: [specification](../search-model-v2.md). Album credits are MB's plus those shared by all performances (tolerance: D35). Paths are materialized in a bridge table, which answers results and suggestions alike.
+**Choice:** The collection is a graph. A performance or album is a result iff a qualifying path leads to it from every term. Paths: [search model](../reference/search.md). Album credits are MB's plus those shared by all performances (tolerance: D35). Paths are materialized in a bridge table, which answers results and suggestions alike.
 
 **Rejected:**
 - *A result matches a term only if all of it does, with only artists and works as terms:* excludes searching within an album (BOX-RESTRICT).

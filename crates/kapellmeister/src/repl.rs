@@ -1,10 +1,10 @@
 //! `km repl`: an interactive session over the HTTP API (D27). The session holds
-//! the selection state (result types, pills, the search field's text) and
+//! the selection state (pills, the search field's text) and
 //! the last suggestion and result lists, so walkthroughs need no copy-pasted
 //! MBIDs: `rachma` → `1` (pick) → `concerto` → `1` → `expand 2`.
 //!
 //! A typed line is the search field's whole text: its words are free-text
-//! words (search model rule 8), so it prints the result count and the
+//! words (D29), so it prints the result count and the
 //! suggestions completing its trailing words. Picking one replaces the words
 //! it matched; the other words stay free text (`rach 3 arge` → pick Argerich
 //! → text `rach 3`).
@@ -16,18 +16,17 @@ use rustyline::DefaultEditor;
 use rustyline::error::ReadlineError;
 
 use kapellmeister_api::client::Client;
-use kapellmeister_api::{Pill, Query, ResultType, Row, Suggestion, names, without_pills};
+use kapellmeister_api::{Pill, Query, Row, Suggestion, names, without_pills};
 
 /// Result rows listed by default.
 const MAX_ROWS: usize = 20;
 
-const HELP: [(&str, &str); 11] = [
+const HELP: [(&str, &str); 10] = [
     ("[s | suggest] <text>", "set the free text, show suggestions (the default command; `s 30` for a number)"),
     ("<n>", "act on item n of the last list: pick a suggestion / expand a row"),
     ("pick <n>", "turn suggestion n into a pill (shows results)"),
     ("x [<n>]", "remove pill n (default: the last one)"),
     ("clear", "remove all pills and the free text"),
-    ("type <t>…", "result types: perf, album, work, all (prefixes are fine)"),
     ("text [<text>]", "set / clear the free text, show results"),
     ("r | <enter>", "show results (`r all`: without the 20-row cap)"),
     ("e <n> | expand <n>", "expand result row n"),
@@ -69,10 +68,10 @@ pub fn run(client: Client, initial: Query) -> Result<()> {
 
 struct Session {
     client: Client,
-    types: Vec<ResultType>,
     pills: Vec<(Pill, String)>,
     /// The search field's text.
     text: Option<String>,
+    hide_indirect: bool,
     suggestions: Vec<Suggestion>,
     rows: Vec<Row>,
     c: Colors,
@@ -87,9 +86,9 @@ impl Session {
         }
         Ok(Self {
             client,
-            types: q.result_types,
             pills,
             text: q.text,
+            hide_indirect: q.hide_indirect,
             suggestions: vec![],
             rows: vec![],
             c: Colors::detect(),
@@ -98,9 +97,10 @@ impl Session {
 
     fn query(&self) -> Query {
         Query {
-            result_types: self.types.clone(),
             pills: self.pills.iter().map(|(p, _)| p.clone()).collect(),
             text: self.text.clone(),
+            hide_indirect: self.hide_indirect,
+            ..Query::default()
         }
     }
 
@@ -133,10 +133,6 @@ impl Session {
                 self.text = None;
                 self.show_results()?;
             }
-            ("type" | "t", None) if !rest.is_empty() => {
-                self.types = parse_types(rest)?;
-                self.show_results()?;
-            }
             ("text" | "term", _) => {
                 self.text = (!rest.is_empty()).then(|| rest.to_string());
                 self.show_results()?;
@@ -147,29 +143,24 @@ impl Session {
     }
 
     fn status(&self) {
-        let types = if self.types.is_empty() {
-            "all".to_string()
-        } else {
-            self.types.iter().map(|t| type_name(*t)).collect::<Vec<_>>().join(", ")
-        };
-        let mut line = format!("{} {}", self.c.dim("type:"), self.c.bold(&types));
+        let mut line = String::new();
         if !self.pills.is_empty() {
-            line.push_str(&format!("  {}", self.c.dim("pills:")));
+            line.push_str(&self.c.dim("pills:"));
             for (i, (p, name)) in self.pills.iter().enumerate() {
                 line.push_str(&format!(" {}", self.c.pill(&format!("{} {} ×{}", kind(p), name, i + 1))));
             }
         }
         if let Some(t) = &self.text {
-            line.push_str(&format!("  {} {}", self.c.dim("text:"), self.c.bold(&format!("\"{t}\""))));
+            line.push_str(&format!("{}{} {}", if line.is_empty() { "" } else { "  " }, self.c.dim("text:"), self.c.bold(&format!("\"{t}\""))));
         }
-        println!("{line}");
+        println!("{}", if line.is_empty() { self.c.dim("everything") } else { line });
     }
 
     /// Sets the text; prints the state, the result count and the suggestions.
     fn suggest(&mut self, text: &str) -> Result<()> {
         self.text = Some(text.to_string());
         self.status();
-        self.rows = self.client.results(&self.query())?;
+        self.rows = self.client.results(&self.query())?.rows().into_iter().cloned().collect();
         let n = self.rows.len();
         println!("{}", self.c.dim(&format!("  {n} result{} (enter lists them)", if n == 1 { "" } else { "s" })));
         self.suggestions = self.client.suggest(&self.query())?;
@@ -177,16 +168,16 @@ impl Session {
             println!("{}", self.c.dim("  (no suggestions)"));
         }
         for (i, s) in self.suggestions.iter().enumerate() {
-            let k = kind(&s.pill);
+            let k = kind(&s.entity.pill());
             let k = if k == "artist" { self.c.cyan(k) } else { self.c.yellow(k) };
-            let by = names(&without_pills(&s.composers, &self.query().pills), ", ");
+            let by = s.entity.by(&self.query().pills);
             let by = if by.is_empty() { by } else { self.c.dim(&format!(" ({by})")) };
             let rest = if s.remaining_text.is_empty() {
                 String::new()
             } else {
                 self.c.dim(&format!("  + \"{}\"", s.remaining_text))
             };
-            println!("{} {}{by}  {k}{rest}", self.c.dim(&format!("{:>3}.", i + 1)), s.name);
+            println!("{} {}{by}  {k}{rest}", self.c.dim(&format!("{:>3}.", i + 1)), s.entity.name());
         }
         if !self.suggestions.is_empty() {
             let n = self.suggestions.len();
@@ -202,7 +193,7 @@ impl Session {
             .get(n.wrapping_sub(1))
             .ok_or_else(|| anyhow::anyhow!("no suggestion {n} (search a number with `s {n}`)"))?
             .clone();
-        self.pills.push((s.pill, s.name));
+        self.pills.push((s.entity.pill(), s.entity.name().to_string()));
         self.text = Some(s.remaining_text).filter(|t| !t.is_empty());
         self.suggestions.clear();
         self.show_results()
@@ -227,7 +218,7 @@ impl Session {
         self.status();
         // The result list is now the last list: bare numbers refer to it.
         self.suggestions.clear();
-        self.rows = self.client.results(&self.query())?;
+        self.rows = self.client.results(&self.query())?.rows().into_iter().cloned().collect();
         let c = &self.c;
         let pills = self.query().pills;
         if self.rows.is_empty() {
@@ -265,14 +256,6 @@ impl Session {
                         s.push_str(&format!(" — {}", c.green(&format!("via {v}"))));
                     }
                     s
-                }
-                Row::Work(w) => {
-                    let composers = without_pills(&w.composers, &pills);
-                    if composers.is_empty() {
-                        c.bold(&w.title)
-                    } else {
-                        format!("{} — {}", c.bold(&w.title), names(&composers, ", "))
-                    }
                 }
             };
             println!("{n} {} {line}", c.magenta(row_kind(r)));
@@ -319,7 +302,6 @@ impl Session {
                     println!("    {}{}  {}", self.c.dim(&pos), t.title, self.c.dim(&dur(t.length_ms)));
                 }
             }
-            Row::Work(_) => anyhow::bail!("expanding a work row is not implemented yet"),
         }
         Ok(())
     }
@@ -330,35 +312,11 @@ fn range(n: usize) -> String {
     if n == 1 { "1".into() } else { format!("1–{n}") }
 }
 
-fn parse_types(s: &str) -> Result<Vec<ResultType>> {
-    let mut out = vec![];
-    for w in s.split([' ', ',']).filter(|w| !w.is_empty()) {
-        let t = match w {
-            _ if "all".starts_with(w) => return Ok(vec![]),
-            _ if "performance".starts_with(w) => ResultType::Performance,
-            _ if "album".starts_with(w) && w.len() >= 2 => ResultType::Album,
-            _ if "work".starts_with(w) => ResultType::Work,
-            _ => anyhow::bail!("unknown result type `{w}` (perf, album, work, all)"),
-        };
-        if !out.contains(&t) {
-            out.push(t);
-        }
-    }
-    Ok(out)
-}
-
-fn type_name(t: ResultType) -> &'static str {
-    match t {
-        ResultType::Performance => "performance",
-        ResultType::Album => "album",
-        ResultType::Work => "work",
-    }
-}
-
 fn kind(p: &Pill) -> &'static str {
     match p {
         Pill::Artist(_) => "artist",
         Pill::Work(_) => "work",
+        Pill::Album(_) => "album",
     }
 }
 
@@ -366,7 +324,6 @@ fn row_kind(r: &Row) -> &'static str {
     match r {
         Row::Performance(_) => "perf ",
         Row::Album(_) => "album",
-        Row::Work(_) => "work ",
     }
 }
 
@@ -374,7 +331,6 @@ fn row_title(r: &Row) -> String {
     match r {
         Row::Performance(p) => format!("{} — {}", p.title(&[]), names(&p.performers(), " / ")),
         Row::Album(a) => format!("{} — {}", a.title, a.artist),
-        Row::Work(w) => format!("{} — {}", w.title, names(&w.composers.iter().collect::<Vec<_>>(), ", ")),
     }
 }
 

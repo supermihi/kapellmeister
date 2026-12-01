@@ -2,7 +2,7 @@
   "openapi": "3.1.0",
   "info": {
     "title": "Kapellmeister API",
-    "description": "The query API of Kapellmeister, the music organizer for classical nerds.\n\nStateless: every request carries the whole selection state (result types, pills, free text) and gets complete results; there are no sessions and no pagination. Queries are `POST`ed with a JSON body because pills nest; entities are `GET` by kind and MBID-derived id, and their contents do not depend on the query.\n\nErrors carry an `ErrorBody`. This document is served at `GET /api/openapi.json`.",
+    "description": "The query API of Kapellmeister, the music organizer for classical nerds.\n\nStateless: every request carries the whole selection state (pills, free text, grouping) and gets complete results; there are no sessions and no pagination. Queries are `POST`ed with a JSON body because pills nest; entities are `GET` by kind and MBID-derived id, and their contents do not depend on the query.\n\nErrors carry an `ErrorBody`. This document is served at `GET /api/openapi.json`.",
     "license": {
       "name": ""
     },
@@ -158,8 +158,8 @@
     },
     "/api/results": {
       "post": {
-        "summary": "The result rows of a query.",
-        "description": "The performances, albums and works entirely about every pill\n(search-model rule 2) and matching every word of its text (rule 8), of\nthe query's result types.",
+        "summary": "The results of a query.",
+        "description": "The performances and albums that match every pill and every word of the\ntext. A pill or word matches\n- by an artist: the performances and albums crediting them, including as\n  composer or lyricist of what is performed (an album credits whom its own\n  credit names and whoever is credited on all its performances);\n- by a work: the performances of it or of works that are part of it;\n- by an album: the album, and the performances it contains;\n- by a performance (words only): the performance.\n\nDirect results come before indirect ones.\n\nA non-empty `grouping` is not supported by this version and answered with\nstatus 400.",
         "operationId": "results",
         "requestBody": {
           "content": {
@@ -173,14 +173,11 @@
         },
         "responses": {
           "200": {
-            "description": "Result rows",
+            "description": "Results",
             "content": {
               "application/json": {
                 "schema": {
-                  "type": "array",
-                  "items": {
-                    "$ref": "#/components/schemas/Row"
-                  }
+                  "$ref": "#/components/schemas/Results"
                 }
               }
             }
@@ -211,7 +208,7 @@
     "/api/suggest": {
       "post": {
         "summary": "Suggestions completing the trailing words of the query's text.",
-        "description": "The pill entities with a name matching the last word, or the last few\nwords together (every word starts a word of one name, case- and\ndiacritic-insensitive), that co-occur with a result of the query with\nthose words removed (search-model rule 6): picking one never empties the\nresult list. Pills already in the query are not suggested.",
+        "description": "The pill entities with a name matching the last word, or the last few\nwords together (every word starts a word of one name, case- and\ndiacritic-insensitive), that co-occur with a result of the query with\nthose words removed: picking one never empties the\nresult list. They are artists, works and albums. Pills already in the query are not suggested.",
         "operationId": "suggest",
         "requestBody": {
           "content": {
@@ -331,6 +328,22 @@
           }
         }
       },
+      "AlbumRef": {
+        "type": "object",
+        "description": "An album by id, with its title.",
+        "required": [
+          "id",
+          "title"
+        ],
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "title": {
+            "type": "string"
+          }
+        }
+      },
       "AlbumRow": {
         "type": "object",
         "required": [
@@ -338,6 +351,7 @@
           "title",
           "artist",
           "year",
+          "performances",
           "owned_via"
         ],
         "properties": {
@@ -353,6 +367,12 @@
               "null"
             ],
             "description": "Set when the album is owned only as part of a box set."
+          },
+          "performances": {
+            "type": "integer",
+            "format": "int32",
+            "description": "How many performances the album contains.",
+            "minimum": 0
           },
           "title": {
             "type": "string"
@@ -414,6 +434,74 @@
           }
         }
       },
+      "Entity": {
+        "oneOf": [
+          {
+            "allOf": [
+              {
+                "$ref": "#/components/schemas/ArtistRef"
+              },
+              {
+                "type": "object",
+                "required": [
+                  "type"
+                ],
+                "properties": {
+                  "type": {
+                    "type": "string",
+                    "enum": [
+                      "artist"
+                    ]
+                  }
+                }
+              }
+            ]
+          },
+          {
+            "allOf": [
+              {
+                "$ref": "#/components/schemas/WorkRow"
+              },
+              {
+                "type": "object",
+                "required": [
+                  "type"
+                ],
+                "properties": {
+                  "type": {
+                    "type": "string",
+                    "enum": [
+                      "work"
+                    ]
+                  }
+                }
+              }
+            ]
+          },
+          {
+            "allOf": [
+              {
+                "$ref": "#/components/schemas/AlbumRow"
+              },
+              {
+                "type": "object",
+                "required": [
+                  "type"
+                ],
+                "properties": {
+                  "type": {
+                    "type": "string",
+                    "enum": [
+                      "album"
+                    ]
+                  }
+                }
+              }
+            ]
+          }
+        ],
+        "description": "Summary of an entity that can be a pill or a group's key, tagged with its\nkind (`\"type\"`)."
+      },
       "ErrorBody": {
         "type": "object",
         "required": [
@@ -424,6 +512,96 @@
             "type": "string"
           }
         }
+      },
+      "Group": {
+        "type": "object",
+        "description": "The results with a common key. Groups may overlap: a result is in every\ngroup it belongs to.",
+        "required": [
+          "key",
+          "indirect",
+          "matches",
+          "nodes"
+        ],
+        "properties": {
+          "indirect": {
+            "type": "boolean",
+            "description": "Whether the key is an album that is not a result itself and only\ncontains results. Does not depend on the enclosing groups."
+          },
+          "key": {
+            "$ref": "#/components/schemas/Entity",
+            "description": "An album that is a result itself is not repeated among the nodes."
+          },
+          "matches": {
+            "type": "integer",
+            "format": "int32",
+            "description": "The number of distinct matching performances in this group. For an\nalbum, \"contains `matches` of `performances`\".",
+            "minimum": 0
+          },
+          "nodes": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/Node"
+            },
+            "description": "Empty for an album that is a result although none of its performances\nis."
+          }
+        }
+      },
+      "GroupKey": {
+        "type": "string",
+        "description": "What results can be grouped by.",
+        "enum": [
+          "album",
+          "work",
+          "composer",
+          "performer"
+        ]
+      },
+      "Node": {
+        "oneOf": [
+          {
+            "allOf": [
+              {
+                "$ref": "#/components/schemas/Group"
+              },
+              {
+                "type": "object",
+                "required": [
+                  "type"
+                ],
+                "properties": {
+                  "type": {
+                    "type": "string",
+                    "enum": [
+                      "group"
+                    ]
+                  }
+                }
+              }
+            ]
+          },
+          {
+            "allOf": [
+              {
+                "$ref": "#/components/schemas/ResultNode"
+              },
+              {
+                "type": "object",
+                "required": [
+                  "type"
+                ],
+                "properties": {
+                  "type": {
+                    "type": "string",
+                    "enum": [
+                      "result"
+                    ]
+                  }
+                }
+              }
+            ]
+          }
+        ],
+        "description": "A group or a result, tagged (`\"type\"`). Results without a key are at the\nend of their level."
       },
       "OwnedCopy": {
         "type": "object",
@@ -574,14 +752,45 @@
                 ]
               }
             }
+          },
+          {
+            "type": "object",
+            "required": [
+              "id",
+              "kind"
+            ],
+            "properties": {
+              "id": {
+                "type": "string"
+              },
+              "kind": {
+                "type": "string",
+                "enum": [
+                  "album"
+                ]
+              }
+            }
           }
         ],
-        "description": "A constraint in the selection state: an artist or work, by MBID."
+        "description": "A constraint in the selection state: an artist, work or album, by MBID."
       },
       "Query": {
         "type": "object",
         "description": "The selection state: everything a request needs. All fields are optional\nin JSON, so `{}` is the empty query.",
         "properties": {
+          "grouping": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/GroupKey"
+            },
+            "description": "The keys to group results by, outermost first, each at most once;\nempty for an ungrouped list. No effect on suggestions.",
+            "default": []
+          },
+          "hide_indirect": {
+            "type": "boolean",
+            "description": "Leave out indirect results: performances that match a word only by the\ntitle of an album, and albums that only contain matches. Never loses a\ndirect result. No effect on suggestions.",
+            "default": false
+          },
           "pills": {
             "type": "array",
             "items": {
@@ -589,31 +798,56 @@
             },
             "default": []
           },
-          "result_types": {
-            "type": "array",
-            "items": {
-              "$ref": "#/components/schemas/ResultType"
-            },
-            "description": "Empty means all result types.",
-            "default": []
-          },
           "text": {
             "type": [
               "string",
               "null"
             ],
-            "description": "The search field's text: words not turned into pills. Every word\n(run of letters and digits) acts as a pill for any entity with a name\ncontaining a word that starts with it, or matches the result's own\nname. A word of digits only must match a\nwhole word. Suggestions complete its trailing words.",
+            "description": "The search field's text: words not turned into pills. Every word\n(run of letters and digits) acts as a pill for any entity (artist,\nwork, album or performance) with a name containing a word that starts\nwith it. A word of digits only must match a whole word. Suggestions\ncomplete its trailing words.",
             "default": null
           }
         }
       },
-      "ResultType": {
-        "type": "string",
-        "enum": [
-          "performance",
-          "album",
-          "work"
-        ]
+      "ResultNode": {
+        "type": "object",
+        "required": [
+          "row",
+          "via"
+        ],
+        "properties": {
+          "row": {
+            "$ref": "#/components/schemas/Row"
+          },
+          "via": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/AlbumRef"
+            },
+            "description": "The albums that a performance matches some word by only because of\ntheir titles; empty for a direct result."
+          }
+        }
+      },
+      "Results": {
+        "type": "object",
+        "description": "The results of a query: a list of groups and results in display order.",
+        "required": [
+          "nodes",
+          "hidden"
+        ],
+        "properties": {
+          "hidden": {
+            "type": "integer",
+            "format": "int32",
+            "description": "How many distinct indirect performances and albums `hide_indirect`\nleft out.",
+            "minimum": 0
+          },
+          "nodes": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/Node"
+            }
+          }
+        }
       },
       "Role": {
         "type": "string",
@@ -672,27 +906,6 @@
                 }
               }
             ]
-          },
-          {
-            "allOf": [
-              {
-                "$ref": "#/components/schemas/WorkRow"
-              },
-              {
-                "type": "object",
-                "required": [
-                  "type"
-                ],
-                "properties": {
-                  "type": {
-                    "type": "string",
-                    "enum": [
-                      "work"
-                    ]
-                  }
-                }
-              }
-            ]
           }
         ],
         "description": "Summary of one result, tagged with its entity kind (`\"type\"`)."
@@ -700,24 +913,13 @@
       "Suggestion": {
         "type": "object",
         "required": [
-          "pill",
-          "name",
-          "composers",
+          "entity",
           "remaining_text"
         ],
         "properties": {
-          "composers": {
-            "type": "array",
-            "items": {
-              "$ref": "#/components/schemas/ArtistRef"
-            },
-            "description": "The work's composers, for telling works apart; empty for artists."
-          },
-          "name": {
-            "type": "string"
-          },
-          "pill": {
-            "$ref": "#/components/schemas/Pill"
+          "entity": {
+            "$ref": "#/components/schemas/Entity",
+            "description": "The entity that picking the suggestion makes a pill."
           },
           "remaining_text": {
             "type": "string",
@@ -768,7 +970,7 @@
       },
       "WorkDetail": {
         "type": "object",
-        "description": "A work: its display name. Any work in the collection's data, not\nonly those that are result rows; the contents of a work (its expander)\nare not defined yet.",
+        "description": "A work: its display name. Any work in the collection's data.",
         "required": [
           "id",
           "name"

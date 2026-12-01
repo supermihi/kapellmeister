@@ -9,7 +9,7 @@
 use std::sync::OnceLock;
 
 use kapellmeister_api::client::Client;
-use kapellmeister_api::{PerformanceRow, Pill, Query, ResultType, Role, Row, Suggestion};
+use kapellmeister_api::{Entity, Node, PerformanceRow, Pill, Query, Role, Row, Suggestion};
 
 const RACHMANINOV: &str = "44b16e44-da77-4580-b851-0d765904573e";
 const RACH_PC3: &str = "21b5596b-5b70-320c-bf3f-c7285f770783";
@@ -38,8 +38,8 @@ fn client() -> Client {
     Client::new(URL.get_or_init(|| harness::serve_mvp("mvp-test").1))
 }
 
-fn query(types: &[ResultType], pills: &[Pill]) -> Query {
-    Query { result_types: types.to_vec(), pills: pills.to_vec(), text: None }
+fn query(pills: &[Pill]) -> Query {
+    Query { pills: pills.to_vec(), ..Query::default() }
 }
 
 fn artist(id: &str) -> Pill {
@@ -60,12 +60,24 @@ fn suggestions(e: &Client, q: &Query, text: &str) -> Vec<Suggestion> {
 }
 
 fn suggested(e: &Client, q: &Query, text: &str) -> Vec<Pill> {
-    suggestions(e, q, text).into_iter().map(|s| s.pill).collect()
+    suggestions(e, q, text).into_iter().map(|s| s.entity.pill()).collect()
 }
 
-/// The ids of the result rows, in order.
-fn ids(rows: &[Row]) -> Vec<String> {
-    rows.iter().map(|r| r.id().to_string()).collect()
+/// The results of `q`: rows with whether they are direct, in order.
+fn results(q: &Query) -> Vec<(Row, bool)> {
+    let nodes = client().results(q).unwrap().nodes;
+    nodes
+        .into_iter()
+        .map(|n| match n {
+            Node::Result(r) => (r.row, r.via.is_empty()),
+            Node::Group(g) => panic!("ungrouped results have no groups: {g:?}"),
+        })
+        .collect()
+}
+
+/// The ids of all results of `q`, in order.
+fn ids(q: &Query) -> Vec<String> {
+    results(q).iter().map(|(r, _)| r.id().to_string()).collect()
 }
 
 fn sorted(mut v: Vec<String>) -> Vec<String> {
@@ -73,11 +85,24 @@ fn sorted(mut v: Vec<String>) -> Vec<String> {
     v
 }
 
-fn performances(rows: Vec<Row>) -> Vec<PerformanceRow> {
-    rows.into_iter()
-        .map(|r| match r {
-            Row::Performance(p) => p,
-            other => panic!("expected only performance rows, got {other:?}"),
+/// The performances among the direct or indirect results of `q`.
+fn performances(q: &Query, direct: bool) -> Vec<PerformanceRow> {
+    results(q)
+        .into_iter()
+        .filter_map(|(r, d)| match r {
+            Row::Performance(p) if d == direct => Some(p),
+            _ => None,
+        })
+        .collect()
+}
+
+/// The titles of the albums among the results of `q`.
+fn albums(q: &Query) -> Vec<String> {
+    results(q)
+        .into_iter()
+        .filter_map(|(r, _)| match r {
+            Row::Album(a) => Some(a.title),
+            Row::Performance(_) => None,
         })
         .collect()
 }
@@ -87,14 +112,14 @@ fn performances(rows: Vec<Row>) -> Vec<PerformanceRow> {
 #[test]
 fn wp_all_typing_rachma_suggests_rachmaninov() {
     let e = client();
-    let s = suggested(&e, &query(&[ResultType::Performance], &[]), "rachma");
+    let s = suggested(&e, &query(&[]), "rachma");
     assert!(s.contains(&artist(RACHMANINOV)), "suggestions: {s:?}");
 }
 
 #[test]
 fn wp_all_concerto_after_rachmaninov_pill_suggests_only_his_concertos() {
     let e = client();
-    let s = suggested(&e, &query(&[ResultType::Performance], &[artist(RACHMANINOV)]), "concerto");
+    let s = suggested(&e, &query(&[artist(RACHMANINOV)]), "concerto");
     assert!(s.contains(&work(RACH_PC3)), "suggestions: {s:?}");
     assert!(s.contains(&work(RACH_PC2)), "suggestions: {s:?}");
     assert!(!s.contains(&work(PROKOFIEV_PC3)), "Prokofiev must be excluded by the pill: {s:?}");
@@ -103,20 +128,14 @@ fn wp_all_concerto_after_rachmaninov_pill_suggests_only_his_concertos() {
 #[test]
 fn wp_all_work_suggestions_name_their_composer() {
     let e = client();
-    let s = suggestions(&e, &query(&[ResultType::Performance], &[]), "concerto");
-    let pc3 = s.iter().find(|s| s.pill == work(RACH_PC3)).expect("Rach 3 suggested");
-    assert!(pc3.composers.iter().any(|a| a.id == RACHMANINOV), "{pc3:?}");
-    let rach = suggestions(&e, &query(&[], &[]), "rachma");
-    assert!(rach.iter().filter(|s| matches!(s.pill, Pill::Artist(_))).all(|s| s.composers.is_empty()), "{rach:?}");
+    let s = suggestions(&e, &query(&[]), "concerto");
+    let pc3 = s.iter().find(|s| s.entity.pill() == work(RACH_PC3)).expect("Rach 3 suggested");
+    assert!(matches!(&pc3.entity, Entity::Work(w) if w.composers.iter().any(|a| a.id == RACHMANINOV)), "{pc3:?}");
 }
 
 #[test]
 fn wp_all_rach3_has_the_two_owned_performances() {
-    let e = client();
-    let rows = performances(
-        e.results(&query(&[ResultType::Performance], &[artist(RACHMANINOV), work(RACH_PC3)]))
-            .unwrap(),
-    );
+    let rows = performances(&query(&[artist(RACHMANINOV), work(RACH_PC3)]), true);
     assert_eq!(rows.len(), 2, "one row per performance: {rows:#?}");
 
     let find = |name: &str| {
@@ -140,10 +159,7 @@ fn wp_all_rach3_has_the_two_owned_performances() {
 #[test]
 fn wp_all_expanding_argerich_shows_three_movements_on_two_albums() {
     let e = client();
-    let rows = performances(
-        e.results(&query(&[ResultType::Performance], &[artist(RACHMANINOV), work(RACH_PC3)]))
-            .unwrap(),
-    );
+    let rows = performances(&query(&[artist(RACHMANINOV), work(RACH_PC3)]), true);
     let argerich = rows
         .iter()
         .find(|r| r.performers().iter().any(|p| p.name.contains("Argerich")))
@@ -164,15 +180,16 @@ fn wp_all_expanding_argerich_shows_three_movements_on_two_albums() {
 
 // --- WP-ALL-FREE ------------------------------------------------------------
 
+/// Rachmaninov performances that are direct results.
 fn rach_performances(text: Option<&str>, pills: &[Pill]) -> Vec<String> {
     let mut all = vec![artist(RACHMANINOV)];
     all.extend_from_slice(pills);
-    let q = Query { text: text.map(String::from), ..query(&[ResultType::Performance], &all) };
-    sorted(ids(&client().results(&q).unwrap()))
+    let q = Query { text: text.map(String::from), ..query(&all) };
+    sorted(performances(&q, true).into_iter().map(|p| p.id).collect())
 }
 
 #[test]
-fn wp_all_free_concerto_finds_his_concertos_not_by_album_title() {
+fn wp_all_free_concerto_finds_his_concertos_album_titles_only_indirectly() {
     let concerto = rach_performances(Some("concerto"), &[]);
     let pc2_pc3 = sorted([rach_performances(None, &[work(RACH_PC2)]), rach_performances(None, &[work(RACH_PC3)])].concat());
     assert!(!pc2_pc3.is_empty());
@@ -182,7 +199,7 @@ fn wp_all_free_concerto_finds_his_concertos_not_by_album_title() {
         assert!(!preludes.is_empty(), "the Richter preludes are owned");
         assert!(
             preludes.iter().all(|p| !concerto.contains(p)),
-            "album titles do not count for performances (\"Piano Concerto no. 2 / 6 Préludes\")"
+            "performances matching by an album title are indirect (\"Piano Concerto no. 2 / 6 Préludes\")"
         );
     }
 }
@@ -204,10 +221,10 @@ fn wp_all_free_digit_words_match_whole_words_only() {
 
 #[test]
 fn wp_all_free_concerto_3_suggests_pc3_for_both_words() {
-    let s = suggestions(&client(), &query(&[ResultType::Performance], &[artist(RACHMANINOV)]), "concerto 3");
-    let pc3 = s.iter().find(|s| s.pill == work(RACH_PC3)).expect("PC3 suggested");
+    let s = suggestions(&client(), &query(&[artist(RACHMANINOV)]), "concerto 3");
+    let pc3 = s.iter().find(|s| s.entity.pill() == work(RACH_PC3)).expect("PC3 suggested");
     assert_eq!(pc3.remaining_text, "", "PC3 matches both words: {s:?}");
-    assert!(s.iter().all(|x| x.pill != work(RACH_PC2)), "PC2 is not consistent with `3`: {s:?}");
+    assert!(s.iter().all(|x| x.entity.pill() != work(RACH_PC2)), "PC2 is not consistent with `3`: {s:?}");
 }
 
 #[test]
@@ -219,50 +236,86 @@ fn wp_all_free_names_of_parts_do_not_match() {
 
 /// The Argerich Rach 3 performance (WP-ALL).
 fn argerich_rach3() -> String {
-    let rows = performances(client().results(&query(&[], &[artist(ARGERICH), work(RACH_PC3)])).unwrap());
+    let rows = performances(&query(&[artist(ARGERICH), work(RACH_PC3)]), true);
     assert_eq!(rows.len(), 1, "{rows:#?}");
     rows[0].id.clone()
 }
 
 #[test]
 fn wp_one_each_word_matches_a_different_entity() {
-    let rows = client().results(&typed(&Query::default(), "rach 3 arge")).unwrap();
-    let perfs: Vec<&str> = rows.iter().filter(|r| matches!(r, Row::Performance(_))).map(Row::id).collect();
-    assert_eq!(perfs, [argerich_rach3()], "only Argerich's Rach 3, not Gilels's, not her Prokofiev or Tchaikovsky: {rows:#?}");
-    assert!(
-        rows.iter().any(|r| matches!(r, Row::Album(a) if a.id == PHILIPS_ALBUM)),
-        "the album about Rachmaninov and Argerich with a \"3\" in its title: {rows:#?}"
-    );
-    assert!(!rows.iter().any(|r| matches!(r, Row::Work(_))), "a work is not about its performers: {rows:#?}");
+    let q = typed(&Query::default(), "rach 3 arge");
+    let perfs: Vec<String> = performances(&q, true).into_iter().map(|p| p.id).collect();
+    assert_eq!(perfs, [argerich_rach3()], "only Argerich's Rach 3, not Gilels's, not her Prokofiev or Tchaikovsky");
+    assert!(ids(&q).iter().any(|id| id == PHILIPS_ALBUM), "the album crediting both with a \"3\" in its title");
 }
 
 #[test]
 fn wp_one_picking_argerich_keeps_the_other_words() {
     let e = client();
     let s = suggestions(&e, &Query::default(), "rach 3 arge");
-    let argerich = s.iter().find(|s| s.pill == artist(ARGERICH)).expect("Argerich suggested");
+    let argerich = s.iter().find(|s| s.entity.pill() == artist(ARGERICH)).expect("Argerich suggested");
     assert_eq!(argerich.remaining_text, "rach 3");
-    let free = e.results(&typed(&Query::default(), "rach 3 arge")).unwrap();
-    let picked = e.results(&typed(&query(&[], &[artist(ARGERICH)]), &argerich.remaining_text)).unwrap();
-    assert_eq!(ids(&picked), ids(&free), "the same result list");
+    let free = results(&typed(&Query::default(), "rach 3 arge"));
+    let picked = results(&typed(&query(&[artist(ARGERICH)]), &argerich.remaining_text));
+    assert_eq!(picked, free, "the same result list");
 }
 
 // --- Result list (docs/reference/ui.md) ----------------------------------------
 
 #[test]
-fn result_list_orders_works_then_performances_then_albums() {
-    let e = client();
-    let rows = e.results(&query(&[], &[artist(RACHMANINOV)])).unwrap();
-    let rank = |r: &Row| match r {
-        Row::Work(_) => 0,
-        Row::Performance(_) => 1,
-        Row::Album(_) => 2,
-    };
-    let ranks: Vec<i32> = rows.iter().map(rank).collect();
-    assert!(ranks.is_sorted(), "{ranks:?}");
-    for kind in 0..3 {
-        assert!(ranks.contains(&kind), "a Rachmaninov pill has rows of every type: {ranks:?}");
+fn direct_results_come_first_and_indirect_ones_can_be_hidden() {
+    let q = typed(&query(&[artist(RACHMANINOV)]), "concerto");
+    let all = results(&q);
+    let direct: Vec<(Row, bool)> = all.iter().filter(|(_, d)| *d).cloned().collect();
+    assert!(all.starts_with(&direct) && direct.len() < all.len(), "{all:#?}");
+    let hidden = Query { hide_indirect: true, ..q.clone() };
+    assert_eq!(results(&hidden), direct);
+    assert_eq!(client().results(&hidden).unwrap().hidden as usize, all.len() - direct.len());
+}
+
+// --- Matching (D15) -------------------------------------------------------------
+
+/// The Préludes borrow the "Piano Concerto" of their album's title.
+#[test]
+fn borrowing_results_name_the_album() {
+    let q = typed(&query(&[artist(RACHMANINOV)]), "concerto");
+    for n in client().results(&q).unwrap().nodes {
+        if let Node::Result(r) = n {
+            assert!(r.via.iter().all(|a| a.title.contains("Concerto")), "{r:#?}");
+        }
     }
+}
+
+#[test]
+fn words_may_match_a_song_and_its_album() {
+    let q = typed(&Query::default(), "octopus abbey");
+    let perfs = performances(&q, false);
+    assert!(perfs.len() == 1 && perfs[0].work.contains("Octopus"), "{perfs:#?}");
+    assert!(albums(&q).is_empty(), "the album has no \"octopus\" of its own");
+}
+
+/// An album credit holds for some of its performances, not for each.
+#[test]
+fn album_credits_do_not_match_its_performances() {
+    assert!(performances(&query(&[artist(RACHMANINOV), artist(TCHAIKOVSKY)]), true).is_empty());
+    let rows = results(&query(&[artist(RACHMANINOV), artist(TCHAIKOVSKY)]));
+    assert!(rows.iter().any(|(r, _)| r.id() == PHILIPS_ALBUM), "but the album is a result: {rows:#?}");
+}
+
+// --- BOX-RESTRICT ----------------------------------------------------------------
+
+#[test]
+fn box_restrict_album_is_suggested_and_restricts() {
+    let s = suggestions(&client(), &Query::default(), "klavier kaiser");
+    let kaiser = s.iter().find(|s| matches!(&s.entity, Entity::Album(_))).expect("the box is suggested");
+    let Entity::Album(row) = &kaiser.entity else { unreachable!() };
+    let pill = kaiser.entity.pill();
+    assert_eq!(albums(&query(std::slice::from_ref(&pill))), [row.title.clone()]);
+    let inside = performances(&query(std::slice::from_ref(&pill)), true);
+    assert_eq!(inside.len(), row.performances as usize);
+    let concertos = performances(&typed(&query(std::slice::from_ref(&pill)), "concerto"), true);
+    assert!(!concertos.is_empty() && concertos.len() < inside.len());
+    assert!(concertos.iter().all(|p| p.owned_on.contains(&row.title)), "{concertos:#?}");
 }
 
 // --- POP-ALB ----------------------------------------------------------------
@@ -270,42 +323,33 @@ fn result_list_orders_works_then_performances_then_albums() {
 #[test]
 fn pop_alb_typing_beat_suggests_the_beatles() {
     let e = client();
-    let s = suggested(&e, &query(&[ResultType::Album], &[]), "beat");
+    let s = suggested(&e, &query(&[]), "beat");
     assert!(s.contains(&artist(BEATLES)), "suggestions: {s:?}");
 }
 
 #[test]
 fn pop_alb_beatles_albums_each_once_without_compilations() {
-    let e = client();
-    let rows = e.results(&query(&[ResultType::Album], &[artist(BEATLES)])).unwrap();
-    let titles: Vec<String> = rows
-        .iter()
-        .map(|r| match r {
-            Row::Album(a) => a.title.clone(),
-            other => panic!("expected only album rows, got {other:?}"),
-        })
-        .collect();
+    let titles = albums(&query(&[artist(BEATLES)]));
     for t in ["Abbey Road", "Revolver"] {
         assert_eq!(titles.iter().filter(|x| *x == t).count(), 1, "{t} exactly once: {titles:?}");
     }
     assert!(
         !titles.iter().any(|t| t.contains("Change Our World")),
-        "VA compilation with one Beatles track must not appear: {titles:?}"
+        "a VA compilation with one Beatles track is not a direct result: {titles:?}"
     );
 }
 
 #[test]
 fn pop_alb_expanding_abbey_road_shows_its_tracks() {
-    let e = client();
-    let rows = e.results(&query(&[ResultType::Album], &[artist(BEATLES)])).unwrap();
+    let rows = results(&query(&[artist(BEATLES)]));
     let abbey = rows
         .iter()
-        .find_map(|r| match r {
+        .find_map(|(r, _)| match r {
             Row::Album(a) if a.title == "Abbey Road" => Some(a),
             _ => None,
         })
         .expect("Abbey Road row");
-    let x = e.album(&abbey.id).unwrap();
+    let x = client().album(&abbey.id).unwrap();
     assert_eq!(x.tracks.len(), 17, "{x:#?}");
 }
 
@@ -314,7 +358,7 @@ fn pop_alb_expanding_abbey_road_shows_its_tracks() {
 /// The performance row whose work (or recording name) is `name`, found by
 /// typing it.
 fn performance_named(name: &str) -> PerformanceRow {
-    let rows = performances(client().results(&typed(&query(&[ResultType::Performance], &[]), name)).unwrap());
+    let rows = performances(&typed(&query(&[]), name), true);
     rows.into_iter().find(|r| r.work == name).unwrap_or_else(|| panic!("no performance {name}"))
 }
 
@@ -342,15 +386,13 @@ fn jazz_sidemen_stay_searchable_as_side_performers() {
     let row = performance_named("So What");
     assert_eq!(row.performers().first().map(|a| a.id.as_str()), Some(MILES_DAVIS), "{row:#?}");
     assert_eq!(roles_of(&row, COLTRANE), [Role::Side], "{row:#?}");
-    let rows = performances(client().results(&query(&[ResultType::Performance], &[artist(COLTRANE)])).unwrap());
+    let rows = performances(&query(&[artist(COLTRANE)]), true);
     assert!(rows.iter().any(|r| r.id == row.id), "a side performer is still a pill: {rows:#?}");
 }
 
 #[test]
 fn classical_main_performers_in_credit_order() {
-    let rows = performances(
-        client().results(&query(&[ResultType::Performance], &[work(RACH_PC3), artist(ARGERICH)])).unwrap(),
-    );
+    let rows = performances(&query(&[work(RACH_PC3), artist(ARGERICH)]), true);
     let [row] = rows.as_slice() else { panic!("one Argerich Rach 3: {rows:#?}") };
     let performers = row.performers();
     assert_eq!(performers.first().map(|a| a.id.as_str()), Some(ARGERICH), "{row:#?}");
@@ -360,7 +402,7 @@ fn classical_main_performers_in_credit_order() {
 
 #[test]
 fn side_only_matches_rank_below_main_credits() {
-    let s = suggested(&client(), &query(&[], &[]), "jo");
+    let s = suggested(&client(), &query(&[]), "jo");
     let pos = |id: &str| s.iter().position(|p| *p == artist(id)).unwrap_or_else(|| panic!("{id} suggested: {s:?}"));
     assert!(pos(LENNON) < pos(COLTRANE), "{s:?}");
 }
@@ -368,7 +410,7 @@ fn side_only_matches_rank_below_main_credits() {
 // --- ALIAS ------------------------------------------------------------------
 
 fn suggests(text: &str, pill: Pill) -> bool {
-    suggested(&client(), &query(&[], &[]), text).contains(&pill)
+    suggested(&client(), &query(&[]), text).contains(&pill)
 }
 
 #[test]
@@ -391,12 +433,12 @@ fn alias_german_and_english_work_names_words_in_any_order() {
     assert!(suggests("piano concerto e minor", work(CHOPIN_PC1)));
     // All typed words match the name together: listed first, replacing all
     // of them. The Rach 3 (D minor) may follow, matching only `minor`.
-    let s = suggestions(&client(), &query(&[], &[]), "piano concerto e minor");
-    assert_eq!((&s[0].pill, s[0].remaining_text.as_str()), (&work(CHOPIN_PC1), ""), "{s:?}");
-    assert!(s.iter().filter(|x| x.pill == work(RACH_PC3)).all(|x| x.remaining_text == "piano concerto e"), "{s:?}");
+    let s = suggestions(&client(), &query(&[]), "piano concerto e minor");
+    assert_eq!((s[0].entity.pill(), s[0].remaining_text.as_str()), (work(CHOPIN_PC1), ""), "{s:?}");
+    assert!(s.iter().filter(|x| x.entity.pill() == work(RACH_PC3)).all(|x| x.remaining_text == "piano concerto e"), "{s:?}");
 }
 
 #[test]
 fn alias_punctuation_only_suggests_nothing() {
-    assert!(suggestions(&client(), &query(&[], &[]), " - ").is_empty());
+    assert!(suggestions(&client(), &query(&[]), " - ").is_empty());
 }

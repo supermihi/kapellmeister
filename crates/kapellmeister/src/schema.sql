@@ -16,9 +16,9 @@ CREATE TABLE work (
     display_name TEXT NOT NULL
 );
 
--- Every searchable name of an artist or work (D9), and the own names of
--- results that are not pill entities (search model rule 8): album and
--- owned release titles, recording names of work-less performances.
+-- Every searchable name of an artist or work (D9), and the own
+-- names of results: album and owned release titles, recording names of
+-- work-less performances.
 CREATE TABLE name (
     entity_kind TEXT NOT NULL CHECK (entity_kind IN ('artist', 'work', 'album', 'performance')),
     entity_id   TEXT NOT NULL,
@@ -130,18 +130,19 @@ CREATE TABLE credit (
 
 -- Query bridge ---------------------------------------------------------------
 
--- "result is entirely about pill" (search model rule 2; D15).
-CREATE TABLE about (
-    result_kind TEXT NOT NULL CHECK (result_kind IN ('performance', 'album', 'work')),
+-- A qualifying path leads from the term's entity to the result (D15). Pills
+-- are artists, works and albums; performances are terms only for free words
+-- matching their own name.
+CREATE TABLE path (
+    result_kind TEXT NOT NULL CHECK (result_kind IN ('performance', 'album')),
     result_id   TEXT NOT NULL,
-    pill_kind   TEXT NOT NULL CHECK (pill_kind IN ('artist', 'work')),
-    pill_id     TEXT NOT NULL,
-    PRIMARY KEY (result_kind, result_id, pill_kind, pill_id)
+    term_kind   TEXT NOT NULL CHECK (term_kind IN ('artist', 'work', 'album', 'performance')),
+    term_id     TEXT NOT NULL,
+    PRIMARY KEY (result_kind, result_id, term_kind, term_id)
 );
-CREATE INDEX about_by_pill ON about (pill_kind, pill_id, result_kind);
+CREATE INDEX path_by_term ON path (term_kind, term_id, result_kind);
 
--- All results, whether or not they are about anything.
+-- All results.
 CREATE VIEW result (kind, id) AS
     SELECT 'performance', id FROM performance
-    UNION ALL SELECT 'album', id FROM album
-    UNION ALL SELECT DISTINCT 'work', work FROM performance WHERE work IS NOT NULL;
+    UNION ALL SELECT 'album', id FROM album;

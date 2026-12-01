@@ -6,7 +6,7 @@ publish.workspace = true
 description = "Kapellmeister HTTP API: request/response types and a blocking client"
 
 [features]
-# `clap::ValueEnum` for `ResultType`, for CLIs taking it as an option.
+# `clap::ValueEnum` for `GroupKey`, for CLIs taking it as an option.
 clap = ["dep:clap"]
 # Blocking HTTP client (tests, TUI).
 client = ["dep:ureq", "dep:serde_json"]

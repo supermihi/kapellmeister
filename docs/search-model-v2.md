@@ -1,5 +1,7 @@
 # Search model v2: specification
 
+API shape: D42, with `grouping` still answered with status 400.
+
 Temporary handover for the implementation of D15, D29 and D41 (why, and what was rejected: there). Implementing it moves each part to its home (*Moving out* below) and deletes this file. Until then `docs/reference/` describes the model without it.
 
 ## Motivation
@@ -10,21 +12,7 @@ My feeling of the root cause of this is that the collection really *is* a graph,
 
 ## Matching
 
-The collection is a graph of entities and relations. A pill stands for one entity, a free-text word for all entities with a matching name. A performance or album *matches* a term if a *qualifying path* leads to it from (one of) the term's entities. It is a result if it matches every term.
-
-| Term entity | to a performance | to an album |
-|---|---|---|
-| artist | credited on it; composer or lyricist of its work or of a work its recordings perform | credited on it, by MB's album credit or derived (credited on all its performances) |
-| work | is its root work or an ancestor of it | – |
-| album | contains it | is it, or contains it |
-| performance | is it | – |
-
-- These are the only paths. In particular not *artist → album → performance* (an album credit holds for some performance on it, not for each), not *performance → album* (a compilation is not a result because of one track), and not *movement → performance* (`concerto finale` finds nothing).
-- The edges are the projected ones: band members folded, composers inherited down `parts` (data model).
-- Containment between albums is transitive, at any depth (D36). Until D36, a box is a flat album.
-- Only performances and albums are results. Works and composers are grouping keys.
-- Each term is tested independently of other terms and results, so adding one never adds a result.
-- Suggestions offer an entity iff picking it leaves a result.
+Implemented: [search model](reference/search.md).
 
 ## Grouping
 
@@ -59,15 +47,13 @@ Does not affect what matches. To be tuned on a larger collection.
 
 ## Open
 
-- API shape: grouping in the query, group nodes (match counts depend on the query and belong there, not in rows, D23/D30), the indirect flag and its reason.
 - Grouped by album, free-text `klavier kaiser` also lists *Rachmaninoff 3 / Tchaikovsky 1* (Argerich's Rach 3 is on both); only the pill avoids it.
 - A word matching a box's title matches everything in the box (ranked last).
-- Whether suggestions offer performances.
 - Sorting within groups (album: track order), default or automatic grouping.
 - Later: an explicit path in the search field (`abbey > octopus`), perhaps as the only way to find borrowing results; performances of movements as nodes of their own, so that `finale` finds the movement; scope of the box pill once D36 exists.
 
 ## Moving out
 
-- `reference/search.md`: rules 1–8 become *Matching*; rule 4 becomes *Grouping*; rule 5 goes. `reference/data-model.md`: `about` becomes the path table (album → performance and album → album are new, work → album and work results go). `reference/ui.md`: result type, result list, presentation.
+- `reference/search.md`: *Grouping*. `reference/ui.md`: grouping, presentation.
 - Stories: result type → grouping throughout. POP-ALB: the compilation is indirect. ALB-ARTIST: group by album. ARTIST-COMPOSER: group by composer. WORKS-COMPOSER: group by work, counts are group sizes. WP-ALL-FREE, WP-ONE: "only" and "nothing else" refer to direct results; WP-ONE's album row stays, work rows no longer exist. BOX-RESTRICT: box pill. CATALOG: unowned entries cannot be results, needs an entrypoint of its own. BOX-ALBUM: *Kind of Blue* is direct, the box is at most indirect (D36).
 - Tests of the changed criteria, and the code comments citing search model rules.

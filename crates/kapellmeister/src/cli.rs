@@ -1,5 +1,5 @@
 //! `km`: stateless batch CLI over the HTTP API (D27). Every call carries the
-//! full selection state (`--type`, `--pill`, `--text`), so multi-step
+//! full selection state (`--pill`, `--text`, `--hide-indirect`), so multi-step
 //! walkthroughs are a sequence of self-contained calls. `km repl` is the
 //! session-stateful alternative for walking through by hand.
 //!
@@ -15,7 +15,7 @@ use clap::{Args, Parser, Subcommand};
 use serde::Serialize;
 
 use kapellmeister_api::client::Client;
-use kapellmeister_api::{Pill, Query, ResultType, Row, names};
+use kapellmeister_api::{Pill, Query, Row, names};
 
 #[derive(Parser)]
 #[command(name = "km", about = "Kapellmeister query CLI")]
@@ -77,21 +77,20 @@ enum Command {
 
 #[derive(Args)]
 struct QueryArgs {
-    /// Result type(s); repeatable. Default: all.
-    #[arg(long = "type", value_enum)]
-    result_types: Vec<ResultType>,
-    /// Pill as `artist:<mbid>` or `work:<mbid>`; repeatable.
+    /// Pill as `artist:<mbid>`, `work:<mbid>` or `album:<mbid>`; repeatable.
     #[arg(long = "pill")]
     pills: Vec<Pill>,
-    /// The search field's text: words not turned into pills (search model
-    /// rule 8).
+    /// The search field's text: words not turned into pills.
     #[arg(long = "text", id = "text")]
     text: Option<String>,
+    /// Leave out indirect results.
+    #[arg(long)]
+    hide_indirect: bool,
 }
 
 impl From<QueryArgs> for Query {
     fn from(a: QueryArgs) -> Self {
-        Query { result_types: a.result_types, pills: a.pills, text: a.text }
+        Query { pills: a.pills, text: a.text, hide_indirect: a.hide_indirect, ..Query::default() }
     }
 }
 
@@ -110,18 +109,18 @@ pub fn run(args: impl IntoIterator<Item = impl Into<OsString> + Clone>) -> Resul
                 s.iter()
                     .enumerate()
                     .map(|(i, s)| {
-                        let by = names(&s.composers.iter().collect::<Vec<_>>(), ", ");
+                        let by = s.entity.by(&[]);
                         let by = if by.is_empty() { by } else { format!(" ({by})") };
                         let rest = if s.remaining_text.is_empty() { String::new() } else { format!(" + \"{}\"", s.remaining_text) };
-                        format!("{:>3}. {}{by} — {}{rest}", i + 1, s.name, s.pill.parts().0)
+                        format!("{:>3}. {}{by} — {}{rest}", i + 1, s.entity.name(), s.entity.pill().parts().0)
                     })
                     .collect()
             })
         }
         Command::Results { query } => {
-            let rows = connect()?.results(&query.into())?;
-            emit(cli.json, &rows, |rows| {
-                rows.iter().enumerate().map(|(i, r)| format!("{:>3}. {}", i + 1, row_line(r))).collect()
+            let results = connect()?.results(&query.into())?;
+            emit(cli.json, &results, |results| {
+                results.rows().into_iter().enumerate().map(|(i, r)| format!("{:>3}. {}", i + 1, row_line(r))).collect()
             })
         }
         Command::Performance { id } => {
@@ -189,6 +188,5 @@ fn row_line(r: &Row) -> String {
             a.owned_via.as_ref().map_or(String::new(), |v| format!(" — via {v}")),
             a.id
         ),
-        Row::Work(w) => format!("{} — {}  [{}]", w.title, names(&w.composers.iter().collect::<Vec<_>>(), ", "), w.id),
     }
 }

@@ -2,12 +2,11 @@
 //! through [`Client`]; drawing lives in `ui.rs`.
 //!
 //! The search field has focus at start. Its words are free-text words
-//! (search model rule 8): the result list follows every keystroke, and the
+//! (D29): the result list follows every keystroke, and the
 //! suggestion list opens after a typing pause of [`SUGGEST_DELAY`] (the event
 //! loop calls [`App::tick`]). Enter picks the selected suggestion, replacing
 //! the words it matched (the others stay); Esc closes the list; Backspace in
-//! an empty field drops the last pill. Ctrl-T cycles the result type (all →
-//! performance → album → work) in either focus. Tab/↓ (or Enter without a
+//! an empty field drops the last pill. Tab/↓ (or Enter without a
 //! suggestion list) moves into the results, →/Enter expands a row (GET its
 //! entity, cached per kind + id), ← collapses. Within an expanded row taller
 //! than the result list, ↑/↓ and PgUp/PgDn scroll before they move on to the
@@ -21,7 +20,7 @@ use std::collections::{HashMap, HashSet};
 use std::time::{Duration, Instant};
 
 use kapellmeister_api::client::Client;
-use kapellmeister_api::{AlbumDetail, PerformanceDetail, Pill, Query, ResultType, Row, Suggestion, names};
+use kapellmeister_api::{AlbumDetail, PerformanceDetail, Pill, Query, Row, Suggestion, names};
 use ratatui::crossterm::event::{KeyCode, KeyEvent, KeyEventKind, KeyModifiers};
 
 #[derive(Debug, Clone, Copy, PartialEq, Eq)]
@@ -48,10 +47,6 @@ pub enum Message {
 /// *Suggestion list*).
 pub const SUGGEST_DELAY: Duration = Duration::from_millis(250);
 
-/// The result-type switch cycles through these; `None` is all types.
-pub const TYPE_CYCLE: [Option<ResultType>; 4] =
-    [None, Some(ResultType::Performance), Some(ResultType::Album), Some(ResultType::Work)];
-
 /// Where the result list was last drawn: scroll position and extent of the
 /// selected row, in lines. Written by drawing, which alone knows the height.
 #[derive(Debug, Clone, Copy, Default)]
@@ -69,8 +64,6 @@ pub struct ResultView {
 pub struct App {
     client: Client,
     pub focus: Focus,
-    /// Index into [`TYPE_CYCLE`].
-    pub type_index: usize,
     /// Pills with their display names (of the suggestion they were picked
     /// from, or fetched for initial pills).
     pub pills: Vec<(Pill, String)>,
@@ -105,13 +98,12 @@ pub fn row_key(row: &Row) -> String {
     let kind = match row {
         Row::Performance(_) => "performance",
         Row::Album(_) => "album",
-        Row::Work(_) => "work",
     };
     format!("{kind}:{}", row.id())
 }
 
 impl App {
-    /// Starts with no pills, all result types and no term.
+    /// Starts with no pills and no text.
     pub fn new(client: Client) -> Self {
         Self::with_pills(client, vec![])
     }
@@ -130,7 +122,6 @@ impl App {
         let mut app = Self {
             client,
             focus: Focus::Search,
-            type_index: 0,
             pills,
             text: String::new(),
             suggestions: vec![],
@@ -148,15 +139,11 @@ impl App {
         app
     }
 
-    pub fn result_type(&self) -> Option<ResultType> {
-        TYPE_CYCLE[self.type_index]
-    }
-
     pub fn query(&self) -> Query {
         Query {
-            result_types: self.result_type().into_iter().collect(),
             pills: self.pills.iter().map(|(p, _)| p.clone()).collect(),
             text: Some(self.text.trim().to_string()).filter(|t| !t.is_empty()),
+            ..Query::default()
         }
     }
 
@@ -176,7 +163,6 @@ impl App {
         let ctrl = key.modifiers.contains(KeyModifiers::CONTROL);
         match key.code {
             KeyCode::Char('c' | 'q') if ctrl => self.quit = true,
-            KeyCode::Char('t') if ctrl => self.cycle_type(),
             _ => match self.focus {
                 Focus::Search => self.search_key(key, ctrl),
                 Focus::Results => self.results_key(key, ctrl),
@@ -297,22 +283,13 @@ impl App {
     /// match stay in the field.
     fn pick(&mut self) {
         let Some(s) = self.suggestions.get(self.suggestion_index).cloned() else { return };
-        self.pills.push((s.pill, s.name));
+        self.pills.push((s.entity.pill(), s.entity.name().to_string()));
         self.text = s.remaining_text;
         if !self.text.is_empty() {
             self.text.push(' ');
         }
         self.close_suggestions();
         self.refresh_results();
-    }
-
-    fn cycle_type(&mut self) {
-        self.type_index = (self.type_index + 1) % TYPE_CYCLE.len();
-        self.refresh_results();
-        // Suggestions depend on the result type too (D15).
-        if !self.suggestions.is_empty() {
-            self.refresh_suggestions();
-        }
     }
 
     fn refresh_suggestions(&mut self) {
@@ -334,7 +311,7 @@ impl App {
     fn refresh_results(&mut self) {
         let selected = self.rows.get(self.row_index).map(row_key);
         match self.client.results(&self.query()) {
-            Ok(rows) => self.rows = rows,
+            Ok(results) => self.rows = results.rows().into_iter().cloned().collect(),
             Err(e) => {
                 self.rows.clear();
                 self.message = Some(Message::Error(format!("results: {e}")));
@@ -350,10 +327,6 @@ impl App {
             let fetched = match row {
                 Row::Performance(p) => self.client.performance(&p.id).map(Expansion::Performance),
                 Row::Album(a) => self.client.album(&a.id).map(Expansion::Album),
-                Row::Work(_) => {
-                    self.message = Some(Message::Info("work rows are not expandable yet".into()));
-                    return;
-                }
             };
             match fetched {
                 Ok(d) => {
@@ -380,6 +353,5 @@ pub fn row_title(r: &Row) -> String {
         Row::Performance(p) if p.performers().is_empty() => p.title(&[]),
         Row::Performance(p) => format!("{} — {}", p.title(&[]), names(&p.performers(), " / ")),
         Row::Album(a) => format!("{} — {}", a.title, a.artist),
-        Row::Work(w) => format!("{} — {}", w.title, names(&w.composers.iter().collect::<Vec<_>>(), ", ")),
     }
 }
