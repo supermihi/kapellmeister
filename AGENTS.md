@@ -50,4 +50,4 @@ Before writing a story or a decision, read the `index.md` of its directory: [sto
 
 ## MusicBrainz
 
-Local musicbrainz mirror lives in ../musicbrainz-docker. Do not start it yourself: if it is not reachable, ask the user to start it. `MUSICBRAINZ_DATABASE_URL` is set via `.envrc`.
+Local musicbrainz mirror lives in ../musicbrainz-docker. Do not start it yourself: if it is not reachable, ask the user to start it. `MUSICBRAINZ_DATABASE_URL` is set via `mise.local.toml` (untracked).

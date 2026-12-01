@@ -13,7 +13,7 @@ It is in an early implementation phase: a query engine, an HTTP API, a CLI and a
 
 ## Running the CLI and TUI
 
-You need a Rust toolchain (edition 2024, Rust ≥ 1.85). [direnv](https://direnv.net/) is optional but recommended.
+You need a Rust toolchain (edition 2024, Rust ≥ 1.85). [mise](https://mise.jdx.dev/) is optional but recommended: `mise trust && mise install` installs the tools of `mise.toml`, and with mise [activated](https://mise.jdx.dev/getting-started.html) in your shell, they and the environment are set up in this directory.
 
 ### 1. Build a database
 
@@ -27,13 +27,13 @@ Run it again after schema changes. A stale database fails with SQL errors such a
 
 ### 2. Point the binaries at it
 
-Both binaries read the database from `--db <path>` or the `KM_DB` environment variable. `.envrc` sets `KM_DB` to the `mvp` database, so with direnv (`direnv allow`) there's nothing more to do. Without direnv:
+Both binaries read the database from `--db <path>` or the `KM_DB` environment variable. `mise.toml` sets `KM_DB` to the `mvp` database, so with mise there's nothing more to do. Without it:
 
 ```sh
 export KM_DB=$PWD/target/instances/mvp/km.sqlite
 ```
 
-For local overrides, such as another instance, create an untracked `.envrc.local`.
+For local overrides, such as another instance, create an untracked `mise.local.toml`.
 
 ### 3. Run
 
@@ -80,7 +80,7 @@ To get plain `km` / `km-tui` commands, install them with `cargo install --path c
 cargo test -p harness       # the stories as acceptance tests (over HTTP)
 cargo km openapi > crates/api/openapi.json   # after API changes (a test checks it)
 cargo harness fetch         # re-fetch the snapshot from a local MusicBrainz mirror; diff the result
-                            # (needs MUSICBRAINZ_DATABASE_URL; only on purpose)
+                            # (needs MUSICBRAINZ_DATABASE_URL, e.g. in mise.local.toml; only on purpose)
 ```
 
 `cargo harness` takes `--instance <name>` for test instances other than `mvp` (`testdata/<name>/`).

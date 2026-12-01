@@ -1,0 +1,15 @@
+# Tools and environment. Personal settings (e.g. another KM_DB) go into
+# mise.local.toml, which is not tracked.
+min_version = "2026.12.0"
+
+[tools]
+rust = "1.93"
+deno = "2.9"
+
+[env]
+# The `mb` inspection tool.
+_.path = ["{{config_root}}/tools/musicbrainz/target/release"]
+# Database for km / km-tui (`cargo km`, `cargo tui`): the mvp test instance,
+# built by `cargo harness rebuild`.
+KM_DB = "{{config_root}}/target/instances/mvp/km.sqlite"
+DENO_DIR = "{{config_root}}/target/deno"

@@ -1,7 +1,7 @@
 [workspace]
 resolver = "3"
 members = ["crates/api", "crates/kapellmeister", "crates/harness", "crates/tui"]
-# The `mb` inspection tool keeps its own target dir (see .envrc).
+# The `mb` inspection tool keeps its own target dir (see mise.toml).
 exclude = ["tools/musicbrainz"]
 
 [workspace.package]
