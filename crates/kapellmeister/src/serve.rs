@@ -23,6 +23,7 @@ use kapellmeister_api::{
     AlbumDetail, ArtistDetail, ErrorBody, PerformanceDetail, Query, Results, Suggestion, WorkDetail,
 };
 use tokio::net::TcpListener;
+use tower_http::services::ServeDir;
 use utoipa::OpenApi;
 use utoipa_axum::router::OpenApiRouter;
 use utoipa_axum::routes;
@@ -259,10 +260,17 @@ async fn bind(db: &Path, addr: SocketAddr) -> Result<(TcpListener, Router)> {
     Ok((listener, router(db)))
 }
 
-/// Serve until killed.
-pub fn serve(db: &Path, addr: SocketAddr) -> Result<()> {
+/// Serve until killed; with `web`, also the web frontend built there, on the
+/// paths that are not the API's (D40).
+pub fn serve(db: &Path, addr: SocketAddr, web: Option<&Path>) -> Result<()> {
+    if let Some(dir) = web {
+        anyhow::ensure!(dir.join("index.html").is_file(), "no web frontend (index.html) in {}", dir.display());
+    }
     tokio::runtime::Runtime::new()?.block_on(async {
-        let (listener, app) = bind(db, addr).await?;
+        let (listener, mut app) = bind(db, addr).await?;
+        if let Some(dir) = web {
+            app = app.fallback_service(ServeDir::new(dir));
+        }
         eprintln!("serving {} on http://{}", db.display(), listener.local_addr()?);
         axum::serve(listener, app).await?;
         Ok(())

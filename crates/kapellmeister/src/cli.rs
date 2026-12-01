@@ -70,6 +70,9 @@ enum Command {
         /// Address to listen on.
         #[arg(long, default_value = "127.0.0.1:7878")]
         addr: std::net::SocketAddr,
+        /// Directory of a built web frontend to serve as well.
+        #[arg(long)]
+        web: Option<PathBuf>,
     },
     /// Print the OpenAPI spec of the HTTP API (as committed in
     /// crates/api/openapi.json).
@@ -165,7 +168,7 @@ pub fn run(args: impl IntoIterator<Item = impl Into<OsString> + Clone>) -> Resul
         Command::Artist { id } => emit(cli.json, &connect()?.artist(&id)?, |a| vec![a.name.clone()]),
         Command::Work { id } => emit(cli.json, &connect()?.work(&id)?, |w| vec![w.name.clone()]),
         Command::Repl { query } => crate::repl::run(connect()?, query.into()),
-        Command::Serve { addr } => crate::serve::serve(&db()?, addr),
+        Command::Serve { addr, web } => crate::serve::serve(&db()?, addr, web.as_deref()),
         Command::Openapi => {
             print!("{}", crate::serve::openapi_json());
             Ok(())
