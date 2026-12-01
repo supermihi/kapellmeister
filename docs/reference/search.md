@@ -32,12 +32,12 @@ Results are grouped by a list of keys, empty for none (D41). Groups may overlap:
 | album | the albums containing it; with an album pill, only that album |
 | work | its root work |
 | composer | its composers |
-| performer | main conductors, ensembles, soloists and performers, and credited artists who did not merely write the work; if that leaves nobody, all credited artists. Pills are no keys. |
+| performer | main conductors, ensembles, soloists and performers, and credited artists who did not merely write the work; if that leaves nobody, the artist credit. Pills are no keys. |
 
 - Grouped by album, the groups are the matching albums (*direct*) and the albums that only contain matching performances (*indirect*). The header is the album result: it is not listed inside itself. Whether it is direct depends on the query only, not on enclosing groups (D42).
 - Results without a key follow at the end of the level, grouped by the remaining keys.
 - An album has only the album key. Without it in the grouping, an album is listed only if none of its performances is listed as a direct result.
-- Direct results rank above indirect ones; a group ranks by its best member, an indirect album below direct results.
+- Direct results rank above indirect ones; a group ranks by its best member, an indirect album below direct results, and lower still if it contains only borrowing ones.
 - Hidden indirect albums are no keys, so hiding never loses a direct performance.
 
 **Subsumption**, ungrouped only: a matching album stands for a performance on it if (a) the performance borrows, or the album is a pill, or (b) all the album's performances match and it is a single recording. Adding a word may therefore unfold a row out of a shown album, e.g. `beatles` → `beatles octopus`; the set of results still only shrinks.
