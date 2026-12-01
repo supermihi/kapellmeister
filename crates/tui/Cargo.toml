@@ -14,5 +14,5 @@ anyhow.workspace = true
 clap.workspace = true
 # For `serve::connect` only (D24): all data goes through the API client.
 kapellmeister = { path = "../kapellmeister" }
-kapellmeister-api = { path = "../api", features = ["client"] }
+kapellmeister-api = { path = "../api", features = ["clap", "client"] }
 ratatui.workspace = true

@@ -1,5 +1,5 @@
 //! `km`: stateless batch CLI over the HTTP API (D27). Every call carries the
-//! full selection state (`--pill`, `--text`, `--hide-indirect`), so multi-step
+//! full selection state (`--pill`, `--text`, `--group`, `--hide-indirect`), so multi-step
 //! walkthroughs are a sequence of self-contained calls. `km repl` is the
 //! session-stateful alternative for walking through by hand.
 //!
@@ -15,7 +15,8 @@ use clap::{Args, Parser, Subcommand};
 use serde::Serialize;
 
 use kapellmeister_api::client::Client;
-use kapellmeister_api::{Pill, Query, Row, names};
+use kapellmeister_api::outline::{Item, Line};
+use kapellmeister_api::{Entity, GroupKey, Pill, Query, Row, names};
 
 #[derive(Parser)]
 #[command(name = "km", about = "Kapellmeister query CLI")]
@@ -83,6 +84,9 @@ struct QueryArgs {
     /// The search field's text: words not turned into pills.
     #[arg(long = "text", id = "text")]
     text: Option<String>,
+    /// Keys to group results by, outermost first, e.g. `composer,work`.
+    #[arg(long = "group", value_delimiter = ',')]
+    grouping: Vec<GroupKey>,
     /// Leave out indirect results.
     #[arg(long)]
     hide_indirect: bool,
@@ -90,7 +94,7 @@ struct QueryArgs {
 
 impl From<QueryArgs> for Query {
     fn from(a: QueryArgs) -> Self {
-        Query { pills: a.pills, text: a.text, hide_indirect: a.hide_indirect, ..Query::default() }
+        Query { pills: a.pills, text: a.text, grouping: a.grouping, hide_indirect: a.hide_indirect }
     }
 }
 
@@ -118,9 +122,28 @@ pub fn run(args: impl IntoIterator<Item = impl Into<OsString> + Clone>) -> Resul
             })
         }
         Command::Results { query } => {
-            let results = connect()?.results(&query.into())?;
+            let query: Query = query.into();
+            let results = connect()?.results(&query)?;
             emit(cli.json, &results, |results| {
-                results.rows().into_iter().enumerate().map(|(i, r)| format!("{:>3}. {}", i + 1, row_line(r))).collect()
+                let mut n = 0;
+                let lines = results.outline(&query.grouping, |_| true);
+                let mut out: Vec<String> = lines
+                    .iter()
+                    .map(|l| {
+                        let indent = "  ".repeat(l.depth);
+                        match &l.item {
+                            Item::Divider(key) => format!("     {indent}── {}", key.divider(&query.pills)),
+                            _ => {
+                                n += 1;
+                                format!("{n:>3}. {indent}{}", outline_line(l))
+                            }
+                        }
+                    })
+                    .collect();
+                if results.hidden > 0 {
+                    out.push(format!("({} indirect hidden)", results.hidden));
+                }
+                out
             })
         }
         Command::Performance { id } => {
@@ -163,6 +186,26 @@ fn emit<T: Serialize>(json: bool, value: &T, text: impl Fn(&T) -> Vec<String>) -
         }
     }
     Ok(())
+}
+
+fn outline_line(l: &Line) -> String {
+    match &l.item {
+        Item::Divider(_) => String::new(),
+        Item::Result(r) => {
+            let via = l.via().map_or(String::new(), |v| format!(" — {v}"));
+            format!("{}{via}", row_line(&r.row))
+        }
+        Item::Group(g) => {
+            let mut parts = vec![g.key.name().to_string()];
+            let year = if let Entity::Album(a) = &g.key { a.year.map(|y| y.to_string()) } else { None };
+            parts.extend([g.key.by(&[]), year.unwrap_or_default(), g.note()]);
+            if g.indirect {
+                parts.push("indirect".into());
+            }
+            parts.retain(|p| !p.is_empty());
+            format!("{}  [{}]", parts.join(" — "), g.key.pill())
+        }
+    }
 }
 
 fn row_line(r: &Row) -> String {

@@ -12,7 +12,7 @@ use std::time::{Duration, Instant};
 
 use anyhow::Result;
 use clap::Parser;
-use kapellmeister_api::Pill;
+use kapellmeister_api::{GroupKey, Pill, Query};
 use ratatui::crossterm::event::{self, Event};
 
 pub use app::App;
@@ -28,18 +28,25 @@ struct Cli {
     /// Database to serve in-process when no --server is given.
     #[arg(long, env = "KM_DB")]
     db: Option<PathBuf>,
-    /// Initial pill as `artist:<mbid>` or `work:<mbid>`; repeatable.
+    /// Initial pill as `artist:<mbid>`, `work:<mbid>` or `album:<mbid>`; repeatable.
     #[arg(long = "pill")]
     pills: Vec<Pill>,
+    /// Initial grouping, outermost first, e.g. `composer,work`.
+    #[arg(long = "group", value_delimiter = ',')]
+    grouping: Vec<GroupKey>,
+    /// Leave out indirect results.
+    #[arg(long)]
+    hide_indirect: bool,
 }
 
 /// Parse the command line, connect, run the UI until the user quits.
 pub fn run(args: impl IntoIterator<Item = impl Into<OsString> + Clone>) -> Result<()> {
     let cli = Cli::parse_from(args);
     let client = kapellmeister::serve::connect(cli.server, cli.db.as_deref())?;
+    let query = Query { pills: cli.pills, grouping: cli.grouping, hide_indirect: cli.hide_indirect, ..Query::default() };
     // Fail before taking over the terminal if the server is unreachable.
-    client.results(&kapellmeister_api::Query::default())?;
-    let mut app = App::with_initial_pills(client, &cli.pills)?;
+    client.results(&query)?;
+    let mut app = App::with_query(client, query)?;
     ratatui::run(|terminal| -> Result<()> {
         while !app.quit {
             terminal.draw(|f| ui::draw(&app, f))?;

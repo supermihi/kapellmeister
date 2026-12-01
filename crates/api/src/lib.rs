@@ -13,6 +13,7 @@ use serde::{Deserialize, Serialize};
 
 #[cfg(feature = "client")]
 pub mod client;
+pub mod outline;
 
 /// What results can be grouped by.
 #[derive(Debug, Clone, Copy, PartialEq, Eq, Serialize, Deserialize)]
@@ -82,7 +83,8 @@ pub struct Query {
     /// complete its trailing words.
     pub text: Option<String>,
     /// The keys to group results by, outermost first, each at most once;
-    /// empty for an ungrouped list. No effect on suggestions.
+    /// empty for an ungrouped list. Within an album, results are in track
+    /// order. No effect on suggestions.
     pub grouping: Vec<GroupKey>,
     /// Leave out indirect results: performances that match a word only by the
     /// title of an album, and albums that only contain matches. Never loses a
@@ -262,6 +264,9 @@ pub enum Node {
 #[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize)]
 #[cfg_attr(feature = "openapi", derive(utoipa::ToSchema))]
 pub struct Group {
+    /// The key it was grouped by. Results without that key are the nodes of
+    /// the level that are not groups by it.
+    pub by: GroupKey,
     /// An album that is a result itself is not repeated among the nodes.
     pub key: Entity,
     /// Whether the key is an album that is not a result itself and only

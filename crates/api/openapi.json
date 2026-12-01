@@ -517,12 +517,17 @@
         "type": "object",
         "description": "The results with a common key. Groups may overlap: a result is in every\ngroup it belongs to.",
         "required": [
+          "by",
           "key",
           "indirect",
           "matches",
           "nodes"
         ],
         "properties": {
+          "by": {
+            "$ref": "#/components/schemas/GroupKey",
+            "description": "The key it was grouped by. Results without that key are the nodes of\nthe level that are not groups by it."
+          },
           "indirect": {
             "type": "boolean",
             "description": "Whether the key is an album that is not a result itself and only\ncontains results. Does not depend on the enclosing groups."
@@ -783,7 +788,7 @@
             "items": {
               "$ref": "#/components/schemas/GroupKey"
             },
-            "description": "The keys to group results by, outermost first, each at most once;\nempty for an ungrouped list. No effect on suggestions.",
+            "description": "The keys to group results by, outermost first, each at most once;\nempty for an ungrouped list. Within an album, results are in track\norder. No effect on suggestions.",
             "default": []
           },
           "hide_indirect": {

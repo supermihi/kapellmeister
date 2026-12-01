@@ -11,6 +11,7 @@ summary: Results are a tree of groups and rows, with everything query-dependent 
 - An album's group header is the album result; the album is not listed inside itself. Expanding the album to its contents is independent of the tree.
 - Whether an album is indirect depends on the query only, not on the enclosing groups.
 - Hiding indirect results is part of the query: a hidden album is no key, so direct performances on it stay listed (Argerich's Scherzo, owned only on *Klavier Kaiser*).
+- A group says which key it is by: composers and performers are both artists, so nested groups would not show where the results without a key begin.
 - Suggestions and group keys share one type, an entity summary.
 - Performances are no pills and not suggested.
 

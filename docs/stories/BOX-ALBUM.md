@@ -7,7 +7,7 @@ missing:
 
 I want to list all Miles Davis albums I own, which are _Quiet Nights_ and _Kind of Blue_. The first I own as album, the second only through the compilation *An Easy Introduction to Jazz*.
 
-When searching for _Miles Davis_, result type _album_, I expect both to show up as results, not the compilation itself. The result item for _Kind of Blue_ should reveal, though, that the album is owned through the box set.
+When searching for _Miles Davis_, grouped by album, I expect both to show up as direct results, the compilation at most as an indirect one. The result item for _Kind of Blue_ should reveal, though, that the album is owned through the box set.
 
 **Related data**:
 - MB release `176f68e2-013a-40ae-8f40-df9ab574cc0e`, Quiet Nights

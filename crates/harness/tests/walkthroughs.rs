@@ -337,6 +337,17 @@ fn an_album_may_match_without_any_of_its_performances() {
     assert!(!philips.indirect && philips.matches == 0 && philips.nodes.is_empty(), "{philips:#?}");
 }
 
+#[test]
+fn results_within_an_album_are_in_track_order() {
+    let groups = grouped(&query(&[artist(BEATLES)]), &[GroupKey::Album]);
+    let abbey = group(&groups, "Abbey Road");
+    assert_eq!(abbey.by, GroupKey::Album);
+    let rows = leaves(abbey);
+    let Row::Performance(first) = &rows[0].row else { panic!("{abbey:#?}") };
+    let Row::Performance(last) = &rows[rows.len() - 1].row else { panic!("{abbey:#?}") };
+    assert_eq!((first.work.as_str(), last.work.as_str()), ("Come Together", "Her Majesty"));
+}
+
 // --- ARTIST-COMPOSER -----------------------------------------------------------------
 
 #[test]

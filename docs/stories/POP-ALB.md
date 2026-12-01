@@ -1,8 +1,8 @@
 ---
 title: A plain pop album
-status: partial
+status: complete
 summary: Albums of a pop artist, each once, as in any other music player.
-missing: grouping by album in the clients, where the compilation with one Beatles track appears as indirect (the API has it)
+missing:
 ---
 
 I want to list all my Beatles albums. I want each to appear exactly once; for non-classical music, the distinction between a "performance" and an "owned product" should not be visible in the UI. This baseline case should work very similar to any other music player app.

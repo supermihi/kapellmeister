@@ -1,8 +1,8 @@
 ---
 title: All albums featuring an artist
-status: partial
+status: complete
 summary: Albums containing at least one recording with an artist in any role.
-missing: grouping by album in the clients (the API has it)
+missing:
 ---
 
 I want to list all owned albums that contain at least one recording with Martha Argerich in any role.

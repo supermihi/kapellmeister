@@ -14,6 +14,8 @@ pub struct Performance {
     pub work: Option<WorkRow>,
     /// The albums that contain it.
     pub albums: Vec<String>,
+    /// By album, where it starts on it (increasing in track order).
+    pub positions: HashMap<String, i64>,
     pub recordings: u32,
     /// The albums it borrows from.
     pub via: Vec<AlbumRef>,
@@ -113,7 +115,7 @@ impl<'a> Tree<'a> {
             let listed: HashSet<&String> = listed.flat_map(|p| &p.albums).collect();
             items.albums.retain(|i| !listed.contains(&self.m.albums[*i]));
         }
-        self.level(&self.query.grouping, items)
+        self.level(&self.query.grouping, items, None)
     }
 
     /// The performances that a matching album on which they are stands for.
@@ -154,8 +156,9 @@ impl<'a> Tree<'a> {
     }
 
     /// Groups by the first of `keys`, then the results without it, by the other keys.
-    fn level(&self, keys: &[GroupKey], items: Items) -> Vec<Node> {
-        let Some((&key, rest)) = keys.split_first() else { return self.flat(items) };
+    /// `album` is the enclosing album group, if any.
+    fn level(&self, keys: &[GroupKey], items: Items, album: Option<&str>) -> Vec<Node> {
+        let Some((&key, rest)) = keys.split_first() else { return self.flat(items, album) };
         let mut groups: BTreeMap<String, (Entity, Items)> = BTreeMap::new();
         let mut keyless = Items::default();
         for i in items.performances {
@@ -180,23 +183,25 @@ impl<'a> Tree<'a> {
         let mut groups: Vec<Group> = groups
             .into_values()
             .map(|(entity, members)| Group {
+                by: key,
                 indirect: matches!(&entity, Entity::Album(a) if !self.direct.contains(a.id.as_str())),
                 matches: members.performances.len() as u32,
-                nodes: self.level(rest, members),
+                nodes: self.level(rest, members, if let Entity::Album(a) = &entity { Some(&a.id) } else { album }),
                 key: entity,
             })
             .collect();
         groups.sort_by_cached_key(|g| (group_rank(g), sort_name(&g.key)));
         let mut nodes: Vec<Node> = groups.into_iter().map(Node::Group).collect();
-        nodes.extend(self.level(rest, keyless));
+        nodes.extend(self.level(rest, keyless, album));
         nodes
     }
 
-    fn flat(&self, items: Items) -> Vec<Node> {
+    fn flat(&self, items: Items, album: Option<&str>) -> Vec<Node> {
         let mut performances: Vec<&Performance> = items.performances.iter().map(|i| &self.m.performances[*i]).collect();
         performances.sort_by_cached_key(|p| {
             let composers: Vec<String> = p.row.composers().into_iter().map(|a| a.name.clone()).collect();
-            (!p.via.is_empty(), composers, p.row.work.clone(), p.row.year, p.row.id.clone())
+            let position = album.and_then(|a| p.positions.get(a)).copied();
+            (!p.via.is_empty(), position, composers, p.row.work.clone(), p.row.year, p.row.id.clone())
         });
         let mut albums: Vec<&AlbumRow> = items.albums.iter().map(|i| &self.m.album_rows[&self.m.albums[*i]]).collect();
         albums.sort_by(|a, b| (&a.artist, a.year, &a.title).cmp(&(&b.artist, b.year, &b.title)));

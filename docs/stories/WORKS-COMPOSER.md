@@ -1,8 +1,8 @@
 ---
 title: All works of a composer that I own performances of
-status: partial
+status: complete
 summary: Works of a composer with owned performances, with performance counts and navigation to them.
-missing: grouping by work in the clients (the API has it)
+missing:
 ---
 
 I want to list all works by Rachmaninov of which I own at least one performance. Each result shows the number of corresponding performances, and allows to navigate to them. 

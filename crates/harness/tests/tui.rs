@@ -6,8 +6,9 @@ use std::sync::OnceLock;
 use std::time::Instant;
 
 use kapellmeister_api::client::Client;
-use kapellmeister_api::{Pill, Row};
-use kapellmeister_tui::app::{App, Focus, Message, SUGGEST_DELAY, row_key};
+use kapellmeister_api::outline::{Item, Line};
+use kapellmeister_api::{GroupKey, Pill, Query, Row};
+use kapellmeister_tui::app::{App, Focus, Message, SUGGEST_DELAY};
 use ratatui::Terminal;
 use ratatui::backend::TestBackend;
 use ratatui::crossterm::event::{KeyCode, KeyEvent, KeyModifiers};
@@ -53,13 +54,19 @@ fn pick(app: &mut App, pill: Pill) {
     key(app, KeyCode::Enter);
 }
 
+/// Move the cursor to the first line satisfying `f`.
+fn select_line(app: &mut App, f: impl Fn(&Line) -> bool) {
+    key(app, KeyCode::Home);
+    while !f(app.selected().expect("a line")) {
+        let before = app.row_index;
+        key(app, KeyCode::Down);
+        assert_ne!(app.row_index, before, "line listed");
+    }
+}
+
 /// Move the row cursor to the first row satisfying `f`.
 fn select_row(app: &mut App, f: impl Fn(&Row) -> bool) {
-    let i = app.rows.iter().position(f).expect("row listed");
-    key(app, KeyCode::Home);
-    for _ in 0..i {
-        key(app, KeyCode::Down);
-    }
+    select_line(app, |l| matches!(&l.item, Item::Result(r) if f(&r.row)));
 }
 
 fn screen(app: &App) -> String {
@@ -83,13 +90,13 @@ fn wp_all_by_keyboard() {
     assert!(screen(&app).contains("Sergei Rachmaninow"), "suggestion popup:\n{}", screen(&app));
     pick(&mut app, Pill::Artist(RACHMANINOV.into()));
     assert_eq!(app.text, "", "picking clears the text");
-    let all_rach = app.rows.len();
+    let all_rach = app.lines.len();
     assert!(all_rach > 2);
 
     type_text(&mut app, "concerto");
     pick(&mut app, Pill::Work(RACH_PC3.into()));
     assert_eq!(app.pills.len(), 2);
-    assert_eq!(app.rows.len(), 2, "the two owned PC3 performances update live");
+    assert_eq!(app.lines.len(), 2, "the two owned PC3 performances update live");
     let s = screen(&app);
     assert!(s.contains("Sergei Rachmaninow") && s.contains("Argerich") && s.contains("Gilels"), "{s}");
 
@@ -98,7 +105,7 @@ fn wp_all_by_keyboard() {
     assert_eq!(app.focus, Focus::Results);
     select_row(&mut app, |r| matches!(r, Row::Performance(p) if p.performers().iter().any(|n| n.name.contains("Argerich"))));
     key(&mut app, KeyCode::Right);
-    let k = row_key(&app.rows[app.row_index]);
+    let k = app.selected().unwrap().path.clone();
     assert!(app.expanded.contains(&k));
     let s = screen(&app);
     assert_eq!(s.to_lowercase().matches("allegro ma non tanto").count(), 1, "the first movement, once:\n{s}");
@@ -116,7 +123,7 @@ fn wp_all_by_keyboard() {
     assert_eq!(app.focus, Focus::Search);
     key(&mut app, KeyCode::Backspace);
     assert_eq!(app.pills.len(), 1);
-    assert_eq!(app.rows.len(), all_rach);
+    assert_eq!(app.lines.len(), all_rach);
 }
 
 #[test]
@@ -151,42 +158,42 @@ fn free_text_filters_the_results_as_typed() {
     let mut app = app();
     type_text(&mut app, "beat");
     pick(&mut app, Pill::Artist(BEATLES.into()));
-    let all = app.rows.len();
+    let all = app.lines.len();
     type_text(&mut app, "abbey");
-    assert!(!app.rows.is_empty() && app.rows.len() < all, "typing filters without a pause");
+    assert!(!app.lines.is_empty() && app.lines.len() < all, "typing filters without a pause");
 
     // Clearing the field drops the free text.
     ctrl(&mut app, 'u');
-    assert_eq!(app.rows.len(), all);
+    assert_eq!(app.lines.len(), all);
 }
 
 #[test]
 fn wp_one_by_keyboard() {
     let mut app = app();
     type_text(&mut app, "rach 3 arge");
-    assert!(!app.rows.is_empty());
-    let rows: Vec<String> = app.rows.iter().map(row_key).collect();
+    assert!(!app.lines.is_empty());
+    let rows: Vec<String> = app.lines.iter().map(|l| l.path.clone()).collect();
     pick(&mut app, Pill::Artist(ARGERICH.into()));
     assert_eq!(app.text, "rach 3 ", "the other words stay, ready for the next one");
-    assert_eq!(app.rows.iter().map(row_key).collect::<Vec<_>>(), rows, "the same result list");
+    assert_eq!(app.lines.iter().map(|l| l.path.clone()).collect::<Vec<_>>(), rows, "the same result list");
 }
 
 #[test]
 fn initial_pills_are_named_and_applied() {
     let rach = Pill::Artist(RACHMANINOV.into());
     let unknown = Pill::Work("no-such-work".into());
-    let mut app = App::with_initial_pills(client(), std::slice::from_ref(&rach)).unwrap();
+    let mut app = App::with_query(client(), Query { pills: vec![rach.clone()], ..Query::default() }).unwrap();
     assert_eq!(app.pills.len(), 1);
     assert!(app.pills[0].1.contains("Rachmanin"), "{:?}", app.pills);
     assert!(screen(&app).contains(&app.pills[0].1), "{}", screen(&app));
-    let with_pill = app.rows.len();
-    assert!(with_pill > 0 && with_pill < self::app().rows.len());
+    let with_pill = app.lines.len();
+    assert!(with_pill > 0 && with_pill < self::app().lines.len());
     key(&mut app, KeyCode::Backspace);
     assert!(app.pills.is_empty(), "an initial pill drops like a picked one");
 
-    let app = App::with_initial_pills(client(), &[rach, unknown.clone()]).unwrap();
+    let app = App::with_query(client(), Query { pills: vec![rach, unknown.clone()], ..Query::default() }).unwrap();
     assert_eq!(app.pills[1].1, unknown.to_string());
-    assert!(app.rows.is_empty(), "an unknown pill matches nothing");
+    assert!(app.lines.is_empty(), "an unknown pill matches nothing");
 }
 
 /// The Klavier Kaiser box is much taller than the screen when expanded.
@@ -229,4 +236,148 @@ fn an_expanded_row_taller_than_the_screen_scrolls() {
     key(&mut app, KeyCode::Left);
     let s = screen(&app);
     assert!(s.contains("▸") && s.contains("Klavier Kaiser"), "{s}");
+}
+
+fn with_pill(pill: Pill) -> App {
+    App::with_query(client(), Query { pills: vec![pill], ..Query::default() }).unwrap()
+}
+
+fn group_by(app: &mut App, keys: &str) {
+    ctrl(app, 'g');
+    type_text(app, keys);
+    key(app, KeyCode::Enter);
+}
+
+fn is_album(l: &Line, title: &str) -> bool {
+    matches!(&l.item, Item::Group(g) if g.by == GroupKey::Album && g.key.name().contains(title))
+}
+
+#[test]
+fn alb_artist_by_keyboard() {
+    let mut app = with_pill(Pill::Artist(ARGERICH.into()));
+    group_by(&mut app, "a");
+    assert_eq!(app.grouping, [GroupKey::Album]);
+    let s = screen(&app);
+    assert!(s.contains("by album") && s.contains("contains 3 of 87"), "{s}");
+    assert!(app.lines.iter().all(|l| matches!(l.item, Item::Group(_))), "groups start closed:\n{s}");
+
+    key(&mut app, KeyCode::Tab);
+    select_line(&mut app, |l| is_album(l, "Klavier Kaiser"));
+    let closed = app.lines.len();
+    key(&mut app, KeyCode::Right);
+    assert_eq!(app.lines.len(), closed + 3, "its matches:\n{}", screen(&app));
+    key(&mut app, KeyCode::Down);
+    key(&mut app, KeyCode::Left);
+    assert!(is_album(app.selected().unwrap(), "Klavier Kaiser"), "to the parent");
+    key(&mut app, KeyCode::Left);
+    assert_eq!(app.lines.len(), closed);
+
+    key(&mut app, KeyCode::Enter);
+    assert!(screen(&app).contains(" 1-1 "), "its tracklist:\n{}", screen(&app));
+    assert_eq!(app.lines.len(), closed, "details are independent of the tree");
+    key(&mut app, KeyCode::Enter);
+    assert!(!screen(&app).contains(" 1-1 "));
+
+    // Direct only: the box is hidden, the performances only on it stay.
+    ctrl(&mut app, 'd');
+    let s = screen(&app);
+    assert!(s.contains("1 indirect hidden") && !s.contains("Klavier Kaiser") && s.contains("Scherzo"), "{s}");
+    ctrl(&mut app, 'd');
+    assert_eq!(app.lines.len(), closed);
+}
+
+#[test]
+fn pop_alb_grouped_by_album() {
+    let mut app = with_pill(Pill::Artist(BEATLES.into()));
+    group_by(&mut app, "a");
+    let s = screen(&app);
+    assert!(s.contains("contains 1 of 12"), "{s}");
+    assert!(app.lines.iter().map(Line::indirect).is_sorted(), "the compilation is last:\n{s}");
+    key(&mut app, KeyCode::Tab);
+    select_line(&mut app, |l| is_album(l, "Abbey Road"));
+    key(&mut app, KeyCode::Right);
+    key(&mut app, KeyCode::Down);
+    let first = app.selected().unwrap();
+    assert!(matches!(&first.item, Item::Result(r) if matches!(&r.row, Row::Performance(p) if p.work == "Come Together")), "{first:?}");
+}
+
+#[test]
+fn artist_composer_by_keyboard() {
+    let mut app = with_pill(Pill::Artist(ARGERICH.into()));
+    group_by(&mut app, "c");
+    let s = screen(&app);
+    assert!(s.contains("Sergei Rachmaninow") && s.contains("Chopin") && s.contains("1 performance"), "{s}");
+}
+
+#[test]
+fn works_composer_by_keyboard() {
+    let mut app = with_pill(Pill::Artist(RACHMANINOV.into()));
+    group_by(&mut app, "w");
+    assert!(screen(&app).contains("2 performances"), "{}", screen(&app));
+    key(&mut app, KeyCode::Tab);
+    select_line(&mut app, |l| l.entity() == Some(format!("work:{RACH_PC3}")));
+    key(&mut app, KeyCode::Enter);
+    let s = screen(&app);
+    assert!(s.contains("Argerich") && s.contains("Gilels"), "{s}");
+    assert_eq!(s.matches("Konzert für Klavier und Orchester Nr. 3").count(), 1, "rows do not repeat their work:\n{s}");
+}
+
+#[test]
+fn the_grouping_popup_replaces_nests_and_reverts() {
+    let mut app = with_pill(Pill::Artist(ARGERICH.into()));
+    group_by(&mut app, "a");
+    group_by(&mut app, "cwc");
+    assert_eq!(app.grouping, [GroupKey::Composer, GroupKey::Work]);
+    assert!(screen(&app).contains("composer › work"), "{}", screen(&app));
+    ctrl(&mut app, 'g');
+    type_text(&mut app, "p");
+    assert_eq!(app.grouping, [GroupKey::Performer], "applied live");
+    assert!(screen(&app).contains("no other performer"), "{}", screen(&app));
+    key(&mut app, KeyCode::Esc);
+    assert_eq!(app.grouping, [GroupKey::Composer, GroupKey::Work]);
+    group_by(&mut app, "n");
+    assert!(app.grouping.is_empty() && app.text.is_empty());
+}
+
+#[test]
+fn changing_the_grouping_keeps_the_selected_entity() {
+    let mut app = with_pill(Pill::Artist(ARGERICH.into()));
+    key(&mut app, KeyCode::Tab);
+    select_row(&mut app, |r| matches!(r, Row::Performance(p) if p.work.contains("Scherzo")));
+    let selected = app.selected().unwrap().entity();
+    for keys in ["a", "cw", "p", "n"] {
+        group_by(&mut app, keys);
+        assert_eq!(app.selected().unwrap().entity(), selected, "by {keys}:\n{}", screen(&app));
+    }
+}
+
+#[test]
+fn indirect_results_name_the_album_and_can_all_be_hidden() {
+    let mut app = app();
+    type_text(&mut app, "octopus abbey");
+    assert!(screen(&app).contains("via album Abbey Road"), "{}", screen(&app));
+    ctrl(&mut app, 'd');
+    assert!(screen(&app).contains("no direct results, 1 indirect hidden"), "{}", screen(&app));
+    ctrl(&mut app, 'd');
+    group_by(&mut app, "a");
+    let s = screen(&app);
+    assert!(s.contains("contains 1 of 17") && s.contains("via album"), "a single group is open:\n{s}");
+}
+
+/// The cursor passes every line in both directions, but stops on no divider.
+#[test]
+fn the_cursor_skips_dividers() {
+    let mut app = with_pill(Pill::Artist(ARGERICH.into()));
+    group_by(&mut app, "p");
+    let stops = app.lines.iter().filter(|l| l.entity().is_some()).count();
+    assert!(stops < app.lines.len(), "there is a divider");
+    key(&mut app, KeyCode::Tab);
+    for code in [KeyCode::Down, KeyCode::Up] {
+        for _ in 1..stops {
+            let before = app.row_index;
+            key(&mut app, code);
+            assert!(app.row_index != before && app.selected().unwrap().entity().is_some());
+        }
+    }
+    assert_eq!(app.row_index, 0);
 }

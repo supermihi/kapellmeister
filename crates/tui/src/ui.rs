@@ -1,14 +1,15 @@
-//! Drawing: search field with pills, result list with expanded rows in place, footer with hints or a message;
+//! Drawing: search field with pills, result tree with details in place, footer with hints or a message;
 //! the suggestion list pops up below the search field.
 
-use kapellmeister_api::{Pill, Row, names, without_pills};
+use kapellmeister_api::outline::{self, Item, count, grouping_name};
+use kapellmeister_api::{Entity, Group, GroupKey, Pill, Row, names, without_pills};
 use ratatui::Frame;
 use ratatui::layout::{Constraint, Layout, Position, Rect};
 use ratatui::style::{Color, Modifier, Style};
 use ratatui::text::{Line, Span};
 use ratatui::widgets::{Block, Clear, List, ListItem, ListState, Paragraph};
 
-use crate::app::{App, Expansion, Focus, Message, ResultView, row_key};
+use crate::app::{App, Expansion, Focus, Message, ResultView};
 
 /// Suggestions shown at most (the popup scrolls).
 const MAX_SUGGESTIONS: u16 = 10;
@@ -22,6 +23,9 @@ pub fn draw(app: &App, frame: &mut Frame) {
     draw_footer(app, frame, footer);
     if app.focus == Focus::Search && !app.suggestions.is_empty() {
         draw_suggestions(app, frame, search);
+    }
+    if app.picker.is_some() {
+        draw_picker(app, frame, results);
     }
 }
 
@@ -97,29 +101,45 @@ fn draw_suggestions(app: &App, frame: &mut Frame, search: Rect) {
 
 fn draw_results(app: &App, frame: &mut Frame, area: Rect) {
     let focused = app.focus == Focus::Results;
-    let n = app.rows.len();
-    let title = format!(" Results: {n} ");
+    let mut title = format!(" Results: {} ", app.results.summary(&app.grouping));
+    if !app.grouping.is_empty() {
+        title.push_str(&format!("── by {} ", grouping_name(&app.grouping)));
+    }
+    let hidden = app.results.hidden as usize;
+    match app.results.indirect() {
+        _ if app.hide_indirect => title.push_str(&format!("── {hidden} indirect hidden ")),
+        0 => {}
+        n => title.push_str(&format!("── {n} indirect ")),
+    }
     let block = Block::bordered().title(title).border_style(focused_border(focused));
     let pills = app.pill_list();
-    if app.rows.is_empty() {
-        let hint = if app.pills.is_empty() && app.text.trim().is_empty() { "nothing owned?" } else { "no results" };
+    if app.lines.is_empty() {
+        let hint = match hidden {
+            0 if app.pills.is_empty() && app.text.trim().is_empty() => "nothing owned?".to_string(),
+            0 => "no results".to_string(),
+            n => format!("no direct results, {n} indirect hidden (^D shows)"),
+        };
         frame.render_widget(Paragraph::new(Span::styled(hint, Style::new().dark_gray())).block(block), area);
         return;
     }
+    let width = block.inner(area).width as usize;
     // Drawn line by line: a `List` shows only whole items, so a row taller
     // than the area (an expanded box set) would leave it empty.
     let mut lines: Vec<Line> = vec![];
     let (mut top, mut end) = (0, 0);
-    for (i, row) in app.rows.iter().enumerate() {
-        let key = row_key(row);
-        let expansion = app.expanded.contains(&key).then(|| app.details.get(&key)).flatten();
-        let mut head = row_line(row, expansion.is_some(), &pills);
+    for (i, line) in app.lines.iter().enumerate() {
+        let expansion = app.expanded.contains(&line.path).then(|| line.entity()).flatten();
+        let expansion = expansion.and_then(|e| app.details.get(&e));
+        let mut head = outline_line(line, app.is_open(&line.path), expansion.is_some(), &pills, width);
         if focused && i == app.row_index {
             head = head.patch_style(Style::new().add_modifier(Modifier::REVERSED));
         }
         let start = lines.len();
         lines.push(head);
-        lines.extend(expansion.map(expansion_lines).unwrap_or_default());
+        for mut l in expansion.map(expansion_lines).unwrap_or_default() {
+            l.spans.insert(0, Span::raw(INDENT.repeat(line.depth)));
+            lines.push(l);
+        }
         if i == app.row_index {
             (top, end) = (start, lines.len());
         }
@@ -146,46 +166,134 @@ fn sep() -> Span<'static> {
     dim(" — ")
 }
 
-/// One result row. Artists that are pills are left out: the search field
-/// already shows them.
-fn row_line(row: &Row, expanded: bool, pills: &[Pill]) -> Line<'static> {
-    let marker = if expanded { "▾ " } else { "▸ " };
-    let (kind, rest): (&str, Vec<Span<'static>>) = match row {
+/// Per enclosing group.
+const INDENT: &str = "  ";
+
+/// One line of the result tree. Pills and enclosing groups are not repeated.
+fn outline_line(line: &outline::Line, open: bool, details: bool, pills: &[Pill], width: usize) -> Line<'static> {
+    let indent = INDENT.repeat(line.depth);
+    let known = line.known(pills);
+    let (is_open, spans) = match &line.item {
+        Item::Divider(key) => {
+            let label = format!("{indent}── {} ", key.divider(pills));
+            let rule = "─".repeat(width.saturating_sub(label.chars().count()));
+            return Line::from(dim(label + &rule));
+        }
+        Item::Group(g) => (details || (open && !g.nodes.is_empty()), group_spans(g, &known)),
+        Item::Result(r) => (details, row_spans(line, &r.row, &known)),
+    };
+    let marker = match (line.indirect(), is_open) {
+        (false, false) => "▸ ",
+        (false, true) => "▾ ",
+        (true, false) => "▹ ",
+        (true, true) => "▿ ",
+    };
+    let mut all = vec![Span::raw(indent), Span::raw(marker)];
+    all.extend(spans);
+    if let Some(via) = line.via() {
+        all.extend([sep(), Span::raw(via)]);
+    }
+    if line.indirect() {
+        all = all.into_iter().map(|s| dim(s.content.into_owned())).collect();
+    }
+    Line::from(all)
+}
+
+fn kind_span(kind: &'static str) -> Span<'static> {
+    Span::styled(format!("{kind} "), Style::new().magenta())
+}
+
+fn group_spans(g: &Group, known: &[Pill]) -> Vec<Span<'static>> {
+    let mut s = vec![];
+    if matches!(g.key, Entity::Album(_)) {
+        s.push(kind_span("album"));
+    }
+    s.push(Span::styled(g.key.name().to_string(), Style::new().bold()));
+    let by = g.key.by(known);
+    if !by.is_empty() {
+        s.extend([sep(), Span::raw(by)]);
+    }
+    if let Entity::Album(a) = &g.key {
+        s.extend([sep(), dim(year(a.year))]);
+        if let Some(v) = &a.owned_via {
+            s.extend([sep(), Span::styled(format!("via {v}"), Style::new().green())]);
+        }
+    }
+    let note = g.note();
+    if !note.is_empty() {
+        s.extend([sep(), Span::styled(note, Style::new().green())]);
+    }
+    s
+}
+
+fn row_spans(line: &outline::Line, row: &Row, known: &[Pill]) -> Vec<Span<'static>> {
+    match row {
         Row::Performance(p) => {
-            let mut s = vec![];
-            let composers = without_pills(p.composers(), pills);
-            if !composers.is_empty() {
-                s.push(Span::raw(format!("{}: ", names(&composers, ", "))));
+            let performers = without_pills(p.performers(), known);
+            let mut parts: Vec<Vec<Span>> = vec![];
+            // Under its work, the performers say which performance it is.
+            if !line.within_kind("work") || performers.is_empty() {
+                let mut title = vec![];
+                let composers = without_pills(p.composers(), known);
+                if !composers.is_empty() {
+                    title.push(Span::raw(format!("{}: ", names(&composers, ", "))));
+                }
+                title.push(Span::styled(p.work.clone(), Style::new().bold()));
+                parts.push(title);
             }
-            s.push(Span::styled(p.work.clone(), Style::new().bold()));
-            let performers = without_pills(p.performers(), pills);
-            let side = without_pills(p.side_performers(), pills).len();
             if !performers.is_empty() {
-                s.extend([sep(), Span::raw(names(&performers, " / "))]);
+                parts.push(vec![Span::raw(names(&performers, " / "))]);
             }
-            if side > 0 {
-                s.push(dim(format!(" +{side}")));
+            let side = without_pills(p.side_performers(), known).len();
+            if side > 0
+                && let Some(last) = parts.last_mut()
+            {
+                last.push(dim(format!(" +{side}")));
             }
-            s.extend([sep(), dim(year(p.year))]);
+            parts.push(vec![dim(year(p.year))]);
             if let Some(l) = p.length_ms {
-                s.extend([sep(), dim(duration(l))]);
+                parts.push(vec![dim(duration(l))]);
             }
-            let n = p.owned_on.len();
-            s.extend([sep(), Span::styled(format!("on {n} album{}", plural(n)), Style::new().green())]);
-            ("perf ", s)
+            // Under its only album, the badge says nothing.
+            if !(line.within_kind("album") && p.owned_on.len() == 1) {
+                parts.push(vec![Span::styled(format!("on {}", count(p.owned_on.len(), "album")), Style::new().green())]);
+            }
+            let mut s = vec![kind_span("perf ")];
+            for (i, part) in parts.into_iter().enumerate() {
+                if i > 0 {
+                    s.push(sep());
+                }
+                s.extend(part);
+            }
+            s
         }
         Row::Album(a) => {
-            let mut s = vec![Span::styled(a.title.clone(), Style::new().bold()), sep(), Span::raw(a.artist.clone())];
+            let mut s = vec![kind_span("album"), Span::styled(a.title.clone(), Style::new().bold()), sep(), Span::raw(a.artist.clone())];
             s.extend([sep(), dim(year(a.year))]);
             if let Some(v) = &a.owned_via {
                 s.extend([sep(), Span::styled(format!("via {v}"), Style::new().green())]);
             }
-            ("album", s)
+            s
         }
-    };
-    let mut spans = vec![Span::raw(marker), Span::styled(kind, Style::new().magenta()), Span::raw(" ")];
-    spans.extend(rest);
-    Line::from(spans)
+    }
+}
+
+/// The grouping popup, at the right so that it does not cover what it changes.
+fn draw_picker(app: &App, frame: &mut Frame, results: Rect) {
+    let keys = [('a', GroupKey::Album), ('w', GroupKey::Work), ('c', GroupKey::Composer), ('p', GroupKey::Performer)];
+    let mut lines: Vec<Line> = keys
+        .iter()
+        .map(|(c, key)| {
+            let place = app.grouping.iter().position(|k| k == key).map_or(" ".into(), |i| (i + 1).to_string());
+            Line::from(vec![Span::styled(format!(" {c} "), Style::new().bold()), Span::raw(format!("{:<10}", key.as_str())), dim(place)])
+        })
+        .collect();
+    lines.push(Line::from(vec![Span::styled(" n ", Style::new().bold()), Span::raw("none")]));
+    let x = results.right().saturating_sub(23).max(results.x);
+    let area = Rect::new(x, results.y, 22, lines.len() as u16 + 2).intersection(frame.area());
+    frame.render_widget(Clear, area);
+    let block = Block::bordered().title(" Group by ").border_style(Style::new().fg(Color::Cyan));
+    frame.render_widget(Paragraph::new(lines).block(block), area);
 }
 
 fn expansion_lines(e: &Expansion) -> Vec<Line<'static>> {
@@ -229,10 +337,15 @@ fn draw_footer(app: &App, frame: &mut Frame, area: Rect) {
         Some(Message::Info(m)) => Line::from(Span::styled(m.clone(), Style::new().green())),
         Some(Message::Error(m)) => Line::from(Span::styled(m.clone(), Style::new().red())),
         None => {
+            let direct = ("^D", if app.hide_indirect { "show indirect" } else { "direct only" });
             let keys: &[(&str, &str)] = match app.focus {
+                _ if app.picker.is_some() => &[("a/w/c/p", "group, again to nest"), ("n", "none"), ("Enter", "done"), ("Esc", "revert")],
                 Focus::Search if !app.suggestions.is_empty() => &[("↑↓", "choose"), ("Enter", "pick"), ("Esc", "close"), ("Tab", "results")],
-                Focus::Search => &[("⌫", "drop pill"), ("Tab/↓/Enter", "results"), ("^C", "quit")],
-                Focus::Results => &[("↑↓", "move"), ("→/Enter", "expand"), ("←", "collapse"), ("p", "play"), ("Esc", "search"), ("^C", "quit")],
+                Focus::Search => &[("⌫", "drop pill"), ("Tab/↓/Enter", "results"), ("^G", "group"), direct, ("^C", "quit")],
+                Focus::Results => &[
+                    ("↑↓", "move"), ("→", "open"), ("←", "close"), ("Enter", "details"), ("^G", "group"), direct,
+                    ("p", "play"), ("Esc", "search"), ("^C", "quit"),
+                ],
             };
             let mut spans = vec![];
             for (k, what) in keys {

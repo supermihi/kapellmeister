@@ -45,9 +45,10 @@ The cargo aliases `cargo km` and `cargo tui` build and run the binaries from sou
 cargo tui                                  # in-process server on the database
 cargo tui --server http://127.0.0.1:7878   # or against a running `km serve`
 cargo tui --pill artist:44b16e44-da77-4580-b851-0d765904573e   # start with pills (repeatable)
+cargo tui --group composer,work            # start grouped; --hide-indirect: direct results only
 ```
 
-Type to get suggestions. ↑/↓ moves through them and Enter turns one into a pill. Tab moves into the results, →/← expands and collapses a row, and Esc goes back to the search field. Ctrl-Q quits. For example: type `rachma`, Enter, `concerto`, ↓ to No. 3, Enter.
+Type to get suggestions. ↑/↓ moves through them and Enter turns one into a pill. Tab moves into the results, →/← opens and closes a group or row, Enter shows an album's tracklist or a performance's movements, and Esc goes back to the search field. Ctrl-G sets the grouping (`a`lbum, `w`ork, `c`omposer, `p`erformer, `n`one; several letters nest), Ctrl-D hides indirect results. Ctrl-Q quits. For example: type `rachma`, Enter, `concerto`, ↓ to No. 3, Enter.
 
 **CLI** (`km`):
 
@@ -55,6 +56,7 @@ Type to get suggestions. ↑/↓ moves through them and Enter turns one into a p
 cargo km repl                                  # interactive: type `rachma`, `1`, `concerto`, `1`, `e 2`; `help`
 cargo km suggest rachma                        # suggestions for typed text
 cargo km results --pill artist:b10bbbfc-cf9e-42e0-be17-e2c3e1d2600d
+cargo km results --text concerto --group composer,work   # as a tree
 cargo km performance <id>                      # an entity's contents; also album, artist, work
 cargo km --json results --text concerto        # JSON output
 cargo km serve                                 # HTTP API on 127.0.0.1:7878

@@ -188,7 +188,18 @@ impl Engine {
             "SELECT term_id FROM path WHERE result_kind = 'performance' AND result_id = ?1 AND term_kind = 'album'",
         )?;
         let albums = stmt.query_map([id], |r| r.get(0))?.collect::<rusqlite::Result<_>>()?;
-        Ok(grouping::Performance { row: self.performance_row(id)?, work, albums, recordings, via })
+        // The tracklist's product comes first (see `album`).
+        let mut stmt = self.conn.prepare_cached(
+            "SELECT rl.album,
+                    min((rl.id <> (SELECT id FROM release WHERE album = rl.album ORDER BY date IS NULL, date, id LIMIT 1)) * 10000000000
+                        + t.disc * 100000 + t.position)
+               FROM performance_recording pr
+               JOIN track t ON t.recording = pr.recording
+               JOIN release rl ON rl.id = t.release
+              WHERE pr.performance = ?1 GROUP BY rl.album",
+        )?;
+        let positions = stmt.query_map([id], |r| Ok((r.get(0)?, r.get(1)?)))?.collect::<rusqlite::Result<_>>()?;
+        Ok(grouping::Performance { row: self.performance_row(id)?, work, albums, positions, recordings, via })
     }
 
     /// The matching performances that borrow (D41): for some word, all
