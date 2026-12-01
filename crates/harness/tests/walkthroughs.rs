@@ -363,6 +363,27 @@ fn performers_do_not_include_pills_or_mere_composers() {
     assert!(groups.iter().all(|g| ![artist(ARGERICH), artist(RACHMANINOV)].contains(&g.key.pill())), "{groups:#?}");
 }
 
+#[test]
+fn grouped_without_the_album_key_performances_stand_for_their_albums() {
+    let albums = |q: &Query, keys: &[GroupKey]| -> Vec<String> {
+        let r = client().results(&Query { grouping: keys.to_vec(), ..q.clone() }).unwrap();
+        r.rows().into_iter().filter(|r| matches!(r, Row::Album(_))).map(|r| r.id().to_string()).collect()
+    };
+    assert!(albums(&query(&[artist(ARGERICH)]), &[GroupKey::Composer]).is_empty());
+    let both = query(&[artist(RACHMANINOV), artist(TCHAIKOVSKY)]);
+    assert_eq!(albums(&both, &[GroupKey::Composer]), [PHILIPS_ALBUM], "no performance matches both");
+    let abbey = typed(&Query::default(), "abbey road");
+    assert_eq!(albums(&abbey, &[GroupKey::Composer]).len(), 1, "its performances are only indirect");
+}
+
+#[test]
+fn results_without_a_composer_are_still_grouped_by_album() {
+    let q = typed(&Query::default(), "beat happening");
+    let nodes = client().results(&Query { grouping: vec![GroupKey::Composer, GroupKey::Album], ..q }).unwrap().nodes;
+    assert!(nodes.iter().all(|n| matches!(n, Node::Group(_))), "{nodes:#?}");
+    assert!(nodes.iter().any(|n| matches!(n, Node::Group(g) if g.key.name() == "Beat Happening")), "{nodes:#?}");
+}
+
 // --- WORKS-COMPOSER --------------------------------------------------------------------
 
 #[test]

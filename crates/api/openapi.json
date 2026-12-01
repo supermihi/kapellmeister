@@ -159,7 +159,7 @@
     "/api/results": {
       "post": {
         "summary": "The results of a query.",
-        "description": "The performances and albums that match every pill and every word of the\ntext. A pill or word matches\n- by an artist: the performances and albums crediting them, including as\n  composer or lyricist of what is performed (an album credits whom its own\n  credit names and whoever is credited on all its performances);\n- by a work: the performances of it or of works that are part of it;\n- by an album: the album, and the performances it contains;\n- by a performance (words only): the performance.\n\nThey are grouped by the keys of `grouping`; a repeated key is an error. A\nperformance's performers are the main ones, without pills. Direct results\ncome before indirect ones, and results without a key at the end of their\nlevel. Grouped by album with an album pill, only that album is a group.\n\nUngrouped, a matching album stands for a performance on it, which is not\nlisted, if the performance matches some word only by an album's title, if\nthe album is a pill, or if it is a single recording and everything on the\nalbum matches.",
+        "description": "The performances and albums that match every pill and every word of the\ntext. A pill or word matches\n- by an artist: the performances and albums crediting them, including as\n  composer or lyricist of what is performed (an album credits whom its own\n  credit names and whoever is credited on all its performances);\n- by a work: the performances of it or of works that are part of it;\n- by an album: the album, and the performances it contains;\n- by a performance (words only): the performance.\n\nThey are grouped by the keys of `grouping`; a repeated key is an error. A\nperformance's performers are the main ones, without pills. Direct results\ncome before indirect ones, and results without a key at the end of their\nlevel, grouped by the remaining keys. An album has only the album key;\nwithout it in the grouping, an album is listed only if none of its\nperformances is listed as a direct result. Grouped by album with an album pill, only that album is a group.\n\nUngrouped, a matching album stands for a performance on it, which is not\nlisted, if the performance matches some word only by an album's title, if\nthe album is a pill, or if it is a single recording and everything on the\nalbum matches.",
         "operationId": "results",
         "requestBody": {
           "content": {
@@ -601,7 +601,7 @@
             ]
           }
         ],
-        "description": "A group or a result, tagged (`\"type\"`). Results without a key are at the\nend of their level."
+        "description": "A group or a result, tagged (`\"type\"`). Results without a key are at the\nend of their level, grouped by the remaining keys."
       },
       "OwnedCopy": {
         "type": "object",

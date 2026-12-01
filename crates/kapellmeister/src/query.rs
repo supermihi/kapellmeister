@@ -163,7 +163,7 @@ impl Engine {
         for (kind, id) in ids {
             if kind == "album" {
                 m.album_rows.insert(id.clone(), self.album_row(&id)?);
-                m.albums.push(self.album_match(id)?);
+                m.albums.push(id);
             } else {
                 let p = self.performance_match(&id, via.remove(&id).unwrap_or_default())?;
                 for a in &p.albums {
@@ -189,43 +189,6 @@ impl Engine {
         )?;
         let albums = stmt.query_map([id], |r| r.get(0))?.collect::<rusqlite::Result<_>>()?;
         Ok(grouping::Performance { row: self.performance_row(id)?, work, albums, recordings, via })
-    }
-
-    /// The artists an album is grouped under: like its credits (D15), those
-    /// of the MB credit who perform on it and those all its performances are
-    /// grouped under. The MB credit does not tell who is a composer.
-    fn album_match(&self, id: String) -> Result<grouping::Album> {
-        let mut stmt = self.conn.prepare_cached(
-            "SELECT result_id FROM path WHERE term_kind = 'album' AND term_id = ?1 AND result_kind = 'performance'",
-        )?;
-        let performances: Vec<PerformanceRow> = stmt
-            .query_map([&id], |r| r.get::<_, String>(0))?
-            .map(|p| self.performance_row(&p?))
-            .collect::<Result<_>>()?;
-        let mut stmt = self.conn.prepare_cached(
-            "SELECT a.id, a.display_name FROM credit c JOIN artist a ON a.id = c.artist
-              WHERE c.subject_kind = 'album' AND c.subject_id = ?1 ORDER BY c.rowid",
-        )?;
-        let credited: Vec<ArtistRef> = stmt
-            .query_map([&id], |r| Ok(ArtistRef { id: r.get(0)?, name: r.get(1)? }))?
-            .collect::<rusqlite::Result<_>>()?;
-        let composers =
-            shared(performances.iter().map(|p| p.composers().into_iter().cloned().collect()).collect());
-        let per_performance: Vec<Vec<ArtistRef>> = performances.iter().map(grouping::performers).collect();
-        let writers: Vec<&ArtistRef> =
-            performances.iter().flat_map(|p| p.artists(&[Role::Composer, Role::Lyricist])).collect();
-        let performs = |a: &ArtistRef| per_performance.iter().flatten().any(|p| p == a);
-        let mut performers: Vec<ArtistRef> =
-            credited.iter().filter(|a| performs(a) || !writers.contains(a)).cloned().collect();
-        if performers.is_empty() {
-            performers = credited;
-        }
-        for a in shared(per_performance) {
-            if !performers.contains(&a) {
-                performers.push(a);
-            }
-        }
-        Ok(grouping::Album { id, composers, performers })
     }
 
     /// The matching performances that borrow (D41): for some word, all
@@ -409,11 +372,4 @@ impl Engine {
         }
         Ok(Some(PerformanceDetail { summary: self.performance_row(id)?, recordings, owned_on }))
     }
-}
-
-/// The artists common to all `lists`; none if there are no lists.
-fn shared(mut lists: Vec<Vec<ArtistRef>>) -> Vec<ArtistRef> {
-    let Some(mut first) = lists.pop() else { return vec![] };
-    first.retain(|a| lists.iter().all(|l| l.contains(a)));
-    first
 }

@@ -27,15 +27,16 @@ A performance *borrows* if for some word all qualifying paths come from an album
 
 Results are grouped by a list of keys, empty for none (D41). Groups may overlap: a result appears in every group it belongs to, and once within the same parent.
 
-| Key | of a performance | of an album |
-|---|---|---|
-| album | the albums containing it; with an album pill, only that album | itself |
-| work | its root work | – |
-| composer | its composers | the composers of all its performances |
-| performer | main conductors, ensembles, soloists and performers, and credited artists who did not merely write the work; if that leaves nobody, all credited artists. Pills are no keys. | the same of its MB credit, and the performers common to all its performances |
+| Key | Groups of a performance |
+|---|---|
+| album | the albums containing it; with an album pill, only that album |
+| work | its root work |
+| composer | its composers |
+| performer | main conductors, ensembles, soloists and performers, and credited artists who did not merely write the work; if that leaves nobody, all credited artists. Pills are no keys. |
 
 - Grouped by album, the groups are the matching albums (*direct*) and the albums that only contain matching performances (*indirect*). The header is the album result: it is not listed inside itself. Whether it is direct depends on the query only, not on enclosing groups (D42).
-- Results without a key go flat to the end of the level, except albums that are a header on that level or below.
+- Results without a key follow at the end of the level, grouped by the remaining keys.
+- An album has only the album key. Without it in the grouping, an album is listed only if none of its performances is listed as a direct result.
 - Direct results rank above indirect ones; a group ranks by its best member, an indirect album below direct results.
 - Hidden indirect albums are no keys, so hiding never loses a direct performance.
 

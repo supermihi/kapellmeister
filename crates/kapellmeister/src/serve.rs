@@ -116,7 +116,9 @@ async fn suggest(
 /// They are grouped by the keys of `grouping`; a repeated key is an error. A
 /// performance's performers are the main ones, without pills. Direct results
 /// come before indirect ones, and results without a key at the end of their
-/// level. Grouped by album with an album pill, only that album is a group.
+/// level, grouped by the remaining keys. An album has only the album key;
+/// without it in the grouping, an album is listed only if none of its
+/// performances is listed as a direct result. Grouped by album with an album pill, only that album is a group.
 ///
 /// Ungrouped, a matching album stands for a performance on it, which is not
 /// listed, if the performance matches some word only by an album's title, if

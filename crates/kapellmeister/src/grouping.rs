@@ -1,7 +1,7 @@
 //! Presentation of a query's matches (D41, D42): the tree of groups, ranking,
 //! subsumption and hiding of indirect results. None of it affects what matches.
 
-use std::collections::{BTreeMap, BTreeSet, HashMap, HashSet};
+use std::collections::{BTreeMap, HashMap, HashSet};
 
 use kapellmeister_api::{
     AlbumRef, AlbumRow, ArtistRef, Entity, Group, GroupKey, Node, PerformanceRow, Pill, Query, ResultNode, Results, Row, WorkRow,
@@ -19,24 +19,18 @@ pub struct Performance {
     pub via: Vec<AlbumRef>,
 }
 
-/// A matching (direct) album, with the artists it is grouped under.
-pub struct Album {
-    pub id: String,
-    pub composers: Vec<ArtistRef>,
-    pub performers: Vec<ArtistRef>,
-}
-
 /// What a query matches.
 pub struct Matches {
     pub performances: Vec<Performance>,
-    pub albums: Vec<Album>,
+    /// The matching (direct) albums.
+    pub albums: Vec<String>,
     /// The direct albums and all albums containing a matching performance.
     pub album_rows: HashMap<String, AlbumRow>,
 }
 
 /// The performers a performance is grouped under, before leaving out pills:
 /// the main ones or, if there are none, whoever is credited.
-pub fn performers(p: &PerformanceRow) -> Vec<ArtistRef> {
+fn performers(p: &PerformanceRow) -> Vec<ArtistRef> {
     let main = p.performers();
     let artists = if main.is_empty() { p.artists(&[kapellmeister_api::Role::Credited]) } else { main };
     artists.into_iter().cloned().collect()
@@ -97,7 +91,7 @@ impl<'a> Tree<'a> {
             m,
             query,
             hide,
-            direct: m.albums.iter().map(|a| a.id.as_str()).collect(),
+            direct: m.albums.iter().map(String::as_str).collect(),
             album_pills: pills("album"),
             artist_pills: pills("artist"),
         }
@@ -111,6 +105,13 @@ impl<'a> Tree<'a> {
         if self.query.grouping.is_empty() {
             let subsumed = self.subsumed();
             items.performances.retain(|i| !subsumed.contains(i));
+        } else {
+            // Only the album key applies to albums. Elsewhere an album's
+            // direct performances stand for it; as a header, any does.
+            let headers = self.query.grouping.contains(&GroupKey::Album);
+            let listed = items.performances.iter().map(|i| &self.m.performances[*i]).filter(|p| headers || p.via.is_empty());
+            let listed: HashSet<&String> = listed.flat_map(|p| &p.albums).collect();
+            items.albums.retain(|i| !listed.contains(&self.m.albums[*i]));
         }
         self.level(&self.query.grouping, items)
     }
@@ -139,34 +140,20 @@ impl<'a> Tree<'a> {
         })
     }
 
-    fn artist_keys(&self, artists: Vec<ArtistRef>) -> Vec<Entity> {
-        artists.into_iter().map(Entity::Artist).collect()
-    }
-
-    fn performer_keys(&self, mut artists: Vec<ArtistRef>) -> Vec<Entity> {
-        artists.retain(|a| !self.artist_pills.contains(a.id.as_str()));
-        self.artist_keys(artists)
-    }
-
     fn performance_keys(&self, key: GroupKey, p: &'a Performance) -> Vec<Entity> {
         match key {
             GroupKey::Album => self.album_keys(p).map(|a| Entity::Album(self.m.album_rows[a].clone())).collect(),
             GroupKey::Work => p.work.iter().cloned().map(Entity::Work).collect(),
-            GroupKey::Composer => self.artist_keys(p.row.composers().into_iter().cloned().collect()),
-            GroupKey::Performer => self.performer_keys(performers(&p.row)),
+            GroupKey::Composer => p.row.composers().into_iter().cloned().map(Entity::Artist).collect(),
+            GroupKey::Performer => {
+                let mut artists = performers(&p.row);
+                artists.retain(|a| !self.artist_pills.contains(a.id.as_str()));
+                artists.into_iter().map(Entity::Artist).collect()
+            }
         }
     }
 
-    fn album_item_keys(&self, key: GroupKey, a: &Album) -> Vec<Entity> {
-        match key {
-            GroupKey::Album => vec![Entity::Album(self.m.album_rows[&a.id].clone())],
-            GroupKey::Work => vec![],
-            GroupKey::Composer => self.artist_keys(a.composers.clone()),
-            GroupKey::Performer => self.performer_keys(a.performers.clone()),
-        }
-    }
-
-    /// Groups by the first of `keys`, then the results without it.
+    /// Groups by the first of `keys`, then the results without it, by the other keys.
     fn level(&self, keys: &[GroupKey], items: Items) -> Vec<Node> {
         let Some((&key, rest)) = keys.split_first() else { return self.flat(items) };
         let mut groups: BTreeMap<String, (Entity, Items)> = BTreeMap::new();
@@ -181,18 +168,14 @@ impl<'a> Tree<'a> {
                 members.performances.push(i);
             }
         }
-        for i in items.albums {
-            let entities = self.album_item_keys(key, &self.m.albums[i]);
-            if entities.is_empty() {
-                keyless.albums.push(i);
+        // An album is the header of its group, not a member.
+        if key == GroupKey::Album {
+            for i in items.albums {
+                let e = Entity::Album(self.m.album_rows[&self.m.albums[i]].clone());
+                groups.entry(e.pill().to_string()).or_insert_with(|| (e, Items::default()));
             }
-            for e in entities {
-                let (_, members) = groups.entry(e.pill().to_string()).or_insert_with(|| (e, Items::default()));
-                // The header of an album group is the album itself.
-                if key != GroupKey::Album {
-                    members.albums.push(i);
-                }
-            }
+        } else {
+            keyless.albums = items.albums;
         }
         let mut groups: Vec<Group> = groups
             .into_values()
@@ -205,11 +188,7 @@ impl<'a> Tree<'a> {
             .collect();
         groups.sort_by_cached_key(|g| (group_rank(g), sort_name(&g.key)));
         let mut nodes: Vec<Node> = groups.into_iter().map(Node::Group).collect();
-        // An album shown as a header needs no row of its own.
-        let mut headers = BTreeSet::new();
-        album_headers(&nodes, &mut headers);
-        keyless.albums.retain(|i| !headers.contains(&self.m.albums[*i].id));
-        nodes.extend(self.flat(keyless));
+        nodes.extend(self.level(rest, keyless));
         nodes
     }
 
@@ -219,7 +198,7 @@ impl<'a> Tree<'a> {
             let composers: Vec<String> = p.row.composers().into_iter().map(|a| a.name.clone()).collect();
             (!p.via.is_empty(), composers, p.row.work.clone(), p.row.year, p.row.id.clone())
         });
-        let mut albums: Vec<&AlbumRow> = items.albums.iter().map(|i| &self.m.album_rows[&self.m.albums[*i].id]).collect();
+        let mut albums: Vec<&AlbumRow> = items.albums.iter().map(|i| &self.m.album_rows[&self.m.albums[*i]]).collect();
         albums.sort_by(|a, b| (&a.artist, a.year, &a.title).cmp(&(&b.artist, b.year, &b.title)));
         let node = |p: &&Performance| Node::Result(ResultNode { row: Row::Performance(p.row.clone()), via: p.via.clone() });
         let first_indirect = performances.partition_point(|p| p.via.is_empty());
@@ -247,15 +226,4 @@ fn group_rank(g: &Group) -> u8 {
 fn sort_name(e: &Entity) -> (String, Option<i32>, String, String) {
     let year = if let Entity::Album(a) = e { a.year } else { None };
     (e.by(&[]), year, e.name().to_string(), e.pill().to_string())
-}
-
-fn album_headers(nodes: &[Node], out: &mut BTreeSet<String>) {
-    for n in nodes {
-        if let Node::Group(g) = n {
-            if let Entity::Album(a) = &g.key {
-                out.insert(a.id.clone());
-            }
-            album_headers(&g.nodes, out);
-        }
-    }
 }

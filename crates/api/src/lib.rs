@@ -248,7 +248,7 @@ impl Results {
 }
 
 /// A group or a result, tagged (`"type"`). Results without a key are at the
-/// end of their level.
+/// end of their level, grouped by the remaining keys.
 #[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize)]
 #[cfg_attr(feature = "openapi", derive(utoipa::ToSchema))]
 #[serde(tag = "type", rename_all = "lowercase")]
